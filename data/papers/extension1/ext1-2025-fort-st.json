@@ -523,10 +523,11 @@
    "marks": 4,
    "difficulty": 4,
    "dotpoints": [
-    "12.1.1.2"
+    "12.1.4.1"
    ],
    "question": "Use mathematical induction to prove that $\\sin x+\\sin3x+\\sin5x+\\cdots+\\sin(2n-1)x=\\dfrac{\\sin^2(nx)}{\\sin x}$ for all positive integers $n\\ge1$.",
-   "answer": "For $n=1$: LHS $=\\sin x$ and RHS $=\\frac{\\sin^2x}{\\sin x}=\\sin x$. True. Assume true for $n=k$: $\\sum_{r=1}^k\\sin(2r-1)x=\\frac{\\sin^2kx}{\\sin x}$. For $n=k+1$: LHS $=\\frac{\\sin^2kx}{\\sin x}+\\sin(2k+1)x=\\frac{\\sin^2kx+\\sin x\\sin(2k+1)x}{\\sin x}$. Now $\\sin^2kx=\\frac12(1-\\cos2kx)$ and $\\sin x\\sin(2k+1)x=\\frac12\\left[\\cos2kx-\\cos(2k+2)x\\right]$. So the numerator is $\\frac12\\left[1-\\cos(2k+2)x\\right]=\\sin^2(k+1)x$. So the result holds for $n=k+1$. By induction it is true for all integers $n\\ge1$ (where $\\sin x\\ne0$)."
+   "answer": "For $n=1$: LHS $=\\sin x$ and RHS $=\\frac{\\sin^2x}{\\sin x}=\\sin x$. True. Assume true for $n=k$: $\\sum_{r=1}^k\\sin(2r-1)x=\\frac{\\sin^2kx}{\\sin x}$. For $n=k+1$: LHS $=\\frac{\\sin^2kx}{\\sin x}+\\sin(2k+1)x=\\frac{\\sin^2kx+\\sin x\\sin(2k+1)x}{\\sin x}$. Now $\\sin^2kx=\\frac12(1-\\cos2kx)$ and $\\sin x\\sin(2k+1)x=\\frac12\\left[\\cos2kx-\\cos(2k+2)x\\right]$. So the numerator is $\\frac12\\left[1-\\cos(2k+2)x\\right]=\\sin^2(k+1)x$. So the result holds for $n=k+1$. By induction it is true for all integers $n\\ge1$ (where $\\sin x\\ne0$).",
+   "course": "extension2"
   }
  ]
 }

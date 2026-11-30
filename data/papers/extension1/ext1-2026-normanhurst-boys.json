@@ -474,11 +474,11 @@
    "marks": 4,
    "difficulty": 4,
    "dotpoints": [
-    "12.1.1.2",
-    "11.3.2.4"
+    "12.1.4.1"
    ],
    "question": "Prove by mathematical induction that, for $n \\ge 1$,\n$$\\sin\\theta + \\sin 3\\theta + \\cdots + \\sin\\big((2n-1)\\theta\\big) = \\frac{\\sin^2(n\\theta)}{\\sin\\theta}$$",
-   "answer": "**Base case** $n = 1$: LHS $= \\sin\\theta$, RHS $= \\dfrac{\\sin^2\\theta}{\\sin\\theta} = \\sin\\theta$. True.\n\n**Assume** true for $n = k$: $\\sin\\theta + \\sin3\\theta + \\cdots + \\sin\\big((2k-1)\\theta\\big) = \\dfrac{\\sin^2(k\\theta)}{\\sin\\theta}$.\n\n**Prove** for $n = k+1$, i.e. LHS $= \\dfrac{\\sin^2\\big((k+1)\\theta\\big)}{\\sin\\theta}$.\n$$\\text{LHS} = \\frac{\\sin^2(k\\theta)}{\\sin\\theta} + \\sin\\big((2k+1)\\theta\\big) = \\frac{\\sin^2(k\\theta) + \\sin\\theta\\sin\\big((2k+1)\\theta\\big)}{\\sin\\theta}$$\nUsing $\\sin A\\sin B = \\frac12\\big[\\cos(A-B) - \\cos(A+B)\\big]$:\n$$\\sin\\theta\\sin\\big((2k+1)\\theta\\big) = \\tfrac12\\big[\\cos(2k\\theta) - \\cos\\big((2k+2)\\theta\\big)\\big]$$\nand with $\\cos 2x = 1 - 2\\sin^2 x$:\n$$= \\tfrac12\\big[1 - 2\\sin^2(k\\theta) - 1 + 2\\sin^2\\big((k+1)\\theta\\big)\\big] = \\sin^2\\big((k+1)\\theta\\big) - \\sin^2(k\\theta)$$\nSo\n$$\\text{LHS} = \\frac{\\sin^2(k\\theta) + \\sin^2\\big((k+1)\\theta\\big) - \\sin^2(k\\theta)}{\\sin\\theta} = \\frac{\\sin^2\\big((k+1)\\theta\\big)}{\\sin\\theta} = \\text{RHS}$$\nHence, by mathematical induction, the result is true for all integers $n \\ge 1$."
+   "answer": "**Base case** $n = 1$: LHS $= \\sin\\theta$, RHS $= \\dfrac{\\sin^2\\theta}{\\sin\\theta} = \\sin\\theta$. True.\n\n**Assume** true for $n = k$: $\\sin\\theta + \\sin3\\theta + \\cdots + \\sin\\big((2k-1)\\theta\\big) = \\dfrac{\\sin^2(k\\theta)}{\\sin\\theta}$.\n\n**Prove** for $n = k+1$, i.e. LHS $= \\dfrac{\\sin^2\\big((k+1)\\theta\\big)}{\\sin\\theta}$.\n$$\\text{LHS} = \\frac{\\sin^2(k\\theta)}{\\sin\\theta} + \\sin\\big((2k+1)\\theta\\big) = \\frac{\\sin^2(k\\theta) + \\sin\\theta\\sin\\big((2k+1)\\theta\\big)}{\\sin\\theta}$$\nUsing $\\sin A\\sin B = \\frac12\\big[\\cos(A-B) - \\cos(A+B)\\big]$:\n$$\\sin\\theta\\sin\\big((2k+1)\\theta\\big) = \\tfrac12\\big[\\cos(2k\\theta) - \\cos\\big((2k+2)\\theta\\big)\\big]$$\nand with $\\cos 2x = 1 - 2\\sin^2 x$:\n$$= \\tfrac12\\big[1 - 2\\sin^2(k\\theta) - 1 + 2\\sin^2\\big((k+1)\\theta\\big)\\big] = \\sin^2\\big((k+1)\\theta\\big) - \\sin^2(k\\theta)$$\nSo\n$$\\text{LHS} = \\frac{\\sin^2(k\\theta) + \\sin^2\\big((k+1)\\theta\\big) - \\sin^2(k\\theta)}{\\sin\\theta} = \\frac{\\sin^2\\big((k+1)\\theta\\big)}{\\sin\\theta} = \\text{RHS}$$\nHence, by mathematical induction, the result is true for all integers $n \\ge 1$.",
+   "course": "extension2"
   },
   {
    "ref": "Q14(b)",

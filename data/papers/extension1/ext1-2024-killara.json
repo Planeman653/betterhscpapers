@@ -364,11 +364,11 @@
    "marks": 3,
    "difficulty": 3,
    "dotpoints": [
-    "12.1.1.1",
-    "11.3.2.4"
+    "12.1.4.1"
    ],
    "question": "Use mathematical induction to prove that, for $n=1,2,3,\\dots$ and $\\sin2x\\ne0$,\n\n$$\\cos2x\\,\\cos2^2x\\cdots\\cos2^nx=\\frac{\\sin2^{n+1}x}{2^n\\sin2x}$$",
-   "answer": "**$n=1$:** RHS $=\\dfrac{\\sin4x}{2\\sin2x}=\\dfrac{2\\sin2x\\cos2x}{2\\sin2x}=\\cos2x=$ LHS.\n\n**Assume** true for $n=k$. For $n=k+1$:\n\n$$\\text{LHS}=\\frac{\\sin2^{k+1}x}{2^k\\sin2x}\\cos2^{k+1}x=\\frac{\\frac12\\sin2^{k+2}x}{2^k\\sin2x}=\\frac{\\sin2^{k+2}x}{2^{k+1}\\sin2x}=\\text{RHS}$$\n\nSo by induction the result holds for all integers $n\\ge1$."
+   "answer": "**$n=1$:** RHS $=\\dfrac{\\sin4x}{2\\sin2x}=\\dfrac{2\\sin2x\\cos2x}{2\\sin2x}=\\cos2x=$ LHS.\n\n**Assume** true for $n=k$. For $n=k+1$:\n\n$$\\text{LHS}=\\frac{\\sin2^{k+1}x}{2^k\\sin2x}\\cos2^{k+1}x=\\frac{\\frac12\\sin2^{k+2}x}{2^k\\sin2x}=\\frac{\\sin2^{k+2}x}{2^{k+1}\\sin2x}=\\text{RHS}$$\n\nSo by induction the result holds for all integers $n\\ge1$.",
+   "course": "extension2"
   },
   {
    "ref": "Q12(f)",

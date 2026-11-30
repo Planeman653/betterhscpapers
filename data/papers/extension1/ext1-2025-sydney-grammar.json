@@ -470,10 +470,11 @@
    "marks": 3,
    "difficulty": 4,
    "dotpoints": [
-    "12.1.1.2"
+    "12.1.4.1"
    ],
    "question": "Using the identity $\\dfrac12\\cot\\theta-\\dfrac12\\tan\\theta=\\cot2\\theta$, use mathematical induction to prove that, for all positive integers $n$,\n$$\\frac12\\tan\\frac x2+\\frac1{2^2}\\tan\\frac x{2^2}+\\dots+\\frac1{2^n}\\tan\\frac x{2^n}=\\frac1{2^n}\\cot\\frac x{2^n}-\\cot x$$\nwhere $x\\ne k\\pi$ for any integer $k$.",
-   "answer": "**$n=1$:** putting $\\theta=\\tfrac x2$ in the identity, $\\tfrac12\\cot\\tfrac x2-\\tfrac12\\tan\\tfrac x2=\\cot x$, so $\\tfrac12\\tan\\tfrac x2=\\tfrac12\\cot\\tfrac x2-\\cot x$. True.\n\n**Assume true for $n=k$.**\n\n**$n=k+1$:**\n$$\\text{LHS}=\\frac1{2^k}\\cot\\frac x{2^k}-\\cot x+\\frac1{2^{k+1}}\\tan\\frac x{2^{k+1}}$$\n\nWith $\\theta=\\dfrac{x}{2^{k+1}}$ the identity gives $\\cot\\dfrac x{2^k}=\\dfrac12\\cot\\dfrac x{2^{k+1}}-\\dfrac12\\tan\\dfrac x{2^{k+1}}$, so\n\n$$\\text{LHS}=\\frac1{2^{k+1}}\\cot\\frac x{2^{k+1}}-\\frac1{2^{k+1}}\\tan\\frac x{2^{k+1}}-\\cot x+\\frac1{2^{k+1}}\\tan\\frac x{2^{k+1}}=\\frac1{2^{k+1}}\\cot\\frac x{2^{k+1}}-\\cot x$$\n\nHence the result is true for all positive integers $n$ by induction."
+   "answer": "**$n=1$:** putting $\\theta=\\tfrac x2$ in the identity, $\\tfrac12\\cot\\tfrac x2-\\tfrac12\\tan\\tfrac x2=\\cot x$, so $\\tfrac12\\tan\\tfrac x2=\\tfrac12\\cot\\tfrac x2-\\cot x$. True.\n\n**Assume true for $n=k$.**\n\n**$n=k+1$:**\n$$\\text{LHS}=\\frac1{2^k}\\cot\\frac x{2^k}-\\cot x+\\frac1{2^{k+1}}\\tan\\frac x{2^{k+1}}$$\n\nWith $\\theta=\\dfrac{x}{2^{k+1}}$ the identity gives $\\cot\\dfrac x{2^k}=\\dfrac12\\cot\\dfrac x{2^{k+1}}-\\dfrac12\\tan\\dfrac x{2^{k+1}}$, so\n\n$$\\text{LHS}=\\frac1{2^{k+1}}\\cot\\frac x{2^{k+1}}-\\frac1{2^{k+1}}\\tan\\frac x{2^{k+1}}-\\cot x+\\frac1{2^{k+1}}\\tan\\frac x{2^{k+1}}=\\frac1{2^{k+1}}\\cot\\frac x{2^{k+1}}-\\cot x$$\n\nHence the result is true for all positive integers $n$ by induction.",
+   "course": "extension2"
   },
   {
    "ref": "14(a)(i)",

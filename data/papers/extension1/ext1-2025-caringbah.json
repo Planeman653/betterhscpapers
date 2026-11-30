@@ -412,11 +412,11 @@
    "marks": 3,
    "difficulty": 4,
    "dotpoints": [
-    "12.1.1.2",
-    "11.3.2.1"
+    "12.1.4.1"
    ],
    "question": "Use mathematical induction to prove that $$\\cos x+\\cos(3x)+\\cos(5x)+\\cdots+\\cos((2n-1)x)=\\frac{\\sin(2nx)}{2\\sin x}$$ for all positive integers $n\\ge1$.",
-   "answer": "**Base case** $n=1$: RHS $=\\dfrac{\\sin2x}{2\\sin x}=\\dfrac{2\\sin x\\cos x}{2\\sin x}=\\cos x=$ LHS. **Assume** true for $n=k$: $\\cos x+\\cdots+\\cos((2k-1)x)=\\dfrac{\\sin2kx}{2\\sin x}$. **Prove** for $n=k+1$: LHS $=\\dfrac{\\sin2kx}{2\\sin x}+\\cos((2k+1)x)=\\dfrac{\\sin2kx+2\\sin x\\cos((2k+1)x)}{2\\sin x}$. Since $2\\sin A\\cos B=\\sin(A+B)-\\sin(B-A)$, we have $2\\sin x\\cos((2k+1)x)=\\sin((2k+2)x)-\\sin(2kx)$, so this equals $\\dfrac{\\sin2kx+\\sin((2k+2)x)-\\sin2kx}{2\\sin x}=\\dfrac{\\sin(2(k+1)x)}{2\\sin x}=$ RHS. Hence by induction the result holds for all integers $n\\ge1$."
+   "answer": "**Base case** $n=1$: RHS $=\\dfrac{\\sin2x}{2\\sin x}=\\dfrac{2\\sin x\\cos x}{2\\sin x}=\\cos x=$ LHS. **Assume** true for $n=k$: $\\cos x+\\cdots+\\cos((2k-1)x)=\\dfrac{\\sin2kx}{2\\sin x}$. **Prove** for $n=k+1$: LHS $=\\dfrac{\\sin2kx}{2\\sin x}+\\cos((2k+1)x)=\\dfrac{\\sin2kx+2\\sin x\\cos((2k+1)x)}{2\\sin x}$. Since $2\\sin A\\cos B=\\sin(A+B)-\\sin(B-A)$, we have $2\\sin x\\cos((2k+1)x)=\\sin((2k+2)x)-\\sin(2kx)$, so this equals $\\dfrac{\\sin2kx+\\sin((2k+2)x)-\\sin2kx}{2\\sin x}=\\dfrac{\\sin(2(k+1)x)}{2\\sin x}=$ RHS. Hence by induction the result holds for all integers $n\\ge1$.",
+   "course": "extension2"
   },
   {
    "ref": "Q13(e)",
