@@ -1,0 +1,614 @@
+{
+ "id": "ext1-2024-sydney-boys",
+ "course": "extension1",
+ "school": "Sydney Boys",
+ "year": 2024,
+ "type": "Trial",
+ "thsc": {
+  "viewno": 5338,
+  "title": "Sydney Boys 2024 w. sol"
+ },
+ "indexed": "2026-12-01",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q11(d)",
+   "reason": "Not in 2024 syllabus: pigeonhole principle"
+  },
+  {
+   "ref": "Q12(d)(i)",
+   "reason": "Not in 2024 syllabus: sketching y = √f(x) (graphs of y² = f(x) removed)"
+  },
+  {
+   "ref": "Q13(a)(i)",
+   "reason": "Not in 2024 syllabus: pigeonhole principle"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.3.4",
+    "11.2.3.3"
+   ],
+   "question": "Let $p(x)=2x^4-3x^3-5x^2+2x+2$.\n\nThe line $y=mx$, where $m$ is real, crosses the curve $y=p(x)$ at four distinct points with $x$-coordinates $x_1, x_2, x_3$ and $x_4$.\n\nWhat is the value of $x_1x_2x_3x_4$?",
+   "options": [
+    "$0$",
+    "$1$",
+    "$2$",
+    "$3$"
+   ],
+   "images": [],
+   "answer": "The $x$-coordinates satisfy $2x^4-3x^3-5x^2+2x+2=mx$, that is,\n$$2x^4-3x^3-5x^2+(2-m)x+2=0.$$\nThe product of the roots is $\\dfrac{e}{a}=\\dfrac{2}{2}=1$, independent of $m$.",
+   "answer_images": [],
+   "correct": "B"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.4.1.7",
+    "11.4.1.2"
+   ],
+   "question": "Which of the following is equivalent to $n(n-1)(n-2)\\dots(n-r+1)$?",
+   "options": [
+    "$\\dfrac{n!}{n-r!}$",
+    "$\\dfrac{n!}{(n-r)!}$",
+    "$\\dfrac{n!}{(n-r-1)!}$",
+    "$\\dfrac{n!}{(n-r+1)!}$"
+   ],
+   "images": [],
+   "answer": "Multiply and divide by $(n-r)!$:\n$$n(n-1)\\dots(n-r+1)=\\frac{n(n-1)\\dots(n-r+1)\\,(n-r)!}{(n-r)!}=\\frac{n!}{(n-r)!}.$$",
+   "answer_images": [],
+   "correct": "B"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "course": "extension2",
+   "dotpoints": [
+    "12.4.1.2",
+    "12.4.1.1"
+   ],
+   "question": "Which of the following is equal to $\\cos\\alpha-\\cos\\beta$?",
+   "options": [
+    "$2\\sin\\left(\\dfrac{\\alpha+\\beta}{2}\\right)\\cos\\left(\\dfrac{\\alpha-\\beta}{2}\\right)$",
+    "$2\\sin\\left(\\dfrac{\\alpha+\\beta}{2}\\right)\\sin\\left(\\dfrac{\\alpha-\\beta}{2}\\right)$",
+    "$2\\cos\\left(\\dfrac{\\alpha+\\beta}{2}\\right)\\cos\\left(\\dfrac{\\alpha-\\beta}{2}\\right)$",
+    "$-2\\sin\\left(\\dfrac{\\alpha+\\beta}{2}\\right)\\sin\\left(\\dfrac{\\alpha-\\beta}{2}\\right)$"
+   ],
+   "images": [],
+   "answer": "Use $\\sin A\\sin B=\\dfrac12\\left[\\cos(A-B)-\\cos(A+B)\\right]$ with $A=\\dfrac{\\alpha+\\beta}{2}$ and $B=\\dfrac{\\alpha-\\beta}{2}$, so that $A-B=\\beta$ and $A+B=\\alpha$:\n$$\\sin\\left(\\frac{\\alpha+\\beta}{2}\\right)\\sin\\left(\\frac{\\alpha-\\beta}{2}\\right)=\\frac12\\left(\\cos\\beta-\\cos\\alpha\\right).$$\nHence $\\cos\\alpha-\\cos\\beta=-2\\sin\\left(\\dfrac{\\alpha+\\beta}{2}\\right)\\sin\\left(\\dfrac{\\alpha-\\beta}{2}\\right)$.",
+   "answer_images": [],
+   "correct": "D"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.3.3",
+    "11.1.3.2"
+   ],
+   "question": "Which of the following parametric equations represents a circle tangent to the $y$-axis?",
+   "options": [
+    "$x=-1+2\\cos\\theta,\\ y=-2+2\\sin\\theta$",
+    "$x=-2+2\\cos\\theta,\\ y=-1+2\\sin\\theta$",
+    "$x=1+2\\cos\\theta,\\ y=1+2\\sin\\theta$",
+    "$x=2+3\\cos\\theta,\\ y=3+3\\sin\\theta$"
+   ],
+   "images": [],
+   "answer": "A circle is tangent to the $y$-axis when its radius equals the distance from its centre to the $y$-axis, that is, the absolute value of the $x$-coordinate of the centre. Option B has centre $(-2,-1)$ and radius $2$, and $|-2|=2$.",
+   "answer_images": [],
+   "correct": "B"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.5.4",
+    "12.2.5.3"
+   ],
+   "question": "A particle has position vector $\\mathbf{r}=2\\sin 3t\\,\\mathbf{i}-2\\cos 3t\\,\\mathbf{j}$ for $t\\ge 0$.\n\nWhat is the Cartesian equation of its path?",
+   "options": [
+    "$x^2+y^2=1,\\ -2\\le x\\le 2$",
+    "$y=\\sqrt{4-x^2},\\ -2\\le x\\le 2$",
+    "$y=-\\sqrt{4-x^2},\\ -2\\le x\\le 2$",
+    "$x^2+y^2=4,\\ -2\\le x\\le 2$"
+   ],
+   "images": [],
+   "answer": "$x=2\\sin 3t$ and $y=-2\\cos 3t$, so $x^2+y^2=4(\\sin^2 3t+\\cos^2 3t)=4$, with $-2\\le x\\le 2$. Both positive and negative values of $y$ occur, so the whole circle is traced.",
+   "answer_images": [],
+   "correct": "D"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.6.7",
+    "12.2.6.4"
+   ],
+   "question": "Two balls, $A$ and $B$, are rolled horizontally off a cliff at $v$ m/s and $2v$ m/s respectively, as shown.\n\nWhich of the following statements is **false**?",
+   "options": [
+    "$A$ and $B$ are in the air for the same length of time.",
+    "$A$ and $B$ are travelling with the same vertical speed on impact.",
+    "$B$ is travelling at twice the speed of $A$ on impact with the ground.",
+    "$B$ lands twice as far from the base of the cliff as $A$."
+   ],
+   "images": [
+    "assets/img/ext1-2024-sydney-boys/q6.png"
+   ],
+   "answer": "Both balls fall the same height with zero initial vertical velocity, so they have the same time of flight and the same vertical speed $V$ on impact, and $B$ travels twice as far horizontally. So A, B and D are true.\n\nThe impact speeds are $\\sqrt{v^2+V^2}$ for $A$ and $\\sqrt{4v^2+V^2}$ for $B$, and $\\sqrt{4v^2+V^2}<2\\sqrt{v^2+V^2}$. So C is false.",
+   "answer_images": [],
+   "correct": "C"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.6",
+    "12.5.4.4"
+   ],
+   "question": "The direction field for the differential equation $\\dfrac{dy}{dx}+x+y=0$ is shown.\n\nA solution to this differential equation that includes $(0,-1)$ would also include which of the following points?",
+   "options": [
+    "$(3,-1)$",
+    "$(3.5,-2.6)$",
+    "$(-1.5,-2)$",
+    "$(2.6,-1)$"
+   ],
+   "images": [
+    "assets/img/ext1-2024-sydney-boys/q7.png"
+   ],
+   "answer": "Follow the direction field from $(0,-1)$. The solution curve stays below the straight-line solution $y=1-x$, which rules out $(3,-1)$ and $(2.6,-1)$ since they lie above that line. Going left from $(0,-1)$ the curve falls very steeply, so it does not pass through $(-1.5,-2)$. It does pass close to $(3.5,-2.6)$.\n\nCheck: the particular solution is $y=1-x-2e^{-x}$, and at $x=3.5$ this gives $y\\approx -2.56$.",
+   "answer_images": [],
+   "correct": "B"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.4.3",
+    "12.2.4.5"
+   ],
+   "question": "The magnitudes of two vectors $\\mathbf{p}$ and $\\mathbf{q}$ are $3$ and $2$ respectively. The angle $\\theta$ between them satisfies $\\dfrac{\\pi}{3}\\le\\theta\\le\\dfrac{2\\pi}{3}$.\n\nWhich of the following is the correct range of $|\\mathbf{p}-\\mathbf{q}|$?",
+   "options": [
+    "$7\\le|\\mathbf{p}-\\mathbf{q}|\\le 19$",
+    "$7\\le|\\mathbf{p}-\\mathbf{q}|\\le 13$",
+    "$\\sqrt7\\le|\\mathbf{p}-\\mathbf{q}|\\le\\sqrt{19}$",
+    "$\\sqrt7\\le|\\mathbf{p}-\\mathbf{q}|\\le 13$"
+   ],
+   "images": [],
+   "answer": "$$|\\mathbf{p}-\\mathbf{q}|^2=|\\mathbf{p}|^2+|\\mathbf{q}|^2-2\\,\\mathbf{p}\\cdot\\mathbf{q}=13-12\\cos\\theta.$$\nSince $-\\dfrac12\\le\\cos\\theta\\le\\dfrac12$, we have $7\\le|\\mathbf{p}-\\mathbf{q}|^2\\le 19$, so $\\sqrt7\\le|\\mathbf{p}-\\mathbf{q}|\\le\\sqrt{19}$.",
+   "answer_images": [],
+   "correct": "C"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "course": "advanced",
+   "dotpoints": [
+    "11.7.3.4",
+    "11.7.3.1"
+   ],
+   "question": "Three standard, unbiased dice are tossed. Given that the three uppermost faces have a sum of $8$, what is the probability that exactly one of the three dice has a $4$ on its uppermost face?",
+   "options": [
+    "$\\dfrac{4}{39}$",
+    "$\\dfrac37$",
+    "$\\dfrac{5}{11}$",
+    "$\\dfrac{6}{13}$"
+   ],
+   "images": [],
+   "answer": "Outcomes with sum $8$: $\\{1,1,6\\}$ (3 orders), $\\{1,2,5\\}$ (6), $\\{1,3,4\\}$ (6), $\\{2,2,4\\}$ (3), $\\{2,3,3\\}$ (3), giving $21$ outcomes.\n\nExactly one $4$ occurs in $\\{1,3,4\\}$ and $\\{2,2,4\\}$, giving $9$ outcomes. So the probability is $\\dfrac{9}{21}=\\dfrac37$.",
+   "answer_images": [],
+   "correct": "B"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.16"
+   ],
+   "question": "A tank initially holds $1000$ L of water in which $10$ kg of sugar is dissolved. A solution containing $2$ kg of sugar per litre flows into the tank at a rate of $6$ L/min. The mixture is stirred continuously and flows out of the tank at a rate of $9$ L/min.\n\nWhat is the differential equation for $Q$, the amount of sugar (in kilograms) in the tank after $t$ minutes?",
+   "options": [
+    "$\\dfrac{dQ}{dt}=12-\\dfrac{9Q}{1000-3t}$",
+    "$\\dfrac{dQ}{dt}=12-\\dfrac{9Q}{1000+3t}$",
+    "$\\dfrac{dQ}{dt}=12+\\dfrac{9Q}{1000+3t}$",
+    "$\\dfrac{dQ}{dt}=12+\\dfrac{9Q}{1000-3t}$"
+   ],
+   "images": [],
+   "answer": "Sugar flows in at $2\\times 6=12$ kg/min. The volume after $t$ minutes is $1000+(6-9)t=1000-3t$ litres, so sugar flows out at $\\dfrac{Q}{1000-3t}\\times 9$ kg/min. Hence $\\dfrac{dQ}{dt}=12-\\dfrac{9Q}{1000-3t}$.",
+   "answer_images": [],
+   "correct": "A"
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.4.2",
+    "11.2.2.7"
+   ],
+   "question": "Let $f(x)=-x^3-2x^2+4x+8$. By first factorising $f(x)$, solve $\\dfrac{1}{f(x)}<0$.",
+   "images": [],
+   "answer": "$$f(x)=-x^2(x+2)+4(x+2)=(x+2)(4-x^2)=(x+2)^2(2-x).$$\nSo $\\dfrac{1}{f(x)}=\\dfrac{1}{(x+2)^2(2-x)}$, where $x\\ne -2,\\,2$.\n\nFor $x\\ne-2$ we have $(x+2)^2>0$, so $\\dfrac{1}{f(x)}$ has the same sign as $2-x$.\n\nTherefore $\\dfrac1{f(x)}<0$ when $2-x<0$, that is, $x>2$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q11(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.4.1.15"
+   ],
+   "question": "State the value of $n$ such that $\\dbinom{n}{12}=\\dbinom{n}{8}$.",
+   "images": [],
+   "answer": "Since $\\dbinom{n}{r}=\\dbinom{n}{n-r}$, we need $n-12=8$, so $n=20$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q11(c)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.2"
+   ],
+   "question": "Prove by mathematical induction that for all positive integers $n$,\n$$1+(1+2)+(1+2+3)+\\dots+(1+2+3+\\dots+n)=\\frac16 n(n+1)(n+2).$$",
+   "images": [],
+   "answer": "**Base case** ($n=1$): LHS $=1$ and RHS $=\\dfrac16\\times1\\times2\\times3=1$. So the statement is true for $n=1$.\n\n**Assume** it is true for $n=k$, where $k$ is a positive integer:\n$$1+(1+2)+\\dots+(1+2+\\dots+k)=\\frac16k(k+1)(k+2).$$\n\n**Prove** it is true for $n=k+1$, that is,\n$$1+(1+2)+\\dots+(1+2+\\dots+k+(k+1))=\\frac16(k+1)(k+2)(k+3).$$\n\n$$\\begin{aligned}\\text{LHS}&=\\frac16k(k+1)(k+2)+\\big(1+2+\\dots+(k+1)\\big)\\\\&=\\frac16k(k+1)(k+2)+\\frac{(k+1)(k+2)}{2}\\\\&=\\frac16(k+1)(k+2)(k+3)=\\text{RHS}.\\end{aligned}$$\n\nTherefore, by mathematical induction, the statement is true for all positive integers $n$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q11(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.2"
+   ],
+   "question": "It is known that for all positive integers $m$,\n$$1+(1+2)+(1+2+3)+\\dots+(1+2+3+\\dots+m)=\\frac16 m(m+1)(m+2).$$\n\nHence find, in terms of $n$,\n$$3+(3+6)+(3+6+9)+\\dots+(3+6+9+\\dots+(6n-3)).$$",
+   "images": [],
+   "answer": "Take out the common factor of $3$. Since $6n-3=3(2n-1)$,\n$$\\begin{aligned}3+(3+6)+\\dots+(3+6+\\dots+(6n-3))&=3\\big[1+(1+2)+\\dots+(1+2+\\dots+(2n-1))\\big]\\\\&=3\\times\\frac16(2n-1)(2n)(2n+1)\\\\&=n(2n-1)(2n+1).\\end{aligned}$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q11(e)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.13",
+    "12.5.4.5"
+   ],
+   "question": "Consider the differential equation\n$$\\frac1y\\frac{dy}{dx}=\\frac{\\cos x}{1-\\sin x},$$\nwhere $0\\le x<\\dfrac{\\pi}{2}$ and $y>0$.\n\nGiven that $y=1$ when $x=\\dfrac{\\pi}{6}$, express $y$ as a function of $x$.",
+   "images": [],
+   "answer": "$$\\int\\frac{dy}{y}=\\int\\frac{\\cos x}{1-\\sin x}\\,dx=-\\int\\frac{-\\cos x}{1-\\sin x}\\,dx$$\n$$\\ln|y|=-\\ln|1-\\sin x|+c.$$\nSince $y>0$ and $0\\le\\sin x<1$, the absolute value signs can be removed:\n$$\\ln y=-\\ln(1-\\sin x)+c.$$\nWhen $x=\\dfrac{\\pi}{6}$, $y=1$: $0=-\\ln\\dfrac12+c$, so $c=-\\ln 2$. Then\n$$\\ln y=-\\ln(1-\\sin x)-\\ln 2=\\ln\\left(\\frac{1}{2-2\\sin x}\\right),$$\n$$y=\\frac{1}{2-2\\sin x}.$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(a)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.2.4",
+    "11.1.2.1"
+   ],
+   "question": "The function $f$ is defined by $f(x)=\\dfrac{2x+a}{x-2}$, where $a$ is a constant and $x>2$.\n\nGiven that $f^{-1}$ exists, state the value that $a$ cannot take, justifying your answer.",
+   "images": [],
+   "answer": "$$f(x)=\\frac{2(x-2)+4+a}{x-2}=2+\\frac{a+4}{x-2}.$$\nIf $a+4=0$ then $f(x)=2$ for all $x>2$. This constant function is not one-to-one (it fails the horizontal line test), so it has no inverse.\n\nTherefore $a\\ne-4$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(a)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.1.2.7",
+    "11.1.2.12"
+   ],
+   "question": "The function $f$ is defined by $f(x)=\\dfrac{2x+a}{x-2}$, where $a$ is a constant, $a\\ne -4$, and $x>2$.\n\nA function $h$ is said to be self-inverse if $h(x)=h^{-1}(x)$ for all $x$ in the domain of $h$.\n\nState the range of values of $a$ such that $f$ is a self-inverse function.",
+   "images": [],
+   "answer": "Write $f(x)=2+\\dfrac{a+4}{x-2}$.\n\nInterchanging $x$ and $y$ in $y=2+\\dfrac{a+4}{x-2}$ gives $(x-2)(y-2)=a+4$ again, so the rule of the inverse is the same as the rule of $f$. For $f=f^{-1}$ the domains must also match, so the range of $f$ must equal its domain $x>2$.\n\n- If $a+4>0$, the range of $f$ is $y>2$, which equals the domain.\n- If $a+4<0$, the range of $f$ is $y<2$, so the domain of $f^{-1}$ differs from that of $f$.\n\nTherefore $a>-4$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.4.6",
+    "12.2.4.3"
+   ],
+   "question": "Let $\\mathbf{c}=|\\mathbf{a}|\\,\\mathbf{b}+|\\mathbf{b}|\\,\\mathbf{a}$, where $\\mathbf{a}$, $\\mathbf{b}$ and $\\mathbf{c}$ are non-zero vectors.\n\nShow that $\\mathbf{c}$ bisects the angle between $\\mathbf{a}$ and $\\mathbf{b}$.",
+   "images": [],
+   "answer": "Let $\\alpha$ be the angle between $\\mathbf{a}$ and $\\mathbf{c}$, and $\\beta$ the angle between $\\mathbf{b}$ and $\\mathbf{c}$.\n\n$$\\cos\\alpha=\\frac{\\mathbf{a}\\cdot\\mathbf{c}}{|\\mathbf{a}||\\mathbf{c}|}=\\frac{|\\mathbf{a}|(\\mathbf{a}\\cdot\\mathbf{b})+|\\mathbf{b}||\\mathbf{a}|^2}{|\\mathbf{a}||\\mathbf{c}|}=\\frac{\\mathbf{a}\\cdot\\mathbf{b}+|\\mathbf{a}||\\mathbf{b}|}{|\\mathbf{c}|}$$\n\n$$\\cos\\beta=\\frac{\\mathbf{b}\\cdot\\mathbf{c}}{|\\mathbf{b}||\\mathbf{c}|}=\\frac{|\\mathbf{a}||\\mathbf{b}|^2+|\\mathbf{b}|(\\mathbf{a}\\cdot\\mathbf{b})}{|\\mathbf{b}||\\mathbf{c}|}=\\frac{|\\mathbf{a}||\\mathbf{b}|+\\mathbf{a}\\cdot\\mathbf{b}}{|\\mathbf{c}|}$$\n\nSo $\\cos\\alpha=\\cos\\beta$. Since $0\\le\\alpha,\\beta\\le\\pi$ and cosine is one-to-one on this interval, $\\alpha=\\beta$. Hence $\\mathbf{c}$ bisects the angle between $\\mathbf{a}$ and $\\mathbf{b}$.\n\n*Alternatively:* $|\\mathbf{a}|\\,\\mathbf{b}$ and $|\\mathbf{b}|\\,\\mathbf{a}$ both have magnitude $|\\mathbf{a}||\\mathbf{b}|$, so $\\mathbf{c}$ is a diagonal of a rhombus with these as adjacent sides. The diagonal of a rhombus bisects its angle, and the sides are in the directions of $\\mathbf{b}$ and $\\mathbf{a}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(c)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.15",
+    "12.5.4.16"
+   ],
+   "question": "The population of dingoes on an island is modelled by the logistic equation\n$$\\frac{dy}{dt}=y(1-y),$$\nwhere $y$ is the fraction of the island's carrying capacity of dingoes reached after $t$ years. Initially, the population is estimated to be one-quarter of the island's carrying capacity.\n\n\nUse the substitution $y=\\dfrac{1}{1-w}$ to transform the logistic equation to $\\dfrac{dw}{dt}=-w$.",
+   "images": [],
+   "answer": "$y=(1-w)^{-1}$, so $\\dfrac{dy}{dw}=\\dfrac{1}{(1-w)^2}$. By the chain rule,\n$$\\begin{aligned}\\frac{dw}{dt}&=\\frac{dw}{dy}\\times\\frac{dy}{dt}=(1-w)^2\\,y(1-y)\\\\&=(1-w)^2\\times\\frac{1}{1-w}\\left(1-\\frac{1}{1-w}\\right)\\\\&=(1-w)\\left(1-\\frac{1}{1-w}\\right)\\\\&=1-w-1=-w.\\end{aligned}$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(c)(ii)(1)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.4.12",
+    "12.5.4.3"
+   ],
+   "question": "Show that $w=Ae^{-t}$, where $A$ is a constant, is a solution to $\\dfrac{dw}{dt}=-w$.",
+   "images": [],
+   "answer": "$$\\frac{dw}{dt}=-Ae^{-t}=-w,$$\nso $w=Ae^{-t}$ is a solution of $\\dfrac{dw}{dt}=-w$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(c)(ii)(2)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.4.16",
+    "12.5.4.5"
+   ],
+   "question": "The population of dingoes on an island is modelled by the logistic equation\n$$\\frac{dy}{dt}=y(1-y),$$\nwhere $y$ is the fraction of the island's carrying capacity of dingoes reached after $t$ years. Initially, the population is estimated to be one-quarter of the island's carrying capacity.\n\n\nThe substitution $y=\\dfrac{1}{1-w}$ transforms the logistic equation to $\\dfrac{dw}{dt}=-w$, which has solution $w=Ae^{-t}$.\n\nUsing this, find the solution of the logistic equation for $y$ satisfying the initial condition.",
+   "images": [],
+   "answer": "$$y=\\frac{1}{1-w}=\\frac{1}{1-Ae^{-t}}.$$\nWhen $t=0$, $y=\\dfrac14$: $\\dfrac14=\\dfrac{1}{1-A}$, so $1-A=4$ and $A=-3$.\n$$\\therefore\\ y=\\frac{1}{1+3e^{-t}}.$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(c)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.4.16"
+   ],
+   "question": "The population of dingoes on an island, as a fraction $y$ of the island's carrying capacity after $t$ years, is given by $y=\\dfrac{1}{1+3e^{-t}}$.\n\nShow that when $t=\\ln 9$, the dingo population is three-quarters of the island's carrying capacity.",
+   "images": [],
+   "answer": "When $t=\\ln9$, $e^{-t}=\\dfrac19$, so\n$$y=\\frac{1}{1+3\\times\\frac19}=\\frac{1}{\\frac43}=\\frac34.$$\nSo the population is three-quarters of the carrying capacity.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(d)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.1.3",
+    "11.1.1.6"
+   ],
+   "question": "The graph of $y=\\dfrac{x^2-4}{x+1}$ is shown.\n\nSketch the graph of $y=\\dfrac{\\left|x^2-4\\right|}{x+1}$, showing the asymptote and intercepts.",
+   "images": [
+    "assets/img/ext1-2024-sydney-boys/q12d.png"
+   ],
+   "answer": "Only the numerator is inside the absolute value signs:\n$$\\frac{|x^2-4|}{x+1}=\\begin{cases}\\dfrac{x^2-4}{x+1}, & x\\le-2 \\text{ or } x\\ge2\\\\[2mm] -\\dfrac{x^2-4}{x+1}, & -2<x<2,\\ x\\ne-1.\\end{cases}$$\n\nSo the graph is unchanged for $x\\le-2$ and $x\\ge2$, and is reflected in the $x$-axis for $-2<x<2$:\n\n- for $-2<x<-1$ it goes from $(-2,0)$ down towards $-\\infty$ as $x\\to-1^-$;\n- for $-1<x<2$ it comes down from $+\\infty$ as $x\\to-1^+$, through the $y$-intercept $(0,4)$, to $(2,0)$;\n- there are sharp corners at $(-2,0)$ and $(2,0)$, and the vertical asymptote is $x=-1$.\n\nThe required graph is the solid red curve below (the original is dotted).",
+   "answer_images": [
+    "assets/img/ext1-2024-sydney-boys/q12d-ii-sol.png"
+   ]
+  },
+  {
+   "ref": "Q13(a)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.4.1.19",
+    "11.4.1.17"
+   ],
+   "question": "Hugh has six pairs of socks in a drawer, each pair of a different brand, including his favourite X-men brand. Each pair consists of two identical socks. He selects one sock at a time, at random, without replacement.\n\nFind the least number of socks he must select so that the probability of having the X-men pair is higher than the probability of having only one X-men sock.",
+   "images": [],
+   "answer": "Let him select $n$ of the $12$ socks. Each set of $n$ physical socks is equally likely (this is true even though the two socks in a pair look identical).\n\n$$P(\\text{both X-men socks})=\\frac{\\binom22\\binom{10}{n-2}}{\\binom{12}{n}},\\qquad P(\\text{exactly one X-men sock})=\\frac{\\binom21\\binom{10}{n-1}}{\\binom{12}{n}}.$$\n\nWe need $\\dbinom{10}{n-2}>2\\dbinom{10}{n-1}$. Since $\\dfrac{\\binom{10}{n-1}}{\\binom{10}{n-2}}=\\dfrac{12-n}{n-1}$, this becomes (for $2\\le n\\le 11$)\n$$1>\\frac{2(12-n)}{n-1}\\ \\Rightarrow\\ n-1>24-2n\\ \\Rightarrow\\ n>\\frac{25}{3}.$$\n\n(For $n=12$ he certainly has both.) So the least number of socks is $n=9$.\n\nCheck: for $n=9$ the probabilities are $\\dfrac{72}{132}$ and $\\dfrac{54}{132}$; for $n=8$ they are $\\dfrac{56}{132}$ and $\\dfrac{64}{132}$.\n\n*Note:* the school's solution gives $7$. It divides the number of ways of choosing one X-men sock by $2!$ because the socks are identical, but looking identical does not change the number of equally likely selections: there are $\\binom21=2$ ways to take one of the two socks.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.5.6",
+    "12.2.5.5"
+   ],
+   "question": "A ship $S$ is travelling with constant velocity $\\mathbf{v}=\\begin{pmatrix}-12\\\\15\\end{pmatrix}$ km/h. At time $t=0$ (in hours) the ship is at the point $A(300,100)$ relative to an origin $O$, where distances are measured in kilometres. A lighthouse is located at the point $L(129,283)$.\n\n\nShow that $\\overrightarrow{LS}=\\begin{pmatrix}171\\\\-183\\end{pmatrix}+t\\begin{pmatrix}-12\\\\15\\end{pmatrix}$.",
+   "images": [],
+   "answer": "Integrating the velocity, $\\overrightarrow{OS}=\\begin{pmatrix}-12t+c_1\\\\15t+c_2\\end{pmatrix}$. At $t=0$, $\\overrightarrow{OS}=\\begin{pmatrix}300\\\\100\\end{pmatrix}$, so\n$$\\overrightarrow{OS}=\\begin{pmatrix}300-12t\\\\100+15t\\end{pmatrix}.$$\nThen\n$$\\overrightarrow{LS}=\\overrightarrow{OS}-\\overrightarrow{OL}=\\begin{pmatrix}300-12t-129\\\\100+15t-283\\end{pmatrix}=\\begin{pmatrix}171\\\\-183\\end{pmatrix}+t\\begin{pmatrix}-12\\\\15\\end{pmatrix}.$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.5.6",
+    "12.2.5.5"
+   ],
+   "question": "A ship $S$ moves so that its position relative to a lighthouse $L$ after $t$ hours is $\\overrightarrow{LS}=\\begin{pmatrix}171\\\\-183\\end{pmatrix}+t\\begin{pmatrix}-12\\\\15\\end{pmatrix}$, with distances in kilometres.\n\nBy finding $\\left|\\overrightarrow{LS}\\right|$, find the value of $t$ when the ship is closest to the lighthouse.",
+   "images": [],
+   "answer": "$$\\left|\\overrightarrow{LS}\\right|^2=(171-12t)^2+(15t-183)^2=369t^2-9594t+62730=369(t^2-26t+170).$$\nSo $\\left|\\overrightarrow{LS}\\right|=\\sqrt{369\\left[(t-13)^2+1\\right]}$.\n\nThis is least when $(t-13)^2=0$, so the ship is closest to the lighthouse when $t=13$ hours.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13(b)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.5.6"
+   ],
+   "question": "A ship $S$ moves so that its distance in kilometres from a lighthouse $L$ after $t$ hours is $\\left|\\overrightarrow{LS}\\right|=\\sqrt{369(t^2-26t+170)}$. The ship is closest to the lighthouse when $t=13$.\n\nAn alarm will sound if the ship travels within $20$ km of the lighthouse. State whether the alarm will sound. Justify your answer.",
+   "images": [],
+   "answer": "When $t=13$,\n$$\\left|\\overrightarrow{LS}\\right|=\\sqrt{369(13^2-26\\times13+170)}=\\sqrt{369}<\\sqrt{400}=20\\text{ km}.$$\nThe ship comes within $20$ km of the lighthouse (about $19.2$ km), so the alarm will sound.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13(c)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.6.7",
+    "12.2.6.5"
+   ],
+   "question": "A vertical wall of height $H$ metres stands on horizontal ground. An object is projected towards the wall with initial speed $u$ m/s at an angle $\\theta$ to the horizontal. It starts from a point on the ground $D$ metres from the wall and just clears the wall at the highest point of its path. The position of the object at time $t$ seconds is\n$$\\mathbf{r}(t)=\\begin{pmatrix}ut\\cos\\theta\\\\ ut\\sin\\theta-\\frac12gt^2\\end{pmatrix}.\\qquad\\text{(Do NOT prove this.)}$$\n\n\nShow that the object reaches the highest point of its path when $t=\\dfrac{u\\sin\\theta}{g}$.",
+   "images": [],
+   "answer": "Differentiating,\n$$\\dot{\\mathbf{r}}(t)=\\begin{pmatrix}u\\cos\\theta\\\\u\\sin\\theta-gt\\end{pmatrix}.$$\nAt the highest point the vertical component of velocity is zero:\n$$u\\sin\\theta-gt=0\\ \\Rightarrow\\ t=\\frac{u\\sin\\theta}{g}.$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13(c)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.6.8",
+    "12.2.6.7"
+   ],
+   "question": "A vertical wall of height $H$ metres stands on horizontal ground. An object is projected towards the wall with initial speed $u$ m/s at an angle $\\theta$ to the horizontal. It starts from a point on the ground $D$ metres from the wall and just clears the wall at the highest point of its path. The position of the object at time $t$ seconds is\n$$\\mathbf{r}(t)=\\begin{pmatrix}ut\\cos\\theta\\\\ ut\\sin\\theta-\\frac12gt^2\\end{pmatrix}.\\qquad\\text{(Do NOT prove this.)}$$\n\n\nThe object reaches the highest point of its path when $t=\\dfrac{u\\sin\\theta}{g}$.\n\nShow that the speed of projection is given by $u^2=\\dfrac{g}{2H}\\left(4H^2+D^2\\right)$.",
+   "images": [],
+   "answer": "At $t=\\dfrac{u\\sin\\theta}{g}$ the object is at the top of the wall, so $x=D$ and $y=H$.\n\n$$D=u\\cos\\theta\\times\\frac{u\\sin\\theta}{g}=\\frac{u^2\\sin\\theta\\cos\\theta}{g}$$\n$$H=u\\sin\\theta\\times\\frac{u\\sin\\theta}{g}-\\frac12g\\left(\\frac{u\\sin\\theta}{g}\\right)^2=\\frac{u^2\\sin^2\\theta}{2g}$$\n\nThen\n$$4H^2+D^2=\\frac{u^4\\sin^4\\theta}{g^2}+\\frac{u^4\\sin^2\\theta\\cos^2\\theta}{g^2}=\\frac{u^4\\sin^2\\theta}{g^2}(\\sin^2\\theta+\\cos^2\\theta)=\\frac{u^4\\sin^2\\theta}{g^2}.$$\nSince $\\dfrac{g}{2H}=\\dfrac{g^2}{u^2\\sin^2\\theta}$,\n$$\\frac{g}{2H}\\left(4H^2+D^2\\right)=\\frac{g^2}{u^2\\sin^2\\theta}\\times\\frac{u^4\\sin^2\\theta}{g^2}=u^2.$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13(c)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.6.8",
+    "12.2.6.7"
+   ],
+   "question": "A vertical wall of height $H$ metres stands on horizontal ground. An object is projected towards the wall with initial speed $u$ m/s at an angle $\\theta$ to the horizontal. It starts from a point on the ground $D$ metres from the wall and just clears the wall at the highest point of its path. The position of the object at time $t$ seconds is\n$$\\mathbf{r}(t)=\\begin{pmatrix}ut\\cos\\theta\\\\ ut\\sin\\theta-\\frac12gt^2\\end{pmatrix}.\\qquad\\text{(Do NOT prove this.)}$$\n\n\nThe object reaches the highest point of its path when $t=\\dfrac{u\\sin\\theta}{g}$.\n\nShow that the angle of projection is given by $\\theta=\\tan^{-1}\\left(\\dfrac{2H}{D}\\right)$.",
+   "images": [],
+   "answer": "At the top of the wall, $t=\\dfrac{u\\sin\\theta}{g}$, $x=D$ and $y=H$, which give\n$$D=\\frac{u^2\\sin\\theta\\cos\\theta}{g},\\qquad H=\\frac{u^2\\sin^2\\theta}{2g}.$$\nSo\n$$\\frac{2H}{D}=\\frac{u^2\\sin^2\\theta}{g}\\div\\frac{u^2\\sin\\theta\\cos\\theta}{g}=\\frac{\\sin\\theta}{\\cos\\theta}=\\tan\\theta.$$\nSince $\\theta$ is acute, $\\theta=\\tan^{-1}\\left(\\dfrac{2H}{D}\\right)$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14(a)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.6",
+    "12.2.3.2"
+   ],
+   "question": "With respect to the origin $O$, points $A$ and $B$ have position vectors $\\mathbf{a}$ and $\\mathbf{b}$ respectively. Point $P$ is on the line $AB$ such that $AP:PB=m:n$, where $m$ and $n$ are positive integers. Point $C$ is on $OP$ extended such that $OP:PC=1:2$.\n\n\nShow that $\\overrightarrow{AC}=\\left(\\dfrac{2n-m}{m+n}\\right)\\mathbf{a}+\\left(\\dfrac{3m}{m+n}\\right)\\mathbf{b}$.",
+   "images": [],
+   "answer": "Since $AP:PB=m:n$,\n$$\\overrightarrow{OP}=\\overrightarrow{OA}+\\overrightarrow{AP}=\\mathbf{a}+\\frac{m}{m+n}(\\mathbf{b}-\\mathbf{a}).$$\nSince $OP:PC=1:2$, $\\overrightarrow{OC}=3\\,\\overrightarrow{OP}$. Therefore\n$$\\begin{aligned}\\overrightarrow{AC}&=\\overrightarrow{OC}-\\overrightarrow{OA}\\\\&=3\\left(\\mathbf{a}+\\frac{m}{m+n}(\\mathbf{b}-\\mathbf{a})\\right)-\\mathbf{a}\\\\&=\\left(2-\\frac{3m}{m+n}\\right)\\mathbf{a}+\\frac{3m}{m+n}\\,\\mathbf{b}\\\\&=\\left(\\frac{2n-m}{m+n}\\right)\\mathbf{a}+\\left(\\frac{3m}{m+n}\\right)\\mathbf{b}.\\end{aligned}$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14(a)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.3.4"
+   ],
+   "question": "With respect to the origin $O$, points $A$ and $B$ have position vectors $\\mathbf{a}$ and $\\mathbf{b}$ respectively. Point $P$ is on the line $AB$ such that $AP:PB=m:n$, where $m$ and $n$ are positive integers. Point $C$ is on $OP$ extended such that $OP:PC=1:2$.\n\n\nIt can be shown that $\\overrightarrow{AC}=\\left(\\dfrac{2n-m}{m+n}\\right)\\mathbf{a}+\\left(\\dfrac{3m}{m+n}\\right)\\mathbf{b}$.\n\nFind the ratio $AP:PB$ such that $AC$ is parallel to $OB$.",
+   "images": [],
+   "answer": "For $\\overrightarrow{AC}$ to be a scalar multiple of $\\mathbf{b}$ (with $\\mathbf{a}$ and $\\mathbf{b}$ not parallel), the coefficient of $\\mathbf{a}$ must be zero:\n$$2n-m=0\\ \\Rightarrow\\ m=2n.$$\nSo $AP:PB=2:1$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.3",
+    "12.5.3.2"
+   ],
+   "question": "In the figure, the shaded region enclosed by the circle $x^2+y^2=25$, the $x$-axis and the line $y=h$ (where $0\\le h\\le 5$) is revolved about the $y$-axis.\n\nShow that the volume of the solid of revolution is $\\left(25h-\\dfrac{h^3}{3}\\right)\\pi$ cubic units.",
+   "images": [
+    "assets/img/ext1-2024-sydney-boys/q14b-i.png"
+   ],
+   "answer": "$$V=\\pi\\int_0^h x^2\\,dy=\\pi\\int_0^h(25-y^2)\\,dy=\\pi\\left[25y-\\frac{y^3}{3}\\right]_0^h=\\left(25h-\\frac{h^3}{3}\\right)\\pi\\ \\text{cubic units.}$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.2",
+    "12.5.2.1"
+   ],
+   "question": "An empty coffee cup consists of two parts, as shown. The lower part (of height $4$ cm and base radius $5$ cm) is the solid formed by revolving about the $y$-axis the region bounded by the circle $x^2+y^2=25$, the $x$-axis and the line $y=4$; when it contains coffee to depth $h$ cm ($0\\le h\\le4$), the volume of coffee is $\\left(25h-\\dfrac{h^3}{3}\\right)\\pi$ cm³. The upper part is a frustum of a circular cone of height $8$ cm, where the radius of the top of the cup is $6$ cm.\n\n\nHot coffee is poured into the cup at a rate of $8$ cm³/s. Find the rate of increase of the depth of coffee when the depth is $3$ cm.",
+   "images": [
+    "assets/img/ext1-2024-sydney-boys/q14b-cup.png"
+   ],
+   "answer": "For $0\\le h\\le4$, $V=\\pi\\left(25h-\\dfrac{h^3}{3}\\right)$, so $\\dfrac{dV}{dh}=\\pi(25-h^2)$.\n$$\\frac{dV}{dt}=\\frac{dV}{dh}\\times\\frac{dh}{dt}\\ \\Rightarrow\\ 8=\\pi(25-h^2)\\frac{dh}{dt}.$$\nAt $h=3$:\n$$\\frac{dh}{dt}=\\frac{8}{16\\pi}=\\frac{1}{2\\pi}\\ \\text{cm/s}.$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14(b)(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.3.3"
+   ],
+   "question": "An empty coffee cup consists of two parts, as shown. The lower part (of height $4$ cm and base radius $5$ cm) is the solid formed by revolving about the $y$-axis the region bounded by the circle $x^2+y^2=25$, the $x$-axis and the line $y=4$; when it contains coffee to depth $h$ cm ($0\\le h\\le4$), the volume of coffee is $\\left(25h-\\dfrac{h^3}{3}\\right)\\pi$ cm³. The upper part is a frustum of a circular cone of height $8$ cm, where the radius of the top of the cup is $6$ cm.\n\n\nLet $V$ cm³ be the volume of coffee in the cup when the depth is $h$ cm. Show that for $4\\le h\\le 12$,\n$$V=\\frac{164\\pi}{3}+\\frac{3\\pi}{64}(h+4)^3.$$",
+   "images": [
+    "assets/img/ext1-2024-sydney-boys/q14b-cup.png",
+    "assets/img/ext1-2024-sydney-boys/q14b-iii.png"
+   ],
+   "answer": "**Lower part** ($h=4$): $V_1=\\pi\\left(25\\times4-\\dfrac{4^3}{3}\\right)=\\dfrac{236\\pi}{3}$.\n\nThe radius where the two parts join is $\\sqrt{25-4^2}=3$ cm, and the radius at the top ($h=12$) is $6$ cm.\n\n**Frustum:** the radius $r$ increases linearly with height from $3$ at $h=4$ to $6$ at $h=12$, so\n$$r=3+\\frac38(h-4)=\\frac38(h+4).$$\n\nThe volume of coffee in the upper part is\n$$V_2=\\pi\\int_4^h r^2\\,dh=\\frac{9\\pi}{64}\\int_4^h(h+4)^2\\,dh=\\frac{3\\pi}{64}\\left[(h+4)^3-8^3\\right]=\\frac{3\\pi}{64}(h+4)^3-24\\pi.$$\n\nTherefore\n$$V=V_1+V_2=\\frac{236\\pi}{3}-24\\pi+\\frac{3\\pi}{64}(h+4)^3=\\frac{164\\pi}{3}+\\frac{3\\pi}{64}(h+4)^3.$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14(b)(iv)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.2",
+    "12.5.2.1"
+   ],
+   "question": "An empty coffee cup consists of two parts, as shown. The lower part (of height $4$ cm and base radius $5$ cm) is the solid formed by revolving about the $y$-axis the region bounded by the circle $x^2+y^2=25$, the $x$-axis and the line $y=4$; when it contains coffee to depth $h$ cm ($0\\le h\\le4$), the volume of coffee is $\\left(25h-\\dfrac{h^3}{3}\\right)\\pi$ cm³. The upper part is a frustum of a circular cone of height $8$ cm, where the radius of the top of the cup is $6$ cm.\n\n\nFor $4\\le h\\le12$, the volume of coffee in the cup is $V=\\dfrac{164\\pi}{3}+\\dfrac{3\\pi}{64}(h+4)^3$ cm³.\n\nAfter the cup is fully filled (to depth $12$ cm), it cracks at the bottom and coffee leaks out at a rate of $2$ cm³/s. Find the rate of decrease of the depth of coffee after $15$ seconds of leaking, correct to 3 significant figures.",
+   "images": [
+    "assets/img/ext1-2024-sydney-boys/q14b-cup.png"
+   ],
+   "answer": "After $15$ seconds, $30$ cm³ has leaked, so\n$$\\frac{164\\pi}{3}+\\frac{3\\pi}{64}(h+4)^3=\\frac{164\\pi}{3}+\\frac{3\\pi}{64}(16)^3-30.$$\n$$\\frac{3\\pi}{64}(h+4)^3=192\\pi-30\\ \\Rightarrow\\ h+4=4\\left(\\frac{64\\pi-10}{\\pi}\\right)^{\\frac13},$$\nso $h\\approx 11.73$ (which is greater than $4$, so the formula applies).\n\nNow $\\dfrac{dV}{dt}=\\dfrac{9\\pi}{64}(h+4)^2\\dfrac{dh}{dt}$ and $\\dfrac{dV}{dt}=-2$, so\n$$\\frac{dh}{dt}=\\frac{-128}{9\\pi(h+4)^2}\\approx-0.0183.$$\n\nThe depth is decreasing at about $0.0183$ cm/s.",
+   "answer_images": []
+  }
+ ]
+}
