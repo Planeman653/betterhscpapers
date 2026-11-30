@@ -1,0 +1,548 @@
+{
+ "id": "ext1-2024-sydney-girls",
+ "course": "extension1",
+ "school": "Sydney Girls",
+ "year": 2024,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5338",
+  "title": "Sydney Girls 2024 w. sol"
+ },
+ "indexed": "2026-12-01",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q10",
+   "reason": "Not in 2024 syllabus: pigeonhole principle"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.3.7"
+   ],
+   "question": "What is the magnitude of $2\\mathbf{i}+3\\mathbf{j}$?",
+   "options": [
+    "$5$",
+    "$\\sqrt5$",
+    "$13$",
+    "$\\sqrt{13}$"
+   ],
+   "images": [],
+   "answer": "$$|2\\mathbf{i}+3\\mathbf{j}|=\\sqrt{2^2+3^2}=\\sqrt{13}.$$",
+   "answer_images": [],
+   "correct": "D"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.4.2.1"
+   ],
+   "question": "What is the value of $\\displaystyle\\int_0^{\\frac32}\\frac{1}{\\sqrt{9-x^2}}\\,dx$?",
+   "options": [
+    "$\\dfrac{\\pi}{6}$",
+    "$\\dfrac{\\pi}{4}$",
+    "$\\dfrac{\\pi}{3}$",
+    "$\\dfrac{\\pi}{2}$"
+   ],
+   "images": [],
+   "answer": "$$\\int_0^{\\frac32}\\frac{dx}{\\sqrt{9-x^2}}=\\left[\\sin^{-1}\\frac x3\\right]_0^{\\frac32}=\\sin^{-1}\\frac12-0=\\frac{\\pi}{6}.$$",
+   "answer_images": [],
+   "correct": "A"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.3.2"
+   ],
+   "question": "Which of the following is equivalent to $\\sin x-\\sqrt3\\cos x$?",
+   "options": [
+    "$2\\sin\\left(x-\\dfrac{\\pi}{3}\\right)$",
+    "$2\\sin\\left(x+\\dfrac{\\pi}{3}\\right)$",
+    "$2\\sin\\left(x-\\dfrac{\\pi}{6}\\right)$",
+    "$2\\sin\\left(x+\\dfrac{\\pi}{6}\\right)$"
+   ],
+   "images": [],
+   "answer": "Write $\\sin x-\\sqrt3\\cos x=R\\sin(x-\\alpha)$. Then $R=\\sqrt{1+3}=2$ and $\\tan\\alpha=\\sqrt3$ with $0<\\alpha<\\dfrac\\pi2$, so $\\alpha=\\dfrac\\pi3$:\n$$\\sin x-\\sqrt3\\cos x=2\\sin\\left(x-\\frac\\pi3\\right).$$",
+   "answer_images": [],
+   "correct": "A"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.3.3",
+    "11.1.3.1"
+   ],
+   "question": "The parametric equations of a curve are $x=1+t$ and $y=\\dfrac{1-t}{1+t}$.\n\nWhat is the Cartesian equation of the curve?",
+   "options": [
+    "$y=\\dfrac2x-1$",
+    "$y=\\dfrac1x-2$",
+    "$y=\\dfrac1x+2$",
+    "$y=\\dfrac2x+1$"
+   ],
+   "images": [],
+   "answer": "Since $t=x-1$,\n$$y=\\frac{1-(x-1)}{x}=\\frac{2-x}{x}=\\frac2x-1.$$",
+   "answer_images": [],
+   "correct": "A"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.1.6",
+    "11.1.1.4"
+   ],
+   "question": "What is the number of solutions to the equation $e^x+e^{-x}=x+2$?",
+   "options": [
+    "$0$",
+    "$1$",
+    "$2$",
+    "$3$"
+   ],
+   "images": [],
+   "answer": "Sketch $y=e^x+e^{-x}$ (the sum of $y=e^x$ and $y=e^{-x}$) and $y=x+2$ on the same axes.\n\nBoth pass through $(0,2)$. At $x=0$ the curve is stationary while the line has gradient $1$, so the line is above the curve just to the right of $0$. The curve eventually grows faster than the line, so they meet again for some $x>0$. For $x<0$ the curve is above the line. Hence there are **2** solutions.",
+   "answer_images": [
+    "assets/img/ext1-2024-sydney-girls/q5-sol.png"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.2.3",
+    "11.3.2.4"
+   ],
+   "question": "What is the primitive of $\\left(2\\cos^23x-1\\right)^2$?",
+   "options": [
+    "$\\dfrac{1}{24}\\cos12x+\\dfrac12x+C$",
+    "$\\dfrac{1}{24}\\sin12x+\\dfrac12x+C$",
+    "$-\\dfrac{1}{24}\\cos12x+\\dfrac12x+C$",
+    "$-\\dfrac{1}{24}\\sin12x+\\dfrac12x+C$"
+   ],
+   "images": [],
+   "answer": "$2\\cos^23x-1=\\cos6x$, so\n$$\\int\\cos^26x\\,dx=\\int\\frac12\\left(1+\\cos12x\\right)dx=\\frac{1}{24}\\sin12x+\\frac12x+C.$$",
+   "answer_images": [],
+   "correct": "B"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.4.9"
+   ],
+   "question": "What is the differential equation that best matches the direction field shown?",
+   "options": [
+    "$\\dfrac{dy}{dx}=x^2-xy+1$",
+    "$\\dfrac{dy}{dx}=\\dfrac{2xy}{1+x^2}+1$",
+    "$\\dfrac{dy}{dx}=y^2-xy+1$",
+    "$\\dfrac{dy}{dx}=\\dfrac{2xy}{1+y^2}+1$"
+   ],
+   "images": [
+    "assets/img/ext1-2024-sydney-girls/q7.png"
+   ],
+   "answer": "At the point $(0,-2)$ the line segments are clearly steeper than gradient $1$. At $(0,-2)$ the options A, B and D all give $\\dfrac{dy}{dx}=1$, while C gives $\\dfrac{dy}{dx}=(-2)^2-0+1=5$. Hence C.",
+   "answer_images": [],
+   "correct": "C"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.2.10",
+    "12.3.1.6"
+   ],
+   "question": "Which of the following is the value of $\\cos^{-1}(\\cos a)$ given that $\\pi<a<\\dfrac{3\\pi}{2}$?",
+   "options": [
+    "$a$",
+    "$\\pi-a$",
+    "$2\\pi-a$",
+    "$3\\pi-a$"
+   ],
+   "images": [],
+   "answer": "$\\cos(2\\pi-a)=\\cos a$, and $\\dfrac\\pi2<2\\pi-a<\\pi$ lies in the range $[0,\\pi]$ of $\\cos^{-1}$. So $\\cos^{-1}(\\cos a)=2\\pi-a$.",
+   "answer_images": [],
+   "correct": "C"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.4.10",
+    "12.2.4.3"
+   ],
+   "question": "Let $\\theta$ be the angle between the vectors $\\mathbf{u}$ and $\\mathbf{v}$, where $\\mathbf{u}\\cdot\\mathbf{v}\\neq0$.\n\nWhat does the following expression simplify to?\n$$\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{\\left(\\operatorname{proj}_{\\mathbf{v}}\\mathbf{u}\\right)\\cdot\\left(\\operatorname{proj}_{\\mathbf{u}}\\mathbf{v}\\right)}$$",
+   "options": [
+    "$\\sin^2\\theta$",
+    "$\\operatorname{cosec}^2\\theta$",
+    "$\\cos^2\\theta$",
+    "$\\sec^2\\theta$"
+   ],
+   "images": [],
+   "answer": "$$\\left(\\operatorname{proj}_{\\mathbf{v}}\\mathbf{u}\\right)\\cdot\\left(\\operatorname{proj}_{\\mathbf{u}}\\mathbf{v}\\right)=\\left(\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{|\\mathbf{v}|^2}\\mathbf{v}\\right)\\cdot\\left(\\frac{\\mathbf{u}\\cdot\\mathbf{v}}{|\\mathbf{u}|^2}\\mathbf{u}\\right)=\\frac{(\\mathbf{u}\\cdot\\mathbf{v})^3}{|\\mathbf{u}|^2|\\mathbf{v}|^2}.$$\nSo the expression equals\n$$\\frac{|\\mathbf{u}|^2|\\mathbf{v}|^2}{(\\mathbf{u}\\cdot\\mathbf{v})^2}=\\frac{1}{\\cos^2\\theta}=\\sec^2\\theta.$$",
+   "answer_images": [],
+   "correct": "D"
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.4.1.7",
+    "12.4.1.6"
+   ],
+   "question": "Differentiate $\\left(\\sin^{-1}x\\right)^3$.",
+   "images": [],
+   "answer": "By the chain rule,\n$$\\frac{d}{dx}\\left(\\sin^{-1}x\\right)^3=3\\left(\\sin^{-1}x\\right)^2\\cdot\\frac{d}{dx}\\sin^{-1}x=\\frac{3\\left(\\sin^{-1}x\\right)^2}{\\sqrt{1-x^2}}.$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q11(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.4.2"
+   ],
+   "question": "Solve $\\dfrac{3}{x-2}\\le1$.",
+   "images": [],
+   "answer": "Note $x\\ne2$. Multiply both sides by $(x-2)^2>0$:\n$$3(x-2)\\le(x-2)^2$$\n$$(x-2)\\big[3-(x-2)\\big]\\le0$$\n$$(x-2)(5-x)\\le0.$$\nThe parabola is concave down, so $x\\le2$ or $x\\ge5$. Since $x\\ne2$,\n$$x<2\\quad\\text{or}\\quad x\\ge5.$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q11(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.2.2",
+    "12.4.2.1"
+   ],
+   "question": "Use the substitution $u=e^x$ to find $\\displaystyle\\int\\frac{e^x}{9+4e^{2x}}\\,dx$.",
+   "images": [],
+   "answer": "$u=e^x$, $du=e^x\\,dx$:\n$$\\int\\frac{du}{9+4u^2}=\\frac12\\int\\frac{2\\,du}{3^2+(2u)^2}=\\frac12\\cdot\\frac13\\tan^{-1}\\frac{2u}{3}+C=\\frac16\\tan^{-1}\\left(\\frac{2e^x}{3}\\right)+C.$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q11(d)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.2.7"
+   ],
+   "question": "Consider the function $f(x)=\\dfrac{3}{x-2}-5$ for $x>2$.\n\nState the range of $f^{-1}(x)$.",
+   "images": [],
+   "answer": "The range of $f^{-1}$ is the domain of $f$, so the range is $y>2$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q11(d)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.2.5",
+    "11.1.2.7"
+   ],
+   "question": "Consider the function $f(x)=\\dfrac{3}{x-2}-5$ for $x>2$.\n\nFind the inverse function $f^{-1}(x)$.",
+   "images": [],
+   "answer": "Interchange $x$ and $y$:\n$$x=\\frac{3}{y-2}-5\\implies x+5=\\frac{3}{y-2}\\implies y-2=\\frac{3}{x+5}.$$\nHence\n$$f^{-1}(x)=\\frac{3}{x+5}+2,\\qquad x>-5$$\n(the domain of $f^{-1}$ is the range of $f$).",
+   "answer_images": []
+  },
+  {
+   "ref": "Q11(d)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.3"
+   ],
+   "question": "Consider the function $f(x)=\\dfrac{3}{x-2}-5$ for $x>2$.\n\nSketch the graph of $y=\\left|f(x)\\right|$, clearly showing all important features.",
+   "images": [],
+   "answer": "$f(x)=0$ when $\\dfrac{3}{x-2}=5$, that is, $x=\\dfrac{13}{5}$.\n\nThe graph of $y=f(x)$ has vertical asymptote $x=2$ and horizontal asymptote $y=-5$. For $y=|f(x)|$, the part below the $x$-axis ($x>\\frac{13}{5}$) is reflected in the $x$-axis.\n\nSo the graph decreases from $+\\infty$ near the asymptote $x=2$ to a sharp point (cusp) at $\\left(\\dfrac{13}{5},0\\right)$, then increases towards the horizontal asymptote $y=5$ from below. It is only defined for $x>2$.",
+   "answer_images": [
+    "assets/img/ext1-2024-sydney-girls/q11diii-sol.png"
+   ]
+  },
+  {
+   "ref": "Q11(d)(iv)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.2.9",
+    "11.1.2.4"
+   ],
+   "question": "Consider the function $f(x)=\\dfrac{3}{x-2}-5$ for $x>2$.\n\nState whether $\\left|f(x)\\right|$ has an inverse function. Justify your answer.",
+   "images": [],
+   "answer": "No. $y=|f(x)|$ is not one-to-one: it fails the horizontal line test. For example, every horizontal line $y=c$ with $0<c<5$ cuts the graph twice (once on each side of $x=\\frac{13}{5}$).",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "course": "extension2",
+   "dotpoints": [
+    "12.4.1.4",
+    "12.4.1.2"
+   ],
+   "question": "Find $\\displaystyle\\int_0^{\\frac{\\pi}{2}}\\sin5x\\cos3x\\,dx$.",
+   "images": [],
+   "answer": "Using $\\sin A\\cos B=\\frac12\\big[\\sin(A+B)+\\sin(A-B)\\big]$:\n$$\\int_0^{\\frac\\pi2}\\sin5x\\cos3x\\,dx=\\frac12\\int_0^{\\frac\\pi2}(\\sin8x+\\sin2x)\\,dx$$\n$$=\\frac12\\left[-\\frac18\\cos8x-\\frac12\\cos2x\\right]_0^{\\frac\\pi2}$$\n$$=\\frac12\\left[\\left(-\\frac18+\\frac12\\right)-\\left(-\\frac18-\\frac12\\right)\\right]=\\frac12.$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "course": "extension2",
+   "dotpoints": [
+    "12.4.1.5"
+   ],
+   "question": "By making the substitution $t=\\tan\\dfrac\\theta2$, or otherwise, show that\n$$\\operatorname{cosec}\\theta+\\cot\\theta=\\cot\\frac\\theta2.$$",
+   "images": [],
+   "answer": "With $t=\\tan\\dfrac\\theta2$, $\\sin\\theta=\\dfrac{2t}{1+t^2}$ and $\\tan\\theta=\\dfrac{2t}{1-t^2}$. So\n$$\\text{LHS}=\\frac{1+t^2}{2t}+\\frac{1-t^2}{2t}=\\frac{2}{2t}=\\frac1t=\\cot\\frac\\theta2=\\text{RHS}.$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.3.4",
+    "11.2.3.2"
+   ],
+   "question": "The roots of the polynomial $P(x)=x^3+qx^2+rx+t$ are in an arithmetic progression.\n\nBy letting the roots be $\\alpha-d$, $\\alpha$ and $\\alpha+d$, or otherwise, show that\n$$2q^3-9qr+27t=0.$$",
+   "images": [],
+   "answer": "Sum of roots: $(\\alpha-d)+\\alpha+(\\alpha+d)=3\\alpha=-q$, so $\\alpha=-\\dfrac q3$.\n\nSince $\\alpha$ is a root, $P\\left(-\\dfrac q3\\right)=0$:\n$$-\\frac{q^3}{27}+\\frac{q^3}{9}-\\frac{rq}{3}+t=0.$$\nMultiplying by $27$:\n$$-q^3+3q^3-9qr+27t=0$$\n$$2q^3-9qr+27t=0.$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.1.11"
+   ],
+   "question": "Determine the number of ways that ten people can be arranged in a circle such that no two of three particular people, Alice, Bridgette and Chloe, are to sit together.",
+   "images": [],
+   "answer": "First seat the other $7$ people around the circle: $6!$ ways. This creates $7$ gaps between them. Alice, Bridgette and Chloe must go in different gaps: $7\\times6\\times5$ ways.\n$$\\text{Number of ways}=6!\\times7\\times6\\times5=151\\,200.$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(e)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.3"
+   ],
+   "question": "The left-hand diagram shows the lower half of the circle $x^2+(y-17)^2=289$. The shaded area in this diagram is bounded by the semicircle, the line $y=h$, and the $y$-axis.\n\nThe right-hand diagram shows a hemispherical bowl of radius $17$ cm containing water of depth $h$ cm.\n\nShow that the volume $V$ formed when the shaded area in the left-hand diagram is rotated around the $y$-axis is given by\n$$V=17\\pi h^2-\\frac{\\pi h^3}{3}.$$",
+   "images": [
+    "assets/img/ext1-2024-sydney-girls/q12e.png"
+   ],
+   "answer": "On the circle, $x^2=289-(y-17)^2=34y-y^2$. So\n$$V=\\pi\\int_0^h x^2\\,dy=\\pi\\int_0^h(34y-y^2)\\,dy=\\pi\\left[17y^2-\\frac{y^3}{3}\\right]_0^h=17\\pi h^2-\\frac{\\pi h^3}{3}.$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(e)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.2"
+   ],
+   "question": "The left-hand diagram shows the lower half of the circle $x^2+(y-17)^2=289$. The shaded area in this diagram is bounded by the semicircle, the line $y=h$, and the $y$-axis.\n\nThe right-hand diagram shows a hemispherical bowl of radius $17$ cm containing water of depth $h$ cm.\n\nThe volume of water in the bowl is $V=17\\pi h^2-\\dfrac{\\pi h^3}{3}$. The bowl is filled with water at a constant rate of $5\\ \\text{cm}^3\\,\\text{s}^{-1}$.\n\nFind the exact rate at which the water level is rising when the water level is $7$ cm.",
+   "images": [
+    "assets/img/ext1-2024-sydney-girls/q12e.png"
+   ],
+   "answer": "$\\dfrac{dV}{dt}=5$ and $\\dfrac{dV}{dh}=34\\pi h-\\pi h^2$. When $h=7$, $\\dfrac{dV}{dh}=238\\pi-49\\pi=189\\pi$.\n\n$$\\frac{dh}{dt}=\\frac{dh}{dV}\\times\\frac{dV}{dt}=\\frac{5}{189\\pi}\\ \\text{cm s}^{-1}.$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.2"
+   ],
+   "question": "Use mathematical induction to prove that\n$$\\frac{3}{2^2\\times1^2}+\\frac{5}{3^2\\times2^2}+\\dots+\\frac{2n-1}{n^2(n-1)^2}=1-\\frac{1}{n^2}$$\nfor all integers $n\\ge2$.",
+   "images": [],
+   "answer": "**Base case** $n=2$: LHS $=\\dfrac{3}{4}$ and RHS $=1-\\dfrac14=\\dfrac34$. True for $n=2$.\n\n**Assume** true for $n=k$, where $k\\ge2$:\n$$\\frac{3}{2^2\\times1^2}+\\dots+\\frac{2k-1}{k^2(k-1)^2}=1-\\frac1{k^2}.$$\n\n**Prove** true for $n=k+1$, that is, the sum up to the term $\\dfrac{2k+1}{(k+1)^2k^2}$ equals $1-\\dfrac{1}{(k+1)^2}$.\n\n$$\\text{LHS}=1-\\frac1{k^2}+\\frac{2k+1}{(k+1)^2k^2}$$\n$$=1-\\frac{(k+1)^2-(2k+1)}{k^2(k+1)^2}$$\n$$=1-\\frac{k^2}{k^2(k+1)^2}$$\n$$=1-\\frac{1}{(k+1)^2}=\\text{RHS}.$$\n\nHence, by mathematical induction, the result is true for all integers $n\\ge2$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.5.7"
+   ],
+   "question": "A plane needs to travel to a destination that is on a bearing of $072^\\circ$. The engine is set to fly at a constant $188$ km/h. However, there is a wind from the northwest with a constant speed of $49$ km/h.\n\nOn what constant bearing, to the nearest degree, should the direction of the plane be set in order to reach the destination?",
+   "images": [],
+   "answer": "The wind comes from the northwest, so it blows towards the bearing $135^\\circ$. The resultant velocity (air velocity $+$ wind velocity) must be on the bearing $072^\\circ$.\n\nIn the vector triangle, the angle between the wind and the resultant is $135^\\circ-72^\\circ=63^\\circ$. Let $\\beta$ be the angle between the plane's heading and the resultant. By the sine rule,\n$$\\frac{\\sin\\beta}{49}=\\frac{\\sin63^\\circ}{188}\\implies\\beta\\approx13.43^\\circ.$$\n\nThe wind pushes the plane clockwise (towards the south-east), so the plane must head anticlockwise of $072^\\circ$:\n$$72^\\circ-13.43^\\circ\\approx58.57^\\circ.$$\n\nThe plane should be set on a bearing of $059^\\circ$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13(c)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.1.13",
+    "11.4.1.2"
+   ],
+   "question": "For positive integers $n$ and $k$, where $k\\le n$, show *algebraically* that\n$$\\frac kn\\binom nk=\\binom{n-1}{k-1},$$\nwhere $\\dbinom nk={}^nC_k$.",
+   "images": [],
+   "answer": "$$\\text{LHS}=\\frac kn\\cdot\\frac{n!}{k!\\,(n-k)!}=\\frac{k}{n}\\cdot\\frac{n\\,(n-1)!}{k\\,(k-1)!\\,(n-k)!}=\\frac{(n-1)!}{(k-1)!\\,(n-k)!}.$$\nSince $n-k=(n-1)-(k-1)$,\n$$\\text{LHS}=\\frac{(n-1)!}{(k-1)!\\,\\big((n-1)-(k-1)\\big)!}=\\binom{n-1}{k-1}=\\text{RHS}.$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.5.1.9",
+    "11.4.1.17"
+   ],
+   "question": "For positive integers $n$ and $k$, where $k\\le n$, prove the identity\n$$\\frac kn\\binom nk=\\binom{n-1}{k-1}$$\nby providing a *combinatorial* argument (i.e. by providing a *counting* argument).",
+   "images": [],
+   "answer": "Equivalently, we show $k\\dbinom nk=n\\dbinom{n-1}{k-1}$ by counting, in two ways, the number of ways to choose from $n$ people a team of $k$ people with one of them as captain.\n\n**Way 1:** choose the team of $k$ people ($\\dbinom nk$ ways), then choose the captain from the team ($k$ ways). Total $k\\dbinom nk$.\n\n**Way 2:** choose the captain from all $n$ people ($n$ ways), then choose the other $k-1$ team members from the remaining $n-1$ people ($\\dbinom{n-1}{k-1}$ ways). Total $n\\dbinom{n-1}{k-1}$.\n\nBoth count the same thing, so $k\\dbinom nk=n\\dbinom{n-1}{k-1}$, and dividing by $n$ gives\n$$\\frac kn\\binom nk=\\binom{n-1}{k-1}.$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13(d)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.6.7",
+    "12.2.6.3"
+   ],
+   "question": "A military combat aircraft is flying with speed $U$ m/s in a direction inclined at an angle $\\alpha$ above the horizontal. When the aircraft is at height $h$ m, a bomb is dropped. The diagram shows the trajectory of the bomb.\n\nThe bomb's displacement vector, $t$ seconds after it is dropped, is\n$$\\mathbf{r}(t)=\\begin{pmatrix}Ut\\cos\\alpha\\\\[2pt]-\\dfrac{gt^2}{2}+Ut\\sin\\alpha+h\\end{pmatrix}.\\qquad\\text{(Do NOT prove this.)}$$\n\nShow that\n$$gR=\\frac12U^2\\sin2\\alpha+U\\cos\\alpha\\sqrt{2gh+U^2\\sin^2\\alpha},$$\nwhere $R$ is the horizontal range of the bomb.",
+   "images": [
+    "assets/img/ext1-2024-sydney-girls/q13d.png"
+   ],
+   "answer": "The bomb lands when $y=0$:\n$$-\\frac{gt^2}{2}+Ut\\sin\\alpha+h=0\\implies gt^2-2Ut\\sin\\alpha-2h=0.$$\n$$t=\\frac{2U\\sin\\alpha\\pm\\sqrt{4U^2\\sin^2\\alpha+8gh}}{2g}=\\frac{U\\sin\\alpha\\pm\\sqrt{U^2\\sin^2\\alpha+2gh}}{g}.$$\nSince $t>0$, take the positive sign. Then\n$$R=U\\cos\\alpha\\cdot\\frac{U\\sin\\alpha+\\sqrt{U^2\\sin^2\\alpha+2gh}}{g}$$\n$$gR=U^2\\sin\\alpha\\cos\\alpha+U\\cos\\alpha\\sqrt{U^2\\sin^2\\alpha+2gh}$$\n$$gR=\\frac12U^2\\sin2\\alpha+U\\cos\\alpha\\sqrt{2gh+U^2\\sin^2\\alpha}.$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13(e)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.4",
+    "12.4.1.3"
+   ],
+   "question": "The function $g(x)=x^3+2x+3$ passes through the point $(1,6)$.\n\nFind the exact gradient of the tangent to $f(x)=e^{g^{-1}(x)}$ at the point where $x=6$.",
+   "images": [],
+   "answer": "By the chain rule,\n$$f'(x)=\\left(g^{-1}\\right)'(x)\\,e^{g^{-1}(x)}.$$\nSince $g(1)=6$, $g^{-1}(6)=1$. Also $g'(x)=3x^2+2$, so\n$$\\left(g^{-1}\\right)'(6)=\\frac{1}{g'(1)}=\\frac15.$$\nTherefore\n$$f'(6)=\\frac e5.$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.4.7"
+   ],
+   "question": "In $\\triangle ABC$, $AM$ is perpendicular to $BC$ and $BN$ is perpendicular to $AC$. Let $O$ be the point of intersection of $AM$ and $BN$. The line from $C$ passing through $O$ meets $AB$ at $P$.\n\nLet $\\overrightarrow{OA}=\\mathbf{a}$, $\\overrightarrow{OB}=\\mathbf{b}$ and $\\overrightarrow{OC}=\\mathbf{c}$.\n\nBy using vector methods, show that $CP$ is perpendicular to $AB$.",
+   "images": [
+    "assets/img/ext1-2024-sydney-girls/q14a.png"
+   ],
+   "answer": "Since $AM\\perp BC$ and $O$ lies on $AM$:\n$$\\mathbf{a}\\cdot(\\mathbf{c}-\\mathbf{b})=0\\implies\\mathbf{a}\\cdot\\mathbf{c}=\\mathbf{a}\\cdot\\mathbf{b}.\\quad(1)$$\nSince $BN\\perp AC$ and $O$ lies on $BN$:\n$$\\mathbf{b}\\cdot(\\mathbf{a}-\\mathbf{c})=0\\implies\\mathbf{a}\\cdot\\mathbf{b}=\\mathbf{b}\\cdot\\mathbf{c}.\\quad(2)$$\nFrom (1) and (2), $\\mathbf{a}\\cdot\\mathbf{c}=\\mathbf{b}\\cdot\\mathbf{c}$, so\n$$\\mathbf{c}\\cdot(\\mathbf{b}-\\mathbf{a})=0.$$\n$C$, $O$ and $P$ are collinear, so $\\overrightarrow{CP}=k\\mathbf{c}$ for some non-zero scalar $k$. Hence\n$$\\overrightarrow{CP}\\cdot\\overrightarrow{AB}=k\\,\\mathbf{c}\\cdot(\\mathbf{b}-\\mathbf{a})=0,$$\nso $CP\\perp AB$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14(b)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.4.16"
+   ],
+   "question": "Two chemicals, $C_1$ and $C_2$, are put together in a solution, where they react to form a solid, $S$. The rate of increase of the mass, $m$ kg, of $S$ is *proportional* to the product of the masses of *unreacted* $C_1$ and $C_2$ present at time $t$ minutes.\n\nIt takes $1$ kg of $C_1$ and $3$ kg of $C_2$ to form $4$ kg of $S$.\n\nInitially, $2$ kg of $C_1$ and $3$ kg of $C_2$ are put together in solution, and $1$ kg of $S$ forms in $1$ minute.\n\nCarefully prove that\n$$\\frac{dm}{dt}=k(8-m)(4-m),$$\nwhere $k$ is a constant.",
+   "images": [],
+   "answer": "Each $4$ kg of $S$ uses $1$ kg of $C_1$ and $3$ kg of $C_2$. So when $m$ kg of $S$ has formed, $\\dfrac14m$ kg of $C_1$ and $\\dfrac34m$ kg of $C_2$ have reacted.\n\nThe unreacted masses are $\\left(2-\\dfrac m4\\right)$ kg of $C_1$ and $\\left(3-\\dfrac{3m}{4}\\right)$ kg of $C_2$. Hence, for some constant $A$,\n$$\\frac{dm}{dt}=A\\left(2-\\frac m4\\right)\\left(3-\\frac{3m}{4}\\right)=A\\cdot\\frac14(8-m)\\cdot\\frac34(4-m)=k(8-m)(4-m),$$\nwhere $k=\\dfrac{3A}{16}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14(b)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.13",
+    "12.5.4.16"
+   ],
+   "question": "Two chemicals react to form a solid. The mass, $m$ kg, of the solid at time $t$ minutes satisfies\n$$\\frac{dm}{dt}=k(8-m)(4-m),$$\nwhere $k$ is a constant. Initially $m=0$, and $m=1$ when $t=1$.\n\nGiven that\n$$\\frac{1}{(8-x)(4-x)}=-\\frac{1}{4(8-x)}+\\frac{1}{4(4-x)},$$\nshow that\n$$t=\\frac{1}{\\ln\\frac76}\\ln\\left(\\frac{8-m}{8-2m}\\right),\\quad\\text{for }0\\le m<4.$$",
+   "images": [],
+   "answer": "Separate the variables, using $m=0$ at $t=0$:\n$$\\int_0^m\\frac{dm}{(8-m)(4-m)}=\\int_0^tk\\,dt$$\n$$\\int_0^m\\left(-\\frac{1}{4(8-m)}+\\frac{1}{4(4-m)}\\right)dm=kt$$\n$$\\frac14\\Big[\\ln(8-m)-\\ln(4-m)\\Big]_0^m=kt$$\n$$\\frac14\\left(\\ln\\frac{8-m}{4-m}-\\ln2\\right)=kt$$\n$$\\frac14\\ln\\left(\\frac{8-m}{8-2m}\\right)=kt.$$\nWhen $t=1$, $m=1$, so $k=\\dfrac14\\ln\\dfrac76$. Therefore\n$$t=\\frac{1}{4k}\\ln\\left(\\frac{8-m}{8-2m}\\right)=\\frac{1}{\\ln\\frac76}\\ln\\left(\\frac{8-m}{8-2m}\\right).$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14(b)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.4.16"
+   ],
+   "question": "Two chemicals react to form a solid. The mass, $m$ kg, of the solid formed after $t$ minutes satisfies\n$$t=\\frac{1}{\\ln\\frac76}\\ln\\left(\\frac{8-m}{8-2m}\\right),\\quad 0\\le m<4.$$\n\nFind the exact mass of the solid formed after $2$ minutes.",
+   "images": [],
+   "answer": "When $t=2$:\n$$2\\ln\\frac76=\\ln\\frac{8-m}{8-2m}\\implies\\frac{49}{36}=\\frac{8-m}{8-2m}.$$\n$$392-98m=288-36m\\implies62m=104\\implies m=\\frac{52}{31}\\ \\text{kg}.$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.4.1.6",
+    "12.3.1.6"
+   ],
+   "question": "Consider three points $A(1,1)$, $B(2,2)$ and $C(3,y)$, where $y\\ge3$.\n\nFind the $y$-coordinate of $C$ such that $\\angle ACB$ is maximised.",
+   "images": [],
+   "answer": "Let $\\theta=\\angle ACB$. Measured from the downward vertical at $C$, the lines $CA$ and $CB$ make angles with tangents $\\dfrac{2}{y-1}$ and $\\dfrac{1}{y-2}$, so\n$$\\theta=\\tan^{-1}\\left(\\frac{2}{y-1}\\right)-\\tan^{-1}\\left(\\frac{1}{y-2}\\right).$$\n\nDifferentiating,\n$$\\frac{d\\theta}{dy}=\\frac{1}{(y-2)^2+1}-\\frac{2}{(y-1)^2+4}.$$\n\nSetting $\\dfrac{d\\theta}{dy}=0$:\n$$(y-1)^2+4=2(y-2)^2+2$$\n$$y^2-6y+5=0\\implies(y-5)(y-1)=0.$$\nSince $y\\ge3$, $y=5$.\n\n| $y$ | $4$ | $5$ | $6$ |\n|---|---|---|---|\n| $\\dfrac{d\\theta}{dy}$ | $\\dfrac{3}{65}$ | $0$ | $-\\dfrac{5}{493}$ |\n\nThe derivative changes from positive to negative, and $y=5$ is the only stationary point in the domain, so $\\angle ACB$ is maximised when $y=5$.\n\n*Note:* one line of the school's solution reads $2(y-2)^2-2$; it should be $2(y-2)^2+2$. Its following lines and final answer are correct.",
+   "answer_images": [
+    "assets/img/ext1-2024-sydney-girls/q14c-sol.png"
+   ]
+  }
+ ]
+}
