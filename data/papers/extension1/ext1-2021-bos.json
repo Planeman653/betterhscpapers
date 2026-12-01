@@ -1,0 +1,550 @@
+{
+ "id": "ext1-2021-bos",
+ "course": "extension1",
+ "school": "Bored of Studies",
+ "year": 2021,
+ "type": "Trial",
+ "indexed": "2026-12-01",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q3",
+   "reason": "Normal approximation to the binomial is not in the 2024 syllabus"
+  },
+  {
+   "ref": "Q8",
+   "reason": "Pigeonhole principle is not in the 2024 syllabus"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.1.9",
+    "11.1.1.1"
+   ],
+   "question": "Consider the graph below of $y = \\dfrac{1}{P(x)}$ where $P(x)$ is a cubic polynomial.\n\nWhich of the following is true for $P(x)$?",
+   "answer": "**B.** The graph of $y = \\frac{1}{P(x)}$ has vertical asymptotes at the roots of $P(x)$. There are only two vertical asymptotes, so two of the three roots coincide: $P(x)$ has a double root.",
+   "options": [
+    "$P(x)$ has three distinct roots",
+    "$P(x)$ has a double root",
+    "$P(x)$ has a triple root",
+    "$P(x)$ has one real root only"
+   ],
+   "correct": "B",
+   "images": [
+    "assets/img/ext1-2021-bos/q1.png"
+   ]
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.2.1",
+    "12.3.1.6"
+   ],
+   "question": "Which of the following is equivalent to $\\displaystyle\\int\\frac{dx}{\\sqrt{16 - 9x^2}}$?",
+   "answer": "**B.** $\\displaystyle\\int\\frac{dx}{\\sqrt{16-9x^2}} = \\frac13\\int\\frac{3\\,dx}{\\sqrt{16-(3x)^2}} = \\frac13\\sin^{-1}\\frac{3x}{4} + c$. This is not (A) or (C), since $\\sin^{-1}\\frac{3x}{4} = \\frac\\pi2 - \\cos^{-1}\\frac{3x}{4}$ would give a negative sign.\n\nLet $u = \\sin^{-1}\\frac{3x}{4}$ with $u \\in \\left[-\\frac\\pi2, \\frac\\pi2\\right]$. Then $\\sin u = \\frac{3x}{4}$ and $\\cos u = \\frac{\\sqrt{16-9x^2}}{4} \\geq 0$, so $\\tan u = \\frac{3x}{\\sqrt{16-9x^2}}$ and $u = \\tan^{-1}\\frac{3x}{\\sqrt{16-9x^2}}$. Hence the integral equals $\\frac13\\tan^{-1}\\left(\\frac{3x}{\\sqrt{16-9x^2}}\\right) + c$.",
+   "options": [
+    "$\\frac13\\cos^{-1}\\left(\\frac{3x}{4}\\right) + c$",
+    "$\\frac13\\tan^{-1}\\left(\\frac{3x}{\\sqrt{16 - 9x^2}}\\right) + c$",
+    "$\\frac14\\cos^{-1}\\left(\\frac{3x}{4}\\right) + c$",
+    "$\\frac14\\tan^{-1}\\left(\\frac{3x}{\\sqrt{16 - 9x^2}}\\right) + c$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.9",
+    "12.5.4.4"
+   ],
+   "question": "Which of the following differential equations best represents the following direction field?",
+   "answer": "**B.** Test $(1, 1)$, where the field is relatively flat. Only (B) and (D) give a gradient of $0$ there. Test $(2, 1.5)$, where the field has a positive gradient: (B) gives $1.5^4 - 4 > 0$, but (D) gives $1.5^2 - 16 < 0$. Only (B) fits.",
+   "options": [
+    "$\\dfrac{dy}{dx} = y^2 - 4x^2$",
+    "$\\dfrac{dy}{dx} = y^4 - x^2$",
+    "$\\dfrac{dy}{dx} = 4y^2 - x^2$",
+    "$\\dfrac{dy}{dx} = y^2 - x^4$"
+   ],
+   "correct": "B",
+   "images": [
+    "assets/img/ext1-2021-bos/q4.png"
+   ]
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.12",
+    "12.5.2.7"
+   ],
+   "question": "A particle is moving in a straight line with a velocity $v$ at time $t$. Its acceleration at time $t$ is given by\n$$\\frac{dv}{dt} = a + bv$$\nwhere $a$ and $b$ are non-zero constants.\n\nWhich of the following conditions are necessary for the velocity to follow an exponential decay over time with a negative limiting value?",
+   "answer": "**A.** Write $\\frac{dv}{dt} = b\\left(v + \\frac ab\\right)$, which has general solution $v = -\\frac ab + Ae^{bt}$.\n\nExponential decay requires $b < 0$. The limiting value is $-\\frac ab$, which is negative when $\\frac ab > 0$. With $b < 0$ this needs $a < 0$.",
+   "options": [
+    "$a < 0$ and $b < 0$",
+    "$a < 0$ and $b > 0$",
+    "$a > 0$ and $b > 0$",
+    "$a > 0$ and $b < 0$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.4.1.19",
+    "11.4.1.18"
+   ],
+   "question": "Suppose that there are $4$ students being ranked in a class, where ties are allowed. What is the probability that there will be two pairs of students tied in their rankings?",
+   "answer": "**B.** Count all possible rankings by cases:\n\n- No ties: $4! = 24$.\n- One pair tied only: $\\binom42$ choices of pair, and $3!$ arrangements of the pair against the other two students: $3!\\binom42 = 36$.\n- Two pairs tied: $\\binom42 = 6$ choices of one pair, which fixes the other pair (the order of the pairs is already counted by choosing the pair that is placed first): $\\binom42 = 6$.\n- Three tied: $\\binom43$ choices and $2!$ arrangements: $2!\\binom43 = 8$.\n- All four tied: $1$.\n\nThe total is $24 + 36 + 6 + 8 + 1 = 75$, so the probability is $\\frac{6}{75} = \\frac{2}{25}$.",
+   "options": [
+    "$\\dfrac{2}{24}$",
+    "$\\dfrac{2}{25}$",
+    "$\\dfrac{4}{25}$",
+    "$\\dfrac{4}{27}$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.13",
+    "12.5.4.4"
+   ],
+   "question": "The differential equation $\\dfrac{dy}{dx} = \\dfrac{x^2 + y^2}{xy}$ is not separable in $x$ and $y$.\n\nWhich of the following substitutions transforms this into a separable differential equation in $u$ and $x$?",
+   "answer": "**D.** With $u = \\frac yx$, $y = ux$ and $\\frac{dy}{dx} = u + x\\frac{du}{dx}$. Then\n$$u + x\\frac{du}{dx} = \\frac{x^2 + u^2x^2}{ux^2} = \\frac{1 + u^2}{u}, \\qquad x\\frac{du}{dx} = \\frac{1}{u},$$\nso $u\\,du = \\frac{dx}{x}$, which is separable.\n\nThe substitutions $u = x \\pm y$ and $u = xy$ do not separate the variables.",
+   "options": [
+    "$u = x + y$",
+    "$u = x - y$",
+    "$u = xy$",
+    "$u = \\dfrac yx$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.3.2"
+   ],
+   "question": "Suppose that $a\\sin x + b\\cos x$ can be written in the form $R\\sin(x + \\alpha)$ for non-zero values of $a$, $b$, $R$ and $\\alpha$. If $ab < 0$, which of following pairs of quadrants is $\\alpha$ most likely to be in?",
+   "answer": "**D.** $a\\sin x + b\\cos x = R\\sin x\\cos\\alpha + R\\cos x\\sin\\alpha$, so $a = R\\cos\\alpha$ and $b = R\\sin\\alpha$. Then $ab = R^2\\sin\\alpha\\cos\\alpha < 0$, so $\\sin\\alpha$ and $\\cos\\alpha$ have opposite signs. This happens in the 2nd quadrant ($\\sin\\alpha > 0$, $\\cos\\alpha < 0$) and the 4th quadrant ($\\sin\\alpha < 0$, $\\cos\\alpha > 0$).",
+   "options": [
+    "1st and 2nd quadrant",
+    "3rd and 4th quadrant",
+    "1st and 3rd quadrant",
+    "2nd and 4th quadrant"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.6",
+    "11.4.1.19"
+   ],
+   "question": "A student randomly guesses the answers to $5$ multiple choice questions. Each question has four choices and one correct answer.\n\nHaving glanced at the student's responses, a teacher tells the student she got at least one question correct.\n\nGiven this information, what is the probability that she got exactly $3$ questions correct?",
+   "answer": "**C.** Let $X$ be the number correct, $X \\sim \\text{Bin}\\left(5, \\frac14\\right)$. Then\n$$P(X = 3 \\mid X \\geq 1) = \\frac{P(X = 3)}{1 - P(X = 0)} = \\frac{\\binom53\\left(\\frac14\\right)^3\\left(\\frac34\\right)^2}{1 - \\left(\\frac34\\right)^5} = \\frac{90}{781}.$$",
+   "options": [
+    "$\\dfrac{10}{27}$",
+    "$\\dfrac{45}{512}$",
+    "$\\dfrac{90}{781}$",
+    "$\\dfrac{243}{1064}$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.1.6",
+    "11.5.1.9"
+   ],
+   "question": "By considering an appropriate binomial expansion, show that $10^n - 3^n - 7^n$ is divisible by $21$.",
+   "answer": "Since $3 + 7 = 10$ and $\\binom n0 = \\binom nn = 1$,\n$$10^n - 3^n - 7^n = (3+7)^n - 3^n - 7^n = \\binom n1 3^{n-1}7 + \\binom n2 3^{n-2}7^2 + \\cdots + \\binom n{n-1}3\\cdot7^{n-1}.$$\nEach term has a factor of $3 \\times 7 = 21$, so this equals $21M$ where\n$$M = \\binom n1 3^{n-2} + \\binom n2 3^{n-3}7 + \\cdots + \\binom n{n-1}7^{n-2}.$$\nEach binomial coefficient is an integer, so $M$ is an integer, and $10^n - 3^n - 7^n$ is divisible by $21$."
+  },
+  {
+   "ref": "Q11(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.4.2"
+   ],
+   "question": "Solve $\\dfrac{\\sqrt{2-x}}{x} < 1$.",
+   "answer": "The domain requires $x \\leq 2$ and $x \\neq 0$. Rearranging, $\\frac{\\sqrt{2-x} - x}{x} < 0$, and multiplying by $x^2$ gives $x\\left(\\sqrt{2-x} - x\\right) < 0$.\n\n**Case 1: $x < 0$.** Then $\\sqrt{2-x} - x > 0$ is always true, so every $x < 0$ works.\n\n**Case 2: $0 < x \\leq 2$.** The inequality becomes $x > \\sqrt{2-x}$. Both sides are positive, so square: $x^2 > 2 - x$, $(x+2)(x-1) > 0$, so $x > 1$ (as $x > 0$). With $x \\leq 2$ this gives $1 < x \\leq 2$.\n\nHence $x < 0$ or $1 < x \\leq 2$."
+  },
+  {
+   "ref": "Q11(c)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.6",
+    "12.3.2.2"
+   ],
+   "question": "Let $f(x) = \\cos^{-1}\\left(\\dfrac{1}{\\sqrt{1+x^2}}\\right)$.\n\nSketch the graph of $y = f'(x)$.",
+   "answer": "$$f'(x) = -\\frac{1}{\\sqrt{1 - \\frac{1}{1+x^2}}} \\times -\\frac12\\times2x(1+x^2)^{-3/2} = \\frac{x}{\\sqrt{x^2}\\,(1+x^2)} = \\frac{x}{|x|(1+x^2)}.$$\nThis is undefined at $x = 0$. Otherwise\n$$f'(x) = \\begin{cases} -\\dfrac{1}{1+x^2}, & x < 0\\\\[2mm] \\dfrac{1}{1+x^2}, & x > 0\\end{cases}$$\nThe graph is $y = \\frac{1}{1+x^2}$ for $x > 0$ (open circle at $(0, 1)$, tending to $0^+$) and $y = -\\frac{1}{1+x^2}$ for $x < 0$ (open circle at $(0, -1)$, tending to $0^-$).",
+   "answer_images": [
+    "assets/img/ext1-2021-bos/a11ci.png"
+   ]
+  },
+  {
+   "ref": "Q11(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.2.2",
+    "12.3.2.5"
+   ],
+   "question": "Let $f(x) = \\cos^{-1}\\left(\\dfrac{1}{\\sqrt{1+x^2}}\\right)$.\n\nHence, sketch the graph of $y = f(x)$ showing any asymptotes.",
+   "answer": "For $x > 0$, $f'(x) = \\frac{1}{1+x^2}$, so $f(x) = \\tan^{-1}x + c$. Since $f(1) = \\cos^{-1}\\frac{1}{\\sqrt2} = \\frac\\pi4$, $c = 0$. Similarly $f(x) = -\\tan^{-1}x$ for $x < 0$, and $f(0) = 0$. So $f(x) = \\tan^{-1}|x|$.\n\nThe graph is even, passes through the origin (with a sharp point there, since the gradients are $\\pm1$) and approaches the horizontal asymptote $y = \\frac\\pi2$ as $x \\to \\pm\\infty$.",
+   "answer_images": [
+    "assets/img/ext1-2021-bos/a11cii.png"
+   ]
+  },
+  {
+   "ref": "Q11(c)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.3"
+   ],
+   "question": "Let $f(x) = \\cos^{-1}\\left(\\dfrac{1}{\\sqrt{1+x^2}}\\right)$.\n\nThe area bounded by the curve $f(x)$ for $x \\geq 0$ and the line $y = \\frac\\pi4$ is rotated about the $y$-axis. Find the volume of the solid of revolution.",
+   "answer": "For $x \\geq 0$, $y = \\tan^{-1}x$ so $x = \\tan y$. The region lies between the curve and the $y$-axis for $0 \\leq y \\leq \\frac\\pi4$:\n$$V = \\pi\\int_0^{\\pi/4}x^2\\,dy = \\pi\\int_0^{\\pi/4}\\tan^2y\\,dy = \\pi\\int_0^{\\pi/4}(\\sec^2y - 1)\\,dy = \\pi\\left[\\tan y - y\\right]_0^{\\pi/4} = \\pi\\left(1 - \\frac\\pi4\\right).$$\nThe volume is $\\pi\\left(1 - \\frac\\pi4\\right)$ cubic units."
+  },
+  {
+   "ref": "Q11(d)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.4.9",
+    "12.2.4.3"
+   ],
+   "question": "A laser beam is fired from a source into a mirror system shown in the diagram below. The beam travels one metre before being reflected at an angle of $\\theta$ by the first mirror. It then travels another one metre before being reflected at an angle of $\\alpha$ relative to the second mirror. The second mirror is positioned in such a way that it reflects the beam back to the initial source.\n\nLet\n- $\\hat{\\underset{\\sim}{\\ell}}$ be the unit vector representing the initial beam hitting the mirror;\n- $\\hat{\\underset{\\sim}{r}}$ be the unit vector representing the reflected beam from the first mirror;\n- $\\underset{\\sim}{s}$ be the vector representing the beam reflected back to its initial source;\n- $\\hat{\\underset{\\sim}{m}}$ be a unit vector parallel to the first mirror shown on the diagram; and\n- $\\hat{\\underset{\\sim}{n}}$ be a unit vector parallel to the second mirror shown on the diagram.\n\nShow that $\\hat{\\underset{\\sim}{r}} = 2\\left(\\hat{\\underset{\\sim}{\\ell}}\\cdot\\hat{\\underset{\\sim}{m}}\\right)\\hat{\\underset{\\sim}{m}} - \\hat{\\underset{\\sim}{\\ell}}$.",
+   "answer": "The projection of $\\hat{\\underset{\\sim}{\\ell}}$ onto the mirror direction is $\\left(\\hat{\\underset{\\sim}{\\ell}}\\cdot\\hat{\\underset{\\sim}{m}}\\right)\\hat{\\underset{\\sim}{m}}$, and similarly for $\\hat{\\underset{\\sim}{r}}$. The incoming and reflected beams are equally inclined to the mirror and have equal length, so their projections onto the mirror are equal: $\\left(\\hat{\\underset{\\sim}{r}}\\cdot\\hat{\\underset{\\sim}{m}}\\right)\\hat{\\underset{\\sim}{m}} = \\left(\\hat{\\underset{\\sim}{\\ell}}\\cdot\\hat{\\underset{\\sim}{m}}\\right)\\hat{\\underset{\\sim}{m}}$. Also $\\hat{\\underset{\\sim}{\\ell}} + \\hat{\\underset{\\sim}{r}}$ is parallel to the mirror, so it equals the sum of the projections of $\\hat{\\underset{\\sim}{\\ell}}$ and $\\hat{\\underset{\\sim}{r}}$ on $\\hat{\\underset{\\sim}{m}}$:\n$$\\hat{\\underset{\\sim}{\\ell}} + \\hat{\\underset{\\sim}{r}} = 2\\left(\\hat{\\underset{\\sim}{\\ell}}\\cdot\\hat{\\underset{\\sim}{m}}\\right)\\hat{\\underset{\\sim}{m}} \\implies \\hat{\\underset{\\sim}{r}} = 2\\left(\\hat{\\underset{\\sim}{\\ell}}\\cdot\\hat{\\underset{\\sim}{m}}\\right)\\hat{\\underset{\\sim}{m}} - \\hat{\\underset{\\sim}{\\ell}}.$$",
+   "images": [
+    "assets/img/ext1-2021-bos/q11d.png"
+   ]
+  },
+  {
+   "ref": "Q11(d)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.4.3",
+    "11.3.2.2"
+   ],
+   "question": "Using the setup of part (i) (the laser beam and mirror system), show that $\\underset{\\sim}{s}\\cdot\\hat{\\underset{\\sim}{n}} = \\sin\\dfrac{3\\theta}{2} - \\sin\\dfrac\\theta2$.",
+   "answer": "The length of $\\underset{\\sim}{s}$ is $|\\underset{\\sim}{s}| = |\\hat{\\underset{\\sim}{\\ell}}\\cdot\\hat{\\underset{\\sim}{m}}| + |\\hat{\\underset{\\sim}{r}}\\cdot\\hat{\\underset{\\sim}{m}}| = 2\\cos\\theta$.\n\nSince the second mirror sends the beam back to the source, the angles in the triangle formed by the beam and the mirror give $\\alpha + \\theta + \\alpha = \\pi$, so $\\alpha = \\frac\\pi2 - \\frac\\theta2$. Then\n$$\\underset{\\sim}{s}\\cdot\\hat{\\underset{\\sim}{n}} = |\\underset{\\sim}{s}|\\cos\\alpha = 2\\cos\\theta\\cos\\left(\\frac\\pi2 - \\frac\\theta2\\right) = 2\\cos\\theta\\sin\\frac\\theta2 = \\sin\\left(\\theta + \\frac\\theta2\\right) - \\sin\\left(\\theta - \\frac\\theta2\\right) = \\sin\\frac{3\\theta}{2} - \\sin\\frac\\theta2.$$",
+   "images": [
+    "assets/img/ext1-2021-bos/q11d.png"
+   ]
+  },
+  {
+   "ref": "Q12(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.2.1",
+    "11.3.2.2"
+   ],
+   "question": "Using trigonometric compound angle identities, show that\n$$\\sin\\frac\\pi n + \\sin\\frac{2\\pi}{n} + \\sin\\frac{3\\pi}{n} + \\cdots + \\sin\\frac{n\\pi}{n} = \\cot\\frac{\\pi}{2n}.$$",
+   "answer": "Multiply the left side by $\\dfrac{2\\sin\\frac{\\pi}{2n}}{2\\sin\\frac{\\pi}{2n}}$. From the compound angle identities, $\\cos(A - B) - \\cos(A+B) = 2\\sin A\\sin B$, so for each term\n$$2\\sin\\frac{\\pi}{2n}\\sin\\frac{k\\pi}{n} = \\cos\\left(k - \\tfrac12\\right)\\frac\\pi n - \\cos\\left(k + \\tfrac12\\right)\\frac\\pi n = \\cos\\frac{(2k-1)\\pi}{2n} - \\cos\\frac{(2k+1)\\pi}{2n}.$$\nSumming over $k = 1, \\ldots, n$, the terms telescope:\n$$\\text{LHS} = \\frac{\\cos\\frac{\\pi}{2n} - \\cos\\frac{(2n+1)\\pi}{2n}}{2\\sin\\frac{\\pi}{2n}} = \\frac{\\cos\\frac\\pi{2n} - \\cos\\left(\\pi + \\frac{\\pi}{2n}\\right)}{2\\sin\\frac\\pi{2n}} = \\frac{2\\cos\\frac\\pi{2n}}{2\\sin\\frac\\pi{2n}} = \\cot\\frac\\pi{2n}.$$"
+  },
+  {
+   "ref": "Q12(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.4.3",
+    "12.2.4.5"
+   ],
+   "question": "A triangle is formed by the vectors $\\underset{\\sim}{a} = \\begin{pmatrix}a_1\\\\a_2\\end{pmatrix}$, $\\underset{\\sim}{b} = \\begin{pmatrix}b_1\\\\b_2\\end{pmatrix}$ and $\\underset{\\sim}{a} + \\underset{\\sim}{b} = \\begin{pmatrix}a_1+b_1\\\\a_2+b_2\\end{pmatrix}$.\n\nBy considering $\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}$, show that the area of the triangle is given by $A = \\dfrac12|a_1b_2 - a_2b_1|$.",
+   "answer": "Let $\\theta$ be the angle between $\\underset{\\sim}{a}$ and $\\underset{\\sim}{b}$. Then $\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b} = |\\underset{\\sim}{a}||\\underset{\\sim}{b}|\\cos\\theta$ and $A = \\frac12|\\underset{\\sim}{a}||\\underset{\\sim}{b}|\\sin\\theta$, so\n$$(2A)^2 + (\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b})^2 = |\\underset{\\sim}{a}|^2|\\underset{\\sim}{b}|^2.$$\nHence\n$$4A^2 = (a_1^2 + a_2^2)(b_1^2 + b_2^2) - (a_1b_1 + a_2b_2)^2 = a_1^2b_2^2 + a_2^2b_1^2 - 2a_1a_2b_1b_2 = (a_1b_2 - a_2b_1)^2,$$\nso $A = \\frac12|a_1b_2 - a_2b_1|$."
+  },
+  {
+   "ref": "Q12(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.5.2",
+    "12.2.4.3"
+   ],
+   "question": "A particle moves in the $x$-$y$ plane at time $t$ with the displacement vector\n$$\\underset{\\sim}{r}(t) = \\frac{2at}{1+t^2}\\underset{\\sim}{i} + \\frac{2at^2}{1+t^2}\\underset{\\sim}{j}$$\nwhere $a$ is a non-negative constant and $0 \\leq t \\leq T$ for some large value of $T$.\n\nLet $A$ be the area of the triangle between the vectors $\\underset{\\sim}{r}(t)$ and $\\underset{\\sim}{r}(t+h)$ for some positive value $h$. Using the result in part (b), show that $A = \\dfrac h2f(t)f(t+h)$ where $f(t) = \\dfrac{2at}{1+t^2}$.",
+   "answer": "Note $\\underset{\\sim}{r}(t) = f(t)\\underset{\\sim}{i} + tf(t)\\underset{\\sim}{j}$. Using part (b) with $\\underset{\\sim}{a} = \\underset{\\sim}{r}(t)$ and $\\underset{\\sim}{b} = \\underset{\\sim}{r}(t+h)$:\n$$A = \\frac12\\left|f(t)(t+h)f(t+h) - tf(t)f(t+h)\\right| = \\frac12|hf(t)f(t+h)| = \\frac h2f(t)f(t+h),$$\nsince $h > 0$ and $f(t) \\geq 0$ for $t \\geq 0$."
+  },
+  {
+   "ref": "Q12(c)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.5.2",
+    "12.4.1.7"
+   ],
+   "question": "Continuing from part (i) (the particle with $\\underset{\\sim}{r}(t) = f(t)\\underset{\\sim}{i} + tf(t)\\underset{\\sim}{j}$ and the triangle area $A = \\frac h2f(t)f(t+h)$), let $A = S(t+h) - S(t)$ for some function $S(t)$.\n\nShow that $S'(t) = \\dfrac{2a^2t^2}{(1+t^2)^2}$.",
+   "answer": "$$S'(t) = \\lim_{h\\to0}\\frac{S(t+h) - S(t)}{h} = \\lim_{h\\to0}\\frac Ah = \\lim_{h\\to0}\\frac12f(t)f(t+h) = \\frac12[f(t)]^2 = \\frac{2a^2t^2}{(1+t^2)^2}.$$"
+  },
+  {
+   "ref": "Q12(c)(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.2.2",
+    "12.4.2.3"
+   ],
+   "question": "Continuing from part (ii) (where $S'(t) = \\dfrac{2a^2t^2}{(1+t^2)^2}$), given that $S(0) = 0$, use the substitution $t = \\tan\\theta$ to find $S(t)$ when $t = T$.",
+   "answer": "With $t = \\tan\\theta$, $dt = \\sec^2\\theta\\,d\\theta$, and $\\theta$ runs from $0$ to $\\tan^{-1}T$:\n$$S(T) = \\int_0^T\\frac{2a^2t^2}{(1+t^2)^2}\\,dt = a^2\\int_0^{\\tan^{-1}T}\\frac{2\\tan^2\\theta}{\\sec^4\\theta}\\sec^2\\theta\\,d\\theta = a^2\\int_0^{\\tan^{-1}T}2\\sin^2\\theta\\,d\\theta$$\n$$= a^2\\int_0^{\\tan^{-1}T}(1 - \\cos2\\theta)\\,d\\theta = a^2\\left[\\theta - \\frac{\\sin2\\theta}{2}\\right]_0^{\\tan^{-1}T} = a^2\\left[\\theta - \\frac{\\tan\\theta}{1+\\tan^2\\theta}\\right]_0^{\\tan^{-1}T}$$\n$$S(T) = a^2\\tan^{-1}T - \\frac{a^2T}{1+T^2}.$$"
+  },
+  {
+   "ref": "Q12(c)(iv)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.5.4",
+    "12.2.5.3"
+   ],
+   "question": "Continuing from part (iii) (where $S(T) = a^2\\tan^{-1}T - \\dfrac{a^2T}{1+T^2}$ for the particle with $\\underset{\\sim}{r}(t) = \\dfrac{2at}{1+t^2}\\underset{\\sim}{i} + \\dfrac{2at^2}{1+t^2}\\underset{\\sim}{j}$), find the limiting value of $S(T)$ and explain how it relates to the Cartesian equation of the particle's path.",
+   "answer": "As $T \\to \\infty$, $\\tan^{-1}T \\to \\frac\\pi2$ and $\\frac{T}{1+T^2} \\to 0$, so $\\displaystyle\\lim_{T\\to\\infty}S(T) = \\frac{\\pi a^2}{2}$.\n\nFor the Cartesian equation, $y = tx$, so $t = \\frac yx$. Substituting into $x = \\frac{2at}{1+t^2}$ gives $x^2 + y^2 = 2ay$, i.e. $x^2 + (y-a)^2 = a^2$, a circle of radius $a$. Its area is $\\pi a^2$, so the limit is half the area of the circle. The particle starts at the origin and sweeps out the right half of the circle, and $S$ is the area swept out."
+  },
+  {
+   "ref": "Q12(d)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.3.2",
+    "11.2.1.9"
+   ],
+   "question": "The polynomial $P(x) = x^3 - 3x^2 + x + 1$ has a root at $x = 1$.\n\nFind the other two roots of $P(x)$.",
+   "answer": "Let the other roots be $\\alpha$ and $\\beta$. From the sum and product of roots, $\\alpha + \\beta + 1 = 3$ and $\\alpha\\beta(1) = -1$, so $\\alpha + \\beta = 2$ and $\\alpha\\beta = -1$. They are the roots of $x^2 - 2x - 1 = 0$, so $(x-1)^2 = 2$ and $x = 1 \\pm \\sqrt2$."
+  },
+  {
+   "ref": "Q12(d)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.2.3",
+    "11.3.2.4"
+   ],
+   "question": "For $P(x) = x^3 - 3x^2 + x + 1$, whose other roots are $1 \\pm \\sqrt2$, let $x = \\tan\\theta$. By solving a trigonometric equation in terms of $\\theta$ from $P(x)$, show that $\\tan\\dfrac\\pi8 = \\sqrt2 - 1$.",
+   "answer": "Use the quadratic factor $x^2 - 2x - 1$ and put $x = \\tan\\theta$: $\\tan^2\\theta - 2\\tan\\theta - 1 = 0$, so $\\tan^2\\theta - 1 = 2\\tan\\theta$ and\n$$\\frac{2\\tan\\theta}{1 - \\tan^2\\theta} = -1 \\implies \\tan2\\theta = -1 \\implies \\theta = \\frac{3\\pi}{8}, -\\frac\\pi8.$$\n(for $\\theta \\in \\left(-\\frac\\pi2, \\frac\\pi2\\right)$). Now $\\frac{3\\pi}8$ is in the first quadrant, so $\\tan\\frac{3\\pi}{8} = 1 + \\sqrt2$, and $-\\frac\\pi8$ is in the fourth quadrant, so $\\tan\\left(-\\frac\\pi8\\right) = 1 - \\sqrt2$. Since $\\tan$ is odd, $\\tan\\frac\\pi8 = \\sqrt2 - 1$."
+  },
+  {
+   "ref": "Q13(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.2",
+    "12.2.5.10"
+   ],
+   "question": "A point $P(x, y)$ moves along the curve $\\dfrac{x^2}{a^2} + \\dfrac{y^2}{b^2} = 1$ for constants $0 < a < b$.\n\nSuppose that $P$ is initially at the point $(a, 0)$ and then moves into the fourth quadrant of the $x$-$y$ plane.\n\nUse calculus to show that the length of $OP$ is increasing over time until it reaches a maximum at the point $(0, -b)$.",
+   "answer": "Differentiate the curve with respect to $t$: $\\frac{2x}{a^2}\\frac{dx}{dt} + \\frac{2y}{b^2}\\frac{dy}{dt} = 0$, so\n$$2y\\frac{dy}{dt} = -\\frac{2b^2x}{a^2}\\frac{dx}{dt}. \\quad (*)$$\nIn the fourth quadrant, $x > 0$ and $y < 0$. $P$ starts at $y = 0$ and $y$ decreases, so $x$ must decrease: $\\frac{dx}{dt} < 0$.\n\nLet $L = OP$, so $L^2 = x^2 + y^2$. Then using $(*)$,\n$$\\frac{d(L^2)}{dt} = 2x\\frac{dx}{dt} + 2y\\frac{dy}{dt} = 2x\\frac{dx}{dt}\\left(1 - \\frac{b^2}{a^2}\\right).$$\nSince $a < b$, $1 - \\frac{b^2}{a^2} < 0$. With $x > 0$ and $\\frac{dx}{dt} < 0$, $\\frac{d(L^2)}{dt} > 0$, so $L$ increases.\n\nAt $(0, -b)$, $x = 0$ and $\\frac{d(L^2)}{dt} = 0$. Afterwards $P$ enters the third quadrant where $x < 0$ and $x$ continues to decrease, so $x\\frac{dx}{dt} > 0$ and $\\frac{d(L^2)}{dt} < 0$. By the first derivative test, $L^2$ (and so $L > 0$) has a maximum at $(0, -b)$."
+  },
+  {
+   "ref": "Q13(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.1.2",
+    "12.6.1.3"
+   ],
+   "question": "Let $X_1, X_2, X_3, \\ldots, X_n$ be a sequence of independent Bernoulli random variables, each with the same unknown parameter $p$ as the probability of success. Suppose that after each trial, each Bernoulli random variable takes the particular values $X_1 = x_1, X_2 = x_2, X_3 = x_3, \\ldots, X_n = x_n$ where at least one of the values is $0$ and at least one of the values is $1$.\n\nLet $L$ be the probability of obtaining this particular combination of outcomes.\n\nShow that $L = p^{n\\bar x}(1-p)^{n(1-\\bar x)}$, where $\\bar x = \\dfrac{x_1 + x_2 + \\cdots + x_n}{n}$.",
+   "answer": "The variables are independent, so $L = \\prod P(X_k = x_k)$. Each $X_k$ is Bernoulli, so $P(X_k = x_k) = p^{x_k}(1-p)^{1-x_k}$ (with $x_k \\in \\{0, 1\\}$). Therefore\n$$L = p^{x_1+\\cdots+x_n}(1-p)^{n - (x_1+\\cdots+x_n)} = p^{n\\bar x}(1-p)^{n(1-\\bar x)}.$$"
+  },
+  {
+   "ref": "Q13(b)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.7",
+    "12.6.1.6"
+   ],
+   "question": "For the likelihood $L = p^{n\\bar x}(1-p)^{n(1-\\bar x)}$ of a particular combination of Bernoulli outcomes (at least one $0$ and at least one $1$), show that $L$ is maximised when $p = \\bar x$.",
+   "answer": "At $p = 0$ and $p = 1$, $L = 0$, the minimum possible value, so the maximum occurs for $0 < p < 1$. Differentiating,\n$$\\frac{dL}{dp} = n\\bar x\\,p^{n\\bar x - 1}(1-p)^{n(1-\\bar x)} - n(1-\\bar x)p^{n\\bar x}(1-p)^{n(1-\\bar x)-1} = nL\\left(\\frac{\\bar x}{p} - \\frac{1-\\bar x}{1-p}\\right) = \\frac{nL(\\bar x - p)}{p(1-p)}.$$\n$\\frac{dL}{dp} = 0$ when $p = \\bar x$ (as $L > 0$). If $p < \\bar x$ then $\\frac{dL}{dp} > 0$, and if $p > \\bar x$ then $\\frac{dL}{dp} < 0$. So $p = \\bar x$ is a local maximum, and as it is the only stationary point in $0 < p < 1$, it is the global maximum."
+  },
+  {
+   "ref": "Q13(b)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.3.3",
+    "12.6.1.6"
+   ],
+   "question": "Given that the likelihood $L$ of a particular combination of outcomes is maximised when $p = \\bar x$, explain the significance of this result with respect to estimating the parameter $p$ for a given combination of outcomes.",
+   "answer": "$\\bar x$ is the sample proportion of successes. The result says that the sample proportion is the value of $p$ that makes the observed combination of outcomes most likely, so it is the best estimate of the unknown parameter $p$ from the sample."
+  },
+  {
+   "ref": "Q13(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "11.2.3.3",
+    "11.5.1.9"
+   ],
+   "question": "Let $\\alpha$, $\\beta$, $\\gamma$ and $\\delta$ be the roots of the polynomial\n$$P(x) = \\binom n0x^4 - \\binom n1x^3 + \\binom n2x^2 - \\binom n3x + \\binom n4,$$\nfor some integer $n \\geq 4$.\n\nShow that $\\alpha^3 + \\beta^3 + \\gamma^3 + \\delta^3 = n$.",
+   "answer": "Since $\\alpha \\neq 0$ (the constant term $\\binom n4 \\neq 0$), $P(\\alpha) = 0$ and dividing by $\\alpha$ gives\n$$\\alpha^3 = \\binom n1\\alpha^2 - \\binom n2\\alpha + \\binom n3 - \\binom n4\\frac1\\alpha,$$\nand similarly for $\\beta$, $\\gamma$, $\\delta$. Adding the four equations,\n$$\\sum\\alpha^3 = \\binom n1\\sum\\alpha^2 - \\binom n2\\sum\\alpha + 4\\binom n3 - \\binom n4\\sum\\frac1\\alpha.$$\nFrom the roots of $P$ (with $\\binom n0 = 1$): $\\sum\\alpha = \\binom n1 = n$, $\\sum\\alpha\\beta = \\binom n2$, $\\sum\\alpha\\beta\\gamma = \\binom n3$ and $\\alpha\\beta\\gamma\\delta = \\binom n4$. So\n$$\\sum\\alpha^2 = n^2 - 2\\binom n2 = n^2 - n(n-1) = n, \\qquad \\sum\\frac1\\alpha = \\frac{\\sum\\alpha\\beta\\gamma}{\\alpha\\beta\\gamma\\delta} = \\frac{\\binom n3}{\\binom n4}.$$\nTherefore\n$$\\sum\\alpha^3 = n\\cdot n - \\binom n2\\cdot n + 4\\binom n3 - \\binom n3 = n^2 - \\frac{n^2(n-1)}{2} + 3\\cdot\\frac{n(n-1)(n-2)}{6} = n^2 - \\frac{n^3 - n^2}{2} + \\frac{n^3 - 3n^2 + 2n}{2} = n.$$"
+  },
+  {
+   "ref": "Q13(d)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.4.1.17",
+    "11.4.1.18"
+   ],
+   "question": "At a small enclosure in a reptile zoo, Ms. Drizzle has $(n+1)$ reptiles, where $n > 3$. This enclosure consists of $n$ lizards, each of a different colour, and a chameleon which has the ability to change colour. Suppose that if the chameleon is kept in the same tank as a group of lizards, then overnight it will change colour to one of them.\n\nFor tomorrow, Ms. Drizzle needs to demonstrate a separate pair of reptiles to each of the two schools visiting. She selects $4$ reptiles from the enclosure at random and places them in a tank overnight. On the next day, she splits the reptiles into two different pairs such that no pair has the same colour.\n\nShow, giving reasons, that there are $3\\dbinom{n+1}{4}$ possible pairings of colours that Ms. Drizzle can bring to demonstration tomorrow.",
+   "answer": "**Case 1: the chameleon is not selected.** Choose 4 of the $n$ lizards in $\\binom n4$ ways, with colours $A, B, C, D$. There are 3 ways to split them into two pairs: $(A,B),(C,D)$; $(A,C),(B,D)$; $(A,D),(B,C)$. Choosing one pair determines the other. Total: $3\\binom n4$.\n\n**Case 2: the chameleon is selected.** Choose 3 of the $n$ lizards in $\\binom n3$ ways, with colours $P, Q, R$. The chameleon changes to one of these colours overnight, and the pairs must have no repeated colour: if it becomes $P$, the pairs are $(P,Q),(P,R)$; if $Q$, then $(Q,P),(Q,R)$; if $R$, then $(R,P),(R,Q)$. There are 3 pairings. Total: $3\\binom n3$.\n\nAdding the cases and using Pascal's relation $\\binom n4 + \\binom n3 = \\binom{n+1}4$, the total is $3\\binom n4 + 3\\binom n3 = 3\\binom{n+1}4$."
+  },
+  {
+   "ref": "Q13(d)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 5,
+   "dotpoints": [
+    "11.4.1.17",
+    "11.4.1.16"
+   ],
+   "question": "Continuing from part (i) (the $n$ lizards of different colours plus the colour-changing chameleon, where there are $3\\binom{n+1}{4}$ possible pairings of colours), by considering combinations of multiple pairs of lizards, deduce that\n$$3\\binom{n+1}{4} = \\binom{\\binom n2}{2}.$$",
+   "answer": "Consider the $n$ lizards, each of a different colour. There are $\\binom n2$ possible pairs of lizards, and $\\binom{\\binom n2}{2}$ ways to choose two of those pairs.\n\nIf the two pairs share no lizard, this is equivalent to choosing 4 lizards and splitting them into two pairs, which is Case 1 above. If the two pairs share a lizard, the shared lizard plays the role of the chameleon (the colour repeated), which is Case 2 above. These scenarios correspond one-to-one with the cases counted in part (i), so\n$$3\\binom{n+1}4 = \\binom{\\binom n2}{2}.$$"
+  },
+  {
+   "ref": "Q14(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.10",
+    "12.2.5.10"
+   ],
+   "question": "A particle moves in a straight line in the positive direction with an initial velocity of $u$ at the origin. Suppose that the particle is decelerating at a rate of $a$, where $a$ is a positive constant. Let $v$ and $x$ be the particle's velocity and displacement at time $t$.\n\nIt can be shown that $\\dfrac{dv}{dt} = \\dfrac{d}{dx}\\left(\\dfrac{v^2}{2}\\right)$. (Do NOT prove this)\n\nShow that when the particle has travelled a distance of $\\ell$ then $v = \\sqrt{u^2 - 2a\\ell}$.",
+   "answer": "The deceleration gives $\\frac{dv}{dt} = -a$, so $\\frac{d}{dx}\\left(\\frac{v^2}{2}\\right) = -a$. Integrating, $\\frac{v^2}{2} = -ax + c$. When $x = 0$, $v = u$, so $c = \\frac{u^2}{2}$ and $v^2 = u^2 - 2ax$. The particle moves in the positive direction so $v \\geq 0$, giving $v = \\sqrt{u^2 - 2ax}$, which is $\\sqrt{u^2 - 2a\\ell}$ when $x = \\ell$."
+  },
+  {
+   "ref": "Q14(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.6.7",
+    "12.2.5.10"
+   ],
+   "question": "A particle is launched horizontally from a cliff of height $h$ with an initial speed $u$. At the edge of the cliff, the particle enters a pipe of length $\\ell$.\n\nThe pipe decelerates the particle at a rate of $a$, where $a$ is a positive constant before it exits the pipe at a speed of $v_0$ and falls to the bottom of the cliff.\n\nLet $g$ be the acceleration due to gravity. The displacement vector of the particle at time $t$, from the ground directly below its exit of the pipe, is given by\n$$\\underset{\\sim}{r} = v_0t\\underset{\\sim}{i} + \\left(h - \\frac{gt^2}{2}\\right)\\underset{\\sim}{j}. \\quad\\text{(Do NOT prove this)}$$\n\nLet $R$ be the horizontal distance from the base of the cliff to where the particle lands. Using the result that $v_0 = \\sqrt{u^2 - 2a\\ell}$, show that\n$$R = \\ell + \\sqrt{\\frac{2h(u^2 - 2a\\ell)}{g}}.$$",
+   "answer": "The particle lands when the height is $0$: $h - \\frac{gt^2}{2} = 0$, so $t = \\sqrt{\\frac{2h}{g}}$ ($t \\geq 0$). The horizontal distance from the exit of the pipe is $v_0t$, and the pipe has length $\\ell$, so\n$$R = \\ell + v_0\\sqrt{\\frac{2h}{g}} = \\ell + \\sqrt{\\frac{2h(u^2 - 2a\\ell)}{g}},$$\nsince the exit speed from the pipe is $v_0 = \\sqrt{u^2 - 2a\\ell}$ from part (a).",
+   "images": [
+    "assets/img/ext1-2021-bos/q14b.png"
+   ]
+  },
+  {
+   "ref": "Q14(b)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.6.8",
+    "12.4.1.7"
+   ],
+   "question": "For the particle launched from the cliff through the pipe, with $R = \\ell + \\sqrt{\\dfrac{2h(u^2 - 2a\\ell)}{g}}$, suppose that the deceleration caused by the pipe is such that $a \\geq u\\sqrt{\\dfrac{g}{2h}}$.\n\nFind the length of the pipe which maximises $R$. Justify your answer.",
+   "answer": "Differentiating,\n$$\\frac{dR}{d\\ell} = 1 - a\\sqrt{\\frac{2h}{g}}\\cdot\\frac{1}{\\sqrt{u^2 - 2a\\ell}}.$$\nSince $a \\geq u\\sqrt{\\frac{g}{2h}}$, we have $a\\sqrt{\\frac{2h}{g}} \\geq u$, so\n$$\\frac{dR}{d\\ell} \\leq 1 - \\frac{u}{\\sqrt{u^2 - 2a\\ell}}.$$\nFor $\\ell \\geq 0$ and $a > 0$, $\\sqrt{u^2 - 2a\\ell} \\leq u$, so $\\frac{u}{\\sqrt{u^2 - 2a\\ell}} \\geq 1$. Hence $\\frac{dR}{d\\ell} \\leq 0$ and $R$ is a non-increasing function of $\\ell$. (Setting $\\frac{dR}{d\\ell} = 0$ gives $\\ell = \\frac{gu^2 - 2a^2h}{2ag} \\leq 0$, so there is no stationary point with $\\ell > 0$.)\n\nThe maximum value of $R$ is therefore at the endpoint $\\ell = 0$: the pipe length that maximises $R$ is $\\ell = 0$, i.e. no pipe at all."
+  },
+  {
+   "ref": "Q14(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.3.1.6",
+    "12.1.1.2"
+   ],
+   "question": "It can be shown that for $\\alpha\\beta > -1$ that $\\tan^{-1}\\alpha - \\tan^{-1}\\beta = \\tan^{-1}\\left(\\dfrac{\\alpha - \\beta}{1 + \\alpha\\beta}\\right)$. (Do NOT prove this)\n\nLet $S = \\tan^{-1}\\left(\\dfrac{2}{1^2}\\right) + \\tan^{-1}\\left(\\dfrac{2}{2^2}\\right) + \\tan^{-1}\\left(\\dfrac{2}{3^2}\\right) + \\cdots + \\tan^{-1}\\left(\\dfrac{2}{n^2}\\right)$.\n\nUse the given result to show that $\\displaystyle\\lim_{n\\to\\infty}\\tan S = -1$.",
+   "answer": "For the $k$th term, $\\frac{2}{k^2} = \\frac{(k+1) - (k-1)}{1 + (k+1)(k-1)}$, so\n$$\\tan^{-1}\\frac{2}{k^2} = \\tan^{-1}(k+1) - \\tan^{-1}(k-1).$$\nSumming for $k = 1, \\ldots, n$, most terms cancel:\n$$S = \\tan^{-1}n + \\tan^{-1}(n+1) - \\tan^{-1}1 - \\tan^{-1}0 = \\tan^{-1}n + \\tan^{-1}(n+1) - \\frac\\pi4.$$\nAs $n \\to \\infty$, $S \\to \\frac\\pi2 + \\frac\\pi2 - \\frac\\pi4 = \\frac{3\\pi}{4}$ (for large $n$, $S$ lies in the interval $\\left(\\frac\\pi2, \\frac{3\\pi}{2}\\right)$ where $\\tan$ is continuous). So\n$$\\lim_{n\\to\\infty}\\tan S = \\tan\\frac{3\\pi}{4} = -1.$$"
+  },
+  {
+   "ref": "Q14(d)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.1.15",
+    "11.4.1.12"
+   ],
+   "question": "Suppose that for some positive integer $n$\n$$a_n = T_{n,0} + T_{n,1} + T_{n,2} + \\cdots + T_{n,n}, \\qquad b_n = T_{n,1} + 2T_{n,2} + 3T_{n,3} + \\cdots + nT_{n,n}$$\nwhere $T_{n,k} = \\dbinom{2k}{k}\\dbinom{2(n-k)}{n-k}$ is the $(k+1)$th term of $a_n$.\n\nShow that $b_n = nT_{n,0} + (n-1)T_{n,1} + (n-2)T_{n,2} + \\cdots + T_{n,n-1}$.",
+   "answer": "$$T_{n,k} = \\binom{2k}{k}\\binom{2(n-k)}{n-k} = \\binom{2(n-k)}{n-k}\\binom{2(n-(n-k))}{n-(n-k)} = T_{n,n-k}.$$\nSo reversing the order of the terms,\n$$b_n = T_{n,n-1} + 2T_{n,n-2} + 3T_{n,n-3} + \\cdots + nT_{n,0} = nT_{n,0} + (n-1)T_{n,1} + \\cdots + T_{n,n-1}.$$"
+  },
+  {
+   "ref": "Q14(d)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.1.15"
+   ],
+   "question": "Using the definitions of $a_n$ and $b_n$ from part (i) (with $b_n = nT_{n,0} + (n-1)T_{n,1} + \\cdots + T_{n,n-1}$), deduce that $b_n = \\dfrac n2a_n$.",
+   "answer": "Add the two expressions for $b_n$:\n$$2b_n = nT_{n,0} + (n-1+1)T_{n,1} + (n-2+2)T_{n,2} + \\cdots + (1+n-1)T_{n,n-1} + nT_{n,n} = n\\left(T_{n,0} + T_{n,1} + \\cdots + T_{n,n}\\right) = na_n.$$\nSo $b_n = \\frac n2a_n$."
+  },
+  {
+   "ref": "Q14(d)(iii)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 5,
+   "dotpoints": [
+    "11.4.1.13",
+    "11.4.1.17"
+   ],
+   "question": "Using the definitions of $a_n$, $b_n$ and $T_{n,k}$ from part (i), show that $b_n = 4b_{n-1} + 2a_{n-1}$.",
+   "answer": "Consider the $(k+1)$th term of $4b_{n-1} + 2a_{n-1}$ for $k = 0, 1, \\ldots, n-1$:\n$$4kT_{n-1,k} + 2T_{n-1,k} = 2(2k+1)T_{n-1,k} = 2(2k+1)\\binom{2k}{k}\\binom{2(n-1-k)}{n-1-k}.$$\nNow\n$$\\binom{2k}{k} = \\frac{(2k)!}{k!k!}\\cdot\\frac{(2k+2)(2k+1)}{(2k+2)(2k+1)} = \\frac{k+1}{2(2k+1)}\\cdot\\frac{(2k+2)!}{(k+1)!(k+1)!} = \\frac{k+1}{2(2k+1)}\\binom{2(k+1)}{k+1}.$$\nSo\n$$4kT_{n-1,k} + 2T_{n-1,k} = (k+1)\\binom{2(k+1)}{k+1}\\binom{2(n-(k+1))}{n-(k+1)} = (k+1)T_{n,k+1}.$$\nTherefore\n$$4b_{n-1} + 2a_{n-1} = \\sum_{k=0}^{n-1}\\left(4k+2\\right)T_{n-1,k} = \\sum_{k=0}^{n-1}(k+1)T_{n,k+1} = T_{n,1} + 2T_{n,2} + \\cdots + nT_{n,n} = b_n.$$"
+  },
+  {
+   "ref": "Q14(d)(iv)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.1.1.2",
+    "11.4.1.13"
+   ],
+   "question": "Using the results $b_n = \\dfrac n2a_n$ (part ii) and $b_n = 4b_{n-1} + 2a_{n-1}$ (part iii), prove by mathematical induction that $a_n = 4^n$ for all positive integers $n$.",
+   "answer": "**Base case $n = 1$:** $a_1 = T_{1,0} + T_{1,1} = \\binom00\\binom21 + \\binom21\\binom00 = 2 + 2 = 4 = 4^1$. True.\n\n**Inductive step:** assume $a_k = 4^k$ for some positive integer $k$. Then\n$$a_{k+1} = \\frac{2b_{k+1}}{k+1} \\;\\text{(part ii)} = \\frac{2}{k+1}\\left(4b_k + 2a_k\\right) \\;\\text{(part iii)} = \\frac{2}{k+1}\\left(2ka_k + 2a_k\\right) \\;\\text{(part ii, } b_k = \\tfrac k2a_k\\text{)}$$\n$$= \\frac{4a_k(k+1)}{k+1} = 4a_k = 4^{k+1}.$$\nSince the statement is true for $n = 1$ and true for $n = k+1$ whenever it is true for $n = k$, by mathematical induction $a_n = 4^n$ for all positive integers $n$."
+  }
+ ]
+}
