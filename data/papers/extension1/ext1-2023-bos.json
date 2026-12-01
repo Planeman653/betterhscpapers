@@ -1,0 +1,569 @@
+{
+ "id": "ext1-2023-bos",
+ "course": "extension1",
+ "school": "Bored of Studies",
+ "year": 2023,
+ "type": "Trial",
+ "indexed": "2026-12-01",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q12(a)(ii)",
+   "reason": "Normal approximation to the binomial distribution is not in the 2024 syllabus"
+  },
+  {
+   "ref": "Q13(c)(i)",
+   "reason": "Geometry of the longest distance in a pentagon only supports the pigeonhole principle, which is not in the 2024 syllabus"
+  },
+  {
+   "ref": "Q13(c)(ii)",
+   "reason": "Geometry of the longest distance in a pentagon only supports the pigeonhole principle, which is not in the 2024 syllabus"
+  },
+  {
+   "ref": "Q13(c)(iii)",
+   "reason": "Pigeonhole principle is not in the 2024 syllabus"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.3",
+    "12.4.1.4"
+   ],
+   "question": "A function $f(x)$ has the following values: $f(0) = -1$, $f'(0) = 1$; $f(1) = 0$, $f'(1) = 2$; $f(2) = 2$, $f'(2) = 3$.\n\nSuppose that $f(x)$ has a unique inverse function $g(x)$ for all real $x$. What is the value of $g'(0)$?",
+   "answer": "**D.** $g'(x) = \\frac{1}{f'(g(x))}$. Since $f(1) = 0$, $g(0) = 1$, so $g'(0) = \\frac{1}{f'(1)} = \\frac12$.",
+   "options": [
+    "$-1$",
+    "$1$",
+    "$\\frac13$",
+    "$\\frac12$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.2.2"
+   ],
+   "question": "When the polynomial $P(x) = acx^3 + bcx + d$ is divided by $D(x)$, it gives $cx$ with a remainder of $d$. What is $D(x)$?",
+   "answer": "**D.** $acx^3 + bcx + d = D(x)\\cdot cx + d$, so $cx(ax^2 + b) = D(x)\\cdot cx$ and $D(x) = ax^2 + b$.",
+   "options": [
+    "$-ax^2 - b$",
+    "$-ax^2 + b$",
+    "$ax^2 - b$",
+    "$ax^2 + b$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.1.3",
+    "11.1.2.7"
+   ],
+   "question": "What is the range of $y = \\sin^{-1}\\left(1 - \\sqrt{1 + 2x^2}\\right)$?",
+   "answer": "**C.** Since $x^2 \\geq 0$, $\\sqrt{1 + 2x^2} \\geq 1$ and the argument $1 - \\sqrt{1+2x^2} \\leq 0$. It takes every value in $(-\\infty, 0]$, so it covers all of $[-1, 0]$, the part of the domain of $\\sin^{-1}$ that it can reach. Since $\\sin^{-1}$ is increasing, the range is $\\left[-\\frac\\pi2, 0\\right]$.",
+   "options": [
+    "$\\left[-\\frac{\\sqrt3}{2}, \\frac{\\sqrt3}{2}\\right]$",
+    "$\\left[-\\sqrt{\\frac{\\sqrt3}{2}}, \\sqrt{\\frac{\\sqrt3}{2}}\\right]$",
+    "$\\left[-\\frac\\pi2, 0\\right]$",
+    "$\\left[0, \\frac\\pi2\\right]$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.4.7"
+   ],
+   "question": "Suppose that the vectors $a\\underset{\\sim}{i} + b\\underset{\\sim}{j}$ and $c\\underset{\\sim}{i} + d\\underset{\\sim}{j}$ are perpendicular. Which of the following could be true?",
+   "answer": "**D.** Perpendicular vectors satisfy $ac + bd = 0$, so $ac$ and $bd$ must have opposite signs. In (A), (B) and (C) both products have the same sign. In (D), $ac < 0$ and $bd > 0$, which can sum to zero.",
+   "options": [
+    "$a < 0$, $b < 0$, $c < 0$ and $d < 0$",
+    "$a < 0$, $b < 0$, $c > 0$ and $d > 0$",
+    "$a > 0$, $b < 0$, $c > 0$ and $d < 0$",
+    "$a > 0$, $b > 0$, $c < 0$ and $d > 0$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.1.7"
+   ],
+   "question": "Let $(3x+1)^8 = c_0 + c_1x + c_2x^2 + \\cdots + c_8x^8$ for some constants $c_0, c_1, c_2, \\dots, c_7$ and $c_8$. Which of the following has the largest value?",
+   "answer": "**D.** $c_k = \\binom8k3^k$. So $c_1 = 24$, $c_3 = 56\\times27 = 1512$, $c_5 = 56\\times243 = 13608$, $c_7 = 8\\times2187 = 17496$. The largest of these is $c_7$.",
+   "options": [
+    "$c_1$",
+    "$c_3$",
+    "$c_5$",
+    "$c_7$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.3.2"
+   ],
+   "question": "Suppose that $\\sqrt2\\sin x + \\cos\\left(x + \\frac\\pi4\\right) + R\\cos(x + \\alpha) = 0$ where $R > 0$ and $0 < \\alpha < 2\\pi$. What is the value of $\\alpha$?",
+   "answer": "**B.** $R\\cos(x + \\alpha) = -\\sqrt2\\sin x - \\cos\\left(x+\\frac\\pi4\\right) = -\\sqrt2\\sin x - \\frac{1}{\\sqrt2}\\cos x + \\frac1{\\sqrt2}\\sin x = -\\frac1{\\sqrt2}\\cos x - \\frac1{\\sqrt2}\\sin x$.\n\nExpanding the left side, $R\\cos x\\cos\\alpha - R\\sin x\\sin\\alpha$, so $R\\cos\\alpha = -\\frac{1}{\\sqrt2}$ and $R\\sin\\alpha = \\frac1{\\sqrt2}$. Then $\\tan\\alpha = -1$ with $\\cos\\alpha < 0$ and $\\sin\\alpha > 0$ (second quadrant), so $\\alpha = \\frac{3\\pi}{4}$.",
+   "options": [
+    "$\\frac\\pi4$",
+    "$\\frac{3\\pi}{4}$",
+    "$\\frac{5\\pi}{4}$",
+    "$\\frac{7\\pi}{4}$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.4",
+    "12.5.4.9"
+   ],
+   "question": "Which of the following differential equations best represents the direction field shown?",
+   "answer": "**C.** At $x = 0$ the slope is almost flat for large positive or negative $y$, which rules out (A) and (B) (they give $e^{y^2}$, a very steep slope). Between (C) and (D): the field is flat at $(-1, 1)$. Option (C) gives $\\frac{dy}{dx} = -1 + e^{0} = 0$ there, whereas option (D) gives $-1 + e^{-2} < 0$. So only (C) matches.",
+   "options": [
+    "$\\dfrac{dy}{dx} = x + e^{x^2+y^2}$",
+    "$\\dfrac{dy}{dx} = x + e^{-x^2+y^2}$",
+    "$\\dfrac{dy}{dx} = x + e^{x^2-y^2}$",
+    "$\\dfrac{dy}{dx} = x + e^{-x^2-y^2}$"
+   ],
+   "correct": "C",
+   "images": [
+    "assets/img/ext1-2023-bos/q7.png"
+   ]
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.4.1.9",
+    "11.4.1.18"
+   ],
+   "question": "A group of $6$ people have reserved seating tickets for a concert. The six seats are split into $4$ adjacent seats in one row and the remaining $2$ adjacent seats in another row.\n\nThere is a couple in the group who must sit next to each other. How many possible seating arrangements are there for the group?",
+   "answer": "**D.** *Case 1: couple in the two-seat row.* $2!$ ways for the couple, $4!$ ways for the other four in the four-seat row: $4!\\times2! = 48$.\n\n*Case 2: couple in the four-seat row.* Choose which $2$ of the other $4$ people sit in the two-seat row and arrange them: $\\binom42\\times2!$. In the four-seat row, treat the couple as one block with the other two people: $3!$ arrangements, and $2!$ orders within the couple: $\\binom42\\times2!\\times2!\\times3! = 144$.\n\nTotal: $48 + 144 = 192$.",
+   "options": [
+    "$48$",
+    "$120$",
+    "$144$",
+    "$192$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.2.3",
+    "11.3.2.4"
+   ],
+   "question": "Let $f(x) = 8\\cos^6x - 12\\cos^4x + 6\\cos^2x - 1$. Which expression is equal to $\\displaystyle\\int f(x)\\,dx$?",
+   "answer": "**A.** $f(x) = (2\\cos^2x - 1)^3 = \\cos^32x$, since $8c^6 - 12c^4 + 6c^2 - 1 = (2c^2 - 1)^3$. Then $\\cos^32x = \\cos2x(1 - \\sin^22x)$, and with $u = \\sin2x$,\n$$\\int\\cos2x(1 - \\sin^22x)\\,dx = \\frac12\\left(\\sin2x - \\frac{\\sin^32x}{3}\\right) + c.$$\nUsing $\\sin^3\\theta = \\frac{3\\sin\\theta - \\sin3\\theta}{4}$ with $\\theta = 2x$: $\\frac12\\sin2x - \\frac{1}{24}(3\\sin2x - \\sin6x) = \\frac38\\sin2x + \\frac1{24}\\sin6x$. So the integral is $\\frac1{24}\\sin6x + \\frac38\\sin2x + c$.",
+   "options": [
+    "$\\frac{1}{24}\\sin6x + \\frac38\\sin2x + c$",
+    "$\\frac{1}{12}\\sin6x + \\frac34\\sin2x + c$",
+    "$\\frac{(\\sin2x)^4}{4} + c$",
+    "$\\frac{(\\sin2x)^4}{8} + c$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.3.1",
+    "12.5.1.3"
+   ],
+   "question": "Suppose that a polynomial $P(x)$ is such that there exists some $a > 0$ where $\\displaystyle\\int_0^aP(x)\\,dx = 0$.\n\nWhich of the following polynomials satisfies this condition?",
+   "answer": "**B.** The integral can be zero only if $P$ takes both positive and negative values for $x > 0$ in such a way that the areas cancel.\n\n(A) is negative for $x > 0$ and (D) is positive for $x > 0$, so neither works.\n\n(C): $\\int_0^1$ is positive, and the total over $[0, 2]$ is $\\int_0^2(x^3 - 2x^2 - x + 2)\\,dx = \\frac23 > 0$, so the negative region on $(1, 2)$ never cancels the positive region.\n\n(B): $\\int_0^1 -x(x-1)(x-4)\\,dx < 0$ but $\\int_0^4(-x^3 + 5x^2 - 4x)\\,dx = \\frac{32}{3} > 0$, so the integral changes sign and is zero for some $1 < a < 4$.",
+   "options": [
+    "$-x(x^2+1)$",
+    "$-x(x-1)(x-4)$",
+    "$(x+1)(x-1)(x-2)$",
+    "$(x+1)(x+2)(x+3)$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.4.9"
+   ],
+   "question": "Find the projection of the vector $\\underset{\\sim}{i} - 2\\underset{\\sim}{j}$ onto the line $2x + 3y + 6 = 0$.",
+   "answer": "The line passes through $(-3, 0)$ and $(0, -2)$, so a parallel vector is $\\underset{\\sim}{b} = 3\\underset{\\sim}{i} - 2\\underset{\\sim}{j}$. With $\\underset{\\sim}{a} = \\underset{\\sim}{i} - 2\\underset{\\sim}{j}$,\n$$\\text{proj}_{\\underset{\\sim}{b}}\\underset{\\sim}{a} = \\frac{\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}}{|\\underset{\\sim}{b}|^2}\\underset{\\sim}{b} = \\frac{3 + 4}{13}\\left(3\\underset{\\sim}{i} - 2\\underset{\\sim}{j}\\right) = \\frac{7}{13}\\left(3\\underset{\\sim}{i} - 2\\underset{\\sim}{j}\\right).$$"
+  },
+  {
+   "ref": "Q11(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.2.3"
+   ],
+   "question": "Show that $\\cos20^\\circ\\cos40^\\circ\\cos80^\\circ = \\dfrac18$.",
+   "answer": "Using $\\cos\\theta = \\frac{\\sin2\\theta}{2\\sin\\theta}$:\n$$\\cos20^\\circ\\cos40^\\circ\\cos80^\\circ = \\frac{\\sin40^\\circ}{2\\sin20^\\circ}\\cdot\\frac{\\sin80^\\circ}{2\\sin40^\\circ}\\cdot\\frac{\\sin160^\\circ}{2\\sin80^\\circ} = \\frac{\\sin160^\\circ}{8\\sin20^\\circ} = \\frac18,$$\nsince $\\sin160^\\circ = \\sin(180^\\circ - 20^\\circ) = \\sin20^\\circ$."
+  },
+  {
+   "ref": "Q11(c)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.1.10",
+    "11.2.2.6"
+   ],
+   "question": "The polynomial $P(x) = x^3 - 3x + 2$ has a double root.\n\nFind all the roots of $P(x)$.",
+   "answer": "A double root satisfies $P'(x) = 3x^2 - 3 = 0$, so $x = \\pm1$. Since $P(-1) = 4$ and $P(1) = 0$, the double root is $x = 1$. The sum of the roots is $0$, so the third root is $\\alpha = -2$.\n\nThe roots are $1$ (double) and $-2$."
+  },
+  {
+   "ref": "Q11(c)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.1.4.2",
+    "11.2.1.12"
+   ],
+   "question": "Hence, or otherwise, solve $\\dfrac{x^2 - x + 2}{4x} \\leq \\dfrac{1}{x+1}$.",
+   "answer": "$$\\frac{(x+1)(x^2 - x + 2) - 4x}{4x(x+1)} \\leq 0 \\iff \\frac{x^3 - 3x + 2}{4x(x+1)} \\leq 0.$$\nMultiplying by $[4x(x+1)]^2 > 0$: $x(x+1)(x^3 - 3x + 2) \\leq 0$, i.e. $x(x+1)(x-1)^2(x+2) \\leq 0$ with $x \\neq 0, -1$.\n\n$x = 1$ satisfies it (the left side is $0$). For $x \\neq 1$, $(x-1)^2 > 0$, so we need $x(x+1)(x+2) < 0$ or $= 0$ at $x = -2$.\n\nSolution: $x = 1$, $x \\leq -2$ or $-1 < x < 0$."
+  },
+  {
+   "ref": "Q11(d)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.12"
+   ],
+   "question": "A circular metallic disc initially has a radius of $1$ cm. As it gets heated, the rate at which its radius $R$ expands at time $t$ is given by $\\dfrac{dR}{dt} = 10 - 2R$.\n\nFind the specific solution to the differential equation of $R$ in terms of $t$.",
+   "answer": "$\\frac{dR}{dt} = -2(R - 5)$, so $R = 5 + Be^{-2t}$. When $t = 0$, $R = 1$, so $B = -4$. Hence $R = 5 - 4e^{-2t}$."
+  },
+  {
+   "ref": "Q11(d)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.2",
+    "12.5.4.12"
+   ],
+   "question": "When is the growth rate of the disc's area the fastest?",
+   "answer": "The area is $A = \\pi R^2$, so $\\frac{dA}{dt} = \\frac{dA}{dR}\\cdot\\frac{dR}{dt} = 2\\pi R(10 - 2R) = 4\\pi R(5 - R)$. As a function of $R$ this is a concave-down parabola with maximum at $R = \\frac52$. Substituting into $R = 5 - 4e^{-2t}$: $\\frac52 = 5 - 4e^{-2t}$, so $e^{-2t} = \\frac58$ and $t = \\frac12\\ln\\frac85$."
+  },
+  {
+   "ref": "Q11(e)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.5.6",
+    "12.2.5.1"
+   ],
+   "question": "A boat is sailing at constant velocity in a straight line across a lake. At time $t$ hours, its displacement in kilometres is given by the position vector $\\underset{\\sim}{r}$. Let the unit vectors $\\underset{\\sim}{i}$ and $\\underset{\\sim}{j}$ be directed at due east and due north respectively. The boat is initially at $-5\\underset{\\sim}{i} + 10\\underset{\\sim}{j}$ and $3$ hours later it is at $4\\underset{\\sim}{i} - 2\\underset{\\sim}{j}$.\n\nFind the displacement equation $\\underset{\\sim}{r}$ of the boat in terms of $t$.",
+   "answer": "Let the constant velocity be $v_x\\underset{\\sim}{i} + v_y\\underset{\\sim}{j}$. Then $\\underset{\\sim}{r} = (-5 + tv_x)\\underset{\\sim}{i} + (10 + tv_y)\\underset{\\sim}{j}$. At $t = 3$: $-5 + 3v_x = 4$ so $v_x = 3$, and $10 + 3v_y = -2$ so $v_y = -4$.\n\n$\\underset{\\sim}{r} = (-5 + 3t)\\underset{\\sim}{i} + (10 - 4t)\\underset{\\sim}{j}$."
+  },
+  {
+   "ref": "Q11(e)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.5.6",
+    "12.2.3.7"
+   ],
+   "question": "Find the velocity of the boat in terms of magnitude and direction in true bearings (to the nearest degree).",
+   "answer": "The velocity is $\\underset{\\sim}{v} = 3\\underset{\\sim}{i} - 4\\underset{\\sim}{j}$, with magnitude $\\sqrt{3^2 + 4^2} = 5$. It lies in the fourth quadrant (south-east); the angle below east is $\\tan^{-1}\\frac43$, so the true bearing is $90^\\circ + \\tan^{-1}\\frac43 \\approx 143^\\circ\\text{T}$.\n\nThe boat's velocity is $5$ km/h on a bearing of $143^\\circ$T."
+  },
+  {
+   "ref": "Q12(a)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.6",
+    "12.6.2.4"
+   ],
+   "question": "A multiple choice test of $25$ questions is designed such that there are four possible options and only one correct answer for each question. Each correct answer gains $3$ marks but each incorrect answer loses $1$ mark.\n\nSuppose a certain student chooses to make a non-serious attempt and answers all $25$ questions at random.\n\nFind the probability the student will get exactly $15$ marks in total.",
+   "answer": "Let $X$ be the number of correct answers, so $X \\sim \\text{Bin}\\left(25, \\frac14\\right)$. The total mark is $M = 3X - (25 - X) = 4X - 25$, so $M = 15$ when $X = 10$:\n$$P(M = 15) = \\binom{25}{10}\\left(\\frac14\\right)^{10}\\left(\\frac34\\right)^{15}.$$"
+  },
+  {
+   "ref": "Q12(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.3.8",
+    "12.2.3.6"
+   ],
+   "question": "A circle with centre $O$ is inscribed in a square $ABCD$ with a side length of $1$ unit as shown in the diagram. Let $P$ be the point on the circle where the diagonal $AC$ intersects the circle and is closest to $C$. Let $Q$ be the point where $PB$ intersects the circle. Suppose that the vectors representing $\\overrightarrow{AB}$ and $\\overrightarrow{AD}$ are $\\underset{\\sim}{i}$ and $\\underset{\\sim}{j}$ respectively.\n\nShow that the vector representing $\\overrightarrow{BP}$ is $\\left(\\dfrac{\\sqrt2 - 2}{4}\\right)\\underset{\\sim}{i} + \\left(\\dfrac{\\sqrt2+2}{4}\\right)\\underset{\\sim}{j}$.",
+   "answer": "$\\overrightarrow{AO} = \\frac12(\\underset{\\sim}{i} + \\underset{\\sim}{j})$, so $|AO| = \\frac{1}{\\sqrt2}$ and the unit vector along $AC$ is $\\hat{u} = \\frac{1}{\\sqrt2}(\\underset{\\sim}{i} + \\underset{\\sim}{j})$. The radius is $\\frac12$, so $|AP| = |AO| + |OP| = \\frac{1}{\\sqrt2} + \\frac12$. Then\n$$\\overrightarrow{AP} = \\left(\\frac1{\\sqrt2} + \\frac12\\right)\\frac1{\\sqrt2}(\\underset{\\sim}{i} + \\underset{\\sim}{j}) = \\frac{\\sqrt2 + 2}{4}(\\underset{\\sim}{i} + \\underset{\\sim}{j}),$$\n$$\\overrightarrow{BP} = \\overrightarrow{AP} - \\overrightarrow{AB} = \\left(\\frac{\\sqrt2+2}{4} - 1\\right)\\underset{\\sim}{i} + \\frac{\\sqrt2+2}{4}\\underset{\\sim}{j} = \\frac{\\sqrt2 - 2}{4}\\underset{\\sim}{i} + \\frac{\\sqrt2+2}{4}\\underset{\\sim}{j}.$$",
+   "images": [
+    "assets/img/ext1-2023-bos/q12b.png"
+   ]
+  },
+  {
+   "ref": "Q12(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.2.4.6",
+    "11.3.2.3"
+   ],
+   "question": "Hence, show that $\\cos\\angle POQ = \\dfrac13$.",
+   "answer": "$OP = OQ$ (equal radii), so triangle $POQ$ is isosceles and $\\angle OPQ = \\angle OQP$. Using the unit vector $\\hat{u}$ from part (i), $\\cos\\angle OPQ = \\frac{\\hat{u}\\cdot\\overrightarrow{BP}}{|\\overrightarrow{BP}|}$, where\n$$\\hat{u}\\cdot\\overrightarrow{BP} = \\frac1{\\sqrt2}\\left(\\frac{\\sqrt2-2}{4} + \\frac{\\sqrt2+2}{4}\\right) = \\frac12,\\qquad |\\overrightarrow{BP}| = \\frac14\\sqrt{(\\sqrt2-2)^2 + (\\sqrt2+2)^2} = \\frac14\\sqrt{12} = \\frac{\\sqrt3}{2}.$$\nSo $\\cos\\angle OPQ = \\frac{1}{\\sqrt3}$. Then\n$$\\cos\\angle POQ = \\cos\\left(\\pi - 2\\angle OPQ\\right) = -\\cos2\\angle OPQ = -\\left(2\\cdot\\frac13 - 1\\right) = \\frac13.$$"
+  },
+  {
+   "ref": "Q12(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.6.5",
+    "12.2.6.7"
+   ],
+   "question": "Student A launches a ball into the air from the ground at an angle of $\\theta$ to the horizontal and an initial speed of $u$. Student B is on the ground $R$ metres away from student A and will catch the ball.\n\nWhilst the ball is in flight, student A and student B are both stationary and view the ball at an angle of elevation of $\\alpha$ and $\\beta$ respectively at time $t$.\n\nThe displacement vector of the ball relative to the origin at student A is given by\n$$\\underset{\\sim}{r} = ut\\cos\\theta\\,\\underset{\\sim}{i} + \\left(ut\\sin\\theta - \\frac{gt^2}{2}\\right)\\underset{\\sim}{j}\\qquad\\text{(Do NOT prove this)}$$\nwhere $g$ is the acceleration due to gravity.\n\nShow that $\\tan\\alpha$ decreases linearly over time.",
+   "answer": "$$\\tan\\alpha = \\frac yx = \\frac{ut\\sin\\theta - \\frac{gt^2}{2}}{ut\\cos\\theta} = \\tan\\theta - \\frac{g}{2u\\cos\\theta}t.$$\nSince $u, g > 0$ and $0 < \\theta < \\frac\\pi2$, the coefficient of $t$ is a negative constant, so $\\tan\\alpha$ is a linearly decreasing function of $t$.",
+   "images": [
+    "assets/img/ext1-2023-bos/q12c.png"
+   ]
+  },
+  {
+   "ref": "Q12(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.6.7"
+   ],
+   "question": "Show that $\\tan\\alpha + \\tan\\beta$ is independent of time.",
+   "answer": "The time of flight $T$ solves $uT\\sin\\theta - \\frac{gT^2}{2} = 0$, so $T = \\frac{2u\\sin\\theta}{g}$, and $R = uT\\cos\\theta$. At time $t < T$, the ball is at $(x, y)$ and the horizontal distance from B is $R - x = u(T - t)\\cos\\theta$. So\n$$\\tan\\beta = \\frac{y}{R - x} = \\frac{ut\\sin\\theta - \\frac{gt^2}{2}}{u(T-t)\\cos\\theta} = \\frac{\\frac{gt}{2}(T - t)}{u(T-t)\\cos\\theta} = \\frac{gt}{2u\\cos\\theta},$$\nusing $u\\sin\\theta = \\frac{gT}{2}$. Then $\\tan\\alpha + \\tan\\beta = \\tan\\theta - \\frac{gt}{2u\\cos\\theta} + \\frac{gt}{2u\\cos\\theta} = \\tan\\theta$, which does not depend on $t$."
+  },
+  {
+   "ref": "Q12(d)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.2.1",
+    "11.3.2.3"
+   ],
+   "question": "It can be shown that $\\cos3\\theta = 4\\cos^3\\theta - 3\\cos\\theta$. (Do NOT prove this)\n\nUse this result to show that\n$$\\sin7\\theta + \\sin\\theta = 8\\sin\\theta - 56\\sin^3\\theta + 112\\sin^5\\theta - 64\\sin^7\\theta.$$",
+   "answer": "$\\sin7\\theta + \\sin\\theta = \\sin(4\\theta + 3\\theta) + \\sin(4\\theta - 3\\theta) = 2\\sin4\\theta\\cos3\\theta$. Then\n$$2\\sin4\\theta\\cos3\\theta = 2(2\\sin2\\theta\\cos2\\theta)(4\\cos^3\\theta - 3\\cos\\theta) = 8\\sin\\theta\\cos^2\\theta(1 - 2\\sin^2\\theta)(4\\cos^2\\theta - 3).$$\nWith $\\cos^2\\theta = 1 - \\sin^2\\theta$ and $4\\cos^2\\theta - 3 = 1 - 4\\sin^2\\theta$:\n$$= 8\\sin\\theta(1 - s^2)(1 - 2s^2)(1 - 4s^2)\\quad(s = \\sin\\theta) = 8\\sin\\theta\\left(1 - 7s^2 + 14s^4 - 8s^6\\right),$$\nwhich expands to $8\\sin\\theta - 56\\sin^3\\theta + 112\\sin^5\\theta - 64\\sin^7\\theta$."
+  },
+  {
+   "ref": "Q12(d)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.3.1",
+    "11.2.1.8"
+   ],
+   "question": "Hence, find the roots of $64x^6 - 112x^4 + 56x^2 - 7$.",
+   "answer": "From part (i), $\\sin7\\theta = 7\\sin\\theta - 56\\sin^3\\theta + 112\\sin^5\\theta - 64\\sin^7\\theta$. With $x = \\sin\\theta$ and $\\sin\\theta \\neq 0$,\n$$64\\sin^6\\theta - 112\\sin^4\\theta + 56\\sin^2\\theta - 7 = -\\frac{\\sin7\\theta}{\\sin\\theta} = 0 \\iff \\sin7\\theta = 0,\\ \\sin\\theta \\neq 0.$$\nSo $7\\theta = \\pm\\pi, \\pm2\\pi, \\pm3\\pi$, giving $\\theta = \\pm\\frac\\pi7, \\pm\\frac{2\\pi}{7}, \\pm\\frac{3\\pi}{7}$ (other solutions repeat these values of $\\sin\\theta$ or have $\\sin\\theta = 0$).\n\nThe roots are $\\pm\\sin\\frac\\pi7$, $\\pm\\sin\\frac{2\\pi}7$ and $\\pm\\sin\\frac{3\\pi}7$."
+  },
+  {
+   "ref": "Q12(d)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.3.2"
+   ],
+   "question": "Deduce that $\\operatorname{cosec}^2\\dfrac\\pi7 + \\operatorname{cosec}^2\\dfrac{2\\pi}{7} + \\operatorname{cosec}^2\\dfrac{3\\pi}{7} = 8$.",
+   "answer": "Let $u = x^2$. Then $64u^3 - 112u^2 + 56u - 7 = 0$ has roots $\\alpha = \\sin^2\\frac\\pi7$, $\\beta = \\sin^2\\frac{2\\pi}7$, $\\gamma = \\sin^2\\frac{3\\pi}7$. The sum of the products of roots two at a time is $\\frac{56}{64}$ and the product of the roots is $\\frac{7}{64}$. Hence\n$$\\operatorname{cosec}^2\\tfrac\\pi7 + \\operatorname{cosec}^2\\tfrac{2\\pi}7 + \\operatorname{cosec}^2\\tfrac{3\\pi}7 = \\frac1\\alpha + \\frac1\\beta + \\frac1\\gamma = \\frac{\\alpha\\beta + \\beta\\gamma + \\alpha\\gamma}{\\alpha\\beta\\gamma} = \\frac{56/64}{7/64} = 8.$$"
+  },
+  {
+   "ref": "Q13(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.5"
+   ],
+   "question": "By considering an appropriate $t$-formula, or otherwise, show that\n$$\\tan^{-1}x = \\begin{cases}-\\dfrac12\\cos^{-1}\\left(\\dfrac{1-x^2}{1+x^2}\\right) & \\text{for } x < 0\\\\[2mm] \\dfrac12\\cos^{-1}\\left(\\dfrac{1-x^2}{1+x^2}\\right) & \\text{for } x \\geq 0.\\end{cases}$$",
+   "answer": "Let $x = \\tan\\theta$, so $\\theta = \\tan^{-1}x$ with $-\\frac\\pi2 < \\theta < \\frac\\pi2$. By the $t$-formula, $\\cos2\\theta = \\frac{1 - \\tan^2\\theta}{1 + \\tan^2\\theta} = \\frac{1-x^2}{1+x^2}$.\n\nFor $x \\geq 0$: $0 \\leq \\theta < \\frac\\pi2$, so $0 \\leq 2\\theta < \\pi$, which is the range of $\\cos^{-1}$. Hence $2\\theta = \\cos^{-1}\\frac{1-x^2}{1+x^2}$ and $\\theta = \\frac12\\cos^{-1}\\frac{1-x^2}{1+x^2}$.\n\nFor $x < 0$: $-\\frac\\pi2 < \\theta < 0$, so $-\\pi < 2\\theta < 0$ and $-2\\theta \\in (0, \\pi)$. Hence $-2\\theta = \\cos^{-1}\\frac{1-x^2}{1+x^2}$ and $\\theta = -\\frac12\\cos^{-1}\\frac{1-x^2}{1+x^2}$.",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q13(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.4.1.1",
+    "12.4.1.2"
+   ],
+   "question": "Let $(x, y)$ be a point on the circle $x^2 + y^2 = r^2$ for some constant $r > 0$. Let $f(z)$ be a probability density function on all real $z$, with a global maximum turning point at $(0, 1)$.\n\nSuppose that $f(z)$ has the property that for some values $x$ and $y$ on the circle\n$$g(r) = f(x)f(y)$$\nwhere $g(r)$ is some function of $r$, independent of $x$ and $y$.\n\nBy considering the parametric equations of the circle, show that for $x \\neq 0$ and $y \\neq 0$\n$$\\frac{f'(x)}{xf(x)} = \\frac{f'(y)}{yf(y)}.$$",
+   "answer": "Parametrise the circle by $x = r\\cos\\theta$, $y = r\\sin\\theta$, so $\\frac{dx}{d\\theta} = -y$ and $\\frac{dy}{d\\theta} = x$. Since $g(r)$ does not depend on $\\theta$, $\\frac{d}{d\\theta}[f(x)f(y)] = 0$. By the product and chain rules,\n$$f'(x)\\cdot(-y)\\,f(y) + f(x)\\,f'(y)\\cdot x = 0 \\Rightarrow x f(x)f'(y) = y f(y)f'(x).$$\nDividing by $xy\\,f(x)f(y)$ (non-zero, as $f > 0$ for a density here and $x, y \\neq 0$): $\\frac{f'(x)}{xf(x)} = \\frac{f'(y)}{yf(y)}$."
+  },
+  {
+   "ref": "Q13(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.4.13"
+   ],
+   "question": "Explain why $\\dfrac{f'(x)}{xf(x)} = -k$ for some constant $k > 0$.",
+   "answer": "The left and right sides of part (i) are the same expression in $x$ and in $y$ respectively, and this holds for all points on the circle, so the expression must equal a constant.\n\nSince $f$ has a global maximum at $x = 0$, $f'(x) > 0$ for $x < 0$ and $f'(x) < 0$ for $x > 0$, so $xf'(x) < 0$ always. Also $f(x) > 0$ as it is a probability density function. So $\\frac{f'(x)}{xf(x)} = \\frac{xf'(x)}{x^2f(x)} < 0$, and the constant is negative: $-k$ with $k > 0$."
+  },
+  {
+   "ref": "Q13(b)(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.4.13",
+    "12.4.2.2"
+   ],
+   "question": "Hence, use the substitution $u = x\\sqrt k$ to find a specific solution to the differential equation in part (ii).",
+   "answer": "$\\frac{f'(x)}{f(x)} = -kx$, so $\\ln f(x) = -\\frac{kx^2}{2} + c$. Since $f(0) = 1$, $c = 0$ and $f(x) = e^{-kx^2/2}$.\n\nSince $f$ is a probability density function, $\\int_{-\\infty}^\\infty e^{-kx^2/2}\\,dx = 1$. With $u = x\\sqrt k$, $du = \\sqrt k\\,dx$:\n$$\\frac{1}{\\sqrt k}\\int_{-\\infty}^\\infty e^{-u^2/2}\\,du = 1.$$\nFor the standard normal density, $\\int_{-\\infty}^\\infty\\frac{e^{-u^2/2}}{\\sqrt{2\\pi}}\\,du = 1$, so $\\int_{-\\infty}^\\infty e^{-u^2/2}\\,du = \\sqrt{2\\pi}$. Hence $\\sqrt k = \\sqrt{2\\pi}$, so $k = 2\\pi$ and\n$$f(x) = e^{-\\pi x^2}.$$"
+  },
+  {
+   "ref": "Q13(d)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.1.1.2",
+    "11.3.2.1"
+   ],
+   "question": "Prove by mathematical induction that for positive integers $n$\n$$\\frac{\\sin x}{\\cos x + \\cos3x} + \\frac{\\sin x}{\\cos x + \\cos5x} + \\cdots + \\frac{\\sin x}{\\cos x + \\cos(2n+1)x} = \\frac{\\tan(n+1)x - \\tan x}{2}.$$",
+   "answer": "**Base case ($n = 1$):** $\\frac{\\sin x}{\\cos x + \\cos3x} = \\frac{\\sin(2x - x)}{\\cos(2x-x) + \\cos(2x+x)} = \\frac{\\sin2x\\cos x - \\cos2x\\sin x}{2\\cos2x\\cos x} = \\frac{\\tan2x - \\tan x}{2}$. ✓\n\n**Inductive step:** Assume the result for $n = k$. For $n = k+1$, add the next term $\\frac{\\sin x}{\\cos x + \\cos(2k+3)x}$ to $\\frac{\\tan(k+1)x - \\tan x}{2}$. Writing $x = (k+2)x - (k+1)x$ and $\\cos x + \\cos(2k+3)x = 2\\cos(k+2)x\\cos(k+1)x$,\n$$\\frac{\\sin x}{\\cos x + \\cos(2k+3)x} = \\frac{\\sin(k+2)x\\cos(k+1)x - \\cos(k+2)x\\sin(k+1)x}{2\\cos(k+2)x\\cos(k+1)x} = \\frac{\\tan(k+2)x - \\tan(k+1)x}{2}.$$\nSo the left side is $\\frac{\\tan(k+1)x - \\tan x}{2} + \\frac{\\tan(k+2)x - \\tan(k+1)x}{2} = \\frac{\\tan(k+2)x - \\tan x}{2}$, which is the statement for $n = k+1$.\n\nBy mathematical induction the result is true for all positive integers $n$."
+  },
+  {
+   "ref": "Q14(a)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.1.1.1"
+   ],
+   "question": "By considering the graph of $y = x^2 - 3x + 3$, or otherwise, sketch the graph of $y = \\dfrac{1}{x^2 - 3x + 3}$, showing any turning points and asymptotes.",
+   "answer": "$x^2 - 3x + 3$ has discriminant $9 - 12 = -3 < 0$, so it is positive definite with minimum turning point $\\left(\\frac32, \\frac34\\right)$. So $y = \\frac{1}{x^2-3x+3} > 0$ for all $x$, with a maximum turning point at $\\left(\\frac32, \\frac43\\right)$, $y$-intercept $\\frac13$ and horizontal asymptote $y = 0$ (as $x \\to \\pm\\infty$).",
+   "answer_images": [
+    "assets/img/ext1-2023-bos/a14ai.png"
+   ]
+  },
+  {
+   "ref": "Q14(a)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.2.12"
+   ],
+   "question": "On the same set of axes, sketch the graph of $y = \\tan^{-1}\\left(\\dfrac{1}{x^2-3x+3}\\right)$.",
+   "answer": "Since $\\tan^{-1}$ is increasing and positive for positive arguments, the graph has the same shape: a maximum at $\\left(\\frac32, \\tan^{-1}\\frac43\\right)$, $y$-intercept $\\tan^{-1}\\frac13$, $y > 0$, and $y \\to 0$ as $x \\to \\pm\\infty$. It lies below the graph in (i) (for the range of values involved).",
+   "answer_images": [
+    "assets/img/ext1-2023-bos/a14aii.png"
+   ]
+  },
+  {
+   "ref": "Q14(a)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.1.5",
+    "12.4.1.7"
+   ],
+   "question": "Explain why the graphs of $y = \\dfrac{1}{x^2-3x+3}$ and $y = \\tan^{-1}\\left(\\dfrac{1}{x^2-3x+3}\\right)$ do not have a point of intersection.",
+   "answer": "Let $f(x) = x$ and $g(x) = \\tan^{-1}x$. Then $f'(x) = 1$ and $g'(x) = \\frac{1}{1+x^2} < 1$ for $x > 0$. Since $f(0) = g(0)$ and $f' > g'$ for $x > 0$, $x > \\tan^{-1}x$ for all $x > 0$. As $\\frac{1}{x^2-3x+3} > 0$, we get $\\frac{1}{x^2-3x+3} > \\tan^{-1}\\left(\\frac{1}{x^2-3x+3}\\right)$ for all $x$, so the graphs never meet."
+  },
+  {
+   "ref": "Q14(a)(iv)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.7"
+   ],
+   "question": "Differentiate $(x+c)\\tan^{-1}(x+c) - \\ln\\sqrt{1 + (x+c)^2}$ with respect to $x$ for some constant $c$.",
+   "answer": "$$\\frac{d}{dx}\\left[(x+c)\\tan^{-1}(x+c) - \\tfrac12\\ln\\left(1 + (x+c)^2\\right)\\right] = \\tan^{-1}(x+c) + \\frac{x+c}{1+(x+c)^2} - \\frac{x+c}{1+(x+c)^2} = \\tan^{-1}(x+c).$$"
+  },
+  {
+   "ref": "Q14(a)(v)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.4.2.1",
+    "11.3.2.1",
+    "12.5.3.1"
+   ],
+   "question": "Hence, use the expansion of $\\tan(A+B)$ to find the area between the curves $y = \\dfrac{1}{x^2-3x+3}$ and $y = \\tan^{-1}\\left(\\dfrac{1}{x^2-3x+3}\\right)$ for $1 \\leq x \\leq 2$.",
+   "answer": "Note $x^2 - 3x + 3 = (x-1)(x-2) + 1 = 1 - (x-1)(2-x)$ and $(x-1) + (2-x) = 1$. Let $\\alpha = \\tan^{-1}(x-1)$ and $\\beta = \\tan^{-1}(2-x)$. Then\n$$\\tan(\\alpha+\\beta) = \\frac{(x-1) + (2-x)}{1 - (x-1)(2-x)} = \\frac{1}{x^2-3x+3}.$$\nFor $1 \\leq x \\leq 2$ both $\\alpha, \\beta \\in \\left[0, \\frac\\pi4\\right]$, so $\\alpha+\\beta = \\tan^{-1}\\frac{1}{x^2-3x+3}$, that is $\\tan^{-1}\\frac{1}{x^2-3x+3} = \\tan^{-1}(x-1) + \\tan^{-1}(2-x)$.\n\nBy part (iii) the first curve is above the second, so\n$$A = \\int_1^2\\frac{dx}{(x-\\frac32)^2 + \\frac34} - \\int_1^2\\tan^{-1}(x-1)\\,dx - \\int_1^2\\tan^{-1}(2-x)\\,dx.$$\nThe first integral is $\\frac{2}{\\sqrt3}\\left[\\tan^{-1}\\frac{2x-3}{\\sqrt3}\\right]_1^2 = \\frac{2}{\\sqrt3}\\cdot\\frac\\pi3 = \\frac{2\\pi}{3\\sqrt3}$.\n\nBy part (iv) with $c = -1$: $\\int_1^2\\tan^{-1}(x-1)\\,dx = \\left[(x-1)\\tan^{-1}(x-1) - \\ln\\sqrt{1+(x-1)^2}\\right]_1^2 = \\frac\\pi4 - \\ln\\sqrt2$.\n\nSince $\\tan^{-1}(2-x) = -\\tan^{-1}(x-2)$, use part (iv) with $c = -2$: $\\int_1^2\\tan^{-1}(x-2)\\,dx = \\left[(x-2)\\tan^{-1}(x-2) - \\ln\\sqrt{1+(x-2)^2}\\right]_1^2 = 0 - \\left(\\frac\\pi4 - \\ln\\sqrt2\\right)$, so $\\int_1^2\\tan^{-1}(2-x)\\,dx = \\frac\\pi4 - \\ln\\sqrt2$.\n\nTherefore\n$$A = \\frac{2\\pi}{3\\sqrt3} - 2\\left(\\frac\\pi4 - \\ln\\sqrt2\\right) = \\frac{2\\pi}{3\\sqrt3} - \\frac\\pi2 + \\ln2\\ \\text{square units}\\ (\\approx 0.3316).$$"
+  },
+  {
+   "ref": "Q14(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "11.4.1.17",
+    "11.4.1.18"
+   ],
+   "question": "A soccer player performs a training drill where she needs to score exactly $r$ goals. Her training session is complete after she scores her $r$th goal.\n\nShe is given a maximum of $n$ attempts and manages to score $r$ goals and complete her training session. By considering two different methods to count the number of ways she can do this, show that\n$$\\binom{r-1}{r-1} + \\binom{r}{r-1} + \\binom{r+1}{r-1} + \\cdots + \\binom{n-1}{r-1} = \\binom nr.$$",
+   "answer": "**Method 1.** The $r$th goal ends the session, so it is the last attempt. The other $r - 1$ goals occur in the earlier attempts. If the session takes $m$ attempts in total ($m = r, r+1, \\dots, n$), the first $m - 1$ attempts contain exactly $r - 1$ goals in $\\binom{m-1}{r-1}$ ways. Summing over $m$ gives $\\binom{r-1}{r-1} + \\binom{r}{r-1} + \\cdots + \\binom{n-1}{r-1}$.\n\n**Method 2.** Equivalently, choose which $r$ of the $n$ attempts are goals (padding with non-goals after the session ends makes no difference): $\\binom nr$ ways.\n\nBoth count the same outcomes, so the two expressions are equal."
+  },
+  {
+   "ref": "Q14(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.4.1.13"
+   ],
+   "question": "Show that for integer $n \\geq 4$\n$$n^4 = 24\\binom n4 + 36\\binom n3 + 14\\binom n2 + \\binom n1.$$",
+   "answer": "$$\\text{RHS} = n(n-1)(n-2)(n-3) + 6n(n-1)(n-2) + 7n(n-1) + n,$$\nusing $24\\binom n4 = n(n-1)(n-2)(n-3)$, $36\\binom n3 = 6n(n-1)(n-2)$ and $14\\binom n2 = 7n(n-1)$. Expanding:\n$$(n^4 - 6n^3 + 11n^2 - 6n) + (6n^3 - 18n^2 + 12n) + (7n^2 - 7n) + n = n^4 = \\text{LHS}.$$"
+  },
+  {
+   "ref": "Q14(c)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "11.4.1.13",
+    "11.5.1.10"
+   ],
+   "question": "Hence, using the results in parts (b) and (c)(i), show without induction that\n$$1^4 + 2^4 + 3^4 + \\cdots + n^4 = \\frac{1}{30}n(n+1)(2n+1)(3n^2 + 3n - 1).$$",
+   "answer": "Apply (c)(i) to each of $1^4, 2^4, \\dots, n^4$ (the formula is also true for $n < 4$, where the extra binomial terms are zero) and add:\n$$\\sum_{m=1}^nm^4 = 24\\sum_{m=1}^n\\binom m4 + 36\\sum_{m=1}^n\\binom m3 + 14\\sum_{m=1}^n\\binom m2 + \\sum_{m=1}^n\\binom m1.$$\nPart (b) with $r - 1 = j$ gives $\\sum_{m=j}^{n}\\binom mj = \\binom{n+1}{j+1}$. Hence\n$$\\sum_{m=1}^nm^4 = 24\\binom{n+1}{5} + 36\\binom{n+1}{4} + 14\\binom{n+1}{3} + \\binom{n+1}{2}$$\n$$= \\frac{(n+1)n(n-1)(n-2)(n-3)}{5} + \\frac{3(n+1)n(n-1)(n-2)}{2} + \\frac{7(n+1)n(n-1)}{3} + \\frac{(n+1)n}{2}$$\n$$= \\frac{n(n+1)}{30}\\left[6(n-1)(n-2)(n-3) + 45(n-1)(n-2) + 70(n-1) + 15\\right] = \\frac{n(n+1)}{30}\\left(6n^3 + 9n^2 + n - 1\\right).$$\nSince $6n^3 + 9n^2 + n - 1 = (2n+1)(3n^2 + 3n - 1)$, the sum is $\\frac{1}{30}n(n+1)(2n+1)(3n^2+3n-1)$."
+  }
+ ]
+}
