@@ -1,0 +1,561 @@
+{
+ "id": "ext1-2022-bos",
+ "course": "extension1",
+ "school": "Bored of Studies",
+ "year": 2022,
+ "type": "Trial",
+ "indexed": "2026-12-01",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q12(a)",
+   "reason": "Normal approximation to a sample proportion is not in the 2024 syllabus"
+  },
+  {
+   "ref": "Q14(d)",
+   "reason": "Pigeonhole principle is not in the 2024 syllabus"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.1.3",
+    "11.1.4.3"
+   ],
+   "question": "What is the domain of $\\sin^{-1}\\left(\\dfrac{3x-1}{x-1}\\right)$?",
+   "answer": "**B.** The domain of $\\sin^{-1}u$ is $|u| \\leq 1$, so $\\left|\\frac{3x-1}{x-1}\\right| \\leq 1$. Squaring (with $x \\neq 1$): $(3x-1)^2 \\leq (x-1)^2$, so $8x^2 - 4x \\leq 0$, i.e. $4x(2x-1) \\leq 0$ and $0 \\leq x \\leq \\frac12$.",
+   "options": [
+    "$x \\leq \\frac12$ or $x > 1$",
+    "$0 \\leq x \\leq \\frac12$",
+    "$0 \\leq x < 1$",
+    "$x \\leq 0$ or $x > 1$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.1",
+    "11.2.1.10"
+   ],
+   "question": "Which of the following polynomials has a multiple real root?",
+   "answer": "**D.** A multiple root of $P$ is also a root of $P'$.\n\n(A) has a non-zero discriminant. (C) has only even powers with positive coefficients, so it is always positive. (B) has $P'(x) = 6x^2 - 12x + 15$, whose discriminant is negative, so $P$ has no stationary points and no multiple root.\n\n(D) has $P'(x) = 15(x^4 - 2x^2 + 1) = 15(x-1)^2(x+1)^2$ with roots $\\pm1$, and $P(1) = 3 - 10 + 15 - 8 = 0$, so $x = 1$ is a multiple root.",
+   "options": [
+    "$x^2 - 6x - 3$",
+    "$2x^3 - 6x^2 + 15x + 7$",
+    "$3x^4 + x^2 + 1$",
+    "$3x^5 - 10x^3 + 15x - 8$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.5.8",
+    "12.2.5.10"
+   ],
+   "question": "At time $t$, a particle moves on the $x$-$y$ plane according to the displacement vector $\\underset{\\sim}{r} = (4\\sin2t)\\underset{\\sim}{i} + (\\cos2t)\\underset{\\sim}{j}$. What is the maximum magnitude of the particle's acceleration vector?",
+   "answer": "**C.** $\\ddot{\\underset{\\sim}{r}} = -16\\sin2t\\,\\underset{\\sim}{i} - 4\\cos2t\\,\\underset{\\sim}{j}$, so $|\\ddot{\\underset{\\sim}{r}}| = \\sqrt{256\\sin^22t + 16\\cos^22t} = 4\\sqrt{15\\sin^22t + 1}$. The maximum is when $\\sin^22t = 1$: $4\\times4 = 16$.",
+   "options": [
+    "$4$",
+    "$\\sqrt{17}$",
+    "$16$",
+    "$17$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.1",
+    "12.3.2.5"
+   ],
+   "question": "Which of the following integrals is equivalent to the area between the curves $y = \\sin^{-1}x$ and $y = \\cos^{-1}x$ for the domain $x \\in [-1, 0]$?",
+   "answer": "**D.** On $[-1, 0]$, $\\cos^{-1}x \\geq 0 \\geq \\sin^{-1}x$, so the area between the curves is $\\int_{-1}^0\\left(\\cos^{-1}x - \\sin^{-1}x\\right)dx = \\int_{-1}^0\\cos^{-1}x\\,dx - \\int_{-1}^0\\sin^{-1}x\\,dx$. Since $\\sin^{-1}$ is odd, $-\\int_{-1}^0\\sin^{-1}x\\,dx = \\int_0^1\\sin^{-1}x\\,dx$. So the area is $\\int_{-1}^0\\cos^{-1}x\\,dx + \\int_0^1\\sin^{-1}x\\,dx$.",
+   "options": [
+    "$\\displaystyle\\int_{-1}^0\\sin^{-1}x\\,dx - \\int_{-1}^0\\cos^{-1}x\\,dx$",
+    "$\\displaystyle\\int_{-1}^0\\sin^{-1}x\\,dx + \\int_{-1}^0\\cos^{-1}x\\,dx$",
+    "$\\displaystyle\\int_{-1}^0\\cos^{-1}x\\,dx - \\int_0^1\\sin^{-1}x\\,dx$",
+    "$\\displaystyle\\int_{-1}^0\\cos^{-1}x\\,dx + \\int_0^1\\sin^{-1}x\\,dx$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.4",
+    "12.5.4.9"
+   ],
+   "question": "Which of the following differential equations best represents the direction field shown?",
+   "answer": "**B.** On the $y$-axis ($x = 0$) the field shows varying negative gradients. Options (A) and (C) give $\\frac{dy}{dx} = 0$ at $x = 0$, and option (D) gives $\\frac{dy}{dx} = y^2 \\geq 0$. Only (B) gives $\\frac{dy}{dx} = -y^2 < 0$ at $x = 0$.",
+   "options": [
+    "$\\dfrac{dy}{dx} = -\\dfrac xy - x^2$",
+    "$\\dfrac{dy}{dx} = -\\dfrac xy - y^2$",
+    "$\\dfrac{dy}{dx} = -\\dfrac xy + x^2$",
+    "$\\dfrac{dy}{dx} = -\\dfrac xy + y^2$"
+   ],
+   "correct": "B",
+   "images": [
+    "assets/img/ext1-2022-bos/q5.png"
+   ]
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.2.3",
+    "12.4.2.2"
+   ],
+   "question": "What is the value of $\\displaystyle\\int_0^{\\pi/6}\\tan^2x\\tan2x\\,dx$?",
+   "answer": "**A.** From $\\tan2x = \\frac{2\\tan x}{1 - \\tan^2x}$, $\\tan2x(1 - \\tan^2x) = 2\\tan x$, so $\\tan^2x\\tan2x = \\tan2x - 2\\tan x$. Then\n$$\\int_0^{\\pi/6}(\\tan2x - 2\\tan x)\\,dx = \\left[-\\tfrac12\\ln(\\cos2x) + 2\\ln(\\cos x)\\right]_0^{\\pi/6} = -\\tfrac12\\ln\\tfrac12 + 2\\ln\\tfrac{\\sqrt3}{2} = \\ln\\frac{3}{2\\sqrt2}.$$",
+   "options": [
+    "$\\ln\\left(\\dfrac{3}{2\\sqrt2}\\right)$",
+    "$\\ln\\left(\\dfrac{2\\sqrt2}{3}\\right)$",
+    "$\\dfrac12$",
+    "$\\dfrac34$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.4.9",
+    "12.2.4.3"
+   ],
+   "question": "Let $\\underset{\\sim}{a}$ and $\\underset{\\sim}{b}$ be non-zero and non-parallel vectors on the $x$-$y$ plane such that $|\\underset{\\sim}{a}| < |\\underset{\\sim}{b}|$. Suppose that $\\underset{\\sim}{a}$ is projected onto the direction of $\\underset{\\sim}{b}$ to give the vector $\\underset{\\sim}{p}$.\n\nWhich of the following inequalities is not always true?",
+   "answer": "**A.** $|\\underset{\\sim}{p}| = |\\underset{\\sim}{a}||\\cos\\theta|$ where $\\theta$ is the angle between the vectors. Since the vectors are non-parallel, $0 \\leq |\\cos\\theta| < 1$, so $|\\underset{\\sim}{p}| < |\\underset{\\sim}{a}| < |\\underset{\\sim}{b}|$; (C) and (D) are always true.\n\n$|\\underset{\\sim}{p}| = |\\underset{\\sim}{a}||\\cos\\theta| = \\frac{|\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}|}{|\\underset{\\sim}{b}|} < \\frac{|\\underset{\\sim}{a}\\cdot\\underset{\\sim}{b}|}{|\\underset{\\sim}{a}|} = |\\hat{\\underset{\\sim}{a}}\\cdot\\underset{\\sim}{b}|$ since $|\\underset{\\sim}{a}| < |\\underset{\\sim}{b}|$, so (B) is always true.\n\nIn (A), $|\\hat{\\underset{\\sim}{a}}\\cdot\\hat{\\underset{\\sim}{b}}| = |\\cos\\theta|$, and $|\\underset{\\sim}{p}| = |\\underset{\\sim}{a}||\\cos\\theta| < |\\cos\\theta|$ may fail when $|\\underset{\\sim}{a}| \\geq 1$. So (A) is not always true.",
+   "options": [
+    "$|\\underset{\\sim}{p}| < |\\hat{\\underset{\\sim}{a}}\\cdot\\hat{\\underset{\\sim}{b}}|$",
+    "$|\\underset{\\sim}{p}| < |\\hat{\\underset{\\sim}{a}}\\cdot\\underset{\\sim}{b}|$",
+    "$|\\underset{\\sim}{p}| < |\\underset{\\sim}{a}|$",
+    "$|\\underset{\\sim}{p}| < |\\underset{\\sim}{b}|$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.1.6",
+    "11.5.1.7"
+   ],
+   "question": "The value of $1.01^{10}$ is to be approximated with the first few terms in the binomial expansion of $(1 + 0.01)^{10}$. What is the minimum number of terms needed in the binomial expansion so that the approximation is correct to $4$ decimal places?",
+   "answer": "**B.** The terms are $T_1 = 1$, $T_2 = \\binom{10}{1}(0.01) = 0.1$, $T_3 = \\binom{10}{2}(0.01)^2 = 0.0045$, $T_4 = \\binom{10}{3}(0.01)^3 = 0.00012$, $T_5 = 0.0000021$, $T_6 = 0.0000000252$, and later terms are even smaller.\n\n$T_5$ onwards start at the 6th decimal place or later and do not change the value to $4$ decimal places ($1.10462\\ldots$ becomes $1.1046$). So $T_1 + T_2 + T_3 + T_4$ is enough: $4$ terms.",
+   "options": [
+    "$3$",
+    "$4$",
+    "$5$",
+    "$6$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.3",
+    "12.5.2.7"
+   ],
+   "question": "A city initially has a population $P_0$ and then undergoes exponential growth over time. If $P$ is the population of the city at time $t$, which of the following graphs best shows the behaviour of the city's growth rate as the population increases?",
+   "answer": "**C.** Exponential growth satisfies $\\frac{dP}{dt} = k(P - a)$ for positive constants $k$ and $a$, so $\\frac{dP}{dt}$ is a linear function of $P$ with positive gradient (ruling out (A) and (B)). The solution is $P = a + be^{kt}$ with $b > 0$, so $P_0 = a + b$ and the initial rate is $kb > 0$. So the graph starts at a positive value at $P_0$ and increases linearly.",
+   "options": [
+    "Graph (A)",
+    "Graph (B)",
+    "Graph (C)",
+    "Graph (D)"
+   ],
+   "correct": "C",
+   "images": [
+    "assets/img/ext1-2022-bos/q9a.png",
+    "assets/img/ext1-2022-bos/q9b.png",
+    "assets/img/ext1-2022-bos/q9c.png",
+    "assets/img/ext1-2022-bos/q9d.png"
+   ]
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.2.5",
+    "12.4.2.1"
+   ],
+   "question": "Which of the following is equal to $\\displaystyle\\int_{-1}^1\\frac{\\cos^{-1}x}{x^2+1}\\,dx$?",
+   "answer": "**D.** Using $\\cos^{-1}x = \\frac\\pi2 - \\sin^{-1}x$:\n$$\\int_{-1}^1\\frac{\\cos^{-1}x}{x^2+1}\\,dx = \\frac\\pi2\\left[\\tan^{-1}x\\right]_{-1}^1 - \\int_{-1}^1\\frac{\\sin^{-1}x}{x^2+1}\\,dx = \\frac{\\pi^2}{4} - 0.$$\nThe last integral is $0$ because $\\frac{\\sin^{-1}x}{x^2+1}$ is an odd function.",
+   "options": [
+    "$0$",
+    "$\\frac\\pi2$",
+    "$\\frac{\\pi^2}{8}$",
+    "$\\frac{\\pi^2}{4}$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.2.3",
+    "12.4.2.3"
+   ],
+   "question": "Find $\\displaystyle\\int\\frac{\\tan^4\\theta - 6\\tan^2\\theta + 1}{\\tan^4\\theta + 2\\tan^2\\theta + 1}\\,d\\theta$.",
+   "answer": "Write the numerator as $(\\tan^4\\theta - 2\\tan^2\\theta + 1) - 4\\tan^2\\theta = (\\tan^2\\theta - 1)^2 - (2\\tan\\theta)^2$. Then\n$$\\frac{\\tan^4\\theta - 6\\tan^2\\theta + 1}{(\\tan^2\\theta+1)^2} = \\left(\\frac{\\tan^2\\theta - 1}{\\tan^2\\theta + 1}\\right)^2 - \\left(\\frac{2\\tan\\theta}{\\tan^2\\theta+1}\\right)^2 = \\cos^22\\theta - \\sin^22\\theta = \\cos4\\theta,$$\nusing $\\cos2\\theta = \\frac{1-\\tan^2\\theta}{1+\\tan^2\\theta}$ and $\\sin2\\theta = \\frac{2\\tan\\theta}{1+\\tan^2\\theta}$. So the integral is $\\frac14\\sin4\\theta + c$."
+  },
+  {
+   "ref": "Q11(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.2.7",
+    "11.2.1.12"
+   ],
+   "question": "Find the solutions to $27x^3 - 12x = 69x + 46$.",
+   "answer": "$3x(9x^2 - 4) = 23(3x+2)$, so $3x(3x-2)(3x+2) - 23(3x+2) = 0$ and $(3x+2)(9x^2 - 6x - 23) = 0$.\n\n$x = -\\frac23$ or $x = \\frac{6\\pm\\sqrt{36 + 828}}{18} = \\frac{1\\pm2\\sqrt6}{3}$."
+  },
+  {
+   "ref": "Q11(b)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.3.2"
+   ],
+   "question": "Express $\\sin\\theta + \\cos\\theta$ in the form $R\\sin(\\theta + \\alpha)$ where $0 < \\alpha < \\dfrac\\pi2$.",
+   "answer": "$\\sin\\theta + \\cos\\theta = \\sqrt2\\left(\\sin\\theta\\cos\\frac\\pi4 + \\cos\\theta\\sin\\frac\\pi4\\right) = \\sqrt2\\sin\\left(\\theta + \\frac\\pi4\\right)$."
+  },
+  {
+   "ref": "Q11(b)(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "11.3.3.2",
+    "11.2.2.6"
+   ],
+   "question": "Hence, find the exact value(s) of $\\sin\\theta + \\cos\\theta$ given that $\\sin^3\\theta + \\cos^3\\theta + \\dfrac{23}{27} = 0$.",
+   "answer": "Let $u = \\sin\\theta + \\cos\\theta$. Then $\\sin^3\\theta + \\cos^3\\theta = (\\sin\\theta + \\cos\\theta)(\\sin^2\\theta - \\sin\\theta\\cos\\theta + \\cos^2\\theta) = u(1 - \\sin\\theta\\cos\\theta)$. Since $u^2 = 1 + 2\\sin\\theta\\cos\\theta$, $\\sin\\theta\\cos\\theta = \\frac{u^2-1}{2}$. So\n$$u\\left(1 - \\frac{u^2-1}{2}\\right) + \\frac{23}{27} = 0 \\Rightarrow 27u^3 - 81u - 46 = 0 \\Rightarrow 27u^3 - 12u = 69u + 46.$$\nBy part (i), $u = -\\frac23$ or $\\frac{1\\pm2\\sqrt6}{3}$. From part (ii), $u = \\sqrt2\\sin\\left(\\theta+\\frac\\pi4\\right)\\in[-\\sqrt2, \\sqrt2]$, which rules out $\\frac{1+2\\sqrt6}{3} \\approx 2.0$.\n\nSo $\\sin\\theta + \\cos\\theta = -\\frac23$ or $\\frac{1-2\\sqrt6}{3}$."
+  },
+  {
+   "ref": "Q11(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.4.7"
+   ],
+   "question": "Suppose that the position vectors representing the points $A$, $B$, $C$ and $D$ on the $x$-$y$ plane are $-\\underset{\\sim}{i} - 4\\underset{\\sim}{j}$, $2\\underset{\\sim}{i} - 5\\underset{\\sim}{j}$, $5\\underset{\\sim}{i} - 4\\underset{\\sim}{j}$ and $2\\underset{\\sim}{i} + 5\\underset{\\sim}{j}$ respectively.\n\nShow that $AC$ and $BD$ are perpendicular.",
+   "answer": "$\\overrightarrow{AC} = 6\\underset{\\sim}{i}$ and $\\overrightarrow{BD} = 10\\underset{\\sim}{j}$, so $\\overrightarrow{AC}\\cdot\\overrightarrow{BD} = 0$. Hence $AC \\perp BD$."
+  },
+  {
+   "ref": "Q11(c)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.4.6"
+   ],
+   "question": "Show that $\\cos\\angle ADC = \\dfrac45$.",
+   "answer": "$\\overrightarrow{DA} = -3\\underset{\\sim}{i} - 9\\underset{\\sim}{j}$ and $\\overrightarrow{DC} = 3\\underset{\\sim}{i} - 9\\underset{\\sim}{j}$. Then $\\overrightarrow{DA}\\cdot\\overrightarrow{DC} = -9 + 81 = 72$ and $|\\overrightarrow{DA}||\\overrightarrow{DC}| = 90$, so $\\cos\\angle ADC = \\frac{72}{90} = \\frac45$."
+  },
+  {
+   "ref": "Q11(c)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.4.6"
+   ],
+   "question": "Hence, show that $\\angle ABC$ and $\\angle ADC$ are supplementary.",
+   "answer": "$\\overrightarrow{BA} = -3\\underset{\\sim}{i} + \\underset{\\sim}{j}$ and $\\overrightarrow{BC} = 3\\underset{\\sim}{i} + \\underset{\\sim}{j}$, so $\\overrightarrow{BA}\\cdot\\overrightarrow{BC} = -9 + 1 = -8$ and $|\\overrightarrow{BA}||\\overrightarrow{BC}| = 10$, giving $\\cos\\angle ABC = -\\frac45$. Since both angles lie in $(0, \\pi)$ and $\\cos\\angle ABC = -\\cos\\angle ADC = \\cos(\\pi - \\angle ADC)$, $\\angle ABC = \\pi - \\angle ADC$. So the angles are supplementary."
+  },
+  {
+   "ref": "Q11(d)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "11.3.2.1",
+    "11.3.2.2"
+   ],
+   "question": "Show that\n$$\\frac{1}{\\sin45^\\circ\\sin46^\\circ} + \\frac{1}{\\sin47^\\circ\\sin48^\\circ} + \\frac{1}{\\sin49^\\circ\\sin50^\\circ} + \\cdots + \\frac{1}{\\sin133^\\circ\\sin134^\\circ} = \\frac{1}{\\sin1^\\circ}.$$",
+   "answer": "For the general term,\n$$\\frac{1}{\\sin\\theta\\sin(\\theta+1^\\circ)} = \\frac{\\sin\\left((\\theta+1^\\circ) - \\theta\\right)}{\\sin1^\\circ\\sin\\theta\\sin(\\theta+1^\\circ)} = \\frac{\\sin(\\theta+1^\\circ)\\cos\\theta - \\cos(\\theta+1^\\circ)\\sin\\theta}{\\sin1^\\circ\\sin\\theta\\sin(\\theta+1^\\circ)} = \\frac{\\cot\\theta - \\cot(\\theta+1^\\circ)}{\\sin1^\\circ}.$$\nSo the sum is $\\frac{1}{\\sin1^\\circ}\\left[\\cot45^\\circ - \\cot46^\\circ + \\cot47^\\circ - \\cot48^\\circ + \\cdots + \\cot133^\\circ - \\cot134^\\circ\\right]$. The positive terms are $\\cot\\theta$ for odd $\\theta$ from $45^\\circ$ to $133^\\circ$, and the negative terms are $-\\cot\\theta$ for even $\\theta$ from $46^\\circ$ to $134^\\circ$. Using $\\cot(180^\\circ - \\theta) = -\\cot\\theta$:\n- among the positive terms, $\\cot47^\\circ, \\dots, \\cot89^\\circ$ cancel with $\\cot133^\\circ, \\dots, \\cot91^\\circ$, leaving $\\cot45^\\circ$;\n- among the negative terms, $\\cot46^\\circ, \\dots, \\cot88^\\circ$ cancel with $\\cot134^\\circ, \\dots, \\cot92^\\circ$, leaving $-\\cot90^\\circ = 0$.\n\nSo the sum is $\\frac{1}{\\sin1^\\circ}\\left(\\cot45^\\circ - \\cot90^\\circ\\right) = \\frac{1}{\\sin1^\\circ}$."
+  },
+  {
+   "ref": "Q12(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.2"
+   ],
+   "question": "A snowman is made of two spherical snowballs. Initially, the snowball for the head has a radius of $R$. The head sits on top of a larger snowball for the body, which initially has a radius of $2R$.\n\nAs each snowball melts, their volumes each decrease at a rate that is directly proportional to their surface area. Both snowballs have the same constant of proportionality in the rate of change of their volumes and maintain their spherical shape while melting.\n\nShow that the radius of each snowball melts at a constant rate.",
+   "answer": "For a snowball of radius $r$, $\\frac{dV}{dt} = -kS$ for a positive constant $k$, with $V = \\frac43\\pi r^3$ and $S = 4\\pi r^2$. Then $\\frac{dV}{dr}\\cdot\\frac{dr}{dt} = 4\\pi r^2\\frac{dr}{dt} = -4k\\pi r^2$, so $\\frac{dr}{dt} = -k$, a constant (the same for both snowballs).",
+   "images": [
+    "assets/img/ext1-2022-bos/q12b.png"
+   ]
+  },
+  {
+   "ref": "Q12(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.2"
+   ],
+   "question": "The snowman melts to half its initial height. Find the ratio of the snowman's volume to its initial volume.",
+   "answer": "From part (i), $r_1 = R - kt$ and $r_2 = 2R - kt$. The height of the snowman is $2(r_1 + r_2) = 6R - 4kt$, with initial height $6R$. Half the initial height is $3R$, so $4kt = 3R$ and $kt = \\frac{3R}{4}$. Then $r_1 = \\frac R4$ and $r_2 = \\frac{5R}{4}$.\n$$\\frac{V_1}{V_0} = \\frac{\\frac43\\pi\\left(\\frac R4\\right)^3 + \\frac43\\pi\\left(\\frac{5R}4\\right)^3}{\\frac43\\pi R^3 + \\frac43\\pi(2R)^3} = \\frac{\\frac{1}{64} + \\frac{125}{64}}{9} = \\frac{7}{32}.$$\nThe ratio is $7 : 32$."
+  },
+  {
+   "ref": "Q12(c)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.6.6"
+   ],
+   "question": "A particle is launched at an acute angle of $\\theta$ at a speed of $u$, which lands on the edge of a cliff of height $H$. The particle is also at a distance of $H$ from the base of the cliff.\n\nIf the point of launch is defined as the origin then it can be shown that the particle has the following displacement equations at time $t$:\n$$x = ut\\cos\\theta,\\qquad y = ut\\sin\\theta - \\frac{gt^2}{2}\\qquad\\text{(Do NOT prove these)}$$\nwhere $g$ is the acceleration due to gravity.\n\nShow that $u = \\sqrt{\\dfrac{gH}{2\\cos\\theta(\\sin\\theta - \\cos\\theta)}}$.",
+   "answer": "Eliminating $t = \\frac{x}{u\\cos\\theta}$: $y = x\\tan\\theta - \\frac{gx^2}{2u^2\\cos^2\\theta}$. The particle lands at $(H, H)$, so\n$$H = H\\tan\\theta - \\frac{gH^2}{2u^2\\cos^2\\theta} \\Rightarrow \\frac{gH}{2u^2\\cos^2\\theta} = \\tan\\theta - 1 = \\frac{\\sin\\theta - \\cos\\theta}{\\cos\\theta}$$\n(dividing by $H \\neq 0$). Hence $u^2 = \\frac{gH}{2\\cos\\theta(\\sin\\theta - \\cos\\theta)}$ and, as $u > 0$, $u = \\sqrt{\\dfrac{gH}{2\\cos\\theta(\\sin\\theta-\\cos\\theta)}}$."
+  },
+  {
+   "ref": "Q12(c)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.6.8"
+   ],
+   "question": "Hence, deduce that the angle of launch must be such that $\\dfrac\\pi4 < \\theta < \\dfrac\\pi2$.",
+   "answer": "For $u$ to exist (for acute $\\theta$, $\\cos\\theta > 0$) we need $\\sin\\theta > \\cos\\theta$, i.e. $\\tan\\theta > 1$, so $\\frac\\pi4 < \\theta < \\frac\\pi2$."
+  },
+  {
+   "ref": "Q12(c)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.6.8"
+   ],
+   "question": "Explain the physical significance of the minimum and maximum values of $\\theta$ from the range stated in part (ii).",
+   "answer": "At $\\theta = \\frac\\pi4$ the particle would travel in a straight line from the origin to $(H, H)$, which is impossible under gravity, so $\\theta$ must be slightly greater than $\\frac\\pi4$ (an infinite speed would be needed as $\\theta \\to \\frac\\pi4$). At $\\theta = \\frac\\pi2$ the particle is projected vertically upward and can never reach the cliff edge at horizontal distance $H$, so $\\theta$ must be slightly less than $\\frac\\pi2$."
+  },
+  {
+   "ref": "Q12(c)(iv)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.3.2",
+    "12.2.6.8"
+   ],
+   "question": "Find the value of $\\theta$ which minimises the initial speed of the particle's projection whilst still landing at the edge of the cliff.",
+   "answer": "Minimising $u$ is equivalent to maximising $\\cos\\theta(\\sin\\theta - \\cos\\theta)$. Now\n$$\\cos\\theta\\sin\\theta - \\cos^2\\theta = \\frac12(\\sin2\\theta - \\cos2\\theta - 1) = \\frac{1}{\\sqrt2}\\sin\\left(2\\theta - \\frac\\pi4\\right) - \\frac12.$$\nThis is largest when $\\sin\\left(2\\theta - \\frac\\pi4\\right) = 1$, i.e. $2\\theta - \\frac\\pi4 = \\frac\\pi2$, so $\\theta = \\frac{3\\pi}{8}$ (which lies in $\\frac\\pi4 < \\theta < \\frac\\pi2$)."
+  },
+  {
+   "ref": "Q12(d)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "11.4.1.9",
+    "11.4.1.8"
+   ],
+   "question": "An eight digit number is constructed choosing from the numbers $0$ to $9$ for each digit without replacement. The first digit cannot be $0$.\n\nFind the number of ways of making this eight digit number divisible by $9$. You may use, without proof, the fact that if a number is divisible by $9$, then the sum of its digits is also divisible by $9$.",
+   "answer": "The digits $0$ to $9$ sum to $45$. Omitting two digits leaves a digit sum that must be a multiple of $9$. The sum of the two omitted digits lies between $1$ and $17$, so the only way the remaining sum ($45 - $ omitted) is a multiple of $9$ is if the omitted digits sum to $9$: the pairs $(0,9)$, $(1,8)$, $(2,7)$, $(3,6)$, $(4,5)$.\n\n- Omit $(0, 9)$: the eight digits include no zero, giving $8!$ numbers.\n- Omit any other pair: the eight digits include $0$, which cannot be first. There are $7$ positions for the $0$ and $7!$ arrangements of the other digits: $7\\times7!$ each, so $4\\times7\\times7!$ in total.\n\nTotal: $8! + 4(7\\times7!) = 40320 + 141120 = 181440$."
+  },
+  {
+   "ref": "Q13(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.2.2"
+   ],
+   "question": "Use the substitution $x = \\tan\\theta$ to show that for some constant $c$\n$$\\int\\frac{dx}{\\sqrt{1+x^2}} = \\ln\\left(x + \\sqrt{1+x^2}\\right) + c.$$",
+   "answer": "Let $x = \\tan\\theta$, $dx = \\sec^2\\theta\\,d\\theta$, with $\\theta \\in \\left(-\\frac\\pi2, \\frac\\pi2\\right)$ so $\\sec\\theta > 0$.\n$$\\int\\frac{\\sec^2\\theta}{\\sqrt{1+\\tan^2\\theta}}\\,d\\theta = \\int\\sec\\theta\\,d\\theta = \\int\\frac{\\sec^2\\theta + \\sec\\theta\\tan\\theta}{\\sec\\theta + \\tan\\theta}\\,d\\theta = \\ln(\\sec\\theta + \\tan\\theta) + c.$$\nSince $\\sec\\theta = \\sqrt{1 + \\tan^2\\theta} = \\sqrt{1 + x^2}$, this is $\\ln\\left(x + \\sqrt{1+x^2}\\right) + c$."
+  },
+  {
+   "ref": "Q13(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.5.3",
+    "12.2.5.8"
+   ],
+   "question": "The velocity of a particle moving on the $x$-$y$ plane at time $t$ is given by the vector $\\underset{\\sim}{v} = \\dfrac{dx}{dt}\\underset{\\sim}{i} + \\dfrac{dy}{dt}\\underset{\\sim}{j}$. Suppose that the horizontal and vertical velocity components of the particle are non-zero and do not change in sign over time. It can be shown that $|\\underset{\\sim}{v}| = \\dfrac{dr}{dt}$, where $r$ is the length of the path traced by the particle (Do NOT prove this).\n\nUsing the chain rule on $|\\underset{\\sim}{v}|$, show that $\\left(\\dfrac{dr}{dx}\\right)^2 = 1 + \\left(\\dfrac{dy}{dx}\\right)^2$.",
+   "answer": "$\\left(\\frac{dr}{dt}\\right)^2 = |\\underset{\\sim}{v}|^2 = \\left(\\frac{dx}{dt}\\right)^2 + \\left(\\frac{dy}{dt}\\right)^2$. By the chain rule, $\\frac{dr}{dt} = \\frac{dr}{dx}\\frac{dx}{dt}$ and $\\frac{dy}{dt} = \\frac{dy}{dx}\\frac{dx}{dt}$, so\n$$\\left(\\frac{dr}{dx}\\right)^2\\left(\\frac{dx}{dt}\\right)^2 = \\left(\\frac{dx}{dt}\\right)^2\\left[1 + \\left(\\frac{dy}{dx}\\right)^2\\right].$$\nDividing by $\\left(\\frac{dx}{dt}\\right)^2 \\neq 0$: $\\left(\\frac{dr}{dx}\\right)^2 = 1 + \\left(\\frac{dy}{dx}\\right)^2$."
+  },
+  {
+   "ref": "Q13(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.7"
+   ],
+   "question": "A square $ABCD$ of side length $2$ units rolls along a curve $y = f(x)$ where its centre $E$ is always vertically above the point of contact $P$. Suppose that the curve is concave down with maximum turning point at $(0, -1)$. The shape of the curve is such that the square's centre $E$ always remains on the $x$-axis when it rolls.\n\nSuppose that the point of contact of the square is initially at $(0, -1)$ before rolling to $P(x, y)$ on the curve. Let $\\theta$ be the angle between $EP$ and the side of the square touching the curve.\n\nShow that $f'(x) = -\\cot\\theta$.",
+   "answer": "The side of the square through $P$ is a tangent to the curve at $P$. $EP$ is vertical, so the side makes an angle $\\frac\\pi2 + \\theta$ with the positive horizontal (as drawn). Hence\n$$f'(x) = \\tan\\left(\\theta + \\tfrac\\pi2\\right) = \\frac{\\sin\\left(\\theta+\\frac\\pi2\\right)}{\\cos\\left(\\theta+\\frac\\pi2\\right)} = \\frac{\\cos\\theta}{-\\sin\\theta} = -\\cot\\theta.$$",
+   "images": [
+    "assets/img/ext1-2022-bos/q13c.png"
+   ]
+  },
+  {
+   "ref": "Q13(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.4.2.2",
+    "12.5.4.11"
+   ],
+   "question": "Let $S$ be a point on square $ABCD$ that was initially in contact with the curve. By considering the length of $PS$ and the result in (b), show that $f''(x) = -\\sqrt{1 + [f'(x)]^2}$.",
+   "answer": "Let $S$ be the midpoint of the side initially in contact with the curve (so $ES = 1$). The length $PS$ equals the arc length $r$ of curve along which the square has rolled. Triangle $ESP$ is right-angled at $S$ with $\\tan\\theta = \\frac{ES}{PS}$, so $PS = \\cot\\theta$. Hence $f'(x) = -\\cot\\theta = -PS = -r$.\n\nDifferentiating, $f''(x) = -\\frac{dr}{dx}$. From (b), and since $r$ increases with $x$ ($\\frac{dr}{dx} > 0$), $\\frac{dr}{dx} = \\sqrt{1 + \\left(\\frac{dy}{dx}\\right)^2}$. So $f''(x) = -\\sqrt{1 + [f'(x)]^2}$."
+  },
+  {
+   "ref": "Q13(c)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.4.11",
+    "12.4.2.2"
+   ],
+   "question": "Let $w = f'(x)$. Use the result in part (a) to find $w$ in terms of $x$.",
+   "answer": "$\\frac{dw}{dx} = -\\sqrt{1+w^2}$, so $\\frac{dx}{dw} = -\\frac{1}{\\sqrt{1+w^2}}$ and, by part (a), $x = -\\ln\\left(w + \\sqrt{1+w^2}\\right) + c$. At $x = 0$, $f'(0) = 0$ (turning point), so $c = 0$. Then $e^{-x} - w = \\sqrt{1+w^2}$; squaring, $e^{-2x} - 2we^{-x} + w^2 = 1 + w^2$, so\n$$w = \\frac{e^{-x} - e^{x}}{2}.$$"
+  },
+  {
+   "ref": "Q13(c)(iv)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.10"
+   ],
+   "question": "Hence, find $f(x)$.",
+   "answer": "$f'(x) = \\frac{e^{-x} - e^x}{2}$, so $f(x) = -\\frac{e^{-x} + e^x}{2} + c$. At $x = 0$, $f(0) = -1$, giving $c = 0$. Hence $f(x) = -\\dfrac{e^x + e^{-x}}{2}$."
+  },
+  {
+   "ref": "Q13(d)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.1.1.1"
+   ],
+   "question": "Let $\\{a_n\\}$ be a sequence where $a_1 = 1$ and $a_{n+1} = \\sqrt{1 + a_n}$ for integers $n \\geq 1$. Let $\\varphi$ be a root of the quadratic polynomial $x^2 - x - 1$.\n\nUse mathematical induction to show that\n$$\\varphi - a_n = \\frac{\\varphi}{(\\varphi + a_1)(\\varphi + a_2)\\cdots(\\varphi + a_n)}$$\nfor all integers $n \\geq 1$.",
+   "answer": "Since $\\varphi^2 - \\varphi - 1 = 0$, $\\varphi^2 - 1 = \\varphi$, so $(\\varphi-1)(\\varphi+1) = \\varphi$ and $\\varphi - 1 = \\frac{\\varphi}{\\varphi+1}$.\n\n**Base case ($n = 1$):** $\\varphi - a_1 = \\varphi - 1 = \\frac{\\varphi}{\\varphi + a_1}$. ✓\n\n**Inductive step:** Assume $\\varphi - a_k = \\frac{\\varphi}{(\\varphi+a_1)\\cdots(\\varphi+a_k)}$. Then\n$$\\frac{\\varphi}{(\\varphi+a_1)\\cdots(\\varphi+a_{k+1})} = \\frac{\\varphi - a_k}{\\varphi + a_{k+1}} = \\frac{\\varphi - a_k}{\\varphi + a_{k+1}}\\times\\frac{\\varphi - a_{k+1}}{\\varphi - a_{k+1}} = \\frac{(\\varphi - a_k)(\\varphi - a_{k+1})}{\\varphi^2 - a_{k+1}^2}.$$\nSince $a_{k+1}^2 = 1 + a_k$ and $\\varphi^2 - 1 = \\varphi$, the denominator is $\\varphi^2 - 1 - a_k = \\varphi - a_k$. So the expression equals $\\varphi - a_{k+1}$.\n\nBy mathematical induction the statement is true for all integers $n \\geq 1$."
+  },
+  {
+   "ref": "Q13(d)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.1.1.1",
+    "11.2.1.12"
+   ],
+   "question": "Hence, deduce that $\\displaystyle\\lim_{n\\to\\infty}a_n = \\dfrac{1+\\sqrt5}{2}$.",
+   "answer": "$\\varphi$ is either $\\frac{1+\\sqrt5}{2}$ or $\\frac{1-\\sqrt5}{2}$. Every $a_n > 0$, so the sequence cannot approach the negative root. Take $\\varphi = \\frac{1+\\sqrt5}{2} > 1$. Since every $a_k > 0$, $\\varphi + a_k > \\varphi$, so by part (i)\n$$0 < \\varphi - a_n < \\frac{\\varphi}{\\varphi^n} = \\frac{1}{\\varphi^{n-1}}.$$\nAs $\\varphi > 1$, $\\frac{1}{\\varphi^{n-1}} \\to 0$ as $n \\to \\infty$, so $\\varphi - a_n \\to 0$ and $a_n \\to \\varphi = \\frac{1+\\sqrt5}{2}$."
+  },
+  {
+   "ref": "Q14(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "11.3.2.4",
+    "11.2.3.2"
+   ],
+   "question": "Using a trigonometric substitution to find the roots of $x^3 - 3x + 1 = 0$, show that\n$$\\cos^2\\frac{2\\pi}{9} + \\cos^2\\frac{4\\pi}{9} + \\cos^2\\frac{8\\pi}{9} = \\frac32.$$\nYou may assume, without proof, that $\\cos3\\theta = 4\\cos^3\\theta - 3\\cos\\theta$.",
+   "answer": "Let $x = 2\\cos\\theta$ with $0 \\leq \\theta \\leq \\pi$. Then $8\\cos^3\\theta - 6\\cos\\theta + 1 = 0$, i.e. $2\\cos3\\theta + 1 = 0$, so $\\cos3\\theta = -\\frac12$, giving $3\\theta = \\frac{2\\pi}{3}, \\frac{4\\pi}{3}, \\frac{8\\pi}{3}$ and $\\theta = \\frac{2\\pi}{9}, \\frac{4\\pi}{9}, \\frac{8\\pi}{9}$. So the roots are $2\\cos\\frac{2\\pi}9$, $2\\cos\\frac{4\\pi}9$, $2\\cos\\frac{8\\pi}9$.\n\nFor $x^3 - 3x + 1 = 0$ the sum of the roots is $0$ and the sum of the products in pairs is $-3$. So the sum of the squares of the roots is $0^2 - 2(-3) = 6$, that is\n$$4\\left(\\cos^2\\tfrac{2\\pi}9 + \\cos^2\\tfrac{4\\pi}9 + \\cos^2\\tfrac{8\\pi}9\\right) = 6 \\Rightarrow \\cos^2\\tfrac{2\\pi}9 + \\cos^2\\tfrac{4\\pi}9 + \\cos^2\\tfrac{8\\pi}9 = \\frac32.$$"
+  },
+  {
+   "ref": "Q14(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.1.1.4"
+   ],
+   "question": "By considering the graphs of $y = x^2 + 1$ and $y = e^x$, sketch $y = (x^2+1)e^x$. You may assume without proof that $\\displaystyle\\lim_{x\\to-\\infty}(x^2+1)e^x = 0$.",
+   "answer": "Multiply ordinates of the two graphs. Both pass through $(0, 1)$. For $x < 0$, $e^x$ decays faster than $x^2 + 1$ grows, so the product tends to $0$ as $x \\to -\\infty$ (horizontal asymptote $y = 0$). For $x > 0$ both factors increase, so the product increases rapidly (faster than either factor). The curve is positive, increasing and passes through $(0, 1)$.",
+   "answer_images": [
+    "assets/img/ext1-2022-bos/a14bi.png"
+   ]
+  },
+  {
+   "ref": "Q14(b)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.4.2"
+   ],
+   "question": "Hence, or otherwise, find the solutions to $e^x > \\dfrac{1}{1+x^2}$.",
+   "answer": "Equivalent to $(x^2+1)e^x > 1$. From the graph, $(x^2+1)e^x$ is increasing and equals $1$ at $x = 0$, so the solution is $x > 0$."
+  },
+  {
+   "ref": "Q14(c)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.1.3",
+    "12.4.1.7"
+   ],
+   "question": "Let $f(x) = e^x - k\\tan^{-1}x - 1$ for some constant $k$.\n\nUsing the result(s) in part (b), or otherwise, show that $f(x)$ has a minimum turning point when $k > 0$.",
+   "answer": "$f'(x) = e^x - \\frac{k}{1+x^2} = \\frac{(1+x^2)e^x - k}{1+x^2}$. Stationary points satisfy $(1+x^2)e^x = k$. Since $(1+x^2)e^x > 0$, a stationary point exists only for $k > 0$. By part (b), $y = (1+x^2)e^x$ is increasing, so there is exactly one stationary point $x_0$, and for $x < x_0$, $(1+x^2)e^x < k$ so $f'(x) < 0$, while for $x > x_0$, $f'(x) > 0$. By the first derivative test it is a minimum turning point."
+  },
+  {
+   "ref": "Q14(c)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.1.3"
+   ],
+   "question": "Using the result(s) in part (b), or otherwise, find the range of $x$-values of the minimum turning point when $k > 1$.",
+   "answer": "The turning point satisfies $(1+x^2)e^x = k$. Since $(1+x^2)e^x = 1$ at $x = 0$ and the function is increasing, $k > 1$ gives $x > 0$."
+  },
+  {
+   "ref": "Q14(c)(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.1.3",
+    "12.3.1.5"
+   ],
+   "question": "Hence, find the values of $k$ where $f(x) = 0$ has exactly two distinct solutions. Justify your answer.",
+   "answer": "$f(0) = 0$ for every $k$. As $x \\to \\infty$, $f(x) \\to \\infty$. As $x \\to -\\infty$, $\\tan^{-1}x \\to -\\frac\\pi2$ and $e^x \\to 0$, so $f(x) \\to \\frac{k\\pi}{2} - 1$ (a horizontal asymptote).\n\n- **$k \\leq 0$:** $f'(x) > 0$ for all $x$, so $f$ is increasing and has only one root ($x = 0$).\n- **$0 < k < 1$:** the turning point has $x < 0$, and the root $x = 0$ lies to the right of it. For a second root to the left of the turning point, the curve coming in from the asymptote $y = \\frac{k\\pi}{2} - 1$ must cross the $x$-axis, which needs the asymptote to be above the axis: $\\frac{k\\pi}{2} - 1 > 0$, i.e. $k > \\frac2\\pi$. So there are exactly two roots for $\\frac2\\pi < k < 1$.\n- **$k = 1$:** the turning point is at $x = 0$, so the origin is the minimum and there is only one root.\n- **$k > 1$:** the turning point has $x > 0$, so the root $x = 0$ lies to its left on a decreasing section, and $f \\to \\infty$ gives a second root to the right. Always two roots.\n\nSo $f(x) = 0$ has exactly two distinct solutions for $k > \\frac2\\pi$, $k \\neq 1$."
+  }
+ ]
+}
