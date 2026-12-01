@@ -211,6 +211,20 @@ Users upload photos/PDFs of a whole paper on `upload.html` (Firestore `paperUplo
 3. Skip with `python3 scripts/uploads.py skip <id> "reason"` if it is spam, not HSC-style, unreadable, a duplicate, or entirely off-syllabus. Otherwise `python3 scripts/uploads.py done <id> <paper-id>` (writes data/uploads_done.json; build.py publishes it for the "My submitted questions" page).
 4. Validate (`build.py --check`, `check_tex.js`), commit and push as in §4. Do NOT mark the ledger via thsc.py (these are not THSC papers). Mention uploads indexed in the report.
 
+### 5d. Admin inbox: question reports
+Signed-in users report a question (wrong answer, typo, bad tag, broken diagram…) from the site; reports land in the Firestore `flags` collection (publicly readable) and show in the admin inbox. Process **every** open report each run:
+
+```bash
+python3 scripts/flags.py list              # open reports
+python3 scripts/flags.py show <flag-id>    # the report + the question exactly as it is on the site
+```
+
+For each report, decide independently (re-solve it yourself, view the diagram, check the dot points against the syllabus .txt):
+- **Report is right:** fix the question in the source JSON under `data/papers/<course>/<paper>.json` (find it by the question `id` = `<paper-id>-NNN`, i.e. the Nth entry; or search the `ref`/text). Fix the answer, text, marks, tags or crop as needed, re-run validation. If the question is unfixable or off-syllabus, move it to the paper's `dropped` list with a reason.
+- **Report is wrong or unclear:** change nothing.
+- **Community questions** (id starting `fs-` or `community-`) live in Firestore (`fs-`) or `community-<course>.json`; fix the latter in the repo. A report on an `fs-` question cannot be edited from here: leave it open and mention it in the report.
+Then record the outcome: `python3 scripts/flags.py resolve <flag-id> "Fixed: <what changed>"` or `"No change: <why>"` (writes `data/flags_resolved.json`; the admin page then shows it as Resolved with your note). Commit it together with the fixes and push.
+
 ## 6. Report
 
 Finish with a short summary: papers indexed (questions kept / dropped per paper), queued questions solved / skipped,

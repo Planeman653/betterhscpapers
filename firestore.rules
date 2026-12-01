@@ -20,11 +20,12 @@ service cloud.firestore {
       allow read, write: if signedIn() && request.auth.uid == uid;
     }
 
-    // flagged questions — anyone signed in can flag; only admins can see and manage them
+    // flagged questions — anyone signed in can flag; reports are public (so the daily task can read them); only admins can manage them
     match /flags/{id} {
       allow create: if owns(request.resource.data) && request.resource.data.qid is string
         && request.resource.data.note.size() <= 1000;
-      allow read, update, delete: if isAdmin();
+      allow read: if true;
+      allow update, delete: if isAdmin();
     }
 
     // full community questions — public, live straight away

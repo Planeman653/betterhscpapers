@@ -24,10 +24,12 @@
 
   async function load() {
     $("list").innerHTML = `<div class="soft">Loading…</div>`;
+    const fres = await fetch("data/build/flags_resolved.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
     const [flags, subs, queue, edits, done] = await Promise.all([A.allFlags(), A.allSubmissions(), A.allQueue(), A.allOverrides(),
       fetch("data/build/queue_done.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
       fetch("data/build/queue_skipped.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : {})).catch(() => ({}))]).then((r) => { r[4]._skipped = r.pop(); return r; });
     const byNew = (a, b) => (b.created || b.updated || 0) - (a.created || a.updated || 0);
+    flags.forEach((f) => { if (fres[f._id] && f.status !== "resolved") { f.status = "resolved"; f.fnote = fres[f._id].note; } });
     D = { flags: flags.sort(byNew), subs: subs.sort(byNew), queue: queue.sort(byNew), edits: edits.sort(byNew), done };
     $("n-flags").textContent = flags.filter((f) => f.status !== "resolved").length || "";
     $("n-subs").textContent = subs.length || "";
@@ -45,7 +47,7 @@
       const list = D.flags.filter(keep).filter((f) => $("show-resolved").checked || f.status !== "resolved");
       const texts = await Promise.all(list.map((f) => questionText(f.qid, f.course)));
       html = list.map((f, i) => `<div class="a-row${f.status === "resolved" ? " resolved" : ""}">
-        <div class="a-main">${course(f.course)} · ${esc(f.label || f.qid)} <span class="tag">${esc(f.reason)}</span>${f.status === "resolved" ? ' <span class="tag live">Resolved</span>' : ""}
+        <div class="a-main">${course(f.course)} · ${esc(f.label || f.qid)} <span class="tag">${esc(f.reason)}</span>${f.status === "resolved" ? ' <span class="tag live">Resolved</span>' : ""}${f.fnote ? ` <span class="soft">${esc(f.fnote)}</span>` : ""}
           ${f.note ? `<div class="a-note">“${esc(f.note)}”</div>` : ""}<div class="soft a-meta">Reported by ${esc(f.name || "?")} · ${when(f.created)}</div>${preview(texts[i])}</div>
         <div class="a-act"><a class="btn" href="${f.course}.html#${encodeURIComponent(f.qid)}" target="_blank">View</a>
           <a class="btn" href="submit.html?edit=${encodeURIComponent(f.qid)}&course=${f.course}" target="_blank">Edit</a>
