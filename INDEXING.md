@@ -233,8 +233,8 @@ The user supplied 14 Bored of Studies (BoS) Mathematics Extension 1 trial papers
 label "Bored of Studies <year> Trial"), following §2–§4. Papers before 2019 follow the older syllabus, so expect some
 dropped parts (see the out-of-syllabus rules in §3); Advanced content goes to `"course": "advanced"`. Progress is
 recorded in `data/ledger.json` under `bos-ext1` (`python3 scripts/thsc.py mark bos-ext1 "<year>" indexed ext1-<year>-bos`).
-The bulk indexing task does these first (newest year first), one paper at a time, pushing after each; skip any year
-already marked.
+Index them newest year first, one paper at a time, pushing after each; skip any year already marked. The 3am bulk
+task does not prioritise these unless its prompt is updated to say so.
 
 ## 6. Report
 

@@ -1,0 +1,552 @@
+{
+ "id": "ext1-2025-bos",
+ "course": "extension1",
+ "school": "Bored of Studies",
+ "year": 2025,
+ "type": "Trial",
+ "indexed": "2026-12-01",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q11(f)(i)",
+   "reason": "Normal approximation to sample proportions is not in the 2024 syllabus"
+  },
+  {
+   "ref": "Q11(f)(ii)",
+   "reason": "Sample proportions and defect-rate hypothesis testing are not in the 2024 syllabus"
+  },
+  {
+   "ref": "Q14(c)(i)",
+   "reason": "Pigeonhole principle is not in the 2024 syllabus"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.5.2",
+    "12.2.5.3"
+   ],
+   "question": "The curves $C_1$ and $C_2$ are described parametrically by the position vectors $\\underset{\\sim}{r} = t^2\\underset{\\sim}{i} + 3\\underset{\\sim}{j}$ and $\\underset{\\sim}{s} = \\underset{\\sim}{i} + (t^2+2)\\underset{\\sim}{j}$ respectively.\n\nFor what value(s) of $t$ do the curves $C_1$ and $C_2$ intersect?",
+   "answer": "**C.** The curves meet when the $x$ and $y$ coordinates agree: $t^2 = 1$ and $t^2 + 2 = 3$. Both give $t = \\pm 1$.",
+   "options": [
+    "$t = -1$",
+    "$t = 1$",
+    "$t = -1, 1$",
+    "$C_1$ and $C_2$ do not intersect"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.2.1",
+    "12.3.2.12"
+   ],
+   "question": "Which of the following graphs is a primitive function of $\\dfrac{1}{\\sqrt{4x - x^2}}$?",
+   "answer": "**C.** Completing the square, $\\int\\frac{dx}{\\sqrt{4-(x-2)^2}} = \\sin^{-1}\\left(\\frac{x-2}{2}\\right) + c$.\n\nThe domain is $-1 \\leq \\frac{x-2}{2} \\leq 1 \\Rightarrow 0 \\leq x \\leq 4$, which rules out (B) and (D). The range is $-\\frac\\pi2 + c \\leq y \\leq \\frac\\pi2 + c$. No $c$ gives graph (A), but $c = -\\frac\\pi4$ gives graph (C).",
+   "options": [
+    "Graph (A)",
+    "Graph (B)",
+    "Graph (C)",
+    "Graph (D)"
+   ],
+   "correct": "C",
+   "images": [
+    "assets/img/ext1-2025-bos/q2a.png",
+    "assets/img/ext1-2025-bos/q2b.png",
+    "assets/img/ext1-2025-bos/q2c.png",
+    "assets/img/ext1-2025-bos/q2d.png"
+   ]
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.4.4",
+    "12.5.4.7"
+   ],
+   "question": "A particle moves in a straight line with velocity $v$ ms$^{-1}$ at time $t$ seconds. The diagram shows the direction field of the particle's velocity over time.\n\nSuppose that the particle was initially at rest. Which of the following best describes the particle's velocity over time?",
+   "answer": "**B.** Drawing the solution curve from $(0, 0)$ through the direction field, the gradient stays positive but flattens as the curve approaches $v = 4$.",
+   "options": [
+    "The particle's velocity increases without bound",
+    "The particle's velocity increases asymptotically to a fixed value",
+    "The particle's velocity decreases without bound",
+    "The particle's velocity decreases asymptotically to a fixed value"
+   ],
+   "correct": "B",
+   "images": [
+    "assets/img/ext1-2025-bos/q3.png"
+   ]
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.4",
+    "12.2.4.7"
+   ],
+   "question": "Consider the two vectors $\\underset{\\sim}{u} = \\lambda^3\\underset{\\sim}{i} + \\underset{\\sim}{j}$ and $\\underset{\\sim}{v} = \\lambda\\underset{\\sim}{i} + (\\lambda^2+2)\\underset{\\sim}{j}$ for some parameter $\\lambda$.\n\nWhich of the following statements is correct?",
+   "answer": "**B.** $\\underset{\\sim}{u}\\cdot\\underset{\\sim}{v} = \\lambda^4 + \\lambda^2 + 2 > 0$ for all $\\lambda$, so they are never perpendicular.\n\nFor parallel vectors we need $\\underset{\\sim}{u} = k\\underset{\\sim}{v}$: $\\lambda^3 = k\\lambda$ and $1 = k(\\lambda^2+2)$. With $\\lambda = 0$ the first equation holds for any $k$, and the second gives $k = \\frac12$. So they can be parallel.",
+   "options": [
+    "It is not possible for $\\underset{\\sim}{u} \\parallel \\underset{\\sim}{v}$ or $\\underset{\\sim}{u} \\perp \\underset{\\sim}{v}$.",
+    "It is possible for $\\underset{\\sim}{u} \\parallel \\underset{\\sim}{v}$, but not possible for $\\underset{\\sim}{u} \\perp \\underset{\\sim}{v}$.",
+    "It is not possible for $\\underset{\\sim}{u} \\parallel \\underset{\\sim}{v}$, but it is possible for $\\underset{\\sim}{u} \\perp \\underset{\\sim}{v}$.",
+    "It is possible for either $\\underset{\\sim}{u} \\parallel \\underset{\\sim}{v}$ or $\\underset{\\sim}{u} \\perp \\underset{\\sim}{v}$."
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.2.12",
+    "11.1.1.3"
+   ],
+   "question": "Which of the following equations does NOT give the same graph as the other choices?",
+   "answer": "**B.** Options (A) and (C) are the same graph: reflecting the negative $y$ values of $y=\\sin^{-1}x$ in the $x$-axis gives the same result as reflecting its positive $x$ values in the $y$-axis.\n\nFor (D): $y = \\cos^{-1}\\sqrt{1-x^2}$ with $0 \\leq y \\leq \\frac\\pi2$ gives $\\sin^2 y = x^2$, so $\\sin y = |x|$ and $y = \\sin^{-1}|x|$, which is (C).\n\nFor (B), negative $y$ values are permitted, whereas none of the other options give negative $y$ values.",
+   "options": [
+    "$y = \\left|\\sin^{-1}x\\right|$",
+    "$|y| = \\sin^{-1}x$",
+    "$y = \\sin^{-1}|x|$",
+    "$y = \\cos^{-1}\\sqrt{1-x^2}$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.1.9",
+    "11.4.1.8"
+   ],
+   "question": "Eight friends ($A_1, A_2, A_3, \\dots, A_8$) are queuing in a straight line. Two particular friends $A_1$ and $A_2$ must stand next to each other. Another pair of friends $A_3$ and $A_4$ must be arranged such that $A_3$ is always ahead of $A_4$.\n\nHow many possible ways are there to queue under these conditions?",
+   "answer": "**B.** Treat $A_1A_2$ as one object with $2!$ internal arrangements. Arranging the 7 objects gives $2\\times 7! = 10080$ ways. By symmetry, half of these have $A_3$ ahead of $A_4$, giving $5040$.",
+   "options": [
+    "2520",
+    "5040",
+    "10080",
+    "40320"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.2.4",
+    "11.3.3.2"
+   ],
+   "question": "What is the maximum value of $\\left(\\sqrt3\\sin x - \\cos x\\right)\\left(\\sin x + \\sqrt3\\cos x\\right)$?",
+   "answer": "**A.** Expanding,\n$$\\left(\\sqrt3\\sin x - \\cos x\\right)\\left(\\sin x + \\sqrt3\\cos x\\right) = \\sqrt3(\\sin^2x - \\cos^2x) + 2\\sin x\\cos x = \\sin 2x - \\sqrt3\\cos 2x.$$\nThis is $R\\sin(2x - \\alpha)$ with $R = \\sqrt{1 + 3} = 2$, so the maximum is $2$.",
+   "options": [
+    "$2$",
+    "$4$",
+    "$4 - 2\\sqrt3$",
+    "$4 + 2\\sqrt3$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.3.1",
+    "11.3.2.4"
+   ],
+   "question": "Suppose that $\\dfrac{\\sin x}{1+\\cos x} + \\dfrac{1-\\sin x}{1-\\cos x} = 1$. Which of the following is a value of $\\tan x$?",
+   "answer": "**D.** Let $t = \\tan\\frac x2$. Then $\\frac{\\sin x}{1+\\cos x} = t$ and $\\frac{1-\\sin x}{1-\\cos x} = \\frac{1 - \\frac{2t}{1+t^2}}{1 - \\frac{1-t^2}{1+t^2}} = \\frac{(1-t)^2}{2t^2}$.\n\nHence $t + \\frac{(1-t)^2}{2t^2} = 1$, giving $2t^3 + 1 - 2t + t^2 = 2t^2$, that is $2t^3 - t^2 - 2t + 1 = 0$, so $(2t - 1)(t^2 - 1) = 0$. Therefore $t = \\frac12$ or $t = \\pm1$.\n\nFor $t = \\frac12$: $\\tan x = \\frac{2t}{1-t^2} = \\frac43$. For $t = \\pm1$, $\\tan x$ is undefined. So the only listed value is $\\frac43$.",
+   "options": [
+    "$0$",
+    "$\\frac34$",
+    "$1$",
+    "$\\frac43$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.3.1",
+    "11.1.4.2"
+   ],
+   "question": "What are the solutions to $\\dfrac{\\cos 2x + 1}{\\cos 2x - \\cos x} < 1$ for $0 \\leq x \\leq 2\\pi$?",
+   "answer": "**C.** Let $c = \\cos x$. Then $\\cos 2x + 1 = 2c^2$ and $\\cos 2x - \\cos x = 2c^2 - c - 1 = (2c+1)(c-1)$.\n\nThe inequality becomes $\\frac{2c^2}{(2c+1)(c-1)} < 1$. Subtracting $1$ from both sides gives $\\frac{2c^2 - (2c^2 - c - 1)}{(2c+1)(c-1)} < 0$, that is\n$$\\frac{c + 1}{(2c+1)(c-1)} < 0.$$\nHere $c + 1 \\geq 0$, with $c + 1 = 0$ only at $x = \\pi$, where the fraction equals $0$ (not less than $0$), so $x = \\pi$ is excluded. For $c > -1$ we need $(2c+1)(c-1) < 0$, so $-\\frac12 < c < 1$. This gives $0 < x < \\frac{2\\pi}{3}$ or $\\frac{4\\pi}{3} < x < 2\\pi$.",
+   "options": [
+    "$\\frac{2\\pi}{3} < x < \\frac{4\\pi}{3}$",
+    "$0 < x < \\frac{2\\pi}{3}$ or $\\frac{2\\pi}{3} < x < \\frac{4\\pi}{3}$",
+    "$0 < x < \\frac{2\\pi}{3}$ or $\\frac{4\\pi}{3} < x < 2\\pi$",
+    "$0 < x < \\frac{2\\pi}{3}$ or $x = \\pi$ or $\\frac{4\\pi}{3} < x < 2\\pi$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.1.7",
+    "12.5.3.1"
+   ],
+   "question": "Let $P(x) = ax^3 + bx + c$ for non-zero values of $a$, $b$ and $c$. Suppose that $P(x)$ has only one real root $\\alpha$. Which of the following statements is correct?",
+   "answer": "**D.** With $a > 0$, $P(x)\\to-\\infty$ as $x\\to-\\infty$ and $P(x)\\to\\infty$ as $x\\to\\infty$. If $\\alpha < 0$ is the only real root, then $P(x) > 0$ for all $x > \\alpha$, so $\\int_\\alpha^0 P(x)\\,dx > 0$.",
+   "options": [
+    "If $a < 0$, $b > 0$ and $\\alpha > 0$ then $\\displaystyle\\int_0^\\alpha P(x)\\,dx < 0$",
+    "If $a < 0$, $b < 0$ and $\\alpha > 0$ then $\\displaystyle\\int_0^\\alpha P(x)\\,dx < 0$",
+    "If $a > 0$, $b < 0$ and $\\alpha > 0$ then $\\displaystyle\\int_0^\\alpha P(x)\\,dx > 0$",
+    "If $a > 0$, $b < 0$ and $\\alpha < 0$ then $\\displaystyle\\int_\\alpha^0 P(x)\\,dx > 0$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.2.2"
+   ],
+   "question": "Use the substitution $u = \\dfrac{\\sqrt{9-x^2}}{x}$ to find $\\displaystyle\\int\\frac{dx}{(9-x^2)^{3/2}}$.",
+   "answer": "From $u = \\frac{\\sqrt{9-x^2}}{x}$: $ux = \\sqrt{9-x^2}$ (1), so $u^2x^2 = 9 - x^2$ and $x^2 = \\frac{9}{1+u^2}$ (2). Then $9 - x^2 = \\frac{9u^2}{1+u^2}$, so\n$$(9-x^2)^{3/2} = \\frac{9u^2}{1+u^2}\\cdot ux \\quad\\Rightarrow\\quad \\frac{1}{(9-x^2)^{3/2}} = \\frac{1+u^2}{9u^3x}.$$\nDifferentiating (2): $2x\\,dx = -\\frac{18u}{(1+u^2)^2}\\,du$, so $dx = -\\frac{9u}{x(1+u^2)^2}\\,du$.\n\n$$\\int\\frac{dx}{(9-x^2)^{3/2}} = -\\int\\frac{1+u^2}{9u^3x}\\cdot\\frac{9u}{x(1+u^2)^2}\\,du = -\\int\\frac{du}{u^2x^2(1+u^2)}.$$\nUsing (2), $x^2(1+u^2) = 9$, so this is $-\\int\\frac{du}{9u^2} = \\frac{1}{9u} + c = \\frac{x}{9\\sqrt{9-x^2}} + c.$"
+  },
+  {
+   "ref": "Q11(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.2.2",
+    "11.2.2.6"
+   ],
+   "question": "Let $Q(x)$ be a polynomial with integer coefficients and $R(x)$ be a non-constant polynomial. When $P(x) = x^3 + 2x^2 + 3x + 2$ is divided by $Q(x)$, the quotient and the remainder are both $R(x)$.\n\nGiven that $P(-1) = 0$, find $Q(x)$ and $R(x)$.",
+   "answer": "$P(x) = Q(x)R(x) + R(x) = R(x)\\left[Q(x) + 1\\right]$.\n\nSince $P(-1) = 0$, $(x+1)$ is a factor, so either $R(x) = x+1$ with $Q(x)$ quadratic, or $Q(x) + 1 = x + 1$, that is $Q(x) = x$ with $R(x)$ quadratic. If $Q(x) = x$ the remainder must be constant, contradicting that $R$ is non-constant. So $R(x) = x + 1$ and $Q$ is quadratic.\n\nLet $Q(x) = ax^2 + bx + c$. Then $x^3 + 2x^2 + 3x + 2 = (x+1)(ax^2 + bx + c + 1)$. Comparing $x^3$ and constant terms: $a = 1$, $c + 1 = 2$ so $c = 1$. Comparing $x$ terms: $b + c + 1 = 3$ so $b = 1$.\n\n$R(x) = x + 1$ and $Q(x) = x^2 + x + 1$."
+  },
+  {
+   "ref": "Q11(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.1.1.1",
+    "11.4.1.13"
+   ],
+   "question": "Let $\\{a_1, a_2, a_3, \\dots, a_n\\}$ be a set of positive integers.\n\nProve by mathematical induction that for positive integer $n \\geq 2$\n$$\\binom{a_1+a_2}{a_1}\\binom{a_1+a_2+a_3}{a_1+a_2}\\cdots\\binom{a_1+a_2+\\cdots+a_n}{a_1+a_2+\\cdots+a_{n-1}} = \\frac{(a_1+a_2+\\cdots+a_n)!}{a_1!\\,a_2!\\,a_3!\\cdots a_n!}.$$",
+   "answer": "Let $S_k = a_1 + a_2 + \\cdots + a_k$.\n\n**Base case ($n = 2$):** LHS $= \\binom{a_1+a_2}{a_1} = \\frac{(a_1+a_2)!}{a_1!\\,a_2!} = $ RHS.\n\n**Inductive step:** Assume the statement is true for $n = k$ (where $k \\geq 2$):\n$$\\binom{S_2}{a_1}\\binom{S_3}{S_2}\\cdots\\binom{S_k}{S_{k-1}} = \\frac{S_k!}{a_1!\\,a_2!\\cdots a_k!}.$$\nFor $n = k+1$,\n$$\\text{LHS} = \\binom{S_2}{a_1}\\cdots\\binom{S_k}{S_{k-1}}\\binom{S_{k+1}}{S_k} = \\frac{S_k!}{a_1!\\cdots a_k!}\\times\\frac{S_{k+1}!}{S_k!\\,a_{k+1}!} = \\frac{S_{k+1}!}{a_1!\\,a_2!\\cdots a_{k+1}!} = \\text{RHS}.$$\nBy mathematical induction the statement is true for all integers $n \\geq 2$."
+  },
+  {
+   "ref": "Q11(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.2"
+   ],
+   "question": "A child runs towards a balloon launched vertically from the ground. The child's speed is $1.0$ ms$^{-1}$, whilst the balloon is rising at a speed of $0.5$ ms$^{-1}$. Let $\\theta$ be the angle of elevation from the child to the balloon.\n\nFind the rate of change of $\\theta$ when the child is $10$ metres from where the balloon was launched and the balloon is $5$ metres above the ground.",
+   "answer": "Let $x$ be the child's horizontal distance from the launch point and $h$ the balloon's height. Then $\\frac{dx}{dt} = -1$ and $\\frac{dh}{dt} = 0.5$, and $\\theta = \\tan^{-1}\\frac hx$.\n$$\\frac{d\\theta}{dt} = \\frac{1}{1 + \\frac{h^2}{x^2}}\\cdot\\frac{x\\frac{dh}{dt} - h\\frac{dx}{dt}}{x^2} = \\frac{0.5x + h}{x^2 + h^2}.$$\nWhen $x = 10$ and $h = 5$: $\\frac{d\\theta}{dt} = \\frac{5 + 5}{100 + 25} = \\dfrac{2}{25}$ radians per second.",
+   "images": [
+    "assets/img/ext1-2025-bos/q11d.png"
+   ]
+  },
+  {
+   "ref": "Q11(e)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.4.9",
+    "12.2.4.11"
+   ],
+   "question": "Let $\\ell$ be a line on the $x$-$y$ plane and $S$ be some point that does NOT lie on the line $\\ell$. Suppose that $P$ is a point such that its shortest distance to $\\ell$ is equal to its distance from $S$. Let the position vectors representing points $P$ and $S$ be $\\underset{\\sim}{p}$ and $\\underset{\\sim}{s}$ respectively. Let $A$ be some point on the line $\\ell$ represented by the position vector $\\underset{\\sim}{a}$ and $\\underset{\\sim}{n}$ be some vector that is perpendicular to $\\ell$.\n\nShow that $\\left|(\\underset{\\sim}{a} - \\underset{\\sim}{p})\\cdot\\underset{\\sim}{n}\\right| = |\\underset{\\sim}{n}|\\,|\\underset{\\sim}{s} - \\underset{\\sim}{p}|$.",
+   "answer": "Let $M$ be the point on $\\ell$ closest to $P$. Then $\\overrightarrow{PM}$ is the projection of $\\overrightarrow{PA}$ onto the direction of $\\underset{\\sim}{n}$:\n$$\\overrightarrow{PM} = \\frac{(\\underset{\\sim}{a} - \\underset{\\sim}{p})\\cdot\\underset{\\sim}{n}}{|\\underset{\\sim}{n}|^2}\\,\\underset{\\sim}{n},\\qquad\\text{so}\\qquad |PM| = \\frac{|(\\underset{\\sim}{a} - \\underset{\\sim}{p})\\cdot\\underset{\\sim}{n}|}{|\\underset{\\sim}{n}|}.$$\nSince $|PM| = |PS| = |\\underset{\\sim}{s} - \\underset{\\sim}{p}|$, we get $\\left|(\\underset{\\sim}{a}-\\underset{\\sim}{p})\\cdot\\underset{\\sim}{n}\\right| = |\\underset{\\sim}{n}|\\,|\\underset{\\sim}{s}-\\underset{\\sim}{p}|$."
+  },
+  {
+   "ref": "Q11(e)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.4.1",
+    "12.2.4.9"
+   ],
+   "question": "Suppose that $\\ell$ has the equation $x = -1$ and $S$ has the coordinates $(1, 0)$. If $P$ is a variable point $(x, y)$, show that it lies on the curve $y^2 = 4x$.",
+   "answer": "Take $\\underset{\\sim}{p} = x\\underset{\\sim}{i} + y\\underset{\\sim}{j}$, $\\underset{\\sim}{a} = -\\underset{\\sim}{i} + y_a\\underset{\\sim}{j}$, $\\underset{\\sim}{s} = \\underset{\\sim}{i}$ and $\\underset{\\sim}{n} = k\\underset{\\sim}{i}$ (horizontal, perpendicular to $x = -1$). Substituting into part (i):\n$$|(-1-x)k| = k\\left|(1-x)\\underset{\\sim}{i} - y\\underset{\\sim}{j}\\right| \\Rightarrow |1 + x| = \\sqrt{(1-x)^2 + y^2}.$$\nSquaring: $(1+x)^2 = (1-x)^2 + y^2$, so $y^2 = 4x$."
+  },
+  {
+   "ref": "Q12(a)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.2",
+    "12.2.3.6"
+   ],
+   "question": "The points $A$, $B$ and $C$ form a triangle on the $x$-$y$ plane and are represented by the position vectors $\\underset{\\sim}{a}$, $\\underset{\\sim}{b}$ and $\\underset{\\sim}{c}$ respectively. Let $P$, $Q$ and $R$ lie internally on the intervals $AB$, $BC$ and $CA$ respectively, such that for some $0 < \\lambda < 1$\n$$\\frac{\\overrightarrow{AP}}{\\overrightarrow{BP}} = \\frac{\\overrightarrow{BQ}}{\\overrightarrow{CQ}} = \\frac{\\overrightarrow{CR}}{\\overrightarrow{AR}} = \\frac{1-\\lambda}{\\lambda}.$$\n\nShow that $\\underset{\\sim}{p} = \\lambda\\underset{\\sim}{a} + (1-\\lambda)\\underset{\\sim}{b}$.",
+   "answer": "Since $\\overrightarrow{AP} = \\frac{1-\\lambda}{\\lambda}\\overrightarrow{BP}$ and $\\overrightarrow{AB} = \\overrightarrow{AP} + \\overrightarrow{PB}$, where $\\overrightarrow{PB} = -\\overrightarrow{BP}$ points the same way as $\\overrightarrow{AP}$ along $AB$, we get $\\overrightarrow{AP} = (1-\\lambda)\\overrightarrow{AB}$. So\n$$\\underset{\\sim}{p} - \\underset{\\sim}{a} = (1-\\lambda)(\\underset{\\sim}{b} - \\underset{\\sim}{a}) \\Rightarrow \\underset{\\sim}{p} = \\lambda\\underset{\\sim}{a} + (1-\\lambda)\\underset{\\sim}{b}.$$"
+  },
+  {
+   "ref": "Q12(a)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.6"
+   ],
+   "question": "Hence, show that $\\overrightarrow{AQ} + \\overrightarrow{BR} + \\overrightarrow{CP} = \\underset{\\sim}{0}$, where $\\underset{\\sim}{0} = 0\\underset{\\sim}{i} + 0\\underset{\\sim}{j}$.",
+   "answer": "By the same result on the other sides: $\\underset{\\sim}{q} = \\lambda\\underset{\\sim}{b} + (1-\\lambda)\\underset{\\sim}{c}$ and $\\underset{\\sim}{r} = \\lambda\\underset{\\sim}{c} + (1-\\lambda)\\underset{\\sim}{a}$. Then\n$$\\overrightarrow{AQ} + \\overrightarrow{BR} + \\overrightarrow{CP} = (\\underset{\\sim}{q} - \\underset{\\sim}{a}) + (\\underset{\\sim}{r} - \\underset{\\sim}{b}) + (\\underset{\\sim}{p} - \\underset{\\sim}{c}) = \\underset{\\sim}{p}+\\underset{\\sim}{q}+\\underset{\\sim}{r} - (\\underset{\\sim}{a}+\\underset{\\sim}{b}+\\underset{\\sim}{c})$$\n$$= \\lambda(\\underset{\\sim}{a}+\\underset{\\sim}{b}+\\underset{\\sim}{c}) + (1-\\lambda)(\\underset{\\sim}{a}+\\underset{\\sim}{b}+\\underset{\\sim}{c}) - (\\underset{\\sim}{a}+\\underset{\\sim}{b}+\\underset{\\sim}{c}) = \\underset{\\sim}{0}.$$"
+  },
+  {
+   "ref": "Q12(a)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.6",
+    "12.2.1.2"
+   ],
+   "question": "Explain the geometrical significance of the result in part (ii).",
+   "answer": "Since $\\overrightarrow{AQ} + \\overrightarrow{BR} + \\overrightarrow{CP} = \\underset{\\sim}{0}$, the vectors $\\overrightarrow{AQ}$, $\\overrightarrow{BR}$ and $\\overrightarrow{CP}$ can be placed head to tail to form a closed triangle (by the vector addition rule), or they are concurrent. That is, the segments $AQ$, $BR$ and $CP$ are, in effect, the sides of a triangle when translated."
+  },
+  {
+   "ref": "Q12(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.1.2.4",
+    "12.4.1.5"
+   ],
+   "question": "Let $f(x) = \\dfrac\\pi2 x - \\sin^{-1}x$.\n\nShow $f(x)$ has an inverse in the domain $-\\sqrt{1 - \\dfrac{4}{\\pi^2}} \\leq x \\leq \\sqrt{1 - \\dfrac{4}{\\pi^2}}$.",
+   "answer": "$f'(x) = \\frac\\pi2 - \\frac{1}{\\sqrt{1-x^2}}$.\n\nFor the given domain, $x^2 \\leq 1 - \\frac{4}{\\pi^2}$, so $1 - x^2 \\geq \\frac{4}{\\pi^2}$ and $\\sqrt{1-x^2} \\geq \\frac2\\pi$. Therefore $\\frac{1}{\\sqrt{1-x^2}} \\leq \\frac\\pi2$ and $f'(x) \\geq 0$, with equality only at the endpoints.\n\nSo $f(x)$ is increasing on the domain, hence one-to-one, and therefore has an inverse function."
+  },
+  {
+   "ref": "Q12(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.1.2.8",
+    "12.3.2.1"
+   ],
+   "question": "By considering the graph of $y = f(x)$ for the domain stated in part (i), sketch the graphs of $y = f^{-1}(x)$ and $y = x$ on the same set of axes.",
+   "answer": "$f'(0) = \\frac\\pi2 - 1 < 1$, so the graph of $y = f(x)$ lies below $y = x$ for $x > 0$ and above it for $x < 0$. Reflecting in $y = x$, the graph of $y = f^{-1}(x)$ lies above $y = x$ in the first quadrant and below it in the third quadrant. At the endpoints $x = \\pm\\sqrt{1 - \\frac4{\\pi^2}}$, $f'(x) = 0$, so $f^{-1}$ has a vertical tangent at the corresponding endpoints of its graph.",
+   "answer_images": [
+    "assets/img/ext1-2025-bos/a12b.png"
+   ]
+  },
+  {
+   "ref": "Q12(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.5.1.9",
+    "11.5.1.6"
+   ],
+   "question": "By considering the binomial expansion of $(x-1)^{2n} + 2nx - 1$, show that $2^{159} + 1$ is divisible by $9$.",
+   "answer": "$(x-1)^{2n} = x^{2n} - \\binom{2n}{1}x^{2n-1} + \\cdots + \\binom{2n}{2n-2}x^2 - \\binom{2n}{2n-1}x + 1$, so\n$$(x-1)^{2n} + 2nx - 1 = x^2\\left[x^{2n-2} - \\binom{2n}{1}x^{2n-3} + \\cdots + \\binom{2n}{2n-2}\\right] = x^2 P,$$\nwhere $P$ is an integer for integer $x$, since $-\\binom{2n}{2n-1}x + 2nx = 0$ and the constants $1 - 1$ cancel.\n\nLet $x = 3$ and $n = 79$: $2^{158} + 474 - 1 = 9P$. Doubling, $2^{159} + 946 = 18P$, so\n$$2^{159} + 1 = 18P - 945 = 9(2P - 105),$$\nwhich is divisible by $9$."
+  },
+  {
+   "ref": "Q12(d)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.2.1"
+   ],
+   "question": "Let $f(x) = \\dfrac{\\sin 5x}{\\sin x}$ and $g(x) = \\dfrac{\\cos 5x}{\\cos x}$.\n\nShow that $f(x) = g\\left(\\dfrac\\pi2 - x\\right)$.",
+   "answer": "$$g\\left(\\tfrac\\pi2 - x\\right) = \\frac{\\cos\\left(\\frac{5\\pi}{2} - 5x\\right)}{\\cos\\left(\\frac\\pi2 - x\\right)} = \\frac{\\cos\\left(2\\pi + \\frac\\pi2 - 5x\\right)}{\\sin x} = \\frac{\\cos\\left(\\frac\\pi2 - 5x\\right)}{\\sin x} = \\frac{\\sin 5x}{\\sin x} = f(x).$$"
+  },
+  {
+   "ref": "Q12(d)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.1.1.6"
+   ],
+   "question": "Hence, on the same set of axes, sketch the graphs of $y = f(x)$ and $y = g(x)$ for the domain $\\dfrac\\pi6 \\leq x \\leq \\dfrac\\pi3$. You do NOT need to identify any stationary points.",
+   "answer": "From part (i), $f$ and $g$ are reflections of each other in the line $x = \\frac\\pi4$ (since $g(x) = f(\\frac\\pi2 - x)$). At $x = \\frac\\pi4$, $f = g = \\frac{\\sin(5\\pi/4)}{\\sin(\\pi/4)} = -1$, giving an intersection at $\\left(\\frac\\pi4, -1\\right)$.\n\nAt the ends: $f\\left(\\frac\\pi6\\right) = 1$, $g\\left(\\frac\\pi6\\right) = -1$, $f\\left(\\frac\\pi3\\right) = -1$ and $g\\left(\\frac\\pi3\\right) = 1$.",
+   "answer_images": [
+    "assets/img/ext1-2025-bos/a12d.png"
+   ]
+  },
+  {
+   "ref": "Q12(d)(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.3.1",
+    "11.3.2.4"
+   ],
+   "question": "Find the area between the curves $y = f(x)$ and $y = g(x)$ for the domain $\\dfrac\\pi6 \\leq x \\leq \\dfrac\\pi3$.",
+   "answer": "By the symmetry about $x = \\frac\\pi4$ and the intersection there,\n$$A = 2\\int_{\\pi/6}^{\\pi/4}\\left[f(x) - g(x)\\right]dx = 2\\int_{\\pi/6}^{\\pi/4}\\frac{\\sin 5x\\cos x - \\cos 5x\\sin x}{\\sin x\\cos x}\\,dx = 2\\int_{\\pi/6}^{\\pi/4}\\frac{\\sin 4x}{\\frac12\\sin 2x}\\,dx.$$\nUsing $\\sin 4x = 2\\sin 2x\\cos 2x$:\n$$A = 8\\int_{\\pi/6}^{\\pi/4}\\cos 2x\\,dx = 4\\left[\\sin 2x\\right]_{\\pi/6}^{\\pi/4} = 4\\left(1 - \\frac{\\sqrt3}{2}\\right) = 4 - 2\\sqrt3\\text{ square units}.$$"
+  },
+  {
+   "ref": "Q13(a)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.6.4",
+    "11.3.3.1"
+   ],
+   "question": "Particle $A$ is launched at an acute angle of $2\\theta$ to the horizontal with an initial speed of $u$ ms$^{-1}$. After $T$ seconds, another particle $B$ is launched at angle of $\\theta$ also with an initial speed of $u$ ms$^{-1}$.\n\nThe displacement vector of particle $B$ for $t \\geq T$ is given by\n$$\\underset{\\sim}{r} = u(t-T)\\cos\\theta\\,\\underset{\\sim}{i} + \\left[u(t-T)\\sin\\theta - \\frac{g(t-T)^2}{2}\\right]\\underset{\\sim}{j},\\quad\\text{(Do NOT prove this)}$$\nwhere $g$ is the acceleration due to gravity in ms$^{-2}$.\n\nExplain why particles $A$ and $B$ will not collide if $T = 0$.",
+   "answer": "With $T = 0$, the particles are launched together and\n$$\\underset{\\sim}{r}_A = ut\\cos2\\theta\\,\\underset{\\sim}{i} + \\left(ut\\sin2\\theta - \\tfrac{gt^2}{2}\\right)\\underset{\\sim}{j},\\qquad \\underset{\\sim}{r}_B = ut\\cos\\theta\\,\\underset{\\sim}{i} + \\left(ut\\sin\\theta - \\tfrac{gt^2}{2}\\right)\\underset{\\sim}{j}.$$\nFor a collision the $x$ coordinates must agree: $\\cos2\\theta = \\cos\\theta$ (for $t > 0$), so $2\\cos^2\\theta - \\cos\\theta - 1 = 0$, that is $(2\\cos\\theta + 1)(\\cos\\theta - 1) = 0$ and $\\cos\\theta = -\\frac12$ or $1$. Neither is possible for an acute $\\theta$, so the particles cannot collide."
+  },
+  {
+   "ref": "Q13(a)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.2.6.5",
+    "12.2.6.7"
+   ],
+   "question": "Show that if the particles collide then $T = \\dfrac{2u\\sin\\theta}{g(\\cos\\theta + \\cos2\\theta)}$.",
+   "answer": "Let the collision be at time $t_c$. Equating $x$ coordinates:\n$$ut_c\\cos2\\theta = u(t_c - T)\\cos\\theta \\Rightarrow t_c = \\frac{T\\cos\\theta}{\\cos\\theta - \\cos2\\theta}.$$\nEquating $y$ coordinates:\n$$ut_c\\sin2\\theta - \\frac{gt_c^2}{2} = u(t_c - T)\\sin\\theta - \\frac{g(t_c-T)^2}{2} \\Rightarrow t_c = \\frac{uT\\sin\\theta + \\frac{gT^2}{2}}{gT + u(\\sin\\theta - \\sin2\\theta)}.$$\nEquate the two expressions and cancel $T > 0$:\n$$\\frac{\\cos\\theta}{\\cos\\theta - \\cos2\\theta} = \\frac{u\\sin\\theta + \\frac{gT}{2}}{gT + u(\\sin\\theta - \\sin2\\theta)}.$$\nCross-multiplying and simplifying:\n$$gT\\cos\\theta + u\\cos\\theta(\\sin\\theta - \\sin2\\theta) = (\\cos\\theta - \\cos2\\theta)\\left(u\\sin\\theta + \\tfrac{gT}{2}\\right)$$\n$$\\frac{gT}{2}(\\cos\\theta + \\cos2\\theta) = u(\\sin2\\theta\\cos\\theta - \\sin\\theta\\cos2\\theta) = u\\sin(2\\theta - \\theta) = u\\sin\\theta,$$\nso $T = \\dfrac{2u\\sin\\theta}{g(\\cos\\theta + \\cos2\\theta)}$."
+  },
+  {
+   "ref": "Q13(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.2"
+   ],
+   "question": "Using the result $\\sin A\\sin B = \\dfrac12\\left[\\cos(A-B) - \\cos(A+B)\\right]$, show that\n$$\\sin5^\\circ + \\sin10^\\circ + \\sin15^\\circ + \\cdots + \\sin175^\\circ = \\tan87.5^\\circ.$$",
+   "answer": "Multiply each term by $\\sin5^\\circ$ and apply the given result:\n$$\\sin5^\\circ\\sin5^\\circ = \\tfrac12[\\cos0^\\circ - \\cos10^\\circ],\\quad \\sin10^\\circ\\sin5^\\circ = \\tfrac12[\\cos5^\\circ - \\cos15^\\circ],\\ \\ \\dots,\\ \\ \\sin175^\\circ\\sin5^\\circ = \\tfrac12[\\cos170^\\circ - \\cos180^\\circ].$$\nSumming, the terms telescope:\n$$\\tfrac12\\left[\\cos0^\\circ + \\cos5^\\circ - \\cos175^\\circ - \\cos180^\\circ\\right] = \\tfrac12\\left[1 + 2\\cos5^\\circ + 1\\right] = 1 + \\cos5^\\circ = 1 - \\cos175^\\circ = 2\\sin^287.5^\\circ,$$\nusing $\\cos(180^\\circ - x) = -\\cos x$.\n\nHence, using $\\sin(180^\\circ - x) = \\sin x$,\n$$\\sin5^\\circ + \\sin10^\\circ + \\cdots + \\sin175^\\circ = \\frac{2\\sin^287.5^\\circ}{\\sin175^\\circ} = \\frac{2\\sin^287.5^\\circ}{2\\sin87.5^\\circ\\cos87.5^\\circ} = \\tan87.5^\\circ.",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q13(c)(i)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.4.13",
+    "12.5.4.15"
+   ],
+   "question": "A biological reserve of animals has a population of $P$ at time $t$. The reserve initially has a population of $P_0$ and is modelled by the differential equation\n$$\\frac{dP}{dt} = rP\\left(1 - \\frac PK\\right) - H$$\nwhere $r$, $K$ and $H$ are positive constants such that $H < \\dfrac{rK}{4}$.\n\nLet $\\alpha$ and $\\beta$ be the real solutions of $\\dfrac{dP}{dt} = 0$, and suppose that $\\alpha < P_0 < \\dfrac{\\alpha+\\beta}{2}$.\n\nFind the solution to the differential equation for $\\alpha < P < \\beta$ in terms of $\\alpha$, $\\beta$, $P_0$, $r$ and $K$.",
+   "answer": "$\\frac{dP}{dt} = -\\frac rKP^2 + rP - H$ is a quadratic in $P$ with roots $\\alpha$ and $\\beta$, so $\\frac{dP}{dt} = \\frac rK(P - \\alpha)(\\beta - P)$. Separating variables and using partial fractions,\n$$\\frac{1}{\\beta - \\alpha}\\int\\left(\\frac{1}{P - \\alpha} + \\frac{1}{\\beta - P}\\right)dP = \\int\\frac rK\\,dt$$\n$$\\frac{1}{\\beta-\\alpha}\\ln\\frac{P - \\alpha}{\\beta - P} = \\frac{rt}{K} + C \\quad(\\alpha < P < \\beta).$$\nAt $t = 0$: $C = \\frac{1}{\\beta-\\alpha}\\ln\\frac{P_0 - \\alpha}{\\beta - P_0}$. Hence\n$$\\frac{(P-\\alpha)(\\beta - P_0)}{(\\beta - P)(P_0 - \\alpha)} = e^{\\frac{rt}{K}(\\beta-\\alpha)}.$$\nSolving for $P$:\n$$P = \\frac{\\alpha(\\beta - P_0)e^{-\\frac{rt}{K}(\\beta-\\alpha)} + \\beta(P_0 - \\alpha)}{(\\beta - P_0)e^{-\\frac{rt}{K}(\\beta-\\alpha)} + (P_0 - \\alpha)}.$$"
+  },
+  {
+   "ref": "Q13(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.3",
+    "12.5.4.16"
+   ],
+   "question": "Given the initial population $P_0$, sketch the graph of $\\dfrac{dP}{dt}$ as a function of $P$, showing intercepts and restrictions (if any).",
+   "answer": "From part (i), as $t\\to\\infty$, $P \\to \\beta$ (since $e^{-\\frac{rt}{K}(\\beta-\\alpha)}\\to0$). Since $P_0 < \\frac{\\alpha+\\beta}{2} < \\beta$, $P$ increases from $P_0$ towards $\\beta$, so the domain of the graph is restricted to $P_0 \\leq P < \\beta$.\n\n$\\frac{dP}{dt} = -\\frac rK(P-\\alpha)(P-\\beta)$ is a concave-down parabola with a maximum at $P = \\frac{\\alpha+\\beta}{2}$. Since $P_0$ lies to the left of this maximum, the graph starts at $(P_0, \\frac{dP}{dt}|_{P_0})$ on the left side of the turning point, rises to the maximum at $P = \\frac{\\alpha+\\beta}{2}$, then falls to the intercept at $P = \\beta$ (not reached).",
+   "answer_images": [
+    "assets/img/ext1-2025-bos/a13c.png"
+   ]
+  },
+  {
+   "ref": "Q13(c)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.4.16"
+   ],
+   "question": "Show that if $H > \\dfrac{rK}{4}$ instead, then the population will eventually become extinct, that is, when $t\\to\\infty$ then $P\\to0$.",
+   "answer": "$\\frac{dP}{dt} = -\\frac rKP^2 + rP - H$ is a quadratic in $P$ with negative leading coefficient. Its discriminant is\n$$\\Delta = r^2 - 4\\left(-\\frac rK\\right)(-H) = r^2 - \\frac{4rH}{K}.$$\nIf $H > \\frac{rK}{4}$ then $\\frac{4rH}{K} > r^2$, so $\\Delta < 0$ and $\\frac{dP}{dt}$ is negative definite. Hence the population always decreases from $P_0$. With no stationary points, it keeps decreasing until it reaches zero, so the population becomes extinct."
+  },
+  {
+   "ref": "Q14(a)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.2.3"
+   ],
+   "question": "It can be shown that $\\sin\\dfrac{3\\pi}{10} = \\dfrac{\\sqrt5 + 1}{4}$. (Do NOT prove this)\n\nDeduce that $\\cos\\dfrac{3\\pi}{10} = \\dfrac{\\sqrt{10 - 2\\sqrt5}}{4}$.",
+   "answer": "$$\\cos^2\\frac{3\\pi}{10} = 1 - \\frac{(\\sqrt5+1)^2}{16} = \\frac{16 - 6 - 2\\sqrt5}{16} = \\frac{10 - 2\\sqrt5}{16}.$$\nSince $\\cos\\frac{3\\pi}{10} > 0$, $\\cos\\frac{3\\pi}{10} = \\frac{\\sqrt{10-2\\sqrt5}}{4}$."
+  },
+  {
+   "ref": "Q14(a)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.2.3"
+   ],
+   "question": "Hence, show that $\\sin\\dfrac{3\\pi}{5} = \\dfrac{\\sqrt{10 + 2\\sqrt5}}{4}$.",
+   "answer": "$$\\sin\\frac{3\\pi}{5} = 2\\sin\\frac{3\\pi}{10}\\cos\\frac{3\\pi}{10} = 2\\cdot\\frac{\\sqrt5+1}{4}\\cdot\\frac{\\sqrt{10-2\\sqrt5}}{4} = \\frac{(\\sqrt5+1)\\sqrt{10 - 2\\sqrt5}}{8}.$$\nBringing $\\sqrt5 + 1$ inside the root: $(\\sqrt5+1)^2 = 6 + 2\\sqrt5$, so\n$$\\frac{\\sqrt{(6+2\\sqrt5)(10-2\\sqrt5)}}{8} = \\frac{\\sqrt{4(3+\\sqrt5)(5-\\sqrt5)}}{8} = \\frac{\\sqrt{(3+\\sqrt5)(5-\\sqrt5)}}{4} = \\frac{\\sqrt{15 - 3\\sqrt5 + 5\\sqrt5 - 5}}{4} = \\frac{\\sqrt{10+2\\sqrt5}}{4}.$$"
+  },
+  {
+   "ref": "Q14(b)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.1.1",
+    "11.2.2.6"
+   ],
+   "question": "The polynomial $P(x) = 16x^5 - 20x^3 + 5x + 1$ has two double roots.\n\nBy considering the roots of $P'(x)$, find the exact values of the roots of $P(x)$. Express these roots in the form $a + b\\sqrt c$ for rational values of $a$, $b$ and $c$.",
+   "answer": "A double root satisfies $P(x) = 0$ and $P'(x) = 0$. $P'(x) = 80x^4 - 60x^2 + 5 = 5(16x^4 - 12x^2 + 1)$.\n\nSolving $16x^4 - 12x^2 + 1 = 0$: $x^2 = \\frac{12\\pm\\sqrt{144 - 64}}{32} = \\frac{3\\pm\\sqrt5}{8}$. Since $(\\sqrt5\\pm1)^2 = 6\\pm2\\sqrt5$, we have $x^2 = \\frac{(\\sqrt5\\pm1)^2}{16}$, so $x = \\pm\\frac{\\sqrt5\\pm1}{4}$.\n\nTesting these in $P(x)$: $P\\left(\\frac{\\sqrt5+1}{4}\\right) = 0$, $P\\left(\\frac{1-\\sqrt5}{4}\\right) = 0$, $P\\left(\\frac{\\sqrt5-1}{4}\\right) = 2$ and $P\\left(-\\frac{\\sqrt5+1}{4}\\right) = 2$. So the double roots are $\\frac14 \\pm \\frac14\\sqrt5$.\n\nLet the remaining root be $\\alpha$. By the factor theorem $16x^5 - 20x^3 + 5x + 1 = 16(x-\\alpha)\\left(x - \\frac{1+\\sqrt5}{4}\\right)^2\\left(x - \\frac{1-\\sqrt5}{4}\\right)^2$. Letting $x = 0$: $1 = 16(-\\alpha)\\left(\\frac{1+\\sqrt5}{4}\\right)^2\\left(\\frac{1-\\sqrt5}{4}\\right)^2 = -16\\alpha\\cdot\\frac{1}{16}$, so $\\alpha = -1$.\n\nThe roots of $P(x)$ are $\\frac14 \\pm \\frac14\\sqrt5$ (each a double root) and $-1$."
+  },
+  {
+   "ref": "Q14(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.3.1",
+    "11.3.2.1"
+   ],
+   "question": "By finding the solutions to $P(\\sin\\theta) = 0$, show that $\\sin\\dfrac\\pi{10} = \\dfrac{\\sqrt5 - 1}{4}$.\n\nYou may assume without proof that $\\sin5\\theta = 16\\sin^5\\theta - 20\\sin^3\\theta + 5\\sin\\theta$ and use the result(s) given in part (a).",
+   "answer": "$P(\\sin\\theta) = 0 \\iff \\sin5\\theta = -1$. For $0 \\leq \\theta \\leq 2\\pi$, $5\\theta = \\frac{3\\pi}{2}, \\frac{7\\pi}{2}, \\frac{11\\pi}{2}, \\frac{15\\pi}{2}, \\frac{19\\pi}{2}$, so $\\theta = \\frac{3\\pi}{10}, \\frac{7\\pi}{10}, \\frac{11\\pi}{10}, \\frac{15\\pi}{10}, \\frac{19\\pi}{10}$.\n\nSince $\\sin(\\pi - x) = \\sin x$, $\\sin\\frac{3\\pi}{10} = \\sin\\frac{7\\pi}{10}$. Since $\\sin\\frac{11\\pi}{10} = -\\sin\\frac\\pi{10} = \\sin\\frac{19\\pi}{10}$, those two also coincide. The distinct values of $\\sin\\theta$ are therefore $\\sin\\frac{3\\pi}{10}$, $\\sin\\frac{11\\pi}{10}$ and $\\sin\\frac{15\\pi}{10} = -1$.\n\nThese are the three distinct roots of $P$ from part (b)(i). From part (a), $\\sin\\frac{3\\pi}{10} = \\frac{\\sqrt5+1}{4}$, so $\\sin\\frac{11\\pi}{10} = \\frac{1-\\sqrt5}{4}$. Since $\\sin\\frac{11\\pi}{10} = -\\sin\\frac\\pi{10}$, we get $\\sin\\frac\\pi{10} = \\frac{\\sqrt5-1}{4}$."
+  },
+  {
+   "ref": "Q14(b)(iii)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.4.2.3",
+    "11.2.2.6"
+   ],
+   "question": "Hence, using the results in part (a), show that\n$$\\int_0^{\\pi/2}\\sqrt{\\frac{1 + \\sin5x}{1+\\sin x}}\\,dx = \\frac{20-\\pi}{10} - \\sqrt{\\frac{25 - 11\\sqrt5}{2}}.$$",
+   "answer": "From the factor theorem, with $s = \\sin\\theta$: $1 + \\sin5\\theta = 16\\left(s - \\sin\\frac{3\\pi}{10}\\right)^2\\left(s + \\sin\\frac\\pi{10}\\right)^2(s+1)$, so\n$$\\sqrt{\\frac{1+\\sin5x}{1+\\sin x}} = 4\\left|\\left(\\sin x - \\sin\\tfrac{3\\pi}{10}\\right)\\left(\\sin x + \\sin\\tfrac\\pi{10}\\right)\\right|.$$\nExpanding using $\\sin\\frac{3\\pi}{10} - \\sin\\frac\\pi{10} = \\frac12$ and $\\sin\\frac{3\\pi}{10}\\sin\\frac\\pi{10} = \\frac{5-1}{16} = \\frac14$:\n$$4\\left(\\sin^2x - \\tfrac12\\sin x - \\tfrac14\\right) = 4\\sin^2x - 2\\sin x - 1 = -2\\cos2x - 2\\sin x + 1.$$\nFor $0 \\leq x < \\frac{3\\pi}{10}$, $\\sin x < \\sin\\frac{3\\pi}{10}$, so the bracket is negative and the absolute value gives $2\\cos2x + 2\\sin x - 1$. For $\\frac{3\\pi}{10} \\leq x \\leq \\frac\\pi2$ the expression is non-negative: $-2\\cos2x - 2\\sin x + 1$.\n\n$$\\int_0^{\\pi/2}\\!\\!\\sqrt{\\cdot}\\,dx = \\int_0^{3\\pi/10}\\!(2\\cos2x + 2\\sin x - 1)\\,dx + \\int_{3\\pi/10}^{\\pi/2}\\!(-2\\cos2x - 2\\sin x + 1)\\,dx.$$\nUsing the antiderivative $F(x) = \\sin2x - 2\\cos x - x$:\n$$= \\left[F\\right]_0^{3\\pi/10} - \\left[F\\right]_{3\\pi/10}^{\\pi/2} = 2F\\left(\\tfrac{3\\pi}{10}\\right) - F(0) - F\\left(\\tfrac\\pi2\\right) = 2\\sin\\tfrac{3\\pi}{5} - 4\\cos\\tfrac{3\\pi}{10} - \\tfrac{3\\pi}{5} + 2 + \\tfrac\\pi2$$\n$$= \\frac{\\sqrt{10+2\\sqrt5}}{2} - \\sqrt{10-2\\sqrt5} + \\frac{20-\\pi}{10}.$$\nLet $a = \\sqrt{10-2\\sqrt5} - \\frac{\\sqrt{10+2\\sqrt5}}{2} > 0$. Then, since $\\sqrt{(10-2\\sqrt5)(10+2\\sqrt5)} = \\sqrt{80} = 4\\sqrt5$,\n$$a^2 = (10 - 2\\sqrt5) - 4\\sqrt5 + \\frac{10+2\\sqrt5}{4} = \\frac{25 - 11\\sqrt5}{2}.$$\nSo $a = \\sqrt{\\frac{25-11\\sqrt5}{2}}$ and the integral equals $\\frac{20-\\pi}{10} - \\sqrt{\\frac{25-11\\sqrt5}{2}}$."
+  },
+  {
+   "ref": "Q14(c)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "11.4.1.18",
+    "11.4.1.17"
+   ],
+   "question": "A running team has $23$ distinct runners represented in the following categories:\n- $10$ represented in short distance\n- $12$ represented in middle distance\n- $8$ represented in long distance\n\nThere are $4$ runners who can represent either short or middle distance categories and $3$ runners who can represent either middle or long distance categories.\n\nDuring the year, the running team participates in multiple events that require them to form relay groups, with each relay group consisting of $6$ distinct runners chosen from the team of $23$.\n\nSuppose that the relay group must be made up of $2$ short distance runners, $2$ middle distance runners and $2$ long distance runners. Each runner can only represent one category per relay group.\n\nFind the total number of possible relay groups that can be formed.",
+   "answer": "Split the runners into $6$ short-only, $5$ middle-only, $5$ long-only, $4$ short/middle (SM) and $3$ middle/long (ML).\n\nLet $a$ and $b$ be the numbers of SM runners placed in short and in middle, and $c$ and $d$ the numbers of ML runners placed in middle and in long. Then the remaining places are filled by $2-a$ short-only, $2-b-c$ middle-only and $2-d$ long-only runners, giving\n$$\\sum\\binom4a\\binom{4-a}{b}\\binom3c\\binom{3-c}{d}\\binom{6}{2-a}\\binom{5}{2-b-c}\\binom{5}{2-d},$$\nsummed over all $a, b, c, d \\geq 0$ with $a+b \\leq 4$, $c+d \\leq 3$, $a \\leq 2$, $d \\leq 2$, $b + c \\leq 2$. (For example $a=b=c=d=0$ contributes $\\binom62\\binom52\\binom52 = 1500$.)\n\nThe total is **62736**.\n\n*Note:* the paper's solutions give $62433$, using $83160 - 11088 - 10395 + 756$. Their Scenario 1 and 2 counts double count selections in which two different SM (or ML) runners are each used twice, so that answer is incorrect. A brute-force enumeration confirms $62736$."
+  }
+ ]
+}
