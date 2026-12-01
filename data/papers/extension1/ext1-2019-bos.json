@@ -1,0 +1,550 @@
+{
+ "id": "ext1-2019-bos",
+ "course": "extension1",
+ "school": "Bored of Studies",
+ "year": 2019,
+ "type": "Trial",
+ "indexed": "2026-12-01",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q1",
+   "reason": "Not in 2024 syllabus: internal and external division of an interval in a ratio"
+  },
+  {
+   "ref": "Q11(b)(i)",
+   "reason": "Not in 2024 syllabus: tangents to the parabola $x^2 = 4ay$ and its parametric form"
+  },
+  {
+   "ref": "Q11(b)(ii)",
+   "reason": "Not in 2024 syllabus: tangents to the parabola $x^2 = 4ay$ and its parametric form"
+  },
+  {
+   "ref": "Q11(b)(iii)",
+   "reason": "Not in 2024 syllabus: tangents to the parabola $x^2 = 4ay$ and its parametric form"
+  },
+  {
+   "ref": "Q11(d)",
+   "reason": "Not in 2024 syllabus: Newton's method"
+  },
+  {
+   "ref": "Q14(b)(i)",
+   "reason": "Not in 2024 syllabus: circle geometry (angles in the same segment, cyclic quadrilaterals, similar triangles on circles)"
+  },
+  {
+   "ref": "Q14(b)(ii)",
+   "reason": "Not in 2024 syllabus: circle geometry (angles in the same segment, cyclic quadrilaterals, similar triangles on circles)"
+  },
+  {
+   "ref": "Q14(b)(iii)",
+   "reason": "Not in 2024 syllabus: circle geometry (angles in the same segment, cyclic quadrilaterals, similar triangles on circles)"
+  },
+  {
+   "ref": "Q14(b)(iv)",
+   "reason": "Not in 2024 syllabus: circle geometry (angles in the same segment, cyclic quadrilaterals, similar triangles on circles)"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.5",
+    "12.5.2.4"
+   ],
+   "question": "A population is modelled based on the differential equation $\\dfrac{dN}{dt} = k(N - b)$, where $k$ and $b$ are constants, and $N$ is the size of the population at time $t$.\n\nWhich of the following is NOT a possible solution to the differential equation, given some constant $a$?",
+   "answer": "**B.** The solutions of $\\frac{dN}{dt} = k(N-b)$ are $N = b + Ae^{kt}$ for any constant $A$ (including $A = 0$, which gives $N = b$). Options (A), (C) and (D) have this form. Differentiating (B) gives $\\frac{dN}{dt} = kae^{kt}$, but $k(N - b) = k(ae^{kt} - 2b) \\neq kae^{kt}$ in general, so (B) is not a solution.",
+   "options": [
+    "$N = ae^{kt} + b$",
+    "$N = ae^{kt} - b$",
+    "$N = b - ae^{kt}$",
+    "$N = b$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.5"
+   ],
+   "question": "Consider the trigonometric equation\n$$\\frac{2\\tan x}{1 + \\tan^2x} = \\cos2x.$$\nWhich of the following best represents the general solution to the equation for some integer $n$?",
+   "answer": "**C.** With $t = \\tan x$, the $t$-formula gives $\\frac{2t}{1+t^2} = \\sin2x$. The equation becomes $\\sin2x = \\cos2x$, i.e. $\\tan2x = 1$, so $2x = n\\pi + \\frac\\pi4$ and $x = \\frac{n\\pi}{2} + \\frac\\pi8$.",
+   "course": "extension2",
+   "options": [
+    "$\\dfrac{n\\pi}{2} + \\dfrac\\pi4$",
+    "$\\dfrac{n\\pi}{4} + \\dfrac\\pi4$",
+    "$\\dfrac{n\\pi}{2} + \\dfrac\\pi8$",
+    "$\\dfrac{n\\pi}{4} + \\dfrac\\pi8$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.4.3",
+    "11.1.4.2"
+   ],
+   "question": "Which of the following best describes the set of solutions to the inequality below?\n$$|x - 1| < \\frac{1}{x-1}$$",
+   "answer": "**A.** Since $|x-1| \\geq 0$, the inequality needs $\\frac{1}{x-1} > 0$, so $x > 1$. Then $|x - 1| = x - 1$ and the inequality becomes $(x-1)^2 < 1$, so $0 < x < 2$. With $x > 1$, the solution is $1 < x < 2$.",
+   "options": [
+    "$1 < x < 2$",
+    "$0 < x < 2$",
+    "$x < 0$ or $x > 1$",
+    "$x < 0$ or $1 < x < 2$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.2.5",
+    "11.2.2.2"
+   ],
+   "question": "A polynomial $P(x)$ has remainder $x + 3$ when divided by $x^2 + 2x + 1$ and satisfies $P(-1) = 2$.\n\nWhich of the following is NOT a possible remainder when $P(x)$ is divided by $(x+1)^3$?",
+   "answer": "**A.** Write $P(x) = (x+1)^3Q(x) + R(x)$ where $R(x) = ax^2 + bx + c$ has degree at most $2$. Then $P(-1) = R(-1) = a - b + c = 2$. Checking each option:\n\n- (B) $x + 3$: $0 - 1 + 3 = 2$ ✓\n- (C) $3x^2 + 7x + 6$: $3 - 7 + 6 = 2$ ✓\n- (D) $4x^2 + 9x + 7$: $4 - 9 + 7 = 2$ ✓\n- (A) $5x + 2$: $0 - 5 + 2 = -3 \\neq 2$ ✗",
+   "options": [
+    "$5x + 2$",
+    "$x + 3$",
+    "$3x^2 + 7x + 6$",
+    "$4x^2 + 9x + 7$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.2.1",
+    "11.2.2.5"
+   ],
+   "question": "Given that $x^2 - 2x + 2$ is a factor of $x^4 + 4$, what is $\\displaystyle\\int_{-1}^1\\frac{(x+1)^2 + 1}{x^4 + 4}\\,dx$?",
+   "answer": "**B.** The other factor of $x^4 + 4$ is $x^2 + 2x + 2$, and $(x+1)^2 + 1 = x^2 + 2x + 2$. So\n$$\\int_{-1}^1\\frac{x^2+2x+2}{(x^2+2x+2)(x^2-2x+2)}\\,dx = \\int_{-1}^1\\frac{dx}{(x-1)^2+1} = \\Big[\\tan^{-1}(x-1)\\Big]_{-1}^1 = 0 - \\tan^{-1}(-2) = \\tan^{-1}2.$$",
+   "options": [
+    "$\\tan^{-1}\\dfrac12$",
+    "$\\tan^{-1}(2)$",
+    "$\\dfrac\\pi4$",
+    "$\\dfrac\\pi2$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.2.2"
+   ],
+   "question": "Which of the following integrals is equivalent to\n$$\\int_{-2}^{-1}\\frac{(x^2-1)^{3/2}}{x}\\,dx$$\nafter applying the substitution $x = \\sec\\theta$?",
+   "answer": "**C.** With $x = \\sec\\theta$: $x = -1$ gives $\\theta = \\pi$, and $x = -2$ gives $\\theta = \\frac{2\\pi}{3}$ or $\\frac{4\\pi}{3}$ (this rules out (A) and (D)). On $-2 \\leq x \\leq -1$ the integrand $\\frac{(x^2-1)^{3/2}}{x}$ is $\\leq 0$, so the integral is negative. Since $\\tan^4\\theta \\geq 0$, the lower limit must be greater than the upper limit, which holds only in (C), where $\\int_{4\\pi/3}^{\\pi}\\tan^4\\theta\\,d\\theta < 0$.",
+   "options": [
+    "$\\displaystyle\\int_{\\pi/3}^{\\pi}\\tan^4\\theta\\,d\\theta$",
+    "$\\displaystyle\\int_{2\\pi/3}^{\\pi}\\tan^4\\theta\\,d\\theta$",
+    "$\\displaystyle\\int_{4\\pi/3}^{\\pi}\\tan^4\\theta\\,d\\theta$",
+    "$\\displaystyle\\int_{5\\pi/3}^{\\pi}\\tan^4\\theta\\,d\\theta$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.1.7",
+    "11.4.1.14"
+   ],
+   "question": "The coefficient of $x^k$ in the binomial expansion of $(1 - x)^n$ for positive odd integers $n$ is $1 + 2 + 3 + \\cdots + (n-1)$. What is the value of $k$?",
+   "answer": "**B.** The coefficient of $x^k$ is $\\binom nk(-1)^k$. Since $1 + 2 + \\cdots + (n-1) = \\frac{n(n-1)}{2} = \\binom n2$, the candidates are $k = 2$ and $k = n - 2$. For $k = n-2$ with $n$ odd, the coefficient is $\\binom n{n-2}(-1)^{n-2} = -\\binom n2$, which is negative. For $k = 2$ the coefficient is $+\\binom n2$. So $k = 2$.",
+   "options": [
+    "$1$",
+    "$2$",
+    "$n - 1$",
+    "$n - 2$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.1.18",
+    "11.4.1.17"
+   ],
+   "question": "Suppose that $2n$ students sitting the BoS Trial exam can completely fill two rows in the exam room. Each row contains $n$ students. There are two different versions of the exam. The exam papers are to be distributed such that no adjacent student (left/right or front/back) has the same version of the exam.\n\nHow many ways can be the students and exams be arranged in this way?",
+   "answer": "**D.** There are no restrictions on how the students are seated, so there are $(2n)!$ seating arrangements. Once seated, the exam versions must alternate in a chessboard pattern, and there are $2$ such patterns (which version goes in the first seat). The total is $2\\times(2n)!$.",
+   "options": [
+    "$(n!)^2$",
+    "$2\\times(n!)^2$",
+    "$(2n)!$",
+    "$2\\times(2n)!$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.3.3",
+    "12.3.1.3"
+   ],
+   "question": "The graph of $y = \\sin^{-1}\\sqrt x$ is increasing in the domain $0 < x < 1$. What is the value of the following definite integral?\n$$\\int_0^1\\sin^{-1}\\sqrt x\\,dx$$",
+   "answer": "**B.** The curve $y = \\sin^{-1}\\sqrt x$ has range $0 \\leq y \\leq \\frac\\pi2$ for $0 \\leq x \\leq 1$. The area under the curve ($A_1$) plus the area between the curve and the $y$-axis ($A_2$) is the rectangle of area $1 \\times \\frac\\pi2$. Now $x = \\sin^2y$, so\n$$A_2 = \\int_0^{\\pi/2}\\sin^2y\\,dy = \\frac12\\int_0^{\\pi/2}(1 - \\cos2y)\\,dy = \\frac12\\left[y - \\frac{\\sin2y}{2}\\right]_0^{\\pi/2} = \\frac\\pi4.$$\nHence $A_1 = \\int_0^1\\sin^{-1}\\sqrt x\\,dx = \\frac\\pi2 - \\frac\\pi4 = \\frac\\pi4$.",
+   "options": [
+    "$\\dfrac\\pi8$",
+    "$\\dfrac\\pi4$",
+    "$\\dfrac\\pi2$",
+    "$\\pi$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.2.2",
+    "11.3.2.1"
+   ],
+   "question": "Suppose that $\\alpha$, $\\beta$ and $\\gamma$ are angles such that\n$$\\frac{\\sin\\alpha + \\sin\\beta + \\sin\\gamma}{\\sin(\\alpha+\\beta+\\gamma)} = \\frac{\\cos\\alpha + \\cos\\beta + \\cos\\gamma}{\\cos(\\alpha+\\beta+\\gamma)}.$$\nShow that $\\sin(\\alpha+\\beta) + \\sin(\\beta+\\gamma) + \\sin(\\alpha+\\gamma) = 0$.",
+   "answer": "Cross-multiplying, $(\\cos\\alpha + \\cos\\beta + \\cos\\gamma)\\sin(\\alpha+\\beta+\\gamma) - (\\sin\\alpha + \\sin\\beta + \\sin\\gamma)\\cos(\\alpha+\\beta+\\gamma) = 0$.\n\nUsing $\\sin(A - B) = \\sin A\\cos B - \\cos A\\sin B$ with $A = \\alpha+\\beta+\\gamma$:\n$$\\sin(\\alpha+\\beta+\\gamma)\\cos\\alpha - \\cos(\\alpha+\\beta+\\gamma)\\sin\\alpha = \\sin(\\beta+\\gamma),$$\nand similarly $\\sin(\\alpha+\\beta+\\gamma)\\cos\\gamma - \\cos(\\alpha+\\beta+\\gamma)\\sin\\gamma = \\sin(\\alpha+\\beta)$ and $\\sin(\\alpha+\\beta+\\gamma)\\cos\\beta - \\cos(\\alpha+\\beta+\\gamma)\\sin\\beta = \\sin(\\alpha+\\gamma)$.\n\nAdding the three equations, the left side is the expression above, which is $0$. Hence $\\sin(\\alpha+\\beta) + \\sin(\\beta+\\gamma) + \\sin(\\alpha+\\gamma) = 0$."
+  },
+  {
+   "ref": "Q11(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.3.2",
+    "11.2.3.4"
+   ],
+   "question": "The polynomial $P(x) = x^3 + 2x^2 - 3x - 1$ has roots $\\alpha$, $\\beta$ and $\\gamma$. Find the value of\n$$\\alpha^2(\\beta+\\gamma) + \\beta^2(\\alpha+\\gamma) + \\gamma^2(\\alpha+\\beta).$$",
+   "answer": "From the sum of roots, $\\alpha + \\beta + \\gamma = -2$, so $\\beta + \\gamma = -2 - \\alpha$ and so on. Then\n$$\\alpha^2(\\beta+\\gamma) + \\beta^2(\\alpha+\\gamma) + \\gamma^2(\\alpha+\\beta) = -\\left(\\alpha^3 + \\beta^3 + \\gamma^3\\right) - 2\\left(\\alpha^2 + \\beta^2 + \\gamma^2\\right).$$\nSince each root satisfies $x^3 + 2x^2 - 3x - 1 = 0$, adding the three equations gives $\\left(\\alpha^3 + \\beta^3 + \\gamma^3\\right) + 2\\left(\\alpha^2 + \\beta^2 + \\gamma^2\\right) - 3(\\alpha+\\beta+\\gamma) - 3 = 0$. So\n$$-\\left(\\alpha^3 + \\beta^3 + \\gamma^3\\right) - 2\\left(\\alpha^2 + \\beta^2 + \\gamma^2\\right) = -3(\\alpha+\\beta+\\gamma) - 3 = 6 - 3 = 3.$$"
+  },
+  {
+   "ref": "Q11(e)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.6",
+    "12.6.2.5"
+   ],
+   "question": "Matthew tosses a fair coin $n$ times. Jonathan independently tosses another fair coin $n$ times.\n\nExplain why the probability that Matthew and Jonathan each toss exactly $k$ heads is $\\dbinom nk^2\\dfrac{1}{2^{2n}}$.",
+   "answer": "Matthew's number of heads is $\\text{Bin}\\left(n, \\frac12\\right)$, so $P(\\text{exactly } k) = \\binom nk\\left(\\frac12\\right)^k\\left(\\frac12\\right)^{n-k} = \\binom nk\\frac{1}{2^n}$. The same holds for Jonathan. The tosses are independent, so the probabilities multiply:\n$$\\binom nk\\frac{1}{2^n}\\times\\binom nk\\frac{1}{2^n} = \\binom nk^2\\frac{1}{2^{2n}}.$$"
+  },
+  {
+   "ref": "Q11(e)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.6",
+    "11.4.1.15"
+   ],
+   "question": "Matthew tosses a fair coin $n$ times. Jonathan independently tosses another fair coin $n$ times. The probability that each tosses exactly $k$ heads is $\\dbinom nk^2\\dfrac{1}{2^{2n}}$.\n\nSuppose that Matthew tosses $k$ heads and Jonathan tosses $n-k$ heads. Explain why the probability of this occurring is equal to this result.",
+   "answer": "By independence, $P(\\text{Matthew } k, \\text{Jonathan } n-k) = \\binom nk\\frac{1}{2^n}\\times\\binom n{n-k}\\frac{1}{2^n}$. Since $\\binom n{n-k} = \\binom nk$, this equals $\\binom nk^2\\frac{1}{2^{2n}}$, the probability that each tosses $k$ heads.\n\n(Alternatively, by symmetry of the fair coin, $n-k$ heads is as likely as $n-k$ tails, which is the same as $k$ heads.)"
+  },
+  {
+   "ref": "Q11(e)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.6.2.6",
+    "11.4.1.17"
+   ],
+   "question": "Matthew tosses a fair coin $n$ times. Jonathan independently tosses another fair coin $n$ times. For each $k$, the probability that Matthew tosses $k$ heads and Jonathan tosses $k$ heads equals the probability that Matthew tosses $k$ heads and Jonathan tosses $n-k$ heads.\n\nHence, show that the probability that Matthew and Jonathan will toss exactly the same number of heads is $\\dbinom{2n}{n}\\dfrac{1}{2^{2n}}$.",
+   "answer": "Let $X_M$ and $X_J$ be the numbers of heads. Using the equality of probabilities for each $k$,\n$$P(X_M = X_J) = \\sum_{k=0}^nP(X_M = k, X_J = k) = \\sum_{k=0}^nP(X_M = k, X_J = n-k) = P(X_M + X_J = n).$$\nTogether they toss $2n$ fair coins, and the event $X_M + X_J = n$ is exactly $n$ heads in $2n$ tosses, which has probability $\\binom{2n}{n}\\left(\\frac12\\right)^n\\left(\\frac12\\right)^n$. So\n$$P(X_M = X_J) = \\binom{2n}{n}\\frac{1}{2^{2n}}.$$"
+  },
+  {
+   "ref": "Q11(e)(iv)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.5.1.9",
+    "11.4.1.17"
+   ],
+   "question": "The probability that Matthew and Jonathan each toss exactly $k$ heads is $\\dbinom nk^2\\dfrac{1}{2^{2n}}$, and the probability that they toss the same number of heads is $\\dbinom{2n}{n}\\dfrac{1}{2^{2n}}$.\n\nDeduce that $\\displaystyle\\sum_{k=0}^n\\binom nk^2 = \\binom{2n}{n}$.",
+   "answer": "The probability that they toss the same number of heads is also\n$$P(X_M = X_J) = \\sum_{k=0}^n\\binom nk^2\\frac{1}{2^{2n}}.$$\nEquating this to $\\binom{2n}{n}\\frac{1}{2^{2n}}$ and multiplying by $2^{2n}$ gives $\\sum_{k=0}^n\\binom nk^2 = \\binom{2n}n$."
+  },
+  {
+   "ref": "Q12(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.1.1",
+    "11.1.1.6"
+   ],
+   "question": "It can be shown that the curve $y = \\dfrac{1}{\\sqrt{1 - x^2}}$ has a minimum turning point at $(0, 1)$. (Do NOT prove this).\n\nUse this information to sketch the graph of $y = \\dfrac{1}{\\sqrt{1-x^2}}$.",
+   "answer": "The domain is $-1 < x < 1$ with vertical asymptotes at $x = -1$ and $x = 1$ (as $x \\to \\pm1$, $y \\to \\infty$). The function is even, so the graph is symmetric about the $y$-axis. With the minimum turning point at $(0, 1)$, the graph is a U-shape between the asymptotes.",
+   "answer_images": [
+    "assets/img/ext1-2019-bos/a12a.png"
+   ]
+  },
+  {
+   "ref": "Q12(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.1.3",
+    "11.1.4.3"
+   ],
+   "question": "Consider the function $f(x) = \\sin^{-1}(2x^2 - 1)$.\n\nFind the domain of $f(x)$.",
+   "answer": "The domain requires $-1 \\leq 2x^2 - 1 \\leq 1$, so $0 \\leq 2x^2 \\leq 2$ and $0 \\leq x^2 \\leq 1$. The domain is $-1 \\leq x \\leq 1$."
+  },
+  {
+   "ref": "Q12(b)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.6",
+    "11.1.1.1"
+   ],
+   "question": "Consider the function $f(x) = \\sin^{-1}(2x^2 - 1)$, and the curve $y = \\dfrac{1}{\\sqrt{1-x^2}}$ which has a minimum turning point at $(0, 1)$.\n\nUsing this curve, or otherwise, sketch the graph of $y = f'(x)$.",
+   "answer": "$$f'(x) = \\frac{4x}{\\sqrt{1 - (2x^2-1)^2}} = \\frac{4x}{\\sqrt{4x^2(1-x^2)}} = \\frac{2x}{|x|\\sqrt{1-x^2}}.$$\nThis is undefined at $x = 0$, and\n$$f'(x) = \\begin{cases}\\dfrac{2}{\\sqrt{1-x^2}}, & 0 < x < 1\\\\[2mm] -\\dfrac{2}{\\sqrt{1-x^2}}, & -1 < x < 0\\end{cases}$$\nThe graph is $y = \\frac{2}{\\sqrt{1-x^2}}$ for $0 < x < 1$ (open circle at $(0, 2)$, vertical asymptote $x = 1$) and its reflection in the $x$-axis for $-1 < x < 0$ (open circle at $(0, -2)$, vertical asymptote $x = -1$).",
+   "answer_images": [
+    "assets/img/ext1-2019-bos/a12bii.png"
+   ]
+  },
+  {
+   "ref": "Q12(b)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.1.3",
+    "12.4.1.6"
+   ],
+   "question": "Consider the function $f(x) = \\sin^{-1}(2x^2 - 1)$ with domain $-1 \\leq x \\leq 1$, where $f'(x) = \\dfrac{2x}{|x|\\sqrt{1-x^2}}$.\n\nFind the range of $f(x)$.",
+   "answer": "$f'(x) > 0$ for $0 < x < 1$ and $f'(x) < 0$ for $-1 < x < 0$, and $f$ is even. So the minimum is $f(0) = \\sin^{-1}(-1) = -\\frac\\pi2$ and the maximum is $f(\\pm1) = \\sin^{-1}(1) = \\frac\\pi2$. The range is $-\\frac\\pi2 \\leq y \\leq \\frac\\pi2$."
+  },
+  {
+   "ref": "Q12(b)(iv)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.2.12",
+    "12.4.1.6"
+   ],
+   "question": "Consider the function $f(x) = \\sin^{-1}(2x^2 - 1)$, with domain $-1 \\leq x \\leq 1$, range $-\\frac\\pi2 \\leq y \\leq \\frac\\pi2$, and derivative $f'(x) = \\dfrac{2x}{|x|\\sqrt{1-x^2}}$.\n\nHence sketch the graph of $y = f(x)$.",
+   "answer": "The graph is even, with a minimum (sharp point) at $(0, -\\frac\\pi2)$, where the gradients are $\\mp2$. It increases for $0 < x < 1$ with gradient tending to $\\infty$ as $x \\to 1$, reaching the endpoint $\\left(1, \\frac\\pi2\\right)$, and the left side is the mirror image ending at $\\left(-1, \\frac\\pi2\\right)$. The $x$-intercepts are $\\pm\\frac{1}{\\sqrt2}$ (from $2x^2 - 1 = 0$).",
+   "answer_images": [
+    "assets/img/ext1-2019-bos/a12biv.png"
+   ]
+  },
+  {
+   "ref": "Q12(c)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.5",
+    "12.5.2.1"
+   ],
+   "question": "A particle in a system of springs has the following acceleration equation\n$$\\frac{d^2x}{dt^2} = \\begin{cases}-x, & \\text{for } x < 2\\\\ 4 - x, & \\text{for } x \\geq 2\\end{cases}$$\nwhere $x$ is the particle's displacement at time $t$. The particle is initially at the origin with velocity $v_0$.\n\nShow that if $|v_0| < 2$ then the particle will exhibit simple harmonic motion.",
+   "answer": "Let $v$ be the velocity. Since $\\frac{d^2x}{dt^2} = \\frac{d}{dx}\\left(\\frac{v^2}{2}\\right) = -x$ initially, $\\frac{v^2}{2} = -\\frac{x^2}{2} + c$, and $v = v_0$ at $x = 0$ gives $c = \\frac{v_0^2}{2}$, so $v^2 = v_0^2 - x^2$.\n\nIf $|v_0| < 2$ then $v_0^2 < 4$. Since $v^2 \\geq 0$, $x^2 \\leq v_0^2 < 4$, so $-2 < x < 2$ throughout the motion. The particle never reaches $x = 2$, so the acceleration is always $\\ddot x = -x$ and the motion is simple harmonic.",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q12(c)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.8",
+    "12.5.2.4"
+   ],
+   "question": "A particle has acceleration $\\dfrac{d^2x}{dt^2} = -x$ for $x < 2$ and starts at the origin with velocity $v_0$, where $|v_0| < 2$ (so that $v^2 = v_0^2 - x^2$ and the particle moves in simple harmonic motion).\n\nFind the amplitude of the particle's motion in terms of $v_0$.",
+   "answer": "The extreme points are where $v = 0$: $v_0^2 - x^2 = 0$, so $x = \\pm v_0$. The centre of the motion is the origin (from $\\ddot x = -x$), so the amplitude is $|v_0|$.",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q12(c)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.8",
+    "12.5.2.10"
+   ],
+   "question": "A particle in a system of springs has the following acceleration equation\n$$\\frac{d^2x}{dt^2} = \\begin{cases}-x, & \\text{for } x < 2\\\\ 4 - x, & \\text{for } x \\geq 2\\end{cases}$$\nwhere $x$ is the particle's displacement at time $t$. The particle is initially at the origin with velocity $v_0$.\n\nNow suppose that the particle's initial velocity is given by $v_0 = 2$. Find the maximum displacement of the particle.",
+   "answer": "For $x < 2$, $v^2 = 4 - x^2$, so the particle reaches $x = 2$ with $v = 0$ and then the second piece of the acceleration applies for $x \\geq 2$:\n$$\\frac{d}{dx}\\left(\\frac{v^2}{2}\\right) = 4 - x \\implies \\frac{v^2}{2} = 4x - \\frac{x^2}{2} + c.$$\nAt $x = 2$, $v = 0$, so $0 = 8 - 2 + c$ and $c = -6$. Then $v^2 = -12 + 8x - x^2 = -(x-6)(x-2)$. The extreme points are where $v = 0$: $x = 2$ and $x = 6$. The maximum displacement is $x = 6$.",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q12(c)(iv)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.10",
+    "12.5.2.4"
+   ],
+   "question": "A particle has acceleration $\\dfrac{d^2x}{dt^2} = -x$ for $x < 2$ and $\\dfrac{d^2x}{dt^2} = 4 - x$ for $x \\geq 2$. It starts at the origin with velocity $v_0 = 2$, reaching $x = 2$ with zero velocity, and then has $v^2 = -(x-6)(x-2)$ for $x \\geq 2$.\n\nDescribe the particle's displacement over time.",
+   "answer": "Initially the particle moves in simple harmonic motion with $\\ddot x = -x$ (centred at the origin) from $x = 0$ until it reaches $x = 2$. From then on it moves in a different simple harmonic motion, $\\ddot x = 4 - x$ (centred at $x = 4$), and oscillates continually between $x = 2$ and $x = 6$.",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q13(a)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.3",
+    "11.1.2.12"
+   ],
+   "question": "Suppose that the graphs of $y = a^x$ and its inverse $y = \\log_ax$ are tangent to each other at the point $(p, p)$ for some constant $0 < a < 1$. Let $m$ be the slope of the tangent of the graphs at $(p, p)$.\n\nExplain why $m^2 = 1$.",
+   "answer": "For $y = a^x$, $\\frac{dy}{dx} = a^x\\ln a$, so $m = a^p\\ln a$. For $y = \\log_ax$, $\\frac{dy}{dx} = \\frac{1}{x\\ln a}$, so $m = \\frac{1}{p\\ln a}$. Multiplying the two expressions,\n$$m^2 = \\frac{a^p\\ln a}{p\\ln a} = \\frac{a^p}{p} = 1,$$\nsince $(p, p)$ lies on $y = a^x$, so $p = a^p$.\n\n(Alternatively, for any function $f$ and its inverse at $(p, p)$, the gradients are $f'(p)$ and $\\frac{1}{f'(p)}$, whose product is $1$, and these are equal, so $m^2 = 1$.)"
+  },
+  {
+   "ref": "Q13(a)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.1.2.12",
+    "12.4.1.3"
+   ],
+   "question": "Suppose that the graphs of $y = a^x$ and its inverse $y = \\log_ax$ are tangent to each other at the point $(p, p)$ for some constant $0 < a < 1$, where $m$ is the common slope, $m^2 = 1$, $m = a^p\\ln a = \\dfrac{1}{p\\ln a}$ and $p = a^p$.\n\nFind the values of $a$ and $p$.",
+   "answer": "From $m^2 = 1$ there are two cases.\n\n**$m = 1$:** $\\frac{1}{p\\ln a} = 1$ and $a^p\\ln a = 1$. Since $a^p = p$, $\\ln(a^p) = \\ln p$, and $p\\ln a = 1$ gives $\\ln p = 1$, so $p = e$. Then $a^e = e$ gives $a = e^{1/e} > 1$, which is not allowed for $0 < a < 1$.\n\n**$m = -1$:** $p\\ln a = -1$, so $\\ln(a^p) = -1$, i.e. $\\ln p = -1$ and $p = \\frac1e$. Then $a^{1/e} = \\frac1e$ gives $a = e^{-e}$, which satisfies $0 < a < 1$.\n\nSo $a = e^{-e}$ and $p = \\frac1e$."
+  },
+  {
+   "ref": "Q13(a)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.2.8",
+    "11.1.2.6"
+   ],
+   "question": "On the same set of axes, sketch the graphs of $y = a^x$ and its inverse $y = \\log_ax$ for $a = e^{-e}$ (they are tangent at $\\left(\\frac1e, \\frac1e\\right)$).",
+   "answer": "Since $0 < a < 1$, $y = e^{-ex}$ is decreasing, with $y$-intercept $1$ and horizontal asymptote $y = 0$. Its inverse $y = \\log_{e^{-e}}x$ is its reflection in $y = x$: decreasing, with $x$-intercept $1$ and vertical asymptote $x = 0$. The two curves touch at $\\left(\\frac1e, \\frac1e\\right)$ on the line $y = x$.",
+   "answer_images": [
+    "assets/img/ext1-2019-bos/a13aiii.png"
+   ]
+  },
+  {
+   "ref": "Q13(b)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.6.6",
+    "12.2.6.8"
+   ],
+   "question": "A particle is projected at an initial speed of $V$ at an angle of $\\theta$ to the horizontal. Let $g$ be the acceleration due to gravity. The displacement equations of motion at time $t$ are\n$$x = Vt\\cos\\theta, \\qquad y = Vt\\sin\\theta - \\frac{gt^2}{2}. \\quad\\text{(Do NOT prove this.)}$$\nThe particle has to clear two walls. One wall has a horizontal displacement of $d_1$ from the point of projection and vertical height of $d_2$ where $d_1 \\neq d_2$. Another wall has a horizontal displacement of $d_2$ from the point of projection and vertical height of $d_1$.\n\nShow that the angle of projection $\\theta$ needed for the particle to just clear the two walls satisfies\n$$\\tan\\theta = \\frac{d_1^2 + d_1d_2 + d_2^2}{d_1d_2}.$$",
+   "answer": "Eliminating $t$ ($t = \\frac{x}{V\\cos\\theta}$): $y = x\\tan\\theta - \\frac{gx^2}{2V^2\\cos^2\\theta}$.\n\nThe path passes through $(d_1, d_2)$ and $(d_2, d_1)$:\n$$d_2 = d_1\\tan\\theta - \\frac{gd_1^2}{2V^2\\cos^2\\theta} \\implies -\\frac{g}{2V^2\\cos^2\\theta} = \\frac{d_2 - d_1\\tan\\theta}{d_1^2},$$\n$$d_1 = d_2\\tan\\theta - \\frac{gd_2^2}{2V^2\\cos^2\\theta} \\implies -\\frac{g}{2V^2\\cos^2\\theta} = \\frac{d_1 - d_2\\tan\\theta}{d_2^2}.$$\nEquating, $d_2^2(d_2 - d_1\\tan\\theta) = d_1^2(d_1 - d_2\\tan\\theta)$, so $d_2^3 - d_1d_2^2\\tan\\theta = d_1^3 - d_1^2d_2\\tan\\theta$ and\n$$\\tan\\theta\\,(d_1^2d_2 - d_1d_2^2) = d_1^3 - d_2^3 \\implies d_1d_2(d_1-d_2)\\tan\\theta = (d_1-d_2)(d_1^2 + d_1d_2 + d_2^2).$$\nSince $d_1 \\neq d_2$, $\\tan\\theta = \\frac{d_1^2 + d_1d_2 + d_2^2}{d_1d_2}$."
+  },
+  {
+   "ref": "Q13(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.6.8",
+    "11.1.4.2"
+   ],
+   "question": "A particle is projected at an angle $\\theta$ to the horizontal and just clears two walls, one at horizontal displacement $d_1$ with height $d_2$ and another at horizontal displacement $d_2$ with height $d_1$ (where $d_1 \\neq d_2$), so that $\\tan\\theta = \\dfrac{d_1^2 + d_1d_2 + d_2^2}{d_1d_2}$.\n\nSuppose that the angle of projection is chosen such that $\\tan\\theta \\leq 3$. Show that the particle cannot clear the two walls for any values of $d_1$ and $d_2$.",
+   "answer": "If $\\tan\\theta \\leq 3$ then $\\frac{d_1^2 + d_1d_2 + d_2^2}{d_1d_2} \\leq 3$, so $d_1^2 + d_1d_2 + d_2^2 \\leq 3d_1d_2$ (as $d_1d_2 > 0$), i.e. $d_1^2 - 2d_1d_2 + d_2^2 \\leq 0$ and $(d_1 - d_2)^2 \\leq 0$. Since $d_1 \\neq d_2$ this is impossible, so no values of $d_1$ and $d_2$ work."
+  },
+  {
+   "ref": "Q13(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.1.7",
+    "11.5.1.6"
+   ],
+   "question": "Let $n$ be a positive integer. Show that $\\left(1 + \\dfrac1n\\right)^n \\geq 2$.",
+   "answer": "By the binomial theorem,\n$$\\left(1 + \\frac1n\\right)^n = \\binom n0 + \\binom n1\\frac1n + \\binom n2\\frac{1}{n^2} + \\cdots + \\binom nn\\frac{1}{n^n} \\geq \\binom n0 + \\binom n1\\frac1n = 1 + n\\cdot\\frac1n = 2,$$\nsince all the other terms are positive."
+  },
+  {
+   "ref": "Q13(c)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.1.1.1",
+    "11.4.1.1"
+   ],
+   "question": "Let $n$ be a positive integer, and recall that $\\left(1 + \\dfrac1n\\right)^n \\geq 2$.\n\nHence, or otherwise, prove by mathematical induction that $(2n-1)! \\leq n^{2n-1}$.",
+   "answer": "**$n = 1$:** LHS $= 1! = 1$ and RHS $= 1^1 = 1$. True.\n\n**Inductive step:** assume $(2k-1)! \\leq k^{2k-1}$ for some positive integer $k$. Then\n$$(2k+1)! = (2k+1)(2k)(2k-1)! \\leq (2k+1)(2k)k^{2k-1} = 2(2k+1)k^{2k}.$$\nFrom part (i), $\\left(\\frac{k+1}{k}\\right)^k \\geq 2$, so $\\left(\\frac{k}{k+1}\\right)^k \\leq \\frac12$ and $k^{2k} = \\left(\\frac{k}{k+1}\\right)^{2k}(k+1)^{2k} \\leq \\frac14(k+1)^{2k}$. Hence\n$$(2k+1)! \\leq 2(2k+1)\\cdot\\frac14(k+1)^{2k} = \\frac{2k+1}{2}(k+1)^{2k} \\leq \\frac{2k+2}{2}(k+1)^{2k} = (k+1)^{2k+1}.$$\nThis is the statement for $n = k+1$. By mathematical induction, $(2n-1)! \\leq n^{2n-1}$ for all positive integers $n$."
+  },
+  {
+   "ref": "Q14(a)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.1.3",
+    "11.3.1.1"
+   ],
+   "question": "A monument of height $10$ metres stands on point $O$ on the ground. A visitor's centre $A$ is located due south of the monument with an angle of elevation of $\\frac\\pi4$ to the top of the monument. Another visitor's centre $C$ is located due east of the monument also with an angle of elevation of $\\frac\\pi4$ to the top of the monument.\n\nVisitor $B$ cycles directly from centre $A$ to centre $C$ in a straight line. Let $\\beta$ be the angle of elevation of the cycling visitor to the top of the monument at time $t$. Let $s$ be the displacement of the visitor from centre $A$ at time $t$ in metres. Let $\\angle ABO = \\theta$ where $\\frac\\pi4 < \\theta < \\frac{3\\pi}{4}$.\n\nShow that $s = \\dfrac{10\\sin\\left(\\frac{3\\pi}{4} - \\theta\\right)}{\\sin\\theta}$.",
+   "answer": "Since the angles of elevation at $A$ and $C$ are both $\\frac\\pi4$, the right-angled triangles are isosceles, so $OA = OC = 10$. Then $\\triangle AOC$ is right-angled isosceles (right angle at $O$), so $\\angle OAB = \\frac\\pi4$. In $\\triangle AOB$, $\\angle ABO = \\theta$, so $\\angle AOB = \\frac{3\\pi}{4} - \\theta$. By the sine rule,\n$$\\frac{s}{\\sin\\left(\\frac{3\\pi}{4} - \\theta\\right)} = \\frac{10}{\\sin\\theta} \\implies s = \\frac{10\\sin\\left(\\frac{3\\pi}{4} - \\theta\\right)}{\\sin\\theta}.$$",
+   "images": [
+    "assets/img/ext1-2019-bos/q14a.png"
+   ]
+  },
+  {
+   "ref": "Q14(a)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.2",
+    "12.4.1.7"
+   ],
+   "question": "A visitor $B$ cycles from centre $A$ to centre $C$ in a straight line, where $OA = OC = 10$ metres, $\\angle ABO = \\theta$ with $\\frac\\pi4 < \\theta < \\frac{3\\pi}{4}$, and the displacement from $A$ is $s = \\dfrac{10\\sin\\left(\\frac{3\\pi}{4} - \\theta\\right)}{\\sin\\theta}$.\n\nSuppose that the visitor cycles from $A$ to $C$ at a fixed speed of $5$ metres per second. Show that $\\dfrac{d\\theta}{dt} = -\\dfrac{\\sin^2\\theta}{\\sqrt2}$.",
+   "answer": "Using the quotient rule,\n$$\\frac{ds}{d\\theta} = \\frac{-10\\cos\\left(\\frac{3\\pi}{4} - \\theta\\right)\\sin\\theta - 10\\sin\\left(\\frac{3\\pi}{4} - \\theta\\right)\\cos\\theta}{\\sin^2\\theta} = -\\frac{10\\sin\\left(\\frac{3\\pi}{4} - \\theta + \\theta\\right)}{\\sin^2\\theta} = -\\frac{10\\sin\\frac{3\\pi}{4}}{\\sin^2\\theta} = -\\frac{10}{\\sqrt2\\sin^2\\theta}.$$\nWith $\\frac{ds}{dt} = 5$,\n$$\\frac{d\\theta}{dt} = \\frac{d\\theta}{ds}\\times\\frac{ds}{dt} = -\\frac{\\sqrt2\\sin^2\\theta}{10}\\times5 = -\\frac{\\sin^2\\theta}{\\sqrt2}.$$"
+  },
+  {
+   "ref": "Q14(a)(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.2.2",
+    "12.4.1.7"
+   ],
+   "question": "A visitor $B$ cycles from centre $A$ to centre $C$ at a fixed speed of $5$ metres per second, where $OA = OC = 10$ metres, $\\angle ABO = \\theta$, $\\angle OAB = \\frac\\pi4$, the monument at $O$ has height $10$ m, $\\beta$ is the angle of elevation of the top of the monument from $B$, and $\\dfrac{d\\theta}{dt} = -\\dfrac{\\sin^2\\theta}{\\sqrt2}$.\n\nHence, show that the rate of change of the visitor's angle of elevation is given by $\\dfrac{d\\beta}{dt} = -\\dfrac{\\cos\\theta}{2 + \\text{cosec}^2\\theta}$.",
+   "answer": "From the right-angled triangle at the base of the monument, $\\tan\\beta = \\frac{10}{OB}$. In $\\triangle AOB$ the sine rule gives $\\frac{OB}{\\sin\\frac\\pi4} = \\frac{10}{\\sin\\theta}$, so $OB = \\frac{10}{\\sqrt2\\sin\\theta}$. Then $\\tan\\beta = \\sqrt2\\sin\\theta$ and $\\beta = \\tan^{-1}\\left(\\sqrt2\\sin\\theta\\right)$, so\n$$\\frac{d\\beta}{d\\theta} = \\frac{\\sqrt2\\cos\\theta}{1 + 2\\sin^2\\theta}.$$\nTherefore\n$$\\frac{d\\beta}{dt} = \\frac{d\\beta}{d\\theta}\\times\\frac{d\\theta}{dt} = \\frac{\\sqrt2\\cos\\theta}{1 + 2\\sin^2\\theta}\\times\\left(-\\frac{\\sin^2\\theta}{\\sqrt2}\\right) = -\\frac{\\cos\\theta\\sin^2\\theta}{1 + 2\\sin^2\\theta} = -\\frac{\\cos\\theta}{\\text{cosec}^2\\theta + 2}.$$"
+  },
+  {
+   "ref": "Q14(a)(iv)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.2",
+    "12.4.1.7"
+   ],
+   "question": "A visitor $B$ cycles from centre $A$ to centre $C$, where $\\angle ABO = \\theta$ with $\\frac\\pi4 < \\theta < \\frac{3\\pi}{4}$, $\\beta = \\tan^{-1}\\left(\\sqrt2\\sin\\theta\\right)$ is the angle of elevation of the top of the monument, and $\\dfrac{d\\beta}{dt} = -\\dfrac{\\cos\\theta}{2 + \\text{cosec}^2\\theta}$.\n\nWhat is the largest possible angle of elevation that the visitor can have cycling from $A$ to $C$? Explain your answer.",
+   "answer": "As the visitor moves from $A$ to $C$, $\\angle AOB$ increases from $0$ to $\\frac\\pi2$, so $\\theta$ decreases from $\\frac{3\\pi}{4}$ to $\\frac\\pi4$. At $\\theta = \\frac{3\\pi}{4}$, $\\frac{d\\beta}{dt} = \\frac{1}{4\\sqrt2} > 0$ and at $\\theta = \\frac\\pi4$, $\\frac{d\\beta}{dt} = -\\frac{1}{4\\sqrt2} < 0$, so $\\beta$ has a maximum where $\\frac{d\\beta}{dt} = 0$, i.e. $\\cos\\theta = 0$ and $\\theta = \\frac\\pi2$. Then $\\beta = \\tan^{-1}\\left(\\sqrt2\\sin\\frac\\pi2\\right)$, so the largest angle of elevation is $\\tan^{-1}\\sqrt2$."
+  }
+ ]
+}
