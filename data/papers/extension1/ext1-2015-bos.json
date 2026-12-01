@@ -1,0 +1,450 @@
+{
+ "id": "ext1-2015-bos",
+ "course": "extension1",
+ "school": "Bored of Studies",
+ "year": 2015,
+ "type": "Trial",
+ "indexed": "2026-12-01",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q1",
+   "reason": "Not in 2024 syllabus: internal division of an interval in a given ratio"
+  },
+  {
+   "ref": "Q3",
+   "reason": "Not in 2024 syllabus: circle geometry (angle in a semicircle, concyclic points)"
+  },
+  {
+   "ref": "Q14(b)(i)",
+   "reason": "Not in 2024 syllabus: tangents to the parabola $x^2 = 4ay$, focus and directrix properties"
+  },
+  {
+   "ref": "Q14(b)(ii)",
+   "reason": "Not in 2024 syllabus: tangents to the parabola $x^2 = 4ay$, focus and directrix properties"
+  },
+  {
+   "ref": "Q14(c)(i)",
+   "reason": "Not in 2024 syllabus: tangents to a parabola and circle geometry"
+  },
+  {
+   "ref": "Q14(c)(ii)",
+   "reason": "Not in 2024 syllabus: tangents to a parabola and circle geometry"
+  },
+  {
+   "ref": "Q14(c)(iii)",
+   "reason": "Not in 2024 syllabus: tangents to a parabola and circle geometry"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.5",
+    "12.5.4.12"
+   ],
+   "question": "Consider a quantity $N$ which behaves over time according to the differential equation at time $t$\n$$\\frac{dN}{dt} = k(P - N)$$\nwhere $k$ and $P$ are constants. Which of the following statements is correct?",
+   "answer": "**B.** Write the equation as $\\frac{dN}{dt} = -k(N - P)$, with solution $N = P + Ae^{-kt}$. If $k > 0$, $e^{-kt} \\to 0$ so $N \\to P$. If $k < 0$, $e^{-kt} \\to \\infty$ so $N$ diverges (unless $A = 0$).",
+   "options": [
+    "If $k > 0$, then $N \\to 0$ as $t \\to \\infty$.",
+    "If $k > 0$, then $N \\to P$ as $t \\to \\infty$.",
+    "If $k < 0$, then $N \\to 0$ as $t \\to \\infty$.",
+    "If $k < 0$, then $N \\to P$ as $t \\to \\infty$."
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.1.8",
+    "11.2.2.6"
+   ],
+   "question": "Consider two polynomials $P(x)$ and $Q(x)$ which both have degree $n$ and have the same set of roots.\n\nWhich of the following statements is always true?",
+   "answer": "**A.** If $\\alpha$ is a common root, $P(\\alpha) + Q(\\alpha) = 0$, so $\\alpha$ is a root of $P + Q$ too.\n\nThe others can fail, since we only know $P(x) = kQ(x)$ for some non-zero constant $k$ (e.g. $k = -1$): then $P \\neq Q$ (B), the remainders differ (C), and $P(x)Q(x) = k[Q(x)]^2 < 0$ is possible (D).",
+   "options": [
+    "$P(x) + Q(x)$ shares the same set of roots with either $P(x)$ or $Q(x)$.",
+    "$P(x)$ and $Q(x)$ are identical polynomials.",
+    "$P(x)$ and $Q(x)$ have the same remainder when divided by any other polynomial.",
+    "$P(x)Q(x) \\geq 0$ for all real $x$."
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.2.3",
+    "11.3.2.4"
+   ],
+   "question": "What is the value of $\\displaystyle\\int_0^\\pi\\left(4\\cos^4x - \\cos^22x\\right)dx$?",
+   "answer": "**C.** Using $\\cos2x = 2\\cos^2x - 1$, $4\\cos^4x - \\cos^22x = (2\\cos^2x - \\cos2x)(2\\cos^2x + \\cos2x) = (1)(1 + 2\\cos2x)$, since $2\\cos^2x = 1 + \\cos2x$. So\n$$\\int_0^\\pi(1 + 2\\cos2x)\\,dx = \\left[x + \\sin2x\\right]_0^\\pi = \\pi.$$",
+   "options": [
+    "$\\dfrac\\pi4$",
+    "$\\dfrac\\pi2$",
+    "$\\pi$",
+    "$2\\pi$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.6.7"
+   ],
+   "question": "A particle $A$ is projected vertically upwards at an initial speed of $V$ on a flat surface. Another particle $B$ is projected from the same position at an angle of $\\theta$ for some $0 < \\theta < \\dfrac\\pi2$ to the horizontal at an initial speed of $V$ at the same time. Assume there is no air resistance.\n\nWhich of the following statements is correct?",
+   "answer": "**B.** Setting $y = Vt\\sin\\theta - \\frac12gt^2 = 0$ gives a time of flight $t = \\frac{2V\\sin\\theta}{g}$. For $A$, $\\theta = \\frac\\pi2$ gives $t_A = \\frac{2V}{g}$. Since $0 < \\sin\\theta < 1$, $t_B < t_A$, so $B$ lands first.",
+   "options": [
+    "Particle $A$ will land on the surface before particle $B$.",
+    "Particle $B$ will land on the surface before particle $A$.",
+    "Both particles will land on the surface at the same time.",
+    "There is not enough information to conclude which particle lands on the surface first."
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.4.6"
+   ],
+   "question": "Suppose that there are two lines on the number plane such that one line has twice the gradient of the other line. Let $m$ be the gradient of one of the lines.\n\nHow many values of $m$ are there if the angle between the two lines is equal to $45^\\circ$?",
+   "answer": "**A.** The lines have direction vectors $(1, m)$ and $(1, 2m)$. For a $45^\\circ$ angle,\n$$\\cos^245^\\circ = \\frac12 = \\frac{(1 + 2m^2)^2}{(1 + m^2)(1 + 4m^2)} \\implies 2(1 + 2m^2)^2 = (1 + m^2)(1 + 4m^2) \\implies 4m^4 + 3m^2 + 1 = 0.$$\nThis has no real solutions (every term is positive). Equivalently, $\\tan45^\\circ = \\left|\\frac{2m - m}{1 + 2m^2}\\right|$ gives $1 + 2m^2 = |m|$, which has no real solution.",
+   "options": [
+    "$0$",
+    "$1$",
+    "$2$",
+    "$4$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.6.2.9",
+    "12.6.2.6"
+   ],
+   "question": "A coin is flipped $n$ times and has equal chance of landing heads or tails.\n\nWhich of the following is true?",
+   "answer": "**D.** By symmetry, more heads than tails is as likely as more tails than heads. After an odd number of tosses one of these must happen, so each has probability exactly $50\\%$ (ruling out A and B). After an even number of tosses, equal heads and tails has non-zero probability, so the probability of more heads than tails is less than $50\\%$.",
+   "options": [
+    "The probability of having more heads than tails, after an odd number of tosses is greater than $50\\%$.",
+    "The probability of having more heads than tails, after an odd number of tosses is less than $50\\%$.",
+    "The probability of having more heads than tails, after an even number of tosses is greater than $50\\%$.",
+    "The probability of having more heads than tails, after an even number of tosses is less than $50\\%$."
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.7",
+    "11.3.2.2"
+   ],
+   "question": "Let $k$ be a positive constant.\n\nWhich of the following has the same derivative as $\\dfrac{\\sin(3kx)}{\\sin(kx)}$, with respect to $x$?",
+   "answer": "**A.** Two functions have the same derivative when they differ by a constant. Using the sine difference formula,\n$$\\frac{\\sin3kx}{\\sin kx} - \\frac{\\cos3kx}{\\cos kx} = \\frac{\\sin3kx\\cos kx - \\cos3kx\\sin kx}{\\sin kx\\cos kx} = \\frac{\\sin2kx}{\\frac12\\sin2kx} = 2,$$\na constant.",
+   "options": [
+    "$\\dfrac{\\cos3kx}{\\cos kx}$",
+    "$\\dfrac{\\cos3kx}{\\sin kx}$",
+    "$\\dfrac{\\tan3kx}{\\tan kx}$",
+    "$\\dfrac{\\tan3kx}{\\sin kx}$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.1.1"
+   ],
+   "question": "The following is a sketch of a particle's velocity as a function of displacement.\n\nWhich of the following graphs best represents the particle's acceleration as a function of displacement?",
+   "answer": "**B.** The sketch is $v = mx + b$ with $b > 0$ and $m < 0$. Then\n$$a = v\\frac{dv}{dx} = m(mx + b) = m^2x + bm,$$\na line with positive gradient $m^2$ and negative $a$-intercept $bm$.",
+   "course": "extension2",
+   "options": [
+    "![Graph A](assets/img/ext1-2015-bos/q10a.png)",
+    "![Graph B](assets/img/ext1-2015-bos/q10b.png)",
+    "![Graph C](assets/img/ext1-2015-bos/q10c.png)",
+    "![Graph D](assets/img/ext1-2015-bos/q10d.png)"
+   ],
+   "correct": "B",
+   "images": [
+    "assets/img/ext1-2015-bos/q10.png"
+   ]
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.3.1",
+    "11.3.2.2"
+   ],
+   "question": "Find the set of all values of $x$ satisfying\n$$\\frac{\\sin x}{\\cos x - 1} > \\frac{\\cos x}{\\sin x - 1}$$\nin the domain $\\dfrac\\pi4 \\leq x < \\dfrac\\pi2$.",
+   "answer": "In this domain $\\cos x - 1 < 0$ and $\\sin x - 1 < 0$. Multiplying both sides by the positive quantity $(1 - \\cos x)(1 - \\sin x)$ (and noting each denominator is negative, so $\\frac{\\sin x}{\\cos x - 1} = -\\frac{\\sin x}{1 - \\cos x}$):\n$$-\\sin x(1 - \\sin x) > -\\cos x(1 - \\cos x) \\implies \\sin x - \\sin^2x - \\cos x + \\cos^2x < 0.$$\nHence $(\\sin x - \\cos x) - (\\sin^2x - \\cos^2x) < 0$, so\n$$(\\sin x - \\cos x)(1 - \\sin x - \\cos x) < 0 \\implies (\\sin x - \\cos x)(\\sin x + \\cos x - 1) > 0.$$\nWrite $\\sin x - \\cos x = \\sqrt2\\sin\\left(x - \\frac\\pi4\\right)$ and $\\sin x + \\cos x - 1 = \\sqrt2\\sin\\left(x + \\frac\\pi4\\right) - 1$. For $\\frac\\pi4 \\leq x < \\frac\\pi2$, $\\sin\\left(x - \\frac\\pi4\\right) \\geq 0$ with equality only at $x = \\frac\\pi4$, and $\\sin\\left(x + \\frac\\pi4\\right) > \\frac{1}{\\sqrt2}$ (since $\\frac\\pi2 \\leq x + \\frac\\pi4 < \\frac{3\\pi}{4}$), so the second factor is positive. The product is positive exactly when $x \\neq \\frac\\pi4$.\n\nSolution: $\\dfrac\\pi4 < x < \\dfrac\\pi2$."
+  },
+  {
+   "ref": "Q11(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.5.1.9",
+    "11.5.1.6"
+   ],
+   "question": "It can be shown that $2016 - 1 = 2015$ (Do NOT prove this).\n\nUse the above theorem, or otherwise, to find the least positive value of $k$ such that $2015^{2015} + k$ is divisible by $3$.",
+   "answer": "Write $2015 = 2016 - 1$ and expand:\n$$2015^{2015} = (2016 - 1)^{2015} = \\sum_{r=0}^{2015}\\binom{2015}{r}2016^r(-1)^{2015-r} = -1 + \\sum_{r=1}^{2015}\\binom{2015}{r}2016^r(-1)^{2015-r}.$$\nEvery term in the sum has a factor of $2016 = 3\\times672$, so is divisible by $3$. Therefore $2015^{2015} + k = (k - 1) + 3M$ for an integer $M$, which is divisible by $3$ exactly when $3 \\mid (k - 1)$. The least positive $k$ is $k = 1$."
+  },
+  {
+   "ref": "Q11(c)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.2.2",
+    "11.2.3.2"
+   ],
+   "question": "Let $a$, $b$ and $c$ be constants where $a, c \\neq 0$. The polynomial $P(x) = ax^3 + bx + c$ has a real quadratic factor in the form $x^2 + kx + 1$, where $k$ is some constant.\n\nExplain why the roots of $P(x)$ can be expressed as $\\alpha$, $\\dfrac1\\alpha$ and $\\beta$.",
+   "answer": "$P(x) = (px + q)(x^2 + kx + 1)$ for constants $p, q$. Equating the $x^3$ coefficients gives $p = a$ and the constant terms give $q = c$, so $P(x) = (ax + c)(x^2 + kx + 1)$.\n\nOne root is $\\beta = -\\frac ca$. The other two are the roots $\\alpha_1, \\alpha_2$ of $x^2 + kx + 1$, whose product is $1$, so $\\alpha_2 = \\frac{1}{\\alpha_1}$. Writing $\\alpha = \\alpha_1$, the roots are $\\alpha$, $\\frac1\\alpha$ and $\\beta$."
+  },
+  {
+   "ref": "Q11(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.3.2"
+   ],
+   "question": "Let $a$, $b$ and $c$ be constants where $a, c \\neq 0$. The polynomial $P(x) = ax^3 + bx + c$ has roots $\\alpha$, $\\dfrac1\\alpha$ and $\\beta = -\\dfrac ca$.\n\nDeduce that $a^2 - c^2 = ab$.",
+   "answer": "$P$ has no $x^2$ term, so the sum of the roots is $0$: $\\alpha + \\frac1\\alpha + \\beta = 0$, so $\\alpha + \\frac1\\alpha = -\\beta = \\frac ca$.\n\nThe sum of the roots taken in pairs is $\\frac ba$:\n$$\\alpha\\cdot\\frac1\\alpha + \\beta\\left(\\alpha + \\frac1\\alpha\\right) = 1 + \\left(-\\frac ca\\right)\\left(\\frac ca\\right) = 1 - \\frac{c^2}{a^2} = \\frac ba.$$\nMultiplying by $a^2$: $a^2 - c^2 = ab$."
+  },
+  {
+   "ref": "Q11(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.1.8",
+    "12.4.1.7"
+   ],
+   "question": "The cubic polynomial $P(x)$ has one of its roots being $x = \\alpha$, so that $P(x) = (x - \\alpha)Q(x)$ where $Q(x)$ is a quadratic polynomial.\n\nLet $x = r$ be a root of $Q'(x)$.\n\nProve that for every cubic polynomial $P(x)$, the tangent drawn from $x = r$ intersects the $x$ axis exactly at the root $x = \\alpha$.",
+   "answer": "By the product rule, $P'(x) = Q(x) + (x - \\alpha)Q'(x)$. At $x = r$, $Q'(r) = 0$, so $P'(r) = Q(r)$, and $P(r) = (r - \\alpha)Q(r)$.\n\nThe tangent at $x = r$ is $y - P(r) = P'(r)(x - r)$. It meets the $x$-axis ($y = 0$) where\n$$x = r - \\frac{P(r)}{P'(r)} = r - \\frac{(r - \\alpha)Q(r)}{Q(r)} = r - (r - \\alpha) = \\alpha.$$\n(This requires $Q(r) \\neq 0$; if $Q(r) = 0$ then $r$ is a double root of $P$ and no tangent intersection is defined.)"
+  },
+  {
+   "ref": "Q11(e)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.4.2.2"
+   ],
+   "question": "Use the substitution $x = \\dfrac{1 - u}{1 + u}$ to show that\n$$\\int_0^1\\frac{\\ln(1 + x)}{1 + x^2}\\,dx = \\frac\\pi8\\ln2.$$",
+   "answer": "With $x = \\frac{1-u}{1+u}$, $dx = -\\frac{2}{(1+u)^2}du$; $x = 0 \\to u = 1$ and $x = 1 \\to u = 0$. Also $1 + x = \\frac{2}{1+u}$ and $1 + x^2 = \\frac{2(1 + u^2)}{(1+u)^2}$. So\n$$I = \\int_1^0\\frac{\\ln\\frac{2}{1+u}}{\\frac{2(1+u^2)}{(1+u)^2}}\\cdot\\left(-\\frac{2}{(1+u)^2}\\right)du = \\int_0^1\\frac{\\ln2 - \\ln(1+u)}{1 + u^2}\\,du = \\ln2\\int_0^1\\frac{du}{1+u^2} - I.$$\nHence $2I = \\ln2\\left[\\tan^{-1}u\\right]_0^1 = \\frac\\pi4\\ln2$, so $I = \\frac\\pi8\\ln2$."
+  },
+  {
+   "ref": "Q12(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "11.3.1.3"
+   ],
+   "question": "The diagram below shows vertices $A$, $B$, $C$ and $D$ on a regular hexagon of side length $x$. The point $O$ is the base of a vertical flagpole $OP$ of height $h$.\n\nFrom $A$, $B$ and $C$ on the hexagon, the angles of elevation of the flag from the ground are $\\alpha$, $\\beta$ and $\\gamma$ respectively.\n\nProve that $\\cot^2\\alpha - \\cot^2\\beta = \\cot^2\\gamma$.",
+   "answer": "From the right triangles with the flagpole, $OA = h\\cot\\alpha$, $OB = h\\cot\\beta$ and $OC = h\\cot\\gamma$. Since $AB = OC$ (equal sides of the regular hexagon here), $AB = h\\cot\\gamma$.\n\nIn $\\triangle OCB$, $OC = BC = x$ and $\\angle OCB = \\frac{2\\pi}{3}$ (interior angle of a regular hexagon), so $\\angle CBO = \\frac\\pi6$. Since $\\angle CBA = \\frac{2\\pi}{3}$, $\\angle OBA = \\frac{2\\pi}{3} - \\frac\\pi6 = \\frac\\pi2$. By Pythagoras in $\\triangle OBA$:\n$$OA^2 = OB^2 + AB^2 \\implies h^2\\cot^2\\alpha = h^2\\cot^2\\beta + h^2\\cot^2\\gamma,$$\nso $\\cot^2\\alpha - \\cot^2\\beta = \\cot^2\\gamma$.",
+   "images": [
+    "assets/img/ext1-2015-bos/q12a.png"
+   ]
+  },
+  {
+   "ref": "Q12(b)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.2.9",
+    "12.5.2.8"
+   ],
+   "question": "A particle moves in simple harmonic motion about the origin with amplitude $a$ and period $T$ seconds.\n\nWhen the particle is at $x = a$, it is given a push with speed $u$ towards the centre of motion. The particle then continues to move in simple harmonic motion with the same period and centre of motion, but with amplitude $A$, where $A > a$.\n\nShow that it will first arrive at $x = -a$\n$$\\frac T\\pi\\tan^{-1}\\left(\\frac{uT}{2\\pi a}\\right)$$\nseconds faster than if it had not been pushed.",
+   "answer": "Let $n = \\frac{2\\pi}{T}$. After the push (taking $t = 0$ at the push), $x = A\\cos(nt + \\alpha)$ and $\\dot x = -An\\sin(nt + \\alpha)$, with $-\\frac\\pi2 < \\alpha < \\frac\\pi2$. At $t = 0$: $x = a$ and $\\dot x = -u$, so\n$$A\\cos\\alpha = a, \\qquad An\\sin\\alpha = u \\implies \\tan\\alpha = \\frac{u}{an}.$$\nThe particle first reaches $x = -a$ when $A\\cos(nt + \\alpha) = -a = -A\\cos\\alpha = A\\cos(\\pi - \\alpha)$, so $nt + \\alpha = \\pi - \\alpha$ and\n$$t = \\frac{\\pi - 2\\alpha}{n} = \\frac{T(\\pi - 2\\alpha)}{2\\pi}.$$\nWithout the push the journey from $x = a$ to $x = -a$ takes $\\frac T2$. The difference is\n$$\\frac T2 - \\frac{T(\\pi - 2\\alpha)}{2\\pi} = \\frac{\\alpha T}{\\pi} = \\frac T\\pi\\tan^{-1}\\left(\\frac{u}{an}\\right) = \\frac T\\pi\\tan^{-1}\\left(\\frac{uT}{2\\pi a}\\right).$$",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q12(c)(i)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.4.1.6",
+    "12.4.1.7"
+   ],
+   "question": "The diagram below shows a triangle $ABC$ with two sides of fixed length $a$ and $b$ (with $AB = a$ and $BC = b$), where $\\angle ABC = \\theta$. Let $M$ be the midpoint of $AC$, and let $\\angle MBC = \\alpha$.\n\nShow that\n$$\\frac{d\\theta}{d\\alpha} = \\frac{\\sin\\theta}{\\sin\\alpha\\cos(\\theta - \\alpha)}.$$",
+   "answer": "Let $\\angle AMB = \\beta$ so $\\angle BMC = \\pi - \\beta$, and let $AM = MC = x$. In $\\triangle ABM$, $\\angle ABM = \\theta - \\alpha$. By the sine rule,\n$$\\frac{a}{\\sin\\beta} = \\frac{x}{\\sin(\\theta - \\alpha)}, \\qquad \\frac{b}{\\sin(\\pi - \\beta)} = \\frac{x}{\\sin\\alpha}.$$\nDividing and using $\\sin(\\pi - \\beta) = \\sin\\beta$: $\\frac ab = \\frac{\\sin\\alpha}{\\sin(\\theta - \\alpha)}$, so\n$$\\sin(\\theta - \\alpha) = \\frac ba\\sin\\alpha. \\qquad (*)$$\nDifferentiate $(*)$ implicitly with respect to $\\alpha$:\n$$\\cos(\\theta - \\alpha)\\left(\\frac{d\\theta}{d\\alpha} - 1\\right) = \\frac ba\\cos\\alpha = \\frac{\\sin(\\theta - \\alpha)\\cos\\alpha}{\\sin\\alpha}.$$\nHence\n$$\\frac{d\\theta}{d\\alpha} = 1 + \\frac{\\sin(\\theta - \\alpha)\\cos\\alpha}{\\sin\\alpha\\cos(\\theta - \\alpha)} = \\frac{\\sin\\alpha\\cos(\\theta - \\alpha) + \\cos\\alpha\\sin(\\theta - \\alpha)}{\\sin\\alpha\\cos(\\theta - \\alpha)} = \\frac{\\sin\\theta}{\\sin\\alpha\\cos(\\theta - \\alpha)}.$$",
+   "images": [
+    "assets/img/ext1-2015-bos/q12c.png"
+   ]
+  },
+  {
+   "ref": "Q12(c)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.2"
+   ],
+   "question": "In triangle $ABC$ with $AB = a$ and $BC = b$ fixed, $\\angle ABC = \\theta$, $M$ the midpoint of $AC$ and $\\angle MBC = \\alpha$, it is known that $\\dfrac{d\\theta}{d\\alpha} = \\dfrac{\\sin\\theta}{\\sin\\alpha\\cos(\\theta - \\alpha)}$ and $\\sin(\\theta - \\alpha) = \\dfrac ba\\sin\\alpha$.\n\nThe angle $\\alpha$ decreases at a rate of $\\dfrac ab$ radians per second. Show that the rate of change of $\\theta$, with respect to time, is\n$$\\frac{d\\theta}{dt} = -\\frac{\\sin\\theta}{\\sin(\\theta - \\alpha)\\cos(\\theta - \\alpha)}.$$",
+   "answer": "Here $\\frac{d\\alpha}{dt} = -\\frac ab$. By the chain rule,\n$$\\frac{d\\theta}{dt} = \\frac{d\\theta}{d\\alpha}\\cdot\\frac{d\\alpha}{dt} = -\\frac ab\\cdot\\frac{\\sin\\theta}{\\sin\\alpha\\cos(\\theta - \\alpha)}.$$\nFrom $\\sin(\\theta - \\alpha) = \\frac ba\\sin\\alpha$, $\\frac ab\\cdot\\frac{1}{\\sin\\alpha} = \\frac{1}{\\sin(\\theta - \\alpha)}$, so\n$$\\frac{d\\theta}{dt} = -\\frac{\\sin\\theta}{\\sin(\\theta - \\alpha)\\cos(\\theta - \\alpha)}.$$"
+  },
+  {
+   "ref": "Q12(d)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.1.1.1"
+   ],
+   "question": "Use mathematical induction to prove that $n^{n+1} > (n+1)^n$ for all integers $n \\geq 3$.",
+   "answer": "**Base case** $n = 3$: LHS $= 3^4 = 81 > 64 = 4^3 = $ RHS.\n\n**Inductive step.** Assume $k^{k+1} > (k+1)^k$ for some integer $k \\geq 3$, i.e. $\\frac{(k+1)^k}{k^{k+1}} < 1$. We need $(k+1)^{k+2} > (k+2)^{k+1}$. Since all terms are positive,\n$$\\frac{(k+2)^{k+1}}{(k+1)^{k+2}} = \\frac{1}{k+1}\\left(\\frac{k+2}{k+1}\\right)^{k+1} = \\frac{1}{k+1}\\left(1 + \\frac{1}{k+1}\\right)^{k+1} < \\frac{1}{k+1}\\left(1 + \\frac1k\\right)^{k+1} = \\frac{1}{k+1}\\cdot\\frac{(k+1)^{k+1}}{k^{k+1}}.$$\nThis equals $\\frac{(k+1)^k}{k^{k+1}} < 1$ by the assumption. Hence $(k+2)^{k+1} < (k+1)^{k+2}$.\n\nThe statement is true for $n = 3$, and true for $n = k + 1$ whenever true for $n = k$, so it is true for all integers $n \\geq 3$ by induction."
+  },
+  {
+   "ref": "Q13(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.2.6.6",
+    "12.2.6.7"
+   ],
+   "question": "A particle is fired horizontally with initial speed $V$ from the top of a cliff of height $h$. It hits a target on the ground $R$ metres away from the base of the cliff, after travelling for $T$ seconds.\n\nFrom the same point of projection, the target can also be hit by firing the particle with the same initial speed but with an angle $\\theta$ to the horizontal, where $0 \\leq \\theta \\leq \\dfrac\\pi2$.\n\nYou may assume the equations of motion\n$$x = Vt\\cos\\theta, \\qquad y = -\\frac12gt^2 + Vt\\sin\\theta + h, \\qquad y = -\\frac{gx^2}{2V^2}\\sec^2\\theta + x\\tan\\theta + h.$$\nShow that the horizontal distance of the target from the base of the cliff is $R = \\dfrac12gT^2\\tan\\theta$.",
+   "answer": "For the horizontal shot ($\\theta = 0$): $R = VT$ and $h = \\frac12gT^2$, so also $h = \\frac{gR^2}{2V^2}$.\n\nFor the shot at angle $\\theta$, the target $(R, 0)$ lies on the path:\n$$0 = -\\frac{gR^2}{2V^2}\\sec^2\\theta + R\\tan\\theta + h.$$\nSubstituting $\\frac{gR^2}{2V^2} = h = \\frac12gT^2$:\n$$-\\frac12gT^2\\sec^2\\theta + R\\tan\\theta + \\frac12gT^2 = 0 \\implies R\\tan\\theta = \\frac12gT^2(\\sec^2\\theta - 1) = \\frac12gT^2\\tan^2\\theta.$$\nFor $0 < \\theta < \\frac\\pi2$, $\\tan\\theta \\neq 0$, so $R = \\frac12gT^2\\tan\\theta$.",
+   "images": [
+    "assets/img/ext1-2015-bos/q13a.png"
+   ]
+  },
+  {
+   "ref": "Q13(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.1.6"
+   ],
+   "question": "Define the function $f(x) = \\dfrac{x}{\\sin^{-1}x}$.\n\nShow that $\\displaystyle\\lim_{x\\to0}\\frac{x}{\\sin^{-1}x} = 1$.",
+   "answer": "Let $y = \\sin^{-1}x$, so $x = \\sin y$, and $y \\to 0$ as $x \\to 0$. Then\n$$\\lim_{x\\to0}\\frac{x}{\\sin^{-1}x} = \\lim_{y\\to0}\\frac{\\sin y}{y} = 1.$$"
+  },
+  {
+   "ref": "Q13(b)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.1.3"
+   ],
+   "question": "Define the function $f(x) = \\dfrac{x}{\\sin^{-1}x}$.\n\nState the domain of $f(x)$.",
+   "answer": "$\\sin^{-1}x$ requires $-1 \\leq x \\leq 1$, and the denominator cannot be zero, so $x \\neq 0$. The domain is $-1 \\leq x < 0$ and $0 < x \\leq 1$."
+  },
+  {
+   "ref": "Q13(b)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.1.6",
+    "12.3.2.4"
+   ],
+   "question": "Define the function $f(x) = \\dfrac{x}{\\sin^{-1}x}$.\n\nUse the fact that $\\sin x < x$ for all $x > 0$ to show that $f(x) < 1$ for all $x$ in the domain.",
+   "answer": "For $0 < x \\leq 1$ let $\\theta = \\sin^{-1}x \\in \\left(0, \\frac\\pi2\\right]$. Then, since $\\sin\\theta < \\theta$ for $\\theta > 0$, $x = \\sin\\theta < \\theta = \\sin^{-1}x$, and $\\sin^{-1}x > 0$, so $f(x) = \\frac{x}{\\sin^{-1}x} < 1$.\n\nAlso $f(-x) = \\frac{-x}{\\sin^{-1}(-x)} = \\frac{-x}{-\\sin^{-1}x} = f(x)$, so $f$ is even and $f(x) < 1$ holds for $-1 \\leq x < 0$ as well."
+  },
+  {
+   "ref": "Q13(b)(iv)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.4.1.6",
+    "12.4.1.7"
+   ],
+   "question": "Define the function $f(x) = \\dfrac{x}{\\sin^{-1}x}$. It can be shown that $\\theta < \\tan\\theta$ for all $0 < \\theta < \\dfrac\\pi2$. (Do NOT prove this)\n\nUse this, or otherwise, to show that $f(x)$ is decreasing for all $0 < x < 1$.",
+   "answer": "By the quotient rule,\n$$f'(x) = \\frac{\\sin^{-1}x - \\frac{x}{\\sqrt{1 - x^2}}}{\\left(\\sin^{-1}x\\right)^2}.$$\nFor $0 < x < 1$ let $\\theta = \\sin^{-1}x \\in \\left(0, \\frac\\pi2\\right)$, so $x = \\sin\\theta$ and $\\sqrt{1 - x^2} = \\cos\\theta$. Then $\\sin^{-1}x - \\frac{x}{\\sqrt{1-x^2}} = \\theta - \\tan\\theta < 0$. The denominator is positive, so $f'(x) < 0$ and $f$ is decreasing on $0 < x < 1$."
+  },
+  {
+   "ref": "Q13(b)(v)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.6"
+   ],
+   "question": "Define the function $f(x) = \\dfrac{x}{\\sin^{-1}x}$.\n\nDescribe the behaviour of $f'(x)$ as $x \\to 1$.",
+   "answer": "Write $f'(x) = \\dfrac{\\sqrt{1 - x^2}\\sin^{-1}x - x}{\\sqrt{1 - x^2}\\left(\\sin^{-1}x\\right)^2}$. As $x \\to 1^-$ the numerator tends to $-1$ while the denominator tends to $0^+$, so $f'(x) \\to -\\infty$: the graph becomes vertical (steeply decreasing) at $x = 1$."
+  },
+  {
+   "ref": "Q13(b)(vi)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.1.6",
+    "12.3.2.4"
+   ],
+   "question": "Define the function $f(x) = \\dfrac{x}{\\sin^{-1}x}$.\n\nHence, find the range of $f(x)$.",
+   "answer": "$f$ is even, so it is enough to find the range for $0 < x \\leq 1$. There $f$ is decreasing, $f(x) < 1$, and $f(x) \\to 1$ as $x \\to 0^+$. The minimum value occurs at $x = 1$: $f(1) = \\frac{1}{\\sin^{-1}1} = \\frac2\\pi$.\n\nThe range is $\\dfrac2\\pi \\leq f(x) < 1$."
+  },
+  {
+   "ref": "Q13(b)(vii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.2.12"
+   ],
+   "question": "Define the function $f(x) = \\dfrac{x}{\\sin^{-1}x}$.\n\nSketch the graph of $y = f(x)$.",
+   "answer": "The graph is even, with a hole at $(0, 1)$ (the limit as $x \\to 0$), decreasing for $0 < x < 1$, and ends at the points $\\left(\\pm1, \\frac2\\pi\\right)$ with vertical tangents.",
+   "answer_images": [
+    "assets/img/ext1-2015-bos/a13bvii.png"
+   ]
+  },
+  {
+   "ref": "Q14(a)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.4.1.19",
+    "11.4.1.17"
+   ],
+   "question": "A bag contains $m$ black balls and $n$ white balls. Balls are drawn randomly from the bag without replacement.\n\nShow that the probability of drawing $k$ black balls consecutively before the first white ball is drawn is\n$$\\frac{\\dbinom{m+n-k-1}{m-k}}{\\dbinom{m+n}{m}}.$$",
+   "answer": "Count arrangements of the $m$ black and $n$ white balls in the order drawn. All $\\binom{m+n}{m}$ arrangements are equally likely. For the first $k$ draws to be black and the $(k+1)$th to be white, fix these $k + 1$ positions; the remaining $m - k$ black balls and $n - 1$ white balls fill the other $m + n - k - 1$ positions in $\\binom{m+n-k-1}{m-k}$ ways. So the probability is\n$$\\frac{\\binom{m+n-k-1}{m-k}}{\\binom{m+n}{m}}.$$"
+  },
+  {
+   "ref": "Q14(a)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "11.4.1.19",
+    "11.4.1.18"
+   ],
+   "question": "A bag contains $m$ black balls and $n$ white balls. Balls are drawn randomly from the bag without replacement. The probability of drawing exactly $k$ black balls consecutively before the first white ball is $\\dfrac{\\binom{m+n-k-1}{m-k}}{\\binom{m+n}{m}}$.\n\nHence, or otherwise, simplify the sum\n$$\\frac{\\binom m0}{\\binom{m+n-1}{0}} + \\frac{\\binom m1}{\\binom{m+n-1}{1}} + \\frac{\\binom m2}{\\binom{m+n-1}{2}} + \\cdots + \\frac{\\binom mm}{\\binom{m+n-1}{m}}.$$",
+   "answer": "For each $k$,\n$$\\frac{\\binom mk}{\\binom{m+n-1}{k}} = \\frac{m!\\,(m+n-k-1)!}{(m-k)!\\,(m+n-1)!}, \\qquad \\frac{\\binom{m+n-k-1}{m-k}}{\\binom{m+n}{m}} = \\frac{m!\\,n\\,(m+n-k-1)!}{(m-k)!\\,(m+n)!}.$$\nThe ratio of the first to the second is $\\frac{m+n}{n}$, so\n$$\\frac{\\binom mk}{\\binom{m+n-1}{k}} = \\frac{m+n}{n}\\cdot\\frac{\\binom{m+n-k-1}{m-k}}{\\binom{m+n}{m}}.$$\nSumming over $k = 0, 1, \\ldots, m$: the probabilities in (i) cover every possible number of initial black balls, so they sum to $1$. Therefore the sum equals $\\dfrac{m+n}{n}$."
+  }
+ ]
+}
