@@ -1,0 +1,464 @@
+{
+ "id": "ext1-2014-bos",
+ "course": "extension1",
+ "school": "Bored of Studies",
+ "year": 2014,
+ "type": "Trial",
+ "indexed": "2026-12-01",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q10",
+   "reason": "Not in 2024 syllabus: Newton's method"
+  },
+  {
+   "ref": "Q11(c)",
+   "reason": "Not in 2024 syllabus: external division of an interval in a given ratio"
+  },
+  {
+   "ref": "Q12(d)(i)",
+   "reason": "Not in 2024 syllabus: focal chords and tangents of the parabola $x^2 = 4ay$"
+  },
+  {
+   "ref": "Q12(d)(ii)",
+   "reason": "Not in 2024 syllabus: focal chords and tangents of the parabola $x^2 = 4ay$"
+  },
+  {
+   "ref": "Q13(c)",
+   "reason": "Not in 2024 syllabus: circle geometry (inscribed circle, circumcircle, arcs and angles)"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.4.6"
+   ],
+   "question": "The curves $y = x^2$ and $y = (x - 2k)^2$, where $k > 0$, intersect at $45^\\circ$.\n\nHow many possible values of $k$ are there?",
+   "answer": "**B.** The curves meet where $x^2 = (x - 2k)^2$, i.e. $x = k$. The gradients there are $2k$ and $2(k - 2k) = -2k$, so the tangent direction vectors are $(1, 2k)$ and $(1, -2k)$. For a $45^\\circ$ angle between the tangents:\n$$\\frac{|1 - 4k^2|}{1 + 4k^2} = \\frac{1}{\\sqrt2}.$$\n- If $4k^2 \\leq 1$: $\\sqrt2(1 - 4k^2) = 1 + 4k^2$, so $4k^2 = \\frac{\\sqrt2 - 1}{\\sqrt2 + 1}$, which gives one valid $k > 0$.\n- If $4k^2 > 1$: $\\sqrt2(4k^2 - 1) = 1 + 4k^2$, so $4k^2 = \\frac{\\sqrt2 + 1}{\\sqrt2 - 1}$, which gives one valid $k > 0$.\n\nSo there are two values of $k$.",
+   "options": [
+    "One.",
+    "Two.",
+    "Four.",
+    "None."
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.3.3",
+    "11.3.3.4"
+   ],
+   "question": "Consider the equation $a\\sin\\theta + b\\cos\\theta + c = 0$, where $0 \\leq \\theta \\leq 2\\pi$.\n\nLet $\\Delta = a^2 + b^2 - c^2$.\n\nWhich of the following statements is false?",
+   "answer": "**C.** Write the equation as $R\\cos(\\theta - \\alpha) = -c$ with $R = \\sqrt{a^2 + b^2}$. A solution needs $\\left|\\frac cR\\right| \\leq 1$, i.e. $\\Delta \\geq 0$.\n\n- $\\Delta > 0$: $\\left|\\frac cR\\right| < 1$, giving exactly two solutions over one full period (A true).\n- $\\Delta < 0$: $\\left|\\frac cR\\right| > 1$, no solutions (B true).\n- $\\Delta = 0$: $\\cos(\\theta - \\alpha) = \\pm1$, which has one solution in a period, but over $0 \\leq \\theta \\leq 2\\pi$ the endpoints $\\theta = 0$ and $\\theta = 2\\pi$ can both be solutions (e.g. $a = 0$, $b = -c$ gives $\\cos\\theta = 1$, solved by $\\theta = 0$ and $2\\pi$). So (C) is not always true.\n- At most two solutions always (D true).",
+   "options": [
+    "When $\\Delta > 0$, there are always exactly two solutions.",
+    "When $\\Delta < 0$, there are always no solutions.",
+    "When $\\Delta = 0$, there is always exactly one solution.",
+    "For any value of $\\Delta$, there are at most two solutions."
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.3.2"
+   ],
+   "question": "Let $P(x) = x^3 + px + q$, where $p$ and $q$ are constants, have roots $\\alpha$, $\\beta$ and $\\gamma$.\n\nFind the value of\n$$\\frac\\alpha\\beta + \\frac\\beta\\gamma + \\frac\\gamma\\alpha + \\frac\\alpha\\gamma + \\frac\\beta\\alpha + \\frac\\gamma\\beta.$$",
+   "answer": "**B.** $P$ has no $x^2$ term, so $\\alpha + \\beta + \\gamma = 0$. Grouping the terms by denominator,\n$$\\frac{\\beta + \\gamma}{\\alpha} + \\frac{\\alpha + \\gamma}{\\beta} + \\frac{\\alpha + \\beta}{\\gamma} = \\frac{-\\alpha}{\\alpha} + \\frac{-\\beta}{\\beta} + \\frac{-\\gamma}{\\gamma} = -3.$$",
+   "options": [
+    "$-6$",
+    "$-3$",
+    "$0$",
+    "$3$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.4",
+    "12.5.2.8"
+   ],
+   "question": "Two particles move in simple harmonic motion. The maximum velocity of Particle $X$ is twice the maximum velocity of Particle $Y$.\n\nConsider the following statements.\n\n(I) If they have the same amplitude, Particle $X$ has half the period of Particle $Y$.\n\n(II) If they have the same amplitude, Particle $X$ has twice the period of Particle $Y$.\n\n(III) If they have the same period, Particle $X$ has half the amplitude of Particle $Y$.\n\n(IV) If they have the same period, Particle $X$ has twice the amplitude of Particle $Y$.\n\nWhich of the following is correct?",
+   "answer": "**B.** From $v^2 = n^2\\left(A^2 - (x - c)^2\\right)$ the maximum speed is $An$, where $n = \\frac{2\\pi}{T}$. So $A_Xn_X = 2A_Yn_Y$.\n\nIf the amplitudes are equal, $n_X = 2n_Y$, so $T_X = \\frac12T_Y$: (I) is true. If the periods are equal, $A_X = 2A_Y$: (IV) is true.",
+   "course": "extension2",
+   "options": [
+    "(I) and (III) are true.",
+    "(I) and (IV) are true.",
+    "(II) and (III) are true.",
+    "(II) and (IV) are true."
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.3.1"
+   ],
+   "question": "Consider the following expressions.\n\n(I) $(-1)^k\\dfrac{\\pi}{12} - \\dfrac{k\\pi}{2}$\n\n(II) $(-1)^k\\dfrac{\\pi}{12} + \\dfrac{k\\pi}{2}$\n\n(III) $(-1)^k\\dfrac{\\pi}{6} - k\\pi$\n\nWhich of the following are NOT general solutions to $\\sin2x = \\dfrac12$, for some integer $k$?",
+   "answer": "**D.** $2x = k\\pi + (-1)^k\\frac\\pi6$, so $x = \\frac{k\\pi}{2} + (-1)^k\\frac{\\pi}{12}$, which is (II). Replacing $k$ by $-k$ (also an arbitrary integer) gives $x = -\\frac{k\\pi}{2} + (-1)^k\\frac\\pi{12}$, which is (I).\n\n(III) is not a solution: with $k = 0$, $x = \\frac\\pi6$ gives $\\sin\\frac\\pi3 = \\frac{\\sqrt3}{2} \\neq \\frac12$.",
+   "options": [
+    "(I) and (II)",
+    "(I) and (III)",
+    "(II) and (III)",
+    "(III)"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.2.2"
+   ],
+   "question": "A real polynomial $P(x)$ of degree $n$ is divided by another polynomial $A(x)$ which has degree $k$, where $0 \\leq k \\leq n$. Let $R(x)$ be the remainder term from the division. Which of the following statements is always true?",
+   "answer": "**C.** In $P(x) = A(x)Q(x) + R(x)$, the remainder must have degree less than the divisor. If its degree were $k$ or more, the division could be continued.",
+   "options": [
+    "The degree of $R(x)$ is greater than $k$",
+    "The degree of $R(x)$ is greater than or equal to $k$",
+    "The degree of $R(x)$ is less than $k$",
+    "The degree of $R(x)$ is less than or equal to $k$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.4.1.19"
+   ],
+   "question": "What is the smallest number of people required in a room such that the probability that at least two of the people have the same birthday is at least $50\\%$? Assume there are $365$ days in a year.",
+   "answer": "**A.** For $k$ people, $P(\\text{no shared birthday}) = \\frac{365\\times364\\times\\cdots\\times(365 - k + 1)}{365^k}$. We need this to be at most $0.5$. Testing: for $k = 22$ it is about $0.524$, and for $k = 23$ it is about $0.493$. So the smallest number is $23$.",
+   "options": [
+    "$23$",
+    "$24$",
+    "$25$",
+    "$26$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.4.3"
+   ],
+   "question": "Which of the following values of $k$ allows the inequality $|x - a| + |x - b| \\leq k$ to have the solution $a \\leq x \\leq b$?",
+   "answer": "**B.** For $a \\leq x \\leq b$, $|x - a| + |x - b| = (x - a) + (b - x) = b - a$, a constant, while for $x$ outside $[a, b]$ the sum is larger than $b - a$. So $|x - a| + |x - b| \\leq k$ holds exactly for $a \\leq x \\leq b$ when $k = b - a$.",
+   "options": [
+    "$a - b$",
+    "$b - a$",
+    "$a + b$",
+    "$|a| + |b|$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.1.2.11",
+    "11.1.2.12"
+   ],
+   "question": "Consider a function $f(x)$ for some unrestricted domain. Let $f^{-1}(x)$ be an inverse function of $f(x)$. Which of the following statements is NOT necessarily true?",
+   "answer": "**B.** An inverse of a function with an unrestricted domain is only defined after restricting the domain, so $f^{-1}(f(x))$ need not equal $x$. For example, $f(x) = x^2$ has the inverse $f^{-1}(x) = \\sqrt x$ (with a restriction), and $f^{-1}(f(x)) = \\sqrt{x^2} = |x|$, which is not always $x$.\n\n(A) holds as the range of $f^{-1}$ lies in the domain of $f$. (C) and (D) follow from $\\frac{d}{dy}f^{-1}(y) = \\frac{1}{f'(x)}$.",
+   "options": [
+    "$f\\left(f^{-1}(x)\\right) = x$",
+    "$f^{-1}\\left(f(x)\\right) = x$",
+    "If $f'(x)$ is zero at the point $(a, b)$ then the derivative of $f^{-1}(x)$ is undefined at the point $(b, a)$ for some fixed points $(a, b)$ and $(b, a)$",
+    "If the derivative of $f^{-1}(x)$ is zero at the point $(a, b)$ then $f'(x)$ is undefined at the point $(b, a)$ for some fixed points $(a, b)$ and $(b, a)$."
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.1.4.2"
+   ],
+   "question": "Solve the inequality $\\dfrac{e^x}{1 - e^x} \\geq e^x - 1$.",
+   "answer": "Let $u = e^x > 0$. Then $\\frac{u}{1-u} - (u - 1) \\geq 0$, so\n$$\\frac{u + (1-u)^2}{1 - u} \\geq 0 \\implies \\frac{u^2 - u + 1}{1 - u} \\geq 0.$$\nThe quadratic $u^2 - u + 1$ has discriminant $-3 < 0$, so it is always positive. The inequality holds when $1 - u > 0$, i.e. $e^x < 1$, so $x < 0$. ($x = 0$ is excluded as the denominator would be zero.)"
+  },
+  {
+   "ref": "Q11(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.2.8"
+   ],
+   "question": "Show that $\\displaystyle\\lim_{x\\to0}\\left(\\frac{\\sin ax}{\\sin bx}\\right) = \\frac ab$.",
+   "answer": "$$\\lim_{x\\to0}\\frac{\\sin ax}{\\sin bx} = \\lim_{x\\to0}\\left(\\frac{\\sin ax}{ax}\\cdot\\frac{bx}{\\sin bx}\\cdot\\frac ab\\right) = \\frac ab\\times1\\times1 = \\frac ab.$$",
+   "course": "advanced"
+  },
+  {
+   "ref": "Q11(d)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.2.2",
+    "12.3.2.12"
+   ],
+   "question": "Sketch the function $f(x) = \\cos^{-1}\\left(\\dfrac{1}{x^2}\\right)$, labelling intercepts and asymptotes.",
+   "answer": "The function is even. It is defined when $\\left|\\frac{1}{x^2}\\right| \\leq 1$, i.e. $x^2 \\geq 1$, so $x \\leq -1$ or $x \\geq 1$. At $x = \\pm1$, $f = \\cos^{-1}1 = 0$, so the $x$-intercepts are $\\pm1$ and there is no $y$-intercept. As $x \\to \\pm\\infty$, $\\frac1{x^2} \\to 0$, so $f(x) \\to \\cos^{-1}0 = \\frac\\pi2$: the horizontal asymptote is $y = \\frac\\pi2$ (approached from below).",
+   "answer_images": [
+    "assets/img/ext1-2014-bos/a11d.png"
+   ]
+  },
+  {
+   "ref": "Q11(e)(i)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.2.2",
+    "12.4.2.3"
+   ],
+   "question": "Use the substitution $x = a\\sin\\theta$, where $a > 0$ and $-\\dfrac\\pi2 < \\theta < \\dfrac\\pi2$, to evaluate $\\displaystyle\\int\\sqrt{a^2 - x^2}\\,dx$.",
+   "answer": "With $x = a\\sin\\theta$, $dx = a\\cos\\theta\\,d\\theta$, and $\\sqrt{a^2 - a^2\\sin^2\\theta} = a\\cos\\theta$ (as $\\cos\\theta > 0$ and $a > 0$):\n$$\\int\\sqrt{a^2 - x^2}\\,dx = a^2\\int\\cos^2\\theta\\,d\\theta = \\frac{a^2}{2}\\int(1 + \\cos2\\theta)\\,d\\theta = \\frac{a^2}{2}\\left(\\theta + \\frac{\\sin2\\theta}{2}\\right) + c = \\frac{a^2}{2}\\left(\\theta + \\sin\\theta\\cos\\theta\\right) + c.$$\nNow $\\theta = \\sin^{-1}\\frac xa$, $\\sin\\theta = \\frac xa$ and $\\cos\\theta = \\frac{\\sqrt{a^2 - x^2}}{a}$, so\n$$\\int\\sqrt{a^2 - x^2}\\,dx = \\frac{a^2}{2}\\left[\\sin^{-1}\\frac xa + \\frac{x\\sqrt{a^2 - x^2}}{a^2}\\right] + c.$$"
+  },
+  {
+   "ref": "Q11(e)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.2.1",
+    "12.4.2.2"
+   ],
+   "question": "Hence, or otherwise, evaluate $\\displaystyle\\int\\frac{x^2}{\\sqrt{a^2 - x^2}}\\,dx$.",
+   "answer": "Write $x^2 = a^2 - (a^2 - x^2)$:\n$$\\int\\frac{x^2}{\\sqrt{a^2 - x^2}}dx = a^2\\int\\frac{dx}{\\sqrt{a^2 - x^2}} - \\int\\sqrt{a^2 - x^2}\\,dx = a^2\\sin^{-1}\\frac xa - \\frac{a^2}{2}\\sin^{-1}\\frac xa - \\frac{x\\sqrt{a^2 - x^2}}{2} + c = \\frac{a^2}{2}\\sin^{-1}\\frac xa - \\frac{x\\sqrt{a^2 - x^2}}{2} + c.$$"
+  },
+  {
+   "ref": "Q12(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.3.3",
+    "12.4.2.3"
+   ],
+   "question": "The region bounded by the graph $y = \\sqrt{\\sin^4x + \\cos^4x}$, the $x$ axis and the lines $x = 0$ and $x = \\dfrac\\pi2$ is rotated about the $x$ axis to form a solid.\n\nFind the volume of the solid formed.",
+   "answer": "$\\sin^4x + \\cos^4x = (\\sin^2x + \\cos^2x)^2 - 2\\sin^2x\\cos^2x = 1 - \\frac12\\sin^22x = 1 - \\frac14(1 - \\cos4x) = \\frac34 + \\frac14\\cos4x$. So\n$$V = \\pi\\int_0^{\\pi/2}\\left(\\sin^4x + \\cos^4x\\right)dx = \\frac\\pi4\\int_0^{\\pi/2}(3 + \\cos4x)\\,dx = \\frac\\pi4\\left[3x + \\frac14\\sin4x\\right]_0^{\\pi/2} = \\frac{3\\pi^2}{8}\\text{ cubic units}.$$"
+  },
+  {
+   "ref": "Q12(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.2"
+   ],
+   "question": "Prove that\n$$\\tan\\left(\\frac{\\alpha + \\beta}{2}\\right) = \\frac{\\sin\\alpha + \\sin\\beta}{\\cos\\alpha + \\cos\\beta},$$\nand hence write down a similar expression for $\\tan\\left(\\dfrac{\\alpha - \\beta}{2}\\right)$.",
+   "answer": "Using the sum-to-product identities (or writing $\\alpha = \\frac{\\alpha+\\beta}{2} + \\frac{\\alpha-\\beta}{2}$ and $\\beta = \\frac{\\alpha+\\beta}{2} - \\frac{\\alpha-\\beta}{2}$ and expanding):\n$$\\sin\\alpha + \\sin\\beta = 2\\sin\\frac{\\alpha+\\beta}{2}\\cos\\frac{\\alpha-\\beta}{2}, \\qquad \\cos\\alpha + \\cos\\beta = 2\\cos\\frac{\\alpha+\\beta}{2}\\cos\\frac{\\alpha-\\beta}{2}.$$\nDividing gives $\\frac{\\sin\\alpha + \\sin\\beta}{\\cos\\alpha + \\cos\\beta} = \\tan\\frac{\\alpha+\\beta}{2}$.\n\nReplacing $\\beta$ with $-\\beta$ and using $\\sin(-\\beta) = -\\sin\\beta$, $\\cos(-\\beta) = \\cos\\beta$:\n$$\\tan\\left(\\frac{\\alpha - \\beta}{2}\\right) = \\frac{\\sin\\alpha - \\sin\\beta}{\\cos\\alpha + \\cos\\beta}.$$",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q12(b)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.2"
+   ],
+   "question": "The diagram shows $\\triangle ABC$ with angles $\\alpha$ and $\\beta$ where $\\alpha > \\beta$, and corresponding sides $a$ and $b$ respectively.\n\nProve that\n$$\\frac{a + b}{a - b} = \\frac{\\tan\\left(\\frac{\\alpha+\\beta}{2}\\right)}{\\tan\\left(\\frac{\\alpha-\\beta}{2}\\right)}.$$",
+   "answer": "By the sine rule, $\\frac{a}{\\sin\\alpha} = \\frac{b}{\\sin\\beta}$, so $a = \\frac{b\\sin\\alpha}{\\sin\\beta}$. Then\n$$\\frac{a + b}{a - b} = \\frac{\\sin\\alpha + \\sin\\beta}{\\sin\\alpha - \\sin\\beta} = \\frac{\\sin\\alpha + \\sin\\beta}{\\cos\\alpha + \\cos\\beta}\\times\\frac{\\cos\\alpha + \\cos\\beta}{\\sin\\alpha - \\sin\\beta} = \\frac{\\tan\\frac{\\alpha+\\beta}{2}}{\\tan\\frac{\\alpha-\\beta}{2}},$$\nby (i).",
+   "course": "extension2",
+   "images": [
+    "assets/img/ext1-2014-bos/q12b.png"
+   ]
+  },
+  {
+   "ref": "Q12(c)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.1.1"
+   ],
+   "question": "The acceleration of a particle is given by $\\ddot x = -2k(1 - kx)$, where $x$ is the displacement of the particle from the origin, in metres, and $k$ is a positive constant.\n\nThe particle is initially at the origin, and has initial velocity $\\dot x = \\sqrt2$.\n\nFind the displacement-time equation of the particle.",
+   "answer": "$\\frac{d}{dx}\\left(\\frac12v^2\\right) = -2k(1 - kx)$, so $\\frac12v^2 = (1 - kx)^2 + c$. At $x = 0$, $v^2 = 2$: $1 = 1 + c$, so $c = 0$ and $v^2 = 2(1 - kx)^2$. Since $v = \\sqrt2 > 0$ initially, $v = \\sqrt2(1 - kx)$. Then\n$$\\frac{dx}{dt} = \\sqrt2(1 - kx) \\implies \\sqrt2\\,t = \\int\\frac{dx}{1 - kx} = -\\frac1k\\ln(1 - kx) + C.$$\nWhen $t = 0$, $x = 0$, so $C = 0$. Hence $1 - kx = e^{-\\sqrt2kt}$ and\n$$x = \\frac{1 - e^{-\\sqrt2kt}}{k}.$$",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q12(c)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.1"
+   ],
+   "question": "The particle has displacement $x = \\dfrac{1 - e^{-\\sqrt2kt}}{k}$ ($k > 0$).\n\nHence, find the limiting value of $x$ as $t \\to \\infty$.",
+   "answer": "As $t \\to \\infty$, $e^{-\\sqrt2kt} \\to 0$ (since $k > 0$), so $x \\to \\dfrac1k$.",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q13(a)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.4.1.17"
+   ],
+   "question": "Show that $(k+1)(k+2)(k+3)\\cdots(k+n)$ is divisible by $n!$, where $n$ and $k$ are positive integers.",
+   "answer": "$$\\frac{(k+1)(k+2)\\cdots(k+n)}{n!} = \\frac{k!\\,(k+1)(k+2)\\cdots(k+n)}{k!\\,n!} = \\frac{(k+n)!}{k!\\,n!} = \\binom{k+n}{k},$$\nwhich is the number of ways of choosing $k$ objects from $n + k$ objects, so it is an integer. Hence the product is divisible by $n!$."
+  },
+  {
+   "ref": "Q13(a)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.1.1.3",
+    "12.1.1.1"
+   ],
+   "question": "Let $m$ be an arbitrary positive integer.\n\nUse mathematical induction on $n$ to prove that $(mn)!$ is divisible by $(m!)^n$ for all positive integers $m$ and $n$.",
+   "answer": "**Base case** $n = 1$: $(m\\cdot1)! = m! = (m!)^1$, which is divisible by $(m!)^1$.\n\n**Inductive step.** Assume $(mk)! = P\\,(m!)^k$ for some integer $P$. Then\n$$(m(k+1))! = (mk + m)! = (mk)!\\,(mk + 1)(mk + 2)\\cdots(mk + m) = P\\,(m!)^k\\,(mk+1)(mk+2)\\cdots(mk+m).$$\nBy (i) (with $mk$ in place of $k$ and $m$ in place of $n$), $(mk+1)(mk+2)\\cdots(mk+m) = A\\,m!$ for some integer $A$. So $(m(k+1))! = AP\\,(m!)^{k+1}$, which is divisible by $(m!)^{k+1}$.\n\nThe statement is true for $n = 1$, and true for $n = k + 1$ whenever true for $n = k$, so it is true for all positive integers $n$ by induction."
+  },
+  {
+   "ref": "Q13(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.6.2.6"
+   ],
+   "question": "An $n$-sided die is rolled $m$ times, where $m \\geq n$, and the number facing upwards is recorded.\n\nShow that the probability of acquiring a particular number exactly $k$ times is given by\n$$P(k) = \\binom mk\\frac{(n-1)^{m-k}}{n^m}.$$",
+   "answer": "Each roll shows the particular number with probability $\\frac1n$ and another number with probability $1 - \\frac1n = \\frac{n-1}{n}$. By the binomial distribution,\n$$P(k) = \\binom mk\\left(\\frac1n\\right)^k\\left(\\frac{n-1}{n}\\right)^{m-k} = \\binom mk\\frac{(n-1)^{m-k}}{n^m}.$$"
+  },
+  {
+   "ref": "Q13(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.6.2.8",
+    "12.6.2.9"
+   ],
+   "question": "An $n$-sided die is rolled $m$ times, where $m \\geq n$, and the probability of a particular number appearing exactly $k$ times is $P(k) = \\dbinom mk\\dfrac{(n-1)^{m-k}}{n^m}$.\n\nDeduce that if $m + 1$ is not divisible by $n$, then the chosen number is most likely to appear approximately $\\dfrac{m+1}{n}$ times.",
+   "answer": "The most likely value of $k$ is the largest $k$ with $P(k) \\geq P(k-1)$:\n$$\\binom mk(n-1)^{m-k} \\geq \\binom m{k-1}(n-1)^{m-k+1} \\iff \\frac{m!}{k!\\,(m-k)!} \\geq \\frac{m!\\,(n-1)}{(k-1)!\\,(m-k+1)!} \\iff m - k + 1 \\geq k(n-1) \\iff k \\leq \\frac{m+1}{n}.$$\nSo the most likely number of appearances is the largest integer $k \\leq \\frac{m+1}{n}$, i.e. approximately $\\frac{m+1}{n}$."
+  },
+  {
+   "ref": "Q13(b)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.6.2.8"
+   ],
+   "question": "An $n$-sided die is rolled $m$ times, with $P(k) = \\dbinom mk\\dfrac{(n-1)^{m-k}}{n^m}$ the probability a particular number appears exactly $k$ times.\n\nExplain why if $m + 1$ is divisible by $n$, then the chosen number is most likely to appear exactly $\\dfrac{m+1}{n}$ or $\\dfrac{m-n+1}{n}$ times.",
+   "answer": "If $n \\mid (m+1)$, then $k = \\frac{m+1}{n}$ is an integer and the condition $P(k) \\geq P(k-1)$ in (ii) holds with equality there (since $m - k + 1 = k(n-1)$). So $P(k) = P(k-1)$ for $k = \\frac{m+1}{n}$, and these are the two largest probabilities. The most likely numbers of appearances are therefore $\\frac{m+1}{n}$ and $\\frac{m+1}{n} - 1 = \\frac{m-n+1}{n}$, equally likely."
+  },
+  {
+   "ref": "Q13(d)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "11.5.1.9",
+    "11.5.1.10"
+   ],
+   "question": "Prove that for some positive integer $n$,\n$$\\sum_{k=1}^{n}\\binom{k-1}{0} + \\sum_{k=2}^{n}\\binom{k-1}{1} + \\sum_{k=3}^{n}\\binom{k-1}{2} + \\cdots + \\sum_{k=n-1}^{n}\\binom{k-1}{n-2} + \\sum_{k=n}^{n}\\binom{k-1}{n-1} = \\sum_{k=1}^{n}\\binom nk.$$",
+   "answer": "From $(1 + x)^n$ with $x = 1$: $\\sum_{k=0}^{n}\\binom nk = 2^n$. (*)\n\nExpand each sum on the left:\n$$\\sum_{k=1}^{n}\\binom{k-1}{0} = \\binom00 + \\binom10 + \\cdots + \\binom{n-1}{0}, \\quad \\sum_{k=2}^{n}\\binom{k-1}{1} = \\binom11 + \\binom21 + \\cdots + \\binom{n-1}{1},$$\nand so on. Regroup the terms by the upper index $r = 0, 1, \\ldots, n-1$: the terms with upper index $r$ are $\\binom r0 + \\binom r1 + \\cdots + \\binom rr$. So\n$$\\text{LHS} = \\sum_{r=0}^{n-1}\\sum_{j=0}^{r}\\binom rj = \\sum_{r=0}^{n-1}2^r = \\frac{2^n - 1}{2 - 1} = 2^n - 1$$\nusing (*). Also by (*), $\\sum_{k=1}^{n}\\binom nk = 2^n - \\binom n0 = 2^n - 1$. Hence LHS = RHS."
+  },
+  {
+   "ref": "Q14(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "11.4.1.17",
+    "11.4.1.18"
+   ],
+   "question": "An $n$ digit password is made using digits $0, 1, 2, \\ldots, 9$, with repetition allowed. The password is entered by pressing a series of buttons in the correct order.\n\nAn observer notices that Alice uses $1 \\leq k \\leq 10$ distinct numbers for her password.\n\nHow many possible combinations of numbers are there, in terms of $k$ and $n$? Justify your answer.",
+   "answer": "Here a combination is the unordered collection of digits used (how many times each of the $k$ distinct digits appears).\n\nFirst choose which $k$ of the $10$ digits are used: $\\binom{10}{k}$ ways.\n\nThen decide how many times each of these $k$ digits appears, with each appearing at least once. Line up the $n$ digits (grouping like digits together) and place $k - 1$ dividers in the $n - 1$ gaps between consecutive digits; no two dividers can share a gap (every digit appears at least once). There are $\\binom{n-1}{k-1}$ ways.\n\nThe total is $\\dbinom{n-1}{k-1}\\dbinom{10}{k}$."
+  },
+  {
+   "ref": "Q14(b)(i)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.2.10"
+   ],
+   "question": "A particle moves in simple harmonic motion $h$ metres in the air along a horizontal rod. The particle's displacement is given by $x = A\\sin(nt)$, where $A, n > 0$ and $0 \\leq nt \\leq \\dfrac\\pi2$. At some moment $t = T$, the particle is released from the horizontal rod and undergoes projectile motion. The particle lands $x_2$ metres away from the origin.\n\nLet $t_0$ denote the time between when the particle is released, to when the particle hits the ground. Let $x_1$ be the displacement at release.\n\nProve that when $\\tan(nT) = \\dfrac{1}{nt_0}$, the horizontal range $x_2$ is maximised with respect to $T$.",
+   "answer": "Vertical motion after release (from height $h$, zero vertical velocity) takes the fixed time $t_0$ to reach the ground, independent of $T$.\n\nHorizontally the particle keeps the velocity at release: $\\dot x = An\\cos(nT)$, and the release position is $x_1 = A\\sin(nT)$. So\n$$x_2 = A\\sin(nT) + An\\cos(nT)\\,t_0.$$\nDifferentiate with respect to $T$:\n$$\\frac{dx_2}{dT} = An\\cos(nT) - An^2t_0\\sin(nT) = 0 \\implies \\tan(nT) = \\frac{1}{nt_0}.$$\nTo confirm this is a maximum: $\\frac{d^2x_2}{dT^2} = -An^2\\sin(nT) - An^3t_0\\cos(nT) < 0$ for $0 \\leq nT \\leq \\frac\\pi2$ (both sine and cosine non-negative, and not both zero). This is the only stationary point in the domain, so $x_2$ is maximised when $\\tan(nT) = \\frac{1}{nt_0}$.",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q14(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.2.10"
+   ],
+   "question": "A particle moves in simple harmonic motion with displacement $x = A\\sin(nt)$ along a horizontal rod, and is released at $t = T$, landing $x_2$ metres away after time $t_0$, with $x_2 = A\\sin(nT) + An\\,t_0\\cos(nT)$ and $x_1 = A\\sin(nT)$.\n\nHence, or otherwise, show that when $x_2$ is maximised, then $x_1x_2 = A^2$.",
+   "answer": "When $x_2$ is maximised, $\\tan(nT) = \\frac{1}{nt_0}$, so $nt_0 = \\frac{\\cos(nT)}{\\sin(nT)}$. Then\n$$x_2 = A\\sin(nT) + A\\cdot\\frac{\\cos(nT)}{\\sin(nT)}\\cos(nT) = \\frac{A\\left(\\sin^2(nT) + \\cos^2(nT)\\right)}{\\sin(nT)} = \\frac{A}{\\sin(nT)}.$$\nSince $x_1 = A\\sin(nT)$, $x_1x_2 = A^2$.",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q14(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.15",
+    "12.5.4.16"
+   ],
+   "question": "Suppose that the growth at time $t$ of a population $P$ (in millions) can be modelled by the differential equation\n$$\\frac{dP}{dt} = aP\\left(1 - \\frac Pk\\right),$$\nwhere $a$ is a positive integer.\n\nSuppose that the initial population is $\\dfrac k2$ million. Show that $P = \\dfrac{k}{1 + e^{-at}}$ satisfies the above differential equation.",
+   "answer": "$\\dfrac{dP}{dt} = \\dfrac{ake^{-at}}{(1 + e^{-at})^2} = a\\cdot\\dfrac{k}{1 + e^{-at}}\\cdot\\dfrac{e^{-at}}{1 + e^{-at}} = aP\\left(1 - \\dfrac{1}{1 + e^{-at}}\\right) = aP\\left(1 - \\dfrac Pk\\right)$.\n\n(At $t = 0$, $P = \\frac k2$, as required.)"
+  },
+  {
+   "ref": "Q14(c)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.12",
+    "12.5.2.5"
+   ],
+   "question": "The rate of change of another population $N$ (in millions) can be modelled by the differential equation\n$$\\frac{dN}{dt} = b(k - N),$$\nwhere $b$ is a positive integer. The initial population of $N$ is also $\\dfrac k2$ million and the limiting population of $N$ is the same as the limiting population of $P$ (which is $k$).\n\nShow that $N = k - \\dfrac k2e^{-bt}$ satisfies the differential equation above.",
+   "answer": "$\\dfrac{dN}{dt} = \\dfrac{bk}{2}e^{-bt}$ and $b(k - N) = b\\cdot\\dfrac k2e^{-bt}$, so $\\dfrac{dN}{dt} = b(k - N)$. (At $t = 0$, $N = \\frac k2$ and $N \\to k$ as $t \\to \\infty$.)"
+  },
+  {
+   "ref": "Q14(c)(iii)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.4.16"
+   ],
+   "question": "Two populations are modelled by $P = \\dfrac{k}{1 + e^{-at}}$ and $N = k - \\dfrac k2e^{-bt}$, where $a$ and $b$ are positive integers.\n\nProve that if $b < a < 2b$, then there exists a time $t > 0$ where the two populations $P$ and $N$ will be equal to each other.",
+   "answer": "Consider the difference\n$$D = P - N = \\frac{k}{1 + e^{-at}} - k + \\frac k2e^{-bt} = \\frac{k\\left[2 - 2(1 + e^{-at}) + e^{-bt}(1 + e^{-at})\\right]}{2(1 + e^{-at})} = \\frac{ke^{-(a+b)t}\\left(e^{at} - 2e^{bt} + 1\\right)}{2(1 + e^{-at})}.$$\nThe factor $\\frac{ke^{-(a+b)t}}{2(1 + e^{-at})}$ is positive, so $D = 0$ exactly when $y(t) = e^{at} - 2e^{bt} + 1 = 0$.\n\n$y(0) = 0$ and $y'(t) = ae^{at} - 2be^{bt}$, so $y'(0) = a - 2b < 0$ (as $a < 2b$). Hence $y(t) < 0$ for small $t > 0$.\n\nSince $a > b$, $e^{at}$ grows faster than $2e^{bt}$, so $y(t) \\to +\\infty$ as $t \\to \\infty$.\n\n$y$ is continuous, negative for small $t > 0$ and tends to $+\\infty$, so by the intermediate value theorem there is a $t > 0$ with $y(t) = 0$. At that time $P = N$."
+  }
+ ]
+}
