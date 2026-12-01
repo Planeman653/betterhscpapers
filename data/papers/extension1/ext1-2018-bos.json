@@ -1,0 +1,506 @@
+{
+ "id": "ext1-2018-bos",
+ "course": "extension1",
+ "school": "Bored of Studies",
+ "year": 2018,
+ "type": "Trial",
+ "indexed": "2026-12-01",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q5",
+   "reason": "Not in 2024 syllabus: normals to the parabola $x^2 = 4ay$"
+  },
+  {
+   "ref": "Q8",
+   "reason": "Not in 2024 syllabus: chords of the parabola $y^2 = 4ax$"
+  },
+  {
+   "ref": "Q11(d)",
+   "reason": "Not in 2024 syllabus: Newton's method"
+  },
+  {
+   "ref": "Q11(e)",
+   "reason": "Not in 2024 syllabus: circle geometry (alternate segment theorem, angles in the same segment)"
+  },
+  {
+   "ref": "Q12(b)(i)",
+   "reason": "Not in 2024 syllabus: tangents to the parabola $x^2 = 4ay$ and its parametric form"
+  },
+  {
+   "ref": "Q12(b)(ii)",
+   "reason": "Not in 2024 syllabus: tangents to the parabola $x^2 = 4ay$ and its parametric form"
+  },
+  {
+   "ref": "Q14(a)(ii)",
+   "reason": "Not in 2024 syllabus: geometric probability and the parabola (focus-directrix) locus"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.4.3",
+    "11.1.4.2"
+   ],
+   "question": "Which of the following best describes the solution set of the inequality below?\n$$\\left|\\frac{x^2 + 4}{x}\\right| < 4$$",
+   "answer": "**D.** The inequality is equivalent to $-4 < \\frac{x^2+4}{x} < 4$.\n\nThe left inequality gives $\\frac{x^2 + 4x + 4}{x} > 0$, i.e. $x(x+2)^2 > 0$, so $x > 0$. The right inequality gives $\\frac{x^2 - 4x + 4}{x} < 0$, i.e. $x(x-2)^2 < 0$, so $x < 0$. Both cannot hold at once, so there are no real solutions.",
+   "options": [
+    "$x > 0$",
+    "$x < 0$",
+    "All real $x$ except $x = 0$",
+    "No real solution"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.1.12",
+    "11.3.1.5"
+   ],
+   "question": "What is the minimum value of $\\sin^2\\theta + \\cos^2\\theta + \\tan^2\\theta + \\text{cosec}^2\\theta + \\sec^2\\theta + \\cot^2\\theta$?",
+   "answer": "**D.** Using $\\sin^2\\theta + \\cos^2\\theta = 1$, $\\tan^2\\theta = \\sec^2\\theta - 1$ and $\\cot^2\\theta = \\text{cosec}^2\\theta - 1$, the expression is $2\\sec^2\\theta + 2\\text{cosec}^2\\theta - 1$. Then\n$$\\sec^2\\theta + \\text{cosec}^2\\theta = \\frac{\\sin^2\\theta + \\cos^2\\theta}{\\sin^2\\theta\\cos^2\\theta} = \\frac{4}{\\sin^22\\theta},$$\nso the expression equals $\\frac{8}{\\sin^22\\theta} - 1$, which is smallest when $\\sin^22\\theta = 1$: $8 - 1 = 7$.",
+   "course": "advanced",
+   "options": [
+    "$1$",
+    "$3$",
+    "$5$",
+    "$7$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.1.7"
+   ],
+   "question": "Which of the following values of $n$ does the binomial expansion of $\\left(x + \\dfrac{1}{x^2}\\right)^n$ have a non-zero constant term?",
+   "answer": "**B.** The general term is $\\binom nk x^{n-k}\\left(\\frac{1}{x^2}\\right)^k = \\binom nk x^{n-3k}$. A constant term needs $n = 3k$ for an integer $k$, so $n$ must be divisible by $3$. Only $2016$ is.",
+   "options": [
+    "$2015$",
+    "$2016$",
+    "$2017$",
+    "$2018$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.2.3",
+    "11.1.1.4"
+   ],
+   "question": "Which of the following conditions ensures that the graphs of $y = \\tan^{-1}(ax)$ and $y = bx$ have three points of intersection?",
+   "answer": "**C.** The tangent to $y = \\tan^{-1}(ax)$ at the origin is $y = ax$, and the curve is odd with horizontal asymptotes $y = \\pm\\frac\\pi2$.\n\nIf $a > 0$, three intersections need $0 < b < a$ (the line must be less steep than the tangent at the origin, but still positive). None of the options with $a > 0$ gives this: (A) has $b > a$ and (D) has $b < 0$, which gives a single intersection.\n\nIf $a < 0$, the curve is decreasing, and three intersections need the line to be less steep (in magnitude) than the tangent at the origin while still decreasing: $a < b < 0$. This is (C).",
+   "options": [
+    "$0 < a < b$",
+    "$a < 0 < b$",
+    "$a < b < 0$",
+    "$b < 0 < a$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.2.1"
+   ],
+   "question": "Consider the definite integral\n$$\\int_0^1\\frac{dx}{a^2 + b^2x^2}\\,dx.$$\nWhich of the following conditions will give the largest value of the integral?",
+   "answer": "**A.** The integrand is positive on $[0, 1]$. For a fixed $b$, the smallest $a$ gives the smallest denominator $a^2 + b^2x^2$ and so the largest integrand and the largest integral. Of the options, $a = \\frac b2$ is the smallest.",
+   "options": [
+    "$a = \\dfrac b2$",
+    "$a = b$",
+    "$a = 2b$",
+    "$a = 3b$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.3.1"
+   ],
+   "question": "The sum of the solutions to $\\sin x = \\dfrac12$ in the domain $\\mathcal{D}$ is $3\\pi$. Which of the following is a possible domain $\\mathcal{D}$?",
+   "answer": "**C.** The general solution is $x = n\\pi + (-1)^n\\frac\\pi6$. For $-3\\pi \\leq x \\leq 3\\pi$ the solutions are $-\\frac{11\\pi}{6}, -\\frac{7\\pi}{6}, \\frac\\pi6, \\frac{5\\pi}6, \\frac{13\\pi}{6}, \\frac{17\\pi}6$, which sum to $\\frac{-18\\pi + 36\\pi}{6} = 3\\pi$.\n\nFor the other domains the sums are: (A) $\\pi$; (B) $-2\\pi$; (D) $-4\\pi$ (adding $-\\frac{19\\pi}{6}$ and $-\\frac{23\\pi}{6}$ to the solutions in (C)).",
+   "options": [
+    "$-\\pi \\leq x \\leq \\pi$",
+    "$-2\\pi \\leq x \\leq 2\\pi$",
+    "$-3\\pi \\leq x \\leq 3\\pi$",
+    "$-4\\pi \\leq x \\leq 4\\pi$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.3.2",
+    "11.3.2.2"
+   ],
+   "question": "What is the maximum value of the following?\n$$\\sin(x) + \\sin\\left(x + \\frac\\pi3\\right) + \\sin\\left(x + \\frac{2\\pi}{3}\\right)$$",
+   "answer": "**B.** Write the outer terms as $\\sin\\left(x + \\frac\\pi3 - \\frac\\pi3\\right) + \\sin\\left(x + \\frac\\pi3 + \\frac\\pi3\\right) = 2\\sin\\left(x + \\frac\\pi3\\right)\\cos\\frac\\pi3 = \\sin\\left(x + \\frac\\pi3\\right)$ using the compound angle formulas. The sum is then $2\\sin\\left(x + \\frac\\pi3\\right)$, with a maximum of $2$.",
+   "options": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.2.6",
+    "12.6.2.9"
+   ],
+   "question": "A bag contains an equal number of black and white marbles. Three marbles are drawn, with replacement. What is the probability of getting at most one black marble?",
+   "answer": "**A.** Each draw is black or white with probability $\\frac12$. By symmetry, the probability of at most one black marble equals the probability of at most one white marble, i.e. at least two black marbles. These are complementary events, so each has probability $\\frac12$.",
+   "options": [
+    "$\\dfrac12$",
+    "$\\dfrac13$",
+    "$\\dfrac14$",
+    "$\\dfrac15$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.2.2",
+    "11.3.2.4"
+   ],
+   "question": "Use the substitution $x = \\cos2\\theta$ to find $\\displaystyle\\int_0^1\\sqrt{\\frac{1-x}{1+x}}\\,dx$.",
+   "answer": "With $x = \\cos2\\theta$, $dx = -2\\sin2\\theta\\,d\\theta$. When $x = 1$, $\\theta = 0$ and when $x = 0$, $\\theta = \\frac\\pi4$. Using $1 - \\cos2\\theta = 2\\sin^2\\theta$ and $1 + \\cos2\\theta = 2\\cos^2\\theta$:\n$$\\int_0^1\\sqrt{\\frac{1-x}{1+x}}\\,dx = -2\\int_{\\pi/4}^{0}\\sqrt{\\frac{2\\sin^2\\theta}{2\\cos^2\\theta}}\\,\\sin2\\theta\\,d\\theta = 2\\int_0^{\\pi/4}\\tan\\theta\\cdot2\\sin\\theta\\cos\\theta\\,d\\theta$$\n(since $\\tan\\theta \\geq 0$ for $0 \\leq \\theta \\leq \\frac\\pi4$)\n$$= 4\\int_0^{\\pi/4}\\sin^2\\theta\\,d\\theta = 2\\int_0^{\\pi/4}(1 - \\cos2\\theta)\\,d\\theta = 2\\left[\\theta - \\frac{\\sin2\\theta}{2}\\right]_0^{\\pi/4} = \\frac\\pi2 - 1.$$"
+  },
+  {
+   "ref": "Q11(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.2",
+    "12.2.5.10"
+   ],
+   "question": "The kinetic energy $K$ of an object of mass $m$ and velocity $v$ at time $t$ is given by $K = \\frac12mv^2$. Let $a$ be the acceleration of the object.\n\nShow that $\\dfrac{dK}{dt} = mav$.",
+   "answer": "Using the chain rule, $\\frac{dK}{dt} = \\frac{dK}{dv}\\cdot\\frac{dv}{dt} = mv\\cdot a = mav$."
+  },
+  {
+   "ref": "Q11(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.3.2",
+    "12.5.1.3"
+   ],
+   "question": "Let $P(x) = ax^3 + bx^2 + cx + d$ represent any cubic polynomial with three real roots $x_1$, $x_2$ and $x_3$. Show that the point of inflexion of $P(x)$ occurs at $x = \\dfrac{x_1 + x_2 + x_3}{3}$.",
+   "answer": "$P'(x) = 3ax^2 + 2bx + c$ and $P''(x) = 6ax + 2b$. A point of inflexion occurs where $P''(x) = 0$ with a change in concavity: $x = -\\frac{b}{3a}$. Since $P''(x)$ is linear with non-zero gradient $6a$, it changes sign at this value, so it is a point of inflexion.\n\nFrom the sum of roots, $x_1 + x_2 + x_3 = -\\frac ba$, so the point of inflexion occurs at $x = \\frac{x_1 + x_2 + x_3}{3}$."
+  },
+  {
+   "ref": "Q11(f)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.3.1.6",
+    "11.3.2.2"
+   ],
+   "question": "It can be shown that for positive values $a$ and $b$\n$$\\tan^{-1}a + \\tan^{-1}b = \\begin{cases}\\tan^{-1}\\left(\\dfrac{a+b}{1-ab}\\right) & \\text{if } ab < 1\\\\[3mm] \\tan^{-1}\\left(\\dfrac{a+b}{1-ab}\\right) + \\pi & \\text{if } ab > 1\\end{cases}\\quad\\text{(Do NOT prove this)}$$\nUse this result to show that for any $x > 0$, $y > 0$ and $z > 0$\n$$\\tan^{-1}\\sqrt{\\frac{x(x+y+z)}{yz}} + \\tan^{-1}\\sqrt{\\frac{y(x+y+z)}{xz}} + \\tan^{-1}\\sqrt{\\frac{z(x+y+z)}{xy}} = \\pi.$$",
+   "answer": "Let $\\alpha = \\sqrt{\\frac{x(x+y+z)}{yz}}$, $\\beta = \\sqrt{\\frac{y(x+y+z)}{xz}}$ and $\\gamma = \\sqrt{\\frac{z(x+y+z)}{xy}}$. Then $\\alpha\\beta = \\sqrt{\\frac{xy(x+y+z)^2}{xyz^2}} = \\frac{x+y+z}{z} > 1$, so\n$$\\tan^{-1}\\alpha + \\tan^{-1}\\beta = \\tan^{-1}\\left(\\frac{\\alpha+\\beta}{1-\\alpha\\beta}\\right) + \\pi.$$\nThe argument $u = \\frac{\\alpha+\\beta}{1-\\alpha\\beta}$ is negative, so $u\\gamma < 0 < 1$ and the sum formula (for $u\\gamma < 1$) gives\n$$\\tan^{-1}u + \\tan^{-1}\\gamma = \\tan^{-1}\\left(\\frac{u + \\gamma}{1 - u\\gamma}\\right) = \\tan^{-1}\\left(\\frac{\\alpha + \\beta + \\gamma - \\alpha\\beta\\gamma}{1 - \\alpha\\beta - \\alpha\\gamma - \\beta\\gamma}\\right).$$\nNow\n$$\\alpha + \\beta + \\gamma = \\sqrt{x+y+z}\\left(\\sqrt{\\frac{x}{yz}} + \\sqrt{\\frac{y}{xz}} + \\sqrt{\\frac{z}{xy}}\\right) = \\sqrt{x+y+z}\\cdot\\frac{x+y+z}{\\sqrt{xyz}} = \\frac{(x+y+z)^{3/2}}{\\sqrt{xyz}},$$\nand $\\alpha\\beta\\gamma = \\frac{(x+y+z)^{3/2}\\sqrt{xyz}}{xyz} = \\frac{(x+y+z)^{3/2}}{\\sqrt{xyz}}$. So $\\alpha + \\beta + \\gamma = \\alpha\\beta\\gamma$, the numerator is $0$, and $\\tan^{-1}(0) = 0$. Therefore\n$$\\tan^{-1}\\alpha + \\tan^{-1}\\beta + \\tan^{-1}\\gamma = 0 + \\pi = \\pi.$$"
+  },
+  {
+   "ref": "Q12(a)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.8",
+    "12.5.1.4"
+   ],
+   "question": "Let $k$ be a positive constant. The function $f(x) = x + \\dfrac{k^2}{x}$ has stationary points $(k, 2k)$ and $(-k, -2k)$. (Do NOT prove this)\n\nDetermine the nature of the stationary points.",
+   "answer": "$f'(x) = 1 - \\frac{k^2}{x^2}$ and $f''(x) = \\frac{2k^2}{x^3}$. Since $f''(k) > 0$ and $f''(-k) < 0$, $(k, 2k)$ is a minimum turning point and $(-k, -2k)$ is a maximum turning point.",
+   "course": "advanced"
+  },
+  {
+   "ref": "Q12(a)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.8",
+    "12.5.1.4"
+   ],
+   "question": "Let $k$ be a positive constant. The function $f(x) = x + \\dfrac{k^2}{x}$ has a minimum turning point at $(k, 2k)$ and a maximum turning point at $(-k, -2k)$.\n\nDeduce the range of $f(x)$.",
+   "answer": "$x = 0$ is a vertical asymptote, so the minimum turning point is the only turning point for $x > 0$ and the maximum is the only turning point for $x < 0$. Hence the range is $y \\geq 2k$ or $y \\leq -2k$.",
+   "course": "advanced"
+  },
+  {
+   "ref": "Q12(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.4.1.8",
+    "11.4.1.18"
+   ],
+   "question": "The letters of the word 'ESPRESSO' are used to create four-letter codes. How many possible distinct four-letter codes can be formed?",
+   "answer": "The word has $2$ E's, $3$ S's, and one each of P, R, O. Consider the cases by repeated letters:\n\n- **All four letters distinct:** choose 4 of the 5 distinct letters (E, S, P, R, O) and arrange: $\\binom54\\times4! = 120$.\n- **One letter twice, the other two distinct:** the repeated letter is E or S ($2$ choices), and two distinct letters from the other $4$: $\\binom42$; arrangements $\\frac{4!}{2!}$: $2\\times\\binom42\\times\\frac{4!}{2!} = 144$.\n- **One letter three times (only S), one other:** $\\binom41$ choices, arrangements $\\frac{4!}{3!}$: $4\\times4 = 16$.\n- **Two letters each twice (EE and SS):** $\\frac{4!}{2!2!} = 6$.\n\nThe total is $120 + 144 + 16 + 6 = 286$ codes."
+  },
+  {
+   "ref": "Q12(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.5.1.9",
+    "11.5.1.6"
+   ],
+   "question": "By expanding $(a - b)^n$ for appropriate values of $a$, $b$ and $n$, show that $7^{100} - 3^{100}$ is divisible by $1000$.",
+   "answer": "Write $7 = 10 - 3$ and use the binomial expansion of $(a-b)^n$ with $a = 10$, $b = 3$, $n = 100$:\n$$7^{100} - 3^{100} = (10-3)^{100} - 3^{100} = \\sum_{k=0}^{100}\\binom{100}{k}10^{100-k}(-3)^k - 3^{100} = \\sum_{k=0}^{99}\\binom{100}{k}10^{100-k}(-3)^k,$$\nsince the $k = 100$ term is $3^{100}$ and cancels. For $k \\leq 97$ each term has a factor of $10^{100-k}$ with $100 - k \\geq 3$, so it is divisible by $10^3$. The remaining terms are\n$$k = 98:\\ \\binom{100}{98}10^2\\cdot3^{98} = 4950\\cdot100\\cdot3^{98} = 495000\\cdot3^{98}, \\qquad k = 99:\\ \\binom{100}{99}\\cdot10\\cdot(-3)^{99} = -1000\\cdot3^{99},$$\nboth divisible by $1000$. Hence $7^{100} - 3^{100}$ is divisible by $1000$."
+  },
+  {
+   "ref": "Q12(e)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.12",
+    "12.5.2.4"
+   ],
+   "question": "A particle moves along the $xy$-plane with the $x$- and $y$-components respectively satisfying the equations $\\dot x = x + 1$ and $\\dot y = 3y$. Initially, the particle is at the point $(0, 1)$ and the initial velocities are $\\dot x = 1$ and $\\dot y = 3$.\n\nShow that the displacement equation for $x$ is $x = e^t - 1$.",
+   "answer": "$\\frac{dx}{dt} = x + 1$ is a modified exponential growth equation with general solution $x = -1 + Ae^t$. When $t = 0$, $x = 0$, so $A = 1$ and $x = e^t - 1$."
+  },
+  {
+   "ref": "Q12(e)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.12",
+    "12.2.5.4"
+   ],
+   "question": "A particle moves along the $xy$-plane with $\\dot x = x + 1$ and $\\dot y = 3y$. Initially it is at the point $(0, 1)$, and $x = e^t - 1$.\n\nBy finding an appropriate expression for the displacement equation for $y$, show that $y = (x+1)^3$.",
+   "answer": "$\\frac{dy}{dt} = 3y$ is an exponential growth equation with general solution $y = Be^{3t}$. When $t = 0$, $y = 1$, so $B = 1$ and $y = (e^t)^3$. Since $x = e^t - 1$, $e^t = x + 1$, so $y = (x+1)^3$."
+  },
+  {
+   "ref": "Q12(e)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.5.3",
+    "12.2.5.4"
+   ],
+   "question": "A particle moves along the $xy$-plane with $x = e^t - 1$ and $y = e^{3t}$ for $t \\geq 0$, so that $y = (x+1)^3$.\n\nHence, sketch the path of the particle on the number plane.",
+   "answer": "Since $t \\geq 0$, $x = e^t - 1 \\geq 0$, so the path is the part of $y = (x+1)^3$ with $x \\geq 0$ and hence $y \\geq 1$. It starts at $(0, 1)$ and increases with increasing gradient.",
+   "answer_images": [
+    "assets/img/ext1-2018-bos/a12eiii.png"
+   ]
+  },
+  {
+   "ref": "Q13(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.5",
+    "12.5.2.4"
+   ],
+   "question": "Newton's law of cooling states that the rate of change of the temperature $T(t)$ of an object at time $t$ can be expressed as\n$$\\frac{dT}{dt} = -k(T - R),$$\nwhere $k$ and $R$ (the room temperature) are positive constants.\n\nVerify that $T(t) = R + (T(0) - R)e^{-kt}$ satisfies the above differential equation.",
+   "answer": "$\\frac{dT}{dt} = -k(T(0) - R)e^{-kt}$. Since $T - R = (T(0) - R)e^{-kt}$, this equals $-k(T - R)$, so the function satisfies the differential equation."
+  },
+  {
+   "ref": "Q13(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.5",
+    "12.5.2.7"
+   ],
+   "question": "A student is making a cup of coffee. Assume that the temperature of the coffee can be modelled by Newton's law of cooling, $\\frac{dT}{dt} = -k(T-R)$, with solution $T(t) = R + (T(0) - R)e^{-kt}$, for constants $k$ and $R$. For a given time $t$, let\n- $C_0(t)$ be the temperature of the coffee if no milk added\n- $C_1(t)$ be the temperature of the coffee if the student initially adds milk\n- $C_2(t)$ be the temperature of the coffee if the student adds milk later at $t = t_0$\n\nWhen the student adds milk to the coffee initially, then the immediate temperature of the coffee is given by $C_1(0) = \\alpha C_0(0) + (1-\\alpha)M(0)$, where $M(t)$ is the temperature of the milk at time $t$ and $0 < \\alpha < 1$ is a constant.\n\nWrite down the equation of $C_1(t)$ in terms of $R$, $C_0(0)$, $M(0)$, $k$, $\\alpha$ and $t$.",
+   "answer": "$$C_1(t) = R + \\left(\\alpha C_0(0) + (1-\\alpha)M(0) - R\\right)e^{-kt}.$$"
+  },
+  {
+   "ref": "Q13(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.5",
+    "12.5.2.7"
+   ],
+   "question": "A student's coffee cools according to Newton's law of cooling with constants $k$ and $R$, so that $C_0(t) = R + (C_0(0) - R)e^{-kt}$. If milk is added initially, $C_1(t) = R + \\left(\\alpha C_0(0) + (1-\\alpha)M(0) - R\\right)e^{-kt}$. If milk is added at $t = t_0$ instead, the coffee temperature at that time is $C_2(t_0) = \\alpha C_0(t_0) + (1-\\alpha)M(t_0)$, where $M(t)$ is the temperature of the milk and $0 < \\alpha < 1$.\n\nShow that\n$$C_1(t_0) - C_2(t_0) = (1-\\alpha)\\left[R(1 - e^{-kt_0}) - M(t_0) + M(0)e^{-kt_0}\\right].$$",
+   "answer": "$$C_1(t_0) - C_2(t_0) = R(1 - e^{-kt_0}) + \\alpha\\left(C_0(0)e^{-kt_0} - C_0(t_0)\\right) + (1-\\alpha)\\left(M(0)e^{-kt_0} - M(t_0)\\right).$$\nSince $C_0(t_0) - C_0(0)e^{-kt_0} = R(1 - e^{-kt_0})$,\n$$C_1(t_0) - C_2(t_0) = R(1-e^{-kt_0}) - \\alpha R(1-e^{-kt_0}) + (1-\\alpha)\\left(M(0)e^{-kt_0} - M(t_0)\\right) = (1-\\alpha)\\left[R(1-e^{-kt_0}) - M(t_0) + M(0)e^{-kt_0}\\right].$$"
+  },
+  {
+   "ref": "Q13(b)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.5",
+    "12.5.2.7"
+   ],
+   "question": "In the coffee model, $C_1(t_0) - C_2(t_0) = (1-\\alpha)\\left[R(1 - e^{-kt_0}) - M(t_0) + M(0)e^{-kt_0}\\right]$, where $0 < \\alpha < 1$, $R > 0$ is the room temperature and $M(t)$ is the temperature of the milk.\n\nSuppose that the temperature of the milk also satisfies Newton's law of cooling for $M(t) < R$ with the differential equation $\\dfrac{dM}{dt} = -k_M(M - R)$, where $k_M$ is a positive constant. Show that if $k_M < k$ then $C_1(t_0) > C_2(t_0)$.",
+   "answer": "Since $M$ satisfies Newton's law of cooling, $M(t) = R + (M(0) - R)e^{-k_Mt}$. Substituting $M(t_0)$ into the result of part (ii):\n$$R(1 - e^{-kt_0}) - M(t_0) + M(0)e^{-kt_0} = R - Re^{-kt_0} - R - (M(0) - R)e^{-k_Mt_0} + M(0)e^{-kt_0} = \\left(R - M(0)\\right)\\left(e^{-k_Mt_0} - e^{-kt_0}\\right).$$\nSo\n$$C_1(t_0) - C_2(t_0) = (1-\\alpha)\\left(R - M(0)\\right)\\left(e^{-k_Mt_0} - e^{-kt_0}\\right).$$\nIf $k_M < k$ then $-k_Mt_0 > -kt_0$, so $e^{-k_Mt_0} > e^{-kt_0}$. Also $0 < \\alpha < 1$ and $M(0) < R$ (the milk is cooler than the room), so every factor is positive and $C_1(t_0) > C_2(t_0)$.\n\n(The paper's solution writes the factor $R$ in place of $R - M(0)$; the conclusion is the same.)"
+  },
+  {
+   "ref": "Q13(b)(iv)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.7"
+   ],
+   "question": "In a coffee-cooling model with Newton's law of cooling, it has been shown that if the milk's rate constant $k_M$ is less than the coffee's rate constant $k$ then $C_1(t_0) > C_2(t_0)$, where $C_1$ is the coffee temperature at $t_0$ if milk is added initially and $C_2$ is the coffee temperature at $t_0$ if the milk is added at $t = t_0$.\n\nExplain the physical significance of this result.",
+   "answer": "If $k_M < k$, the temperature of the milk changes more slowly than the temperature of the coffee (the milk warms up more slowly than the coffee cools). In this case $C_1(t_0) > C_2(t_0)$: adding the milk initially and waiting until $t = t_0$ gives a warmer coffee than waiting first and adding the milk at $t = t_0$."
+  },
+  {
+   "ref": "Q13(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.1.1.1"
+   ],
+   "question": "Prove by mathematical induction that for integers $n \\geq 4$,\n$$\\ln\\left[(n+2)!\\right] > n + 2.$$",
+   "answer": "**$n = 4$:** LHS $= \\ln6! = \\ln720 \\approx 6.58 > 6 = $ RHS. True.\n\n**Inductive step:** assume $\\ln[(k+2)!] > k+2$ for some integer $k \\geq 4$. Then\n$$\\ln[(k+3)!] = \\ln(k+3) + \\ln[(k+2)!] > \\ln(k+3) + k + 2.$$\nSince $k \\geq 4$, $\\ln(k+3) \\geq \\ln7 > 1$, so $\\ln[(k+3)!] > 1 + k + 2 = k + 3$. This is the statement for $n = k+1$. By mathematical induction it is true for all integers $n \\geq 4$."
+  },
+  {
+   "ref": "Q13(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.1.1"
+   ],
+   "question": "A function $f(x)$ is defined to have a period of $T$ if $f(x) = f(x + T)$. Suppose that two functions $g(x)$ and $h(x)$ have periods of $T$ and $2T$ respectively.\n\nShow that $g(x) + h(x)$ has a period of $2T$.",
+   "answer": "$g(x + T) = g(x)$ and $h(x + 2T) = h(x)$. Applying the period of $g$ twice, $g(x + 2T) = g((x+T) + T) = g(x + T) = g(x)$. Let $p(x) = g(x) + h(x)$. Then\n$$p(x + 2T) = g(x+2T) + h(x+2T) = g(x) + h(x) = p(x),$$\nso $g(x) + h(x)$ has a period of $2T$."
+  },
+  {
+   "ref": "Q13(e)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.5",
+    "12.5.2.1"
+   ],
+   "question": "Two particles $A$ and $B$ interact with each other such that their equations of motion at time $t$ can be written as\n$$5\\ddot x_A + 5x_A + 3x_B = 0, \\qquad 5\\ddot x_B + 5x_B + 3x_A = 0,$$\nwhere $x_A$ and $x_B$ represent the displacement of the particles $A$ and $B$ respectively.\n\nLet $y_1 = x_A + x_B$ and $y_2 = x_A - x_B$. Show that $y_1$ and $y_2$ each satisfy the acceleration equation for simple harmonic motion.",
+   "answer": "$$\\ddot y_1 = \\ddot x_A + \\ddot x_B = \\frac15(-5x_A - 3x_B) + \\frac15(-5x_B - 3x_A) = -\\frac85(x_A + x_B) = -\\frac85y_1,$$\n$$\\ddot y_2 = \\ddot x_A - \\ddot x_B = \\frac15(-5x_A - 3x_B) - \\frac15(-5x_B - 3x_A) = -\\frac25(x_A - x_B) = -\\frac25y_2.$$\nBoth are of the form $\\ddot y = -n^2y$ with $n^2 > 0$, so each satisfies the acceleration equation for simple harmonic motion.",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q13(e)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.2.9",
+    "12.5.2.4"
+   ],
+   "question": "Two particles $A$ and $B$ have displacements $x_A$ and $x_B$, with $y_1 = x_A + x_B$ and $y_2 = x_A - x_B$ satisfying $\\ddot y_1 = -\\frac85y_1$ and $\\ddot y_2 = -\\frac25y_2$. If two functions $g(x)$ and $h(x)$ have periods of $T$ and $2T$ respectively, then $g(x) + h(x)$ has a period of $2T$.\n\nUse this result to find the period of $x_A$.",
+   "answer": "Since $x_A = \\frac12(y_1 + y_2)$ and each of $y_1$, $y_2$ is simple harmonic, $x_A = \\frac12\\left(A_1\\cos(n_1t + \\alpha_1) + A_2\\cos(n_2t + \\alpha_2)\\right)$ with $n_1 = \\sqrt{\\frac85}$ and $n_2 = \\sqrt{\\frac25}$.\n\nThe period of $y_1$ is $\\frac{2\\pi}{n_1} = 2\\pi\\sqrt{\\frac58} = \\pi\\sqrt{\\frac52}$ and the period of $y_2$ is $\\frac{2\\pi}{n_2} = 2\\pi\\sqrt{\\frac52}$, which is twice the period of $y_1$. By the result of part (d), $y_1 + y_2$ has period $2\\pi\\sqrt{\\frac52}$, and multiplying by $\\frac12$ does not change the period. So the period of $x_A$ is $2\\pi\\sqrt{\\frac52} = \\pi\\sqrt{10}$.",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q14(a)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.3.1",
+    "12.4.2.1"
+   ],
+   "question": "Find the area of the region bounded by the curve $y = x^2\\sqrt3 + \\dfrac{1}{4\\sqrt3}$ and the line $y = \\dfrac{x}{\\sqrt3} + \\dfrac{1}{2\\sqrt3}$ for $x < 0$.",
+   "answer": "Intersections: $x^2\\sqrt3 + \\frac{1}{4\\sqrt3} = \\frac{x}{\\sqrt3} + \\frac{1}{2\\sqrt3}$. Multiplying by $4\\sqrt3$: $12x^2 + 1 = 4x + 2$, so $12x^2 - 4x - 1 = 0$ and $(6x+1)(2x-1) = 0$. For $x < 0$, $x = -\\frac16$, and the region is between $x = -\\frac16$ and the $y$-axis ($x = 0$, where the curve meets $y = \\frac{1}{4\\sqrt3}$ below the line at $\\frac{1}{2\\sqrt3}$).\n$$A = \\int_{-1/6}^0\\left[\\left(\\frac{x}{\\sqrt3} + \\frac{1}{2\\sqrt3}\\right) - \\left(x^2\\sqrt3 + \\frac{1}{4\\sqrt3}\\right)\\right]dx = \\frac{1}{4\\sqrt3}\\int_{-1/6}^0\\left(1 + 4x - 12x^2\\right)dx$$\n$$= \\frac{1}{4\\sqrt3}\\left[x + 2x^2 - 4x^3\\right]_{-1/6}^0 = \\frac{1}{4\\sqrt3}\\left(\\frac16 - \\frac1{18} - \\frac1{54}\\right) = \\frac{1}{4\\sqrt3}\\cdot\\frac{5}{54} = \\frac{5}{216\\sqrt3}.$$"
+  },
+  {
+   "ref": "Q14(b)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.6.6",
+    "12.2.6.7"
+   ],
+   "question": "A particle is launched from the ground with initial speed $V$ and acute angle $\\theta$ from the horizontal. Let $g$ be the acceleration due to gravity. You may assume the particle has the following Cartesian equation for its trajectory\n$$y = x\\tan\\theta - \\frac{gx^2}{2V^2}\\sec^2\\theta.$$\nAt the same time, a particle is launched from the same point with the same speed at an angle of projection of $\\theta + \\alpha$ where $\\alpha > 0$. Let $P$ be the point where the trajectories of the two particles intersect, but the particles do not necessarily collide.\n\nFind the coordinates of $P$ in terms of $V$, $\\theta$, $\\alpha$ and $g$.",
+   "answer": "The trajectories are $y = x\\tan\\theta - \\frac{gx^2}{2V^2}\\sec^2\\theta$ and $y = x\\tan(\\theta+\\alpha) - \\frac{gx^2}{2V^2}\\sec^2(\\theta+\\alpha)$. Equating, and taking the non-zero solution for $x$:\n$$x\\left(\\tan(\\theta+\\alpha) - \\tan\\theta\\right) = \\frac{gx^2}{2V^2}\\left(\\sec^2(\\theta+\\alpha) - \\sec^2\\theta\\right) \\implies x = \\frac{2V^2\\left(\\tan(\\theta+\\alpha) - \\tan\\theta\\right)}{g\\left(\\tan^2(\\theta+\\alpha) - \\tan^2\\theta\\right)} = \\frac{2V^2}{g\\left(\\tan(\\theta+\\alpha) + \\tan\\theta\\right)}.$$\nSubstituting into the first trajectory,\n$$y = \\frac{2V^2\\tan\\theta}{g\\left(\\tan(\\theta+\\alpha) + \\tan\\theta\\right)} - \\frac{2V^2\\left(1 + \\tan^2\\theta\\right)}{g\\left(\\tan(\\theta+\\alpha) + \\tan\\theta\\right)^2}.$$\nSo $P = \\left(\\dfrac{2V^2}{g(\\tan(\\theta+\\alpha) + \\tan\\theta)},\\ \\dfrac{2V^2\\tan\\theta}{g(\\tan(\\theta+\\alpha)+\\tan\\theta)} - \\dfrac{2V^2(1+\\tan^2\\theta)}{g(\\tan(\\theta+\\alpha)+\\tan\\theta)^2}\\right)$."
+  },
+  {
+   "ref": "Q14(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.6.6",
+    "12.2.6.7"
+   ],
+   "question": "Two particles are launched from the ground with the same speed $V$ at angles $\\theta$ and $\\theta + \\alpha$ ($\\alpha > 0$), and their trajectories intersect at $P$ with coordinates\n$$x = \\frac{2V^2}{g(\\tan(\\theta+\\alpha) + \\tan\\theta)}, \\quad y = \\frac{2V^2\\tan\\theta}{g(\\tan(\\theta+\\alpha)+\\tan\\theta)} - \\frac{2V^2(1+\\tan^2\\theta)}{g(\\tan(\\theta+\\alpha)+\\tan\\theta)^2}.$$\n\nShow that as $\\alpha \\to 0$, $P$ approaches $\\left(\\dfrac{V^2\\cot\\theta}{g},\\ \\dfrac{V^2(1 - \\cot^2\\theta)}{2g}\\right)$.",
+   "answer": "As $\\alpha \\to 0$, $\\tan(\\theta+\\alpha) \\to \\tan\\theta$, so\n$$x \\to \\frac{2V^2}{2g\\tan\\theta} = \\frac{V^2\\cot\\theta}{g},$$\n$$y \\to \\frac{2V^2\\tan\\theta}{2g\\tan\\theta} - \\frac{2V^2(1+\\tan^2\\theta)}{4g\\tan^2\\theta} = \\frac{V^2}{g} - \\frac{V^2(1 + \\tan^2\\theta)}{2g\\tan^2\\theta} = \\frac{V^2}{2g}\\left(2 - \\frac{1+\\tan^2\\theta}{\\tan^2\\theta}\\right) = \\frac{V^2}{2g}\\cdot\\frac{\\tan^2\\theta - 1}{\\tan^2\\theta} = \\frac{V^2(1 - \\cot^2\\theta)}{2g}.$$"
+  },
+  {
+   "ref": "Q14(b)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.6.6"
+   ],
+   "question": "As $\\theta$ varies and $\\alpha \\to 0$, the point $P$ approaches $\\left(\\dfrac{V^2\\cot\\theta}{g},\\ \\dfrac{V^2(1-\\cot^2\\theta)}{2g}\\right)$.\n\nFind the locus of $P$.",
+   "answer": "From $x = \\frac{V^2\\cot\\theta}{g}$, $\\cot\\theta = \\frac{gx}{V^2}$. Substituting into $y$:\n$$y = \\frac{V^2}{2g}\\left(1 - \\frac{g^2x^2}{V^4}\\right) = \\frac{V^2}{2g} - \\frac{gx^2}{2V^2}.$$"
+  },
+  {
+   "ref": "Q14(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.6.2.6",
+    "12.6.2.5"
+   ],
+   "question": "Jack has $2n$ identical lollies. He places $n$ lollies in his left pocket and $n$ lollies in his right pocket. Every few minutes, he eats a lolly from a randomly chosen pocket and repeats this process until he reaches in to draw a lolly, only to find that the pocket is empty.\n\nShow that the probability of the remaining pocket having $k$ lollies is $\\dbinom{2n-k}{n}\\dfrac{1}{2^{2n-k}}$.",
+   "answer": "If the remaining pocket has $k$ lollies, then $n - k$ lollies were eaten from that pocket and $n$ were eaten from the other pocket. There are $2n - k$ draws in which each draw is from either pocket with probability $\\frac12$. The probability that $n$ of these draws are from the pocket that ends up emptied (and $n-k$ from the other) is\n$$\\binom{2n-k}{n}\\left(\\frac12\\right)^n\\left(\\frac12\\right)^{n-k} = \\binom{2n-k}{n}\\frac{1}{2^{2n-k}}.$$"
+  },
+  {
+   "ref": "Q14(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.6.2.6",
+    "11.5.1.9"
+   ],
+   "question": "Jack has $2n$ identical lollies, $n$ in each pocket, and eats from a randomly chosen pocket until he finds the chosen pocket empty. The probability that the remaining pocket has $k$ lollies is $\\dbinom{2n-k}{n}\\dfrac{1}{2^{2n-k}}$.\n\nDeduce that $\\displaystyle\\sum_{k=0}^n\\frac{1}{2^k}\\binom{n+k}{k} = 2^n$.",
+   "answer": "The lowest possible value of $k$ is $0$ and the highest is $n$ (when all the lollies are eaten from the same pocket), so summing the probabilities over all possible values of $k$ gives $1$:\n$$\\sum_{k=0}^n\\binom{2n-k}{n}\\frac{1}{2^{2n-k}} = 1.$$\nSubstituting $j = n - k$ (so $2n - k = n + j$ and $\\binom{n+j}{n} = \\binom{n+j}{j}$),\n$$\\sum_{j=0}^n\\binom{n+j}{j}\\frac{1}{2^{n+j}} = 1 \\implies \\sum_{j=0}^n\\frac{1}{2^j}\\binom{n+j}{j} = 2^n.$$"
+  }
+ ]
+}
