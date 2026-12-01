@@ -1,0 +1,511 @@
+{
+ "id": "ext1-2024-bos",
+ "course": "extension1",
+ "school": "Bored of Studies",
+ "year": 2024,
+ "type": "Trial",
+ "indexed": "2026-12-01",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q7",
+   "reason": "Normal approximation to a sample proportion is not in the 2024 syllabus"
+  },
+  {
+   "ref": "Q9",
+   "reason": "Pigeonhole principle is not in the 2024 syllabus"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.2.3",
+    "11.3.2.3"
+   ],
+   "question": "What is the value of $\\displaystyle\\int_0^{\\pi/4}(2\\cos^2x + 1)(4\\cos^2x - 5)\\,dx$?",
+   "answer": "**D.** Using $2\\cos^2x = \\cos2x + 1$ and $4\\cos^2x = 2\\cos2x + 2$, the integrand is $(\\cos2x + 2)(2\\cos2x - 3) = 2\\cos^22x + \\cos2x - 6 = \\cos4x + \\cos2x - 5$.\n$$\\int_0^{\\pi/4}(\\cos4x + \\cos2x - 5)\\,dx = \\left[\\frac{\\sin4x}{4} + \\frac{\\sin2x}{2} - 5x\\right]_0^{\\pi/4} = \\frac12 - \\frac{5\\pi}{4} = \\frac{2 - 5\\pi}{4}.$$",
+   "options": [
+    "$-\\dfrac{5\\pi}{4}$",
+    "$-\\dfrac{3\\pi}{4}$",
+    "$-\\dfrac{1+5\\pi}{4}$",
+    "$\\dfrac{2-5\\pi}{4}$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.1.6",
+    "12.3.2.6"
+   ],
+   "question": "Which of the following is NOT equivalent to $\\sin\\left(2\\cos^{-1}x\\right)$?",
+   "answer": "**D.** (A): $\\sin(2\\sin^{-1}x) = \\sin(\\pi - 2\\cos^{-1}x) = \\sin(2\\cos^{-1}x)$. (B): $\\sin(\\pi + 2\\sin^{-1}(-x)) = \\sin(\\pi - 2\\sin^{-1}x) = \\sin(2\\sin^{-1}x)$, which equals the expression by (A). (C): with $u = \\cos^{-1}x$, $\\sin2u = 2\\sin u\\cos u = 2x\\sqrt{1-x^2}$.\n\n(D): $2\\sqrt{x^2(1-x^2)} = 2|x|\\sqrt{1-x^2} \\neq 2x\\sqrt{1-x^2}$ for $x < 0$.",
+   "options": [
+    "$\\sin\\left(2\\sin^{-1}x\\right)$",
+    "$\\sin\\left(\\pi + 2\\sin^{-1}(-x)\\right)$",
+    "$2x\\sqrt{1-x^2}$",
+    "$2\\sqrt{x^2(1-x^2)}$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.4",
+    "12.5.4.9"
+   ],
+   "question": "The diagram shows the direction field of a function $y = f(x)$ for the domain $x \\in [-5, 5]$.\n\nSuppose that $f(2) = -1$. Which of the following statements is NOT true about $y = f(x)$?",
+   "answer": "**C.** The solution curve through $(2, -1)$ is concave down with a maximum turning point for some $-2 < x < 2$. Hence $f'(2) < 0$, $f''(2) < 0$, and at $x = -2$ (to the left of the maximum) $f'(-2) > 0$ and $f''(-2) < 0$. So $f'(-2) < 0$ is the false statement.",
+   "options": [
+    "$f'(2) < 0$",
+    "$f''(2) < 0$",
+    "$f'(-2) < 0$",
+    "$f''(-2) < 0$"
+   ],
+   "correct": "C",
+   "images": [
+    "assets/img/ext1-2024-bos/q3.png"
+   ]
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.5.8",
+    "12.2.5.10"
+   ],
+   "question": "The displacement vector of a particle at time $t$ is given by $\\underset{\\sim}{r} = 4\\sin2t\\,\\underset{\\sim}{i} + 3\\cos2t\\,\\underset{\\sim}{j}$. What is the maximum magnitude of the particle's acceleration?",
+   "answer": "**B.** $\\ddot{\\underset{\\sim}{r}} = -16\\sin2t\\,\\underset{\\sim}{i} - 12\\cos2t\\,\\underset{\\sim}{j}$, so $|\\ddot{\\underset{\\sim}{r}}| = \\sqrt{256\\sin^22t + 144\\cos^22t} = \\sqrt{144 + 112\\sin^22t}$. This is maximised when $\\sin^22t = 1$, giving $16$.",
+   "options": [
+    "$8$",
+    "$16$",
+    "$20$",
+    "$28$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.1",
+    "12.5.4.16"
+   ],
+   "question": "The gradient of the normal to any point $P$ on a particular curve is twice the gradient of the line joining $P$ and the origin.\n\nWhich of the following differential equations does this curve satisfy?",
+   "answer": "**A.** For $P(x, y)$ the gradient of the normal is $-\\frac{dx}{dy}$ and the gradient of the line to the origin is $\\frac yx$. So $-\\frac{dx}{dy} = \\frac{2y}{x}$, which gives $\\frac{dy}{dx} = -\\frac{x}{2y}$, i.e. $\\frac{dy}{dx} + \\frac{x}{2y} = 0$.",
+   "options": [
+    "$\\dfrac{dy}{dx} + \\dfrac{x}{2y} = 0$",
+    "$\\dfrac{dy}{dx} + \\dfrac{2x}{y} = 0$",
+    "$\\dfrac{dy}{dx} - \\dfrac{x}{2y} = 0$",
+    "$\\dfrac{dy}{dx} - \\dfrac{2x}{y} = 0$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.1.3"
+   ],
+   "question": "Let $P(x)$ be a quartic polynomial. Suppose that $P'(x) = 0$ has three distinct real solutions $x_1$, $x_2$ and $x_3$, where $x_1 < x_2 < x_3$.\n\nWhich of the following inequalities CANNOT be true for $P(x)$?",
+   "answer": "**A.** A quartic with three stationary points has turning points that alternate between minimum and maximum, either min-max-min (positive leading coefficient) or max-min-max (negative leading coefficient). In the first case $x_2$ is a local maximum with $P(x_2)$ above its neighbouring minima; in the second $x_2$ is a local minimum below its neighbouring maxima. So $P(x_2)$ cannot lie strictly between $P(x_1)$ and $P(x_3)$, and $P(x_1) < P(x_2) < P(x_3)$ is impossible. The other options are all achievable.",
+   "options": [
+    "$P(x_1) < P(x_2) < P(x_3)$",
+    "$P(x_1) < P(x_3) < P(x_2)$",
+    "$P(x_3) < P(x_1) < P(x_2)$",
+    "$P(x_2) < P(x_3) < P(x_1)$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.2.2",
+    "11.2.2.3"
+   ],
+   "question": "A quartic polynomial is divided by $A(x)$ with a remainder of $R(x)$. $A(x)$ is a monic quadratic polynomial with no real roots and $R(x)$ is such that $R(0) = 4$ and $R(1) = 4$.\n\nWhich of the following best represents the graph of $y = \\dfrac{R(x)}{A(x)}$?",
+   "answer": "**A.** $A(x)$ is monic with no real roots, so $A(x) > 0$ for all $x$. $R(x)$ has degree less than $2$, and $R(0) = R(1) = 4$ forces $R(x) = 4$ (a non-constant linear polynomial cannot take the same value twice). So $y = \\frac{4}{A(x)} > 0$ for all $x$, tends to $0$ as $x \\to \\pm\\infty$, and has a single maximum.",
+   "options": [
+    "Graph (A)",
+    "Graph (B)",
+    "Graph (C)",
+    "Graph (D)"
+   ],
+   "correct": "A",
+   "images": [
+    "assets/img/ext1-2024-bos/q8a.png",
+    "assets/img/ext1-2024-bos/q8b.png",
+    "assets/img/ext1-2024-bos/q8c.png",
+    "assets/img/ext1-2024-bos/q8d.png"
+   ]
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.1.6",
+    "12.3.1.5"
+   ],
+   "question": "What is the range of $y = \\sec\\left(\\tan^{-1}\\dfrac{x}{x-1}\\right)$?",
+   "answer": "**C.** Let $u = \\frac{x}{x-1}$ for $x \\neq 1$; $u$ takes every real value except $1$. Then $y = \\sec(\\tan^{-1}u) = \\sqrt{1 + u^2}$, since $\\tan^{-1}u \\in (-\\frac\\pi2, \\frac\\pi2)$ where $\\sec > 0$. As $u$ ranges over all reals except $1$, $\\sqrt{1+u^2}$ still takes every value $\\geq 1$ (the value $\\sqrt2$ is also reached by $u = -1$). So $y \\geq 1$.",
+   "options": [
+    "$y \\leq -1$ or $y > \\sqrt2$",
+    "$y \\neq \\sqrt2$",
+    "$y \\geq 1$",
+    "$y \\neq 1$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q11(a)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.6",
+    "12.4.1.7"
+   ],
+   "question": "Let $f(x) = \\tan^{-1}\\dfrac{x}{x+1} + \\tan^{-1}\\dfrac{1}{2x+1}$.\n\nFind $f'(x)$.",
+   "answer": "$$f'(x) = \\frac{1}{1 + \\frac{x^2}{(x+1)^2}}\\cdot\\frac{1}{(x+1)^2} + \\frac{1}{1 + \\frac{1}{(2x+1)^2}}\\cdot\\left(-\\frac{2}{(2x+1)^2}\\right) = \\frac{1}{(x+1)^2 + x^2} - \\frac{2}{(2x+1)^2 + 1}.$$\nOver a common denominator the numerator is $(2x+1)^2 + 1 - 2(x+1)^2 - 2x^2 = 4x^2 + 4x + 2 - 2x^2 - 4x - 2 - 2x^2 = 0$.\n\nSo $f'(x) = 0$ (for all $x$ where $f$ is defined)."
+  },
+  {
+   "ref": "Q11(a)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.2.12",
+    "12.4.1.7"
+   ],
+   "question": "Hence, sketch $y = f(x)$.",
+   "answer": "Since $f'(x) = 0$, $f$ is constant on each interval where it is defined. It is undefined at $x = -1$ and $x = -\\frac12$, so consider $x < -1$, $-1 < x < -\\frac12$ and $x > -\\frac12$. Testing $x = -2$, $-\\frac34$ and $0$: $f(-2) = \\frac\\pi4$, $f\\left(-\\frac34\\right) = -\\frac{3\\pi}{4}$, $f(0) = \\frac\\pi4$.\n\nSo $f(x) = \\frac\\pi4$ for $x < -1$ and $x > -\\frac12$, and $f(x) = -\\frac{3\\pi}{4}$ for $-1 < x < -\\frac12$, with open circles at $x = -1$ and $x = -\\frac12$.",
+   "answer_images": [
+    "assets/img/ext1-2024-bos/a11a.png"
+   ]
+  },
+  {
+   "ref": "Q11(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.1.4.2"
+   ],
+   "question": "Suppose that the solutions to the inequality $\\dfrac{3x^2 - 1}{2x^2 + x} > k$ are given by $x \\in \\left(-\\frac12, 0\\right)$. Find the range of values of $k$.",
+   "answer": "$$\\frac{3x^2 - 1 - k(2x^2 + x)}{x(2x+1)} > 0 \\iff x(2x+1)\\left[(3 - 2k)x^2 - kx - 1\\right] > 0.$$\nOn $\\left(-\\frac12, 0\\right)$, $x(2x+1) < 0$. So for the inequality to hold exactly there, the quadratic $(3-2k)x^2 - kx - 1$ must be negative for all $x$ (negative definite). This requires $3 - 2k < 0$, i.e. $k > \\frac32$, and discriminant $\\Delta < 0$:\n$$k^2 - 4(3-2k)(-1) < 0 \\Rightarrow k^2 - 8k + 12 < 0 \\Rightarrow (k-2)(k-6) < 0 \\Rightarrow 2 < k < 6.$$\nSince $2 < k < 6$ already gives $k > \\frac32$, the range is $2 < k < 6$."
+  },
+  {
+   "ref": "Q11(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.1.10",
+    "11.2.3.2"
+   ],
+   "question": "A monic cubic polynomial $P(x)$ has the roots $\\alpha$, $\\beta$ and $\\gamma$. Suppose that\n$$P'(\\alpha) = 0,\\quad P'(\\beta) = 0,\\quad P'(\\gamma) = 25,\\quad \\alpha + \\beta + \\gamma = -1,\\quad\\text{and}\\quad \\alpha\\beta\\gamma = 12.$$\nFind the roots of $P(x)$.",
+   "answer": "Since $P'(\\alpha) = P'(\\beta) = 0$, there is a double root, $\\alpha = \\beta$. So $P(x) = (x - \\alpha)^2(x - \\gamma)$ and $P'(x) = 2(x-\\alpha)(x-\\gamma) + (x-\\alpha)^2$, giving $P'(\\gamma) = (\\gamma - \\alpha)^2 = 25$, so $\\gamma = \\alpha \\pm 5$.\n\nIf $\\gamma = \\alpha - 5$: $3\\alpha - 5 = -1$ gives $\\alpha = \\frac43$, and then $\\alpha\\beta\\gamma = \\frac43\\cdot\\frac43\\cdot\\left(-\\frac{11}{3}\\right) \\neq 12$. Rejected.\n\nIf $\\gamma = \\alpha + 5$: $3\\alpha + 5 = -1$ gives $\\alpha = -2$, $\\beta = -2$, $\\gamma = 3$, and $\\alpha\\beta\\gamma = 12$. ✓\n\nThe roots are $-2$ (double root) and $3$."
+  },
+  {
+   "ref": "Q11(d)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.1"
+   ],
+   "question": "Let $A$ be the area bounded by the curve $y = \\sin^{-1}x$, the line $y = \\dfrac\\pi4$ and the $y$-axis.\n\nShow that $A = 1 - \\dfrac{1}{\\sqrt2}$.",
+   "answer": "Writing $x = \\sin y$ and integrating with respect to $y$:\n$$A = \\int_0^{\\pi/4}\\sin y\\,dy = \\left[-\\cos y\\right]_0^{\\pi/4} = 1 - \\frac{1}{\\sqrt2}.$$"
+  },
+  {
+   "ref": "Q11(d)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.3.4",
+    "12.3.1.4"
+   ],
+   "question": "The area bounded by the curves $y = \\sin^{-1}x$, $y = \\cos^{-1}x$ and the $y$-axis is rotated about the $x$-axis to form a solid of revolution. Use the result of $A$ in part (i) to find the volume of this solid.",
+   "answer": "The curves intersect at $\\left(\\frac{1}{\\sqrt2}, \\frac\\pi4\\right)$. Rotating the region between them,\n$$V = \\pi\\int_0^{1/\\sqrt2}\\left[(\\cos^{-1}x)^2 - (\\sin^{-1}x)^2\\right]dx = \\pi\\int_0^{1/\\sqrt2}(\\cos^{-1}x - \\sin^{-1}x)(\\cos^{-1}x + \\sin^{-1}x)\\,dx.$$\nSince $\\sin^{-1}x + \\cos^{-1}x = \\frac\\pi2$, $\\cos^{-1}x - \\sin^{-1}x = \\frac\\pi2 - 2\\sin^{-1}x$, so\n$$V = \\frac{\\pi^2}{2}\\int_0^{1/\\sqrt2}\\left(\\frac\\pi2 - 2\\sin^{-1}x\\right)dx = \\frac{\\pi^2}{2}\\left[\\frac{\\pi}{2\\sqrt2} - 2\\int_0^{1/\\sqrt2}\\sin^{-1}x\\,dx\\right].$$\nThe region of part (i) together with the region under the curve make up the rectangle of width $\\frac1{\\sqrt2}$ and height $\\frac\\pi4$, so $A + \\int_0^{1/\\sqrt2}\\sin^{-1}x\\,dx = \\frac{\\pi}{4\\sqrt2}$, giving $\\int_0^{1/\\sqrt2}\\sin^{-1}x\\,dx = \\frac{\\pi}{4\\sqrt2} - \\left(1 - \\frac1{\\sqrt2}\\right)$. Therefore\n$$V = \\frac{\\pi^2}{2}\\left[\\frac{\\pi}{2\\sqrt2} - \\frac{\\pi}{2\\sqrt2} + 2\\left(1 - \\frac{1}{\\sqrt2}\\right)\\right] = \\pi^2\\left(1 - \\frac{1}{\\sqrt2}\\right).$$"
+  },
+  {
+   "ref": "Q11(e)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.2.2"
+   ],
+   "question": "Suppose that $\\alpha > 0$, $\\beta > 0$ and $\\gamma > 0$ with $\\alpha + \\beta + \\gamma = \\dfrac\\pi2$. Show that\n$$\\frac{\\cos(\\alpha+\\beta)}{\\cos\\alpha\\cos\\beta} + \\frac{\\cos(\\beta+\\gamma)}{\\cos\\beta\\cos\\gamma} + \\frac{\\cos(\\alpha+\\gamma)}{\\cos\\alpha\\cos\\gamma} = 2.$$",
+   "answer": "Since $\\alpha + \\beta = \\frac\\pi2 - \\gamma$, $\\tan(\\alpha+\\beta) = \\frac{1}{\\tan\\gamma}$, so $\\frac{\\tan\\alpha + \\tan\\beta}{1 - \\tan\\alpha\\tan\\beta} = \\frac{1}{\\tan\\gamma}$, which rearranges to\n$$\\tan\\alpha\\tan\\beta + \\tan\\beta\\tan\\gamma + \\tan\\alpha\\tan\\gamma = 1.$$\nUsing $\\frac{\\cos(\\alpha+\\beta)}{\\cos\\alpha\\cos\\beta} = \\frac{\\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta}{\\cos\\alpha\\cos\\beta} = 1 - \\tan\\alpha\\tan\\beta$ and similarly for the other terms,\n$$\\text{LHS} = 3 - (\\tan\\alpha\\tan\\beta + \\tan\\beta\\tan\\gamma + \\tan\\alpha\\tan\\gamma) = 3 - 1 = 2.$$"
+  },
+  {
+   "ref": "Q12(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.4.16",
+    "12.5.4.12"
+   ],
+   "question": "A beaker containing a chemical is partly submerged in a water bath. Over time, the chemical cools down whilst the water bath warms up. The chemical and the water bath have initial temperatures of $160^\\circ$C and $20^\\circ$C respectively.\n\nLet $T_c$ and $T_w$ be the temperatures of the chemical and water bath respectively at time $t$. The rate of change of the temperatures is given by\n$$\\frac{dT_c}{dt} = -k(T_c - T_w),\\qquad \\frac{dT_w}{dt} = \\frac34k(T_c - T_w),$$\nwhere $k$ is a positive constant.\n\nShow that the chemical will cool down towards a temperature of $80^\\circ$C over time.",
+   "answer": "$\\frac34\\frac{dT_c}{dt} + \\frac{dT_w}{dt} = -\\frac34k(T_c - T_w) + \\frac34k(T_c - T_w) = 0$, so $\\frac34T_c + T_w = C$. At $t = 0$: $C = \\frac34(160) + 20 = 140$, so $T_w = 140 - \\frac34T_c$.\n\nThen\n$$\\frac{dT_c}{dt} = -k\\left(T_c - 140 + \\tfrac34T_c\\right) = -k\\left(\\tfrac74T_c - 140\\right) = -\\tfrac74k(T_c - 80).$$\nThe solution is $T_c = 80 + Ae^{-\\frac74kt}$. Since $k > 0$, $e^{-\\frac74kt} \\to 0$ as $t \\to \\infty$, so $T_c \\to 80$."
+  },
+  {
+   "ref": "Q12(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.1.1.3"
+   ],
+   "question": "Prove by mathematical induction that $(2n+1)7^n - 1$ is divisible by $4$ for positive integer $n$.",
+   "answer": "**Base case ($n = 1$):** $3\\times7 - 1 = 20 = 4\\times5$. ✓\n\n**Inductive step:** Assume $(2k+1)7^k - 1 = 4M$ for some integer $M$, so $(2k+1)7^k = 4M + 1$. Then\n$$(2k+3)7^{k+1} - 1 = 7(2k+1)7^k + 14\\cdot7^k - 1 = 7(4M+1) + 2\\cdot7^{k+1} - 1 = 28M + 2\\left(7^{k+1} + 3\\right).$$\nSince $7^{k+1}$ is odd, $7^{k+1} + 3$ is even, so $2\\left(7^{k+1}+3\\right)$ is divisible by $4$. Hence $(2k+3)7^{k+1} - 1$ is divisible by $4$.\n\nBy mathematical induction the result is true for all positive integers $n$."
+  },
+  {
+   "ref": "Q12(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.2.1",
+    "11.3.2.2"
+   ],
+   "question": "Show that for any constant $0 < \\theta < \\dfrac\\pi2$,\n$$\\int_0^1\\frac{\\cos\\theta}{x^2 - 2x\\sin\\theta + 1}\\,dx = \\frac\\pi4 + \\frac\\theta2.$$",
+   "answer": "Completing the square with $1 = \\sin^2\\theta + \\cos^2\\theta$:\n$$\\int_0^1\\frac{\\cos\\theta\\,dx}{(x - \\sin\\theta)^2 + \\cos^2\\theta} = \\left[\\tan^{-1}\\frac{x - \\sin\\theta}{\\cos\\theta}\\right]_0^1 = \\tan^{-1}\\frac{1 - \\sin\\theta}{\\cos\\theta} + \\tan^{-1}(\\tan\\theta).$$\nSince $0 < \\theta < \\frac\\pi2$, $\\tan^{-1}(\\tan\\theta) = \\theta$. With $t = \\tan\\frac\\theta2$ ($0 < t < 1$),\nWriting $\\sin\\theta$ and $\\cos\\theta$ in terms of $t$, $\\frac{1-\\sin\\theta}{\\cos\\theta} = \\frac{(1+t^2) - 2t}{1 - t^2} = \\frac{(1-t)^2}{(1-t)(1+t)} = \\frac{1-t}{1+t} = \\tan\\left(\\frac\\pi4 - \\frac\\theta2\\right)$.\n\nSo the integral is $\\frac\\pi4 - \\frac\\theta2 + \\theta = \\frac\\pi4 + \\frac\\theta2$."
+  },
+  {
+   "ref": "Q12(d)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.2.4.9",
+    "12.2.4.11"
+   ],
+   "question": "A particle has the position $P(x_t, y_t)$ on the $x$-$y$ plane at time $t$. Let $d$ be the shortest distance between the particle and the line $\\ell$, which has the Cartesian equation $3x - 4y + 4 = 0$.\n\nLet $Y$ be the $y$-intercept of the line $\\ell$ and $Q$ be a point on the line $\\ell$ where $\\overrightarrow{QY}\\cdot\\overrightarrow{QP} = 0$. By considering the projection of $\\overrightarrow{YP}$ onto $\\overrightarrow{YQ}$, show that\n$$d^2 = \\frac{(3x_t - 4y_t + 4)^2}{25}.$$",
+   "answer": "$Y = (0, 1)$. Since $Q$ lies on $\\ell$, $y_Q - 1 = \\frac34x_Q$, so $\\overrightarrow{YQ} = x_Q\\left(\\underset{\\sim}{i} + \\frac34\\underset{\\sim}{j}\\right)$. The length of the projection of $\\overrightarrow{YP} = x_t\\underset{\\sim}{i} + (y_t - 1)\\underset{\\sim}{j}$ onto $\\overrightarrow{YQ}$ is\n$$|YQ| = \\frac{\\left|\\overrightarrow{YP}\\cdot\\overrightarrow{YQ}\\right|}{|\\overrightarrow{YQ}|} = \\frac{|x_Q|\\left|x_t + \\frac34(y_t - 1)\\right|}{|x_Q|\\cdot\\frac54} = \\frac{|4x_t + 3y_t - 3|}{5}.$$\nSince $\\overrightarrow{QY}\\cdot\\overrightarrow{QP} = 0$, triangle $YQP$ is right-angled at $Q$ and $d = |QP|$, so\n$$d^2 = |YP|^2 - |YQ|^2 = x_t^2 + (y_t - 1)^2 - \\frac{(4x_t + 3y_t - 3)^2}{25} = \\frac{9x_t^2 + 16y_t^2 + 16 - 24x_ty_t - 32y_t + 24x_t}{25} = \\frac{(3x_t - 4y_t + 4)^2}{25}.$$"
+  },
+  {
+   "ref": "Q12(d)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.5.2",
+    "11.1.1.3"
+   ],
+   "question": "Suppose that the particle itself moves according to the displacement vector $\\underset{\\sim}{r} = t\\underset{\\sim}{i} + \\dfrac{t^2}{4}\\underset{\\sim}{j}$. Sketch the graph of $d$ over time, showing any intercepts and turning points.",
+   "answer": "With $x_t = t$ and $y_t = \\frac{t^2}{4}$: $d = \\frac{|3t - t^2 + 4|}{5} = \\frac{|(t+1)(t-4)|}{5}$ for $t \\geq 0$.\n\nThe parabola $y = \\frac{(t+1)(t-4)}{5}$ has its vertex at $t = \\frac32$, $y = -\\frac54$; taking the absolute value reflects the negative part in the $t$-axis. So for $t \\geq 0$: the $d$-intercept is $\\frac45$, there is a local maximum at $\\left(\\frac32, \\frac54\\right)$, and the graph reaches the $t$-axis at $t = 4$ (a sharp minimum), then increases.",
+   "answer_images": [
+    "assets/img/ext1-2024-bos/a12d.png"
+   ]
+  },
+  {
+   "ref": "Q12(d)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.1.6"
+   ],
+   "question": "How many times is the particle exactly $1$ unit away (in terms of shortest distance) from the line $\\ell$, throughout its movement?",
+   "answer": "Draw the line $d = 1$ on the graph. It meets the curve three times: once while $d$ rises from $\\frac45$ to the maximum $\\frac54$, once as it falls back below $1$, and once after $t = 4$ as $d$ increases. Answer: **3 times** (algebraically, $t^2 - 3t + 1 = 0$ gives two positive solutions and $t^2 - 3t - 9 = 0$ gives one)."
+  },
+  {
+   "ref": "Q13(a)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.6.6"
+   ],
+   "question": "A particle is projected from the ground at an angle of $45^\\circ$ to the horizontal with an initial speed of $u$ ms$^{-1}$. Let the point of projection be the origin. It can be shown that the velocity vector of the particle relative to the ground is\n$$\\dot{\\underset{\\sim}{r}} = \\frac{u}{\\sqrt2}\\underset{\\sim}{i} + \\left(\\frac{u}{\\sqrt2} - gt\\right)\\underset{\\sim}{j}\\qquad\\text{(Do NOT prove this)}$$\nwhere $g$ is the acceleration due to gravity in ms$^{-2}$.\n\nShow that the Cartesian equation of the particle's path is $y = x - \\dfrac{gx^2}{u^2}$.",
+   "answer": "Integrating, with $\\underset{\\sim}{r} = \\underset{\\sim}{0}$ at $t = 0$: $x = \\frac{ut}{\\sqrt2}$ and $y = \\frac{ut}{\\sqrt2} - \\frac{gt^2}{2}$. From the first, $t = \\frac{\\sqrt2x}{u}$, so\n$$y = \\frac{u}{\\sqrt2}\\cdot\\frac{\\sqrt2x}{u} - \\frac g2\\cdot\\frac{2x^2}{u^2} = x - \\frac{gx^2}{u^2}.$$"
+  },
+  {
+   "ref": "Q13(a)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.6.8"
+   ],
+   "question": "Suppose that there is an uphill slope with an angle of $\\theta$ to the horizontal. When the particle is launched, it lands at a distance of $10$ metres up along the slope.\n\nShow that $\\tan\\theta = 1 - \\dfrac{10g\\cos\\theta}{u^2}$.",
+   "answer": "The landing point is $(10\\cos\\theta, 10\\sin\\theta)$. Substituting into $y = x - \\frac{gx^2}{u^2}$:\n$$10\\sin\\theta = 10\\cos\\theta - \\frac{100g\\cos^2\\theta}{u^2}.$$\nDividing by $10\\cos\\theta$ (non-zero since $0 < \\theta < \\frac\\pi2$): $\\tan\\theta = 1 - \\frac{10g\\cos\\theta}{u^2}$."
+  },
+  {
+   "ref": "Q13(a)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.6.8"
+   ],
+   "question": "Now suppose instead that there is a downhill slope also with an angle of $\\theta$ to the horizontal. When the particle is launched, it lands at a distance of $20$ metres down along the slope.\n\nShow that $\\tan\\theta = \\dfrac{20g\\cos\\theta}{u^2} - 1$.",
+   "answer": "The landing point is $(20\\cos\\theta, -20\\sin\\theta)$, so $-20\\sin\\theta = 20\\cos\\theta - \\frac{400g\\cos^2\\theta}{u^2}$. Dividing by $20\\cos\\theta$: $-\\tan\\theta = 1 - \\frac{20g\\cos\\theta}{u^2}$, so $\\tan\\theta = \\frac{20g\\cos\\theta}{u^2} - 1$."
+  },
+  {
+   "ref": "Q13(a)(iv)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.6.8"
+   ],
+   "question": "Hence, show that $\\tan\\theta = \\dfrac13$.",
+   "answer": "From (ii), $\\frac{10g\\cos\\theta}{u^2} = 1 - \\tan\\theta$, so $\\frac{20g\\cos\\theta}{u^2} = 2(1 - \\tan\\theta)$. Substituting into (iii): $\\tan\\theta = 2(1-\\tan\\theta) - 1 = 1 - 2\\tan\\theta$, so $3\\tan\\theta = 1$ and $\\tan\\theta = \\frac13$."
+  },
+  {
+   "ref": "Q13(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.4.2.2",
+    "11.5.1.6"
+   ],
+   "question": "Use the substitution $t = \\tan\\left(\\dfrac\\pi4 - x\\right)$ to show (without induction) that for some integer $n \\geq 2$\n$$\\int_0^{\\pi/2}\\frac{dx}{(\\sin x + \\cos x)^{2n}} = \\frac{\\binom{n-1}{0}}{1\\times2^{n-1}} + \\frac{\\binom{n-1}{1}}{3\\times2^{n-1}} + \\frac{\\binom{n-1}{2}}{5\\times2^{n-1}} + \\cdots + \\frac{\\binom{n-1}{n-1}}{(2n-1)\\times2^{n-1}}.$$",
+   "answer": "$\\sin x + \\cos x = \\sqrt2\\cos\\left(\\frac\\pi4 - x\\right)$, so $(\\sin x + \\cos x)^{2n} = 2^n\\cos^{2n}\\left(\\frac\\pi4 - x\\right)$ and\n$$\\frac{1}{(\\sin x + \\cos x)^{2n}} = \\frac{1}{2^n}\\sec^{2n}\\left(\\tfrac\\pi4 - x\\right) = \\frac{1}{2^n}\\left[1 + \\tan^2\\left(\\tfrac\\pi4 - x\\right)\\right]^{n-1}\\sec^2\\left(\\tfrac\\pi4 - x\\right).$$\nWith $t = \\tan\\left(\\frac\\pi4 - x\\right)$, $dt = -\\sec^2\\left(\\frac\\pi4 - x\\right)dx$; $x = 0 \\Rightarrow t = 1$ and $x = \\frac\\pi2 \\Rightarrow t = -1$. So\n$$\\int_0^{\\pi/2}\\frac{dx}{(\\sin x + \\cos x)^{2n}} = \\frac{1}{2^n}\\int_{-1}^{1}(1 + t^2)^{n-1}\\,dt = \\frac{2}{2^n}\\int_0^1(1+t^2)^{n-1}\\,dt$$\n(the integrand is even). By the binomial theorem, $(1+t^2)^{n-1} = \\sum_{r=0}^{n-1}\\binom{n-1}{r}t^{2r}$, so\n$$\\frac{1}{2^{n-1}}\\left[\\sum_{r=0}^{n-1}\\binom{n-1}{r}\\frac{t^{2r+1}}{2r+1}\\right]_0^1 = \\sum_{r=0}^{n-1}\\frac{\\binom{n-1}{r}}{(2r+1)\\times2^{n-1}}.$$"
+  },
+  {
+   "ref": "Q13(c)(i)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 5,
+   "dotpoints": [
+    "11.3.3.1",
+    "11.3.2.2"
+   ],
+   "question": "Let $P(x) = 8x^3 + 4x^2 - 6x - 2$. It can be shown that\n$$\\cos3\\theta = 4\\cos^3\\theta - 3\\cos\\theta\\quad\\text{and}\\quad\\cos4\\theta = 8\\cos^4\\theta - 8\\cos^2\\theta + 1.\\qquad\\text{(Do NOT prove these)}$$\n\nUse the above results to find the solutions to $\\cos\\theta\\,P(\\cos\\theta) = 0$ for $0 \\leq \\theta \\leq 2\\pi$.",
+   "answer": "$\\cos\\theta\\,P(\\cos\\theta) = 8\\cos^4\\theta + 4\\cos^3\\theta - 6\\cos^2\\theta - 2\\cos\\theta$. Using the given results, $8\\cos^4\\theta = \\cos4\\theta + 8\\cos^2\\theta - 1$ and $4\\cos^3\\theta = \\cos3\\theta + 3\\cos\\theta$:\n$$\\cos4\\theta + \\cos3\\theta + 2\\cos^2\\theta + \\cos\\theta - 1 = 0 \\Rightarrow (\\cos\\theta + \\cos4\\theta) + (\\cos2\\theta + \\cos3\\theta) = 0,$$\nusing $2\\cos^2\\theta - 1 = \\cos2\\theta$. By the sum-to-product formula $\\cos A + \\cos B = 2\\cos\\frac{A+B}{2}\\cos\\frac{A-B}{2}$:\n$$2\\cos\\tfrac{5\\theta}{2}\\cos\\tfrac{3\\theta}{2} + 2\\cos\\tfrac{5\\theta}{2}\\cos\\tfrac\\theta2 = 0 \\Rightarrow \\cos\\tfrac{5\\theta}{2}\\left(\\cos\\tfrac{3\\theta}{2} + \\cos\\tfrac\\theta2\\right) = 0 \\Rightarrow \\cos\\tfrac{5\\theta}{2}\\cos\\theta\\cos\\tfrac\\theta2 = 0.$$\n- $\\cos\\frac\\theta2 = 0$: $\\frac\\theta2 = \\frac\\pi2$, so $\\theta = \\pi$.\n- $\\cos\\theta = 0$: $\\theta = \\frac\\pi2, \\frac{3\\pi}{2}$.\n- $\\cos\\frac{5\\theta}{2} = 0$: $\\frac{5\\theta}{2} = \\frac\\pi2, \\frac{3\\pi}{2}, \\frac{5\\pi}{2}, \\frac{7\\pi}{2}, \\frac{9\\pi}{2}$, so $\\theta = \\frac\\pi5, \\frac{3\\pi}{5}, \\pi, \\frac{7\\pi}{5}, \\frac{9\\pi}{5}$.\n\nSolutions: $\\theta = \\frac\\pi5, \\frac\\pi2, \\frac{3\\pi}{5}, \\pi, \\frac{7\\pi}{5}, \\frac{3\\pi}{2}, \\frac{9\\pi}{5}$."
+  },
+  {
+   "ref": "Q13(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.3.2"
+   ],
+   "question": "Find the roots of $P(x)$ in the form $a + \\sqrt b$ for rational values of $a$ and $b$, given that $P(-1) = 0$.",
+   "answer": "Let the other roots be $\\alpha$ and $\\beta$. Sum of roots: $\\alpha + \\beta - 1 = -\\frac48 = -\\frac12$, so $\\alpha + \\beta = \\frac12$. Product: $\\alpha\\beta(-1) = \\frac28 = \\frac14$, so $\\alpha\\beta = -\\frac14$. Then $\\alpha, \\beta$ are roots of $4x^2 - 2x - 1 = 0$, so $x = \\frac{2\\pm\\sqrt{4+16}}{8} = \\frac{1\\pm\\sqrt5}{4}$.\n\nThe roots of $P(x)$ are $-1$, $\\frac14 + \\sqrt{\\frac5{16}}$ and $\\frac14 - \\sqrt{\\frac5{16}}$."
+  },
+  {
+   "ref": "Q13(c)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.3.1",
+    "11.2.3.2"
+   ],
+   "question": "Hence, find the exact value of $\\cos\\dfrac{2\\pi}{5}$.",
+   "answer": "The solutions of $P(\\cos\\theta) = 0$ come from the factors $\\cos\\frac{5\\theta}{2}$ and $\\cos\\frac\\theta2$ in part (i) (excluding $\\cos\\theta = 0$): $\\theta = \\frac\\pi5, \\frac{3\\pi}{5}, \\pi, \\frac{7\\pi}{5}, \\frac{9\\pi}{5}$. Since $\\cos\\frac{9\\pi}{5} = \\cos\\frac\\pi5$ and $\\cos\\frac{7\\pi}{5} = \\cos\\frac{3\\pi}{5}$, the three distinct roots of $P$ are $\\cos\\frac\\pi5$, $\\cos\\frac{3\\pi}{5}$ and $\\cos\\pi = -1$.\n\nSince $\\frac\\pi2 < \\frac{3\\pi}{5} < \\pi$, $\\cos\\frac{3\\pi}{5} < 0$, so by (ii) $\\cos\\frac{3\\pi}{5} = \\frac{1-\\sqrt5}{4}$. Then $\\cos\\frac{2\\pi}{5} = -\\cos\\left(\\pi - \\frac{2\\pi}{5}\\right) = -\\cos\\frac{3\\pi}{5} = \\frac{\\sqrt5 - 1}{4}$."
+  },
+  {
+   "ref": "Q14(a)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.1.17",
+    "11.4.1.18"
+   ],
+   "question": "On a street there are $20$ identical vacant houses in a straight line. There are $16$ interested tenants who apply to live in these vacant houses, but only $12$ can be successful. The successful tenants are then given one of the houses to live in at random.\n\nSuppose that each tenant has an equal chance of being successful in their application. How many ways can the $16$ interested tenants be arranged amongst the houses, if they were successful?",
+   "answer": "Choose the $12$ successful tenants in $\\binom{16}{12}$ ways, then arrange them among the $20$ houses in $^{20}P_{12}$ ways. The number of ways is $\\binom{16}{12}\\times{}^{20}P_{12}$."
+  },
+  {
+   "ref": "Q14(a)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.4.1.19",
+    "11.4.1.9"
+   ],
+   "question": "Find the probability that two particular tenants are successful and are also neighbours (i.e. living in adjacent houses).",
+   "answer": "If the two particular tenants are successful, the other $10$ successful tenants are chosen from the other $14$ in $\\binom{14}{10}$ ways. Place the two particular tenants in one of $19$ adjacent pairs of houses in $2!$ orders, then arrange the other $10$ in the remaining $18$ houses in $^{18}P_{10}$ ways.\n$$P = \\frac{\\binom{14}{10}\\times{}^{18}P_{10}\\times19\\times2!}{\\binom{16}{12}\\times{}^{20}P_{12}} = \\frac{11}{200}.$$"
+  },
+  {
+   "ref": "Q14(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.4.16"
+   ],
+   "question": "Water from a contaminated lake is being transported into a treatment plant via a tank. Let $t$ be the number of minutes that have passed since commencing the water transportation.\n\nSuppose that the contaminated lake contains $e^{-0.2t}$ grams of radioactive chemicals per litre after $t$ minutes. The tank initially contains $100$ litres of pure water (i.e. initially has zero grams of radioactive chemicals).\n\nWater from the lake flows into the tank at a rate of $200$ litres per minute and is uniformly mixed. At the same time, water flows out of the tank into the treatment plant at a rate of $100$ litres per minute.\n\nLet $m$ be the mass of radioactive chemicals inside the tank (in grams) after $t$ minutes.\n\nBy considering the mass of radioactive chemicals per litre in the tank, explain why\n$$\\frac{dm}{dt} = 200e^{-0.2t} - \\frac{m}{1+t}.$$",
+   "answer": "Mass flows in at $200e^{-0.2t}$ grams per minute ($200$ L/min at $e^{-0.2t}$ g/L). The volume in the tank at time $t$ is $V = 100 + 200t - 100t = 100(1+t)$ litres, so the concentration is $\\frac{m}{V}$ g/L and the mass flowing out is $100\\times\\frac mV = \\frac{m}{1+t}$ grams per minute. Hence $\\frac{dm}{dt} = 200e^{-0.2t} - \\frac{m}{1+t}$."
+  },
+  {
+   "ref": "Q14(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.4.16",
+    "12.5.4.10"
+   ],
+   "question": "By considering $\\dfrac{d}{dt}\\left[m(1+t)\\right]$, find the solution to the differential equation in part (i).\n\nYou may assume without proof that $\\displaystyle\\int xe^{-kx}\\,dx = -\\frac{1}{k^2}e^{-kx}(1 + kx) + C$.",
+   "answer": "$$\\frac{d}{dt}\\left[m(1+t)\\right] = (1+t)\\frac{dm}{dt} + m = 200e^{-0.2t}(1+t) - m + m = 200e^{-0.2t}(1+t).$$\nIntegrating, using the given result with $k = 0.2$:\n$$m(1+t) = 200\\int e^{-0.2t}\\,dt + 200\\int te^{-0.2t}\\,dt = -1000e^{-0.2t} - 5000e^{-0.2t}(1 + 0.2t) + C.$$\nWhen $t = 0$, $m = 0$, so $C = 6000$. Hence\n$$m = \\frac{6000 - 1000e^{-0.2t}(t+6)}{1+t}.$$"
+  },
+  {
+   "ref": "Q14(b)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.4.16"
+   ],
+   "question": "Calculate the mass of the radioactive chemicals which have flowed out of the tank in the first $4$ minutes. Provide your answer to the nearest gram.",
+   "answer": "Let $M$ be the mass that has flowed out. Then $\\frac{dM}{dt} = \\frac{m}{1+t} = 200e^{-0.2t} - \\frac{dm}{dt}$, so\n$$M = \\int_0^4\\left(200e^{-0.2t} - \\frac{dm}{dt}\\right)dt = 1000\\left(1 - e^{-0.8}\\right) - m(4) = 1000\\left(1 - e^{-0.8}\\right) - \\frac{6000 - 10000e^{-0.8}}{5}\\approx 249\\text{ grams}.$$"
+  },
+  {
+   "ref": "Q14(c)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.2.2",
+    "12.4.1.6"
+   ],
+   "question": "A horizontal cylindrical enclosed tank has a radius of $1$ metre and a length of $10$ metres. The tank contains oil at a height of $h$ metres at time $t$, where $h < 1$.\n\nSuppose that the oil is evaporating from the tank at a rate of $5$ cubic metres per week. Let $S$ be the area of the tank's cylindrical surface that is in contact with the oil after $t$ weeks.\n\nBy first finding the volume of the oil after $t$ weeks, show that\n$$\\frac{dS}{dt} = \\frac{5}{h(h-2)} - 1.$$",
+   "answer": "Let the oil's surface chord subtend angle $\\theta$ at the centre. The distance from the centre to the chord is $1 - h$, so $\\cos\\frac\\theta2 = 1 - h$ and $\\sin\\frac\\theta2 = \\sqrt{1 - (1-h)^2} = \\sqrt{2h - h^2}$.\n\nThe cross-sectional segment has area\n$$A = \\tfrac12(\\theta - \\sin\\theta) = \\cos^{-1}(1-h) - (1-h)\\sqrt{2h - h^2},$$\nso the volume is $V = 10A$. Then\n$$\\frac{dV}{dh} = 10\\left[\\frac{1}{\\sqrt{2h-h^2}} + \\sqrt{2h - h^2} - \\frac{(1-h)(2-2h)}{2\\sqrt{2h-h^2}}\\right] = \\frac{10\\left[1 + (2h - h^2) - (1-h)^2\\right]}{\\sqrt{2h-h^2}} = 20\\sqrt{2h - h^2}.$$\nThe surface in contact with the oil is the curved strip of arc length $\\theta$ times $10$, plus the two end segments: $S = 10\\theta + 2A = 20\\cos^{-1}(1-h) + \\frac V5$. So\n$$\\frac{dS}{dh} = \\frac{20}{\\sqrt{2h-h^2}} + \\frac15\\cdot\\frac{dV}{dh} = \\frac{20}{\\sqrt{2h-h^2}} + 4\\sqrt{2h-h^2}.$$\nWith $\\frac{dV}{dt} = -5$ and $\\frac{dh}{dt} = \\frac{dh}{dV}\\cdot\\frac{dV}{dt} = \\frac{-5}{20\\sqrt{2h-h^2}}$:\n$$\\frac{dS}{dt} = \\frac{dS}{dh}\\cdot\\frac{dh}{dt} = -\\frac{1}{4\\sqrt{2h-h^2}}\\left[\\frac{20}{\\sqrt{2h-h^2}} + 4\\sqrt{2h-h^2}\\right] = -\\frac{5}{2h - h^2} - 1 = \\frac{5}{h(h-2)} - 1.$$"
+  },
+  {
+   "ref": "Q14(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.6.1.4",
+    "12.6.2.8"
+   ],
+   "question": "A fair coin is tossed $n$ times to create a sequence of heads (H) and tails (T).\n\nDefine a 'streak' to be a sequence of consecutive coin tosses that have the same outcome. For example, if the coin is tossed $10$ times with the sequence of outcomes as $\\{HTTTTHHHTH\\}$, then the streaks are $\\{H\\}$, $\\{TTTT\\}$, $\\{HHH\\}$, $\\{T\\}$ and $\\{H\\}$. In this case, the $10$ tosses gave rise to $5$ streaks.\n\nLet $S$ be the random variable that represents the total number of streaks from $n$ consecutive coin tosses. Find $E(S)$ in terms of $n$.",
+   "answer": "A new streak begins each time a toss differs from the previous toss, so the number of streaks is one more than the number of changes. For $j = 1, \\dots, n-1$ let $X_j = 1$ if toss $j+1$ differs from toss $j$, otherwise $0$. Each $X_j$ is Bernoulli with $p = \\frac12$, so $Y = X_1 + \\cdots + X_{n-1} \\sim \\text{Bin}\\left(n-1, \\frac12\\right)$ and $E(Y) = \\frac{n-1}{2}$.\n\nThen $S = Y + 1$ and\n$$E(S) = \\frac{n-1}{2} + 1 = \\frac{n+1}{2}.$$"
+  }
+ ]
+}
