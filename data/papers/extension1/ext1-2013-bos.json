@@ -1,0 +1,536 @@
+{
+ "id": "ext1-2013-bos",
+ "course": "extension1",
+ "school": "Bored of Studies",
+ "year": 2013,
+ "type": "Trial",
+ "indexed": "2026-12-01",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q1",
+   "reason": "Not in 2024 syllabus: internal division of an interval in a given ratio"
+  },
+  {
+   "ref": "Q6",
+   "reason": "Not in 2024 syllabus: Newton's method"
+  },
+  {
+   "ref": "Q12(d)",
+   "reason": "Not in 2024 syllabus: circle geometry"
+  },
+  {
+   "ref": "Q13(c)(i)",
+   "reason": "Not in 2024 syllabus: parabola tangents and related geometry"
+  },
+  {
+   "ref": "Q13(c)(ii)",
+   "reason": "Not in 2024 syllabus: parabola tangents and related geometry"
+  },
+  {
+   "ref": "Q13(c)(iii)",
+   "reason": "Not in 2024 syllabus: parabola tangents and related geometry"
+  },
+  {
+   "ref": "Q13(c)(iv)",
+   "reason": "Not in 2024 syllabus: parabola tangents and related geometry"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.2.8"
+   ],
+   "question": "What is $\\displaystyle\\lim_{x\\to0}\\frac{1 - \\cos ax}{x^2}$, where $a$ is a real number?",
+   "answer": "**A.** Using $\\cos ax = 1 - 2\\sin^2\\frac{ax}{2}$,\n$$\\lim_{x\\to0}\\frac{2\\sin^2\\frac{ax}{2}}{x^2} = \\lim_{x\\to0}\\,2\\cdot\\frac{a^2}{4}\\left(\\frac{\\sin\\frac{ax}{2}}{\\frac{ax}{2}}\\right)^2 = \\frac{a^2}{2}\\times1 = \\frac{a^2}{2}.$$",
+   "course": "advanced",
+   "options": [
+    "$\\dfrac{a^2}{2}$",
+    "$\\dfrac{2}{a^2}$",
+    "$-\\dfrac{a^2}{2}$",
+    "$-\\dfrac{2}{a^2}$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.5"
+   ],
+   "question": "Which of the following is NOT equivalent to $\\dfrac{1 + \\sin\\theta}{\\cos\\theta}$?",
+   "answer": "**B.** With $t = \\tan\\frac\\theta2$, $\\sin\\theta = \\frac{2t}{1 + t^2}$ and $\\cos\\theta = \\frac{1 - t^2}{1 + t^2}$, so\n$$\\frac{1 + \\sin\\theta}{\\cos\\theta} = \\frac{(1 + t)^2}{1 - t^2} = \\frac{1 + t}{1 - t},$$\nwhich is the negative of the expression in (B).\n\nThe others are equivalent: (A) is the same expression split over $\\cos\\theta$; (D) follows from $\\sec^2\\theta - \\tan^2\\theta = 1$, so $\\frac{1}{\\sec\\theta - \\tan\\theta} = \\sec\\theta + \\tan\\theta$; (C) follows from $\\tan\\left(\\frac\\pi4 + \\frac\\theta2\\right) = \\frac{1 + t}{1 - t}$.",
+   "course": "extension2",
+   "options": [
+    "$\\sec\\theta + \\tan\\theta$",
+    "$\\dfrac{t + 1}{t - 1}$, where $t = \\tan\\left(\\dfrac\\theta2\\right)$",
+    "$\\tan\\left(\\dfrac\\pi4 + \\dfrac\\theta2\\right)$",
+    "$\\dfrac{1}{\\sec\\theta - \\tan\\theta}$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.2.3",
+    "11.1.2.4"
+   ],
+   "question": "Let $C$ be some curve with an inverse relation $C^{-1}$.\n\nWhich of the following statements is always true for $C$?",
+   "answer": "**D.**\n- (A) is false: $y = x^2$ is a function, but its inverse relation $x = y^2$ is not.\n- (B) is false: $y = x$ is a function and its inverse $y = x$ is a function.\n- (C) is false: $x^2 + y^2 = 1$ is not a function, and its inverse relation is itself, which is not a function.\n\nSo none of (A), (B), (C) is always true.",
+   "options": [
+    "If $C$ is a function, then $C^{-1}$ is a function.",
+    "If $C$ is a function, then $C^{-1}$ is not a function.",
+    "If $C$ is not a function, then $C^{-1}$ is a function.",
+    "None of the above."
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.1.3",
+    "11.1.2.7"
+   ],
+   "question": "Which of the following is the range of $y = \\sin^{-1}\\left(\\dfrac{x - 1}{x + 1}\\right)$?",
+   "answer": "**B.** The domain requires $\\left|\\frac{x-1}{x+1}\\right| \\leq 1$, which gives $x \\geq 0$.\n\nAt $x = 0$, $\\frac{x-1}{x+1} = -1$ and $y = -\\frac\\pi2$ (attained). As $x \\to \\infty$, $\\frac{x-1}{x+1} = 1 - \\frac{2}{x+1} \\to 1$ from below, but never reaches 1, so $y \\to \\frac\\pi2$ without attaining it.",
+   "options": [
+    "$-\\dfrac\\pi2 < y < \\dfrac\\pi2$",
+    "$-\\dfrac\\pi2 \\leq y < \\dfrac\\pi2$",
+    "$-\\dfrac\\pi2 < y \\leq \\dfrac\\pi2$",
+    "$-\\dfrac\\pi2 \\leq y \\leq \\dfrac\\pi2$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.2.1"
+   ],
+   "question": "Which of the following is the value of $\\displaystyle\\int_0^a\\frac{x^2}{a^2 + x^2}\\,dx$?",
+   "answer": "**A.** Write the numerator as $x^2 = (a^2 + x^2) - a^2$:\n$$\\int_0^a\\left(1 - \\frac{a^2}{a^2 + x^2}\\right)dx = \\Big[x - a\\tan^{-1}\\frac xa\\Big]_0^a = a - a\\cdot\\frac\\pi4 = a\\left(1 - \\frac\\pi4\\right).$$",
+   "options": [
+    "$a\\left(1 - \\dfrac\\pi4\\right)$",
+    "$a\\left(\\dfrac\\pi4 - 1\\right)$",
+    "$a^2\\left(1 - \\dfrac\\pi4\\right)$",
+    "$a^2\\left(\\dfrac\\pi4 - 1\\right)$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.6",
+    "11.4.1.19"
+   ],
+   "question": "Cham and Constant are playing a badminton match, where five games must be won in order to win the match. The probability that Cham wins a game is $0.9$ and the probability that Constant wins a game is $0.1$.\n\nWhich of the following is the approximate probability of Cham winning after 7 games?",
+   "answer": "**A.** Cham wins the match in exactly 7 games if Cham wins the 7th game and exactly 4 of the first 6. So\n$$P = \\binom64(0.9)^4(0.1)^2\\times0.9 = 15\\times0.9^5\\times0.01 \\approx 0.0886 \\approx 8.9\\%.$$",
+   "options": [
+    "$8.9\\%$",
+    "$9.8\\%$",
+    "$47.8\\%$",
+    "$12.4\\%$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.7"
+   ],
+   "question": "Suppose that $f(x)$ and $g(x)$ are increasing functions, and that $\\dfrac{f(x)}{g(x)}$ is also an increasing function for all real $x$. Which of the following statements is always true?",
+   "answer": "**B.** Since $\\frac fg$ is increasing, by the quotient rule\n$$\\frac{f'g - fg'}{g^2} > 0 \\implies f'g > fg'.$$\nBecause $f$ and $g$ are increasing, $f' > 0$ and $g' > 0$, so we may divide by $f'g'$ without changing the inequality:\n$$\\frac{g}{g'} > \\frac{f}{f'}, \\quad\\text{i.e.}\\quad \\frac{f}{f'} < \\frac{g}{g'}.$$\n(C) and (D) would need $f$ and $g$ to be positive to divide by $fg$, and the functions are increasing but need not be positive.",
+   "options": [
+    "$\\dfrac{f(x)}{f'(x)} > \\dfrac{g(x)}{g'(x)}$",
+    "$\\dfrac{f(x)}{f'(x)} < \\dfrac{g(x)}{g'(x)}$",
+    "$\\dfrac{f'(x)}{f(x)} > \\dfrac{g'(x)}{g(x)}$",
+    "$\\dfrac{f'(x)}{f(x)} < \\dfrac{g'(x)}{g(x)}$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.5.8",
+    "12.4.1.7"
+   ],
+   "question": "A particle's acceleration is given by $\\ddot x = kx$, where $k > 0$.\n\nWhich of the following graphs best describes the behaviour of the particle's displacement with respect to time?",
+   "answer": "**D.** Since $\\ddot x = kx$ with $k > 0$, $\\ddot x$ has the same sign as $x$: the graph is concave up where $x > 0$ and concave down where $x < 0$.\n\n- (A) is concave down while $x > 0$ near the start.\n- (B) is a straight line, so $\\ddot x = 0$ even though $x \\neq 0$.\n- (C) is concave down while $x > 0$.\n- (D) is positive and concave up throughout, as required.",
+   "options": [
+    "![Graph A](assets/img/ext1-2013-bos/q10a.png)",
+    "![Graph B](assets/img/ext1-2013-bos/q10b.png)",
+    "![Graph C](assets/img/ext1-2013-bos/q10c.png)",
+    "![Graph D](assets/img/ext1-2013-bos/q10d.png)"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q11(a)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.4.6"
+   ],
+   "question": "Find the exact value of the acute angle between the curves $y = \\ln x$ and $y = x - 1$.",
+   "answer": "The curves meet where $\\ln x = x - 1$. This holds at $x = 1$ (and nowhere else, since $\\ln x \\leq x - 1$ for all $x > 0$, with equality only at $x = 1$).\n\nAt $x = 1$: for $y = \\ln x$, $\\frac{dy}{dx} = \\frac1x = 1$, and for $y = x - 1$, $\\frac{dy}{dx} = 1$.\n\nThe gradients are equal, so the tangents to the curves at $(1, 0)$ are parallel (indeed the same line) and the angle between the curves is $0$."
+  },
+  {
+   "ref": "Q11(a)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.4.6"
+   ],
+   "question": "The curves $y = \\ln x$ and $y = x - 1$ meet at $(1, 0)$ with the angle between them equal to $0$.\n\nExplain the significance of this result.",
+   "answer": "The angle between the curves is the angle between their tangents at the point of intersection. An angle of $0$ means the tangent to $y = \\ln x$ at $(1, 0)$ is the line $y = x - 1$ itself. So the line $y = x - 1$ is the tangent to the curve $y = \\ln x$ at $x = 1$."
+  },
+  {
+   "ref": "Q11(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.2.2"
+   ],
+   "question": "Use the substitution $u = 1 - \\sqrt x$ to evaluate $\\displaystyle\\int_0^1\\sqrt{1 - \\sqrt x}\\,dx$.",
+   "answer": "$\\sqrt x = 1 - u$, so $x = (1 - u)^2$ and $dx = -2(1 - u)\\,du$. When $x = 0$, $u = 1$; when $x = 1$, $u = 0$.\n$$\\int_0^1\\sqrt{1 - \\sqrt x}\\,dx = \\int_1^0\\sqrt u\\cdot\\left(-2(1 - u)\\right)du = 2\\int_0^1\\left(u^{\\frac12} - u^{\\frac32}\\right)du = 2\\left[\\frac23u^{\\frac32} - \\frac25u^{\\frac52}\\right]_0^1 = 2\\left(\\frac23 - \\frac25\\right) = \\frac{8}{15}.$$"
+  },
+  {
+   "ref": "Q11(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.7",
+    "11.3.3.3"
+   ],
+   "question": "Let $f(x) = \\ln\\left(\\dfrac{1 + \\sin x}{1 + \\cos x}\\right)$.\n\nShow that $f(x)$ has no stationary points.",
+   "answer": "Write $f(x) = \\ln(1 + \\sin x) - \\ln(1 + \\cos x)$. Then\n$$f'(x) = \\frac{\\cos x}{1 + \\sin x} + \\frac{\\sin x}{1 + \\cos x}.$$\nSetting $f'(x) = 0$:\n$$\\cos x(1 + \\cos x) + \\sin x(1 + \\sin x) = 0 \\implies \\sin x + \\cos x + 1 = 0 \\implies \\sin x + \\cos x = -1.$$\nWrite $\\sin x + \\cos x = \\sqrt2\\sin\\left(x + \\frac\\pi4\\right)$, so $\\sin\\left(x + \\frac\\pi4\\right) = -\\frac1{\\sqrt2}$, giving $x + \\frac\\pi4 = -\\frac\\pi4 + 2k\\pi$ or $\\frac{5\\pi}4 + 2k\\pi$, i.e.\n$$x = -\\frac\\pi2 + 2k\\pi \\quad\\text{or}\\quad x = \\pi + 2k\\pi.$$\nBut at $x = -\\frac\\pi2 + 2k\\pi$, $1 + \\sin x = 0$, and at $x = \\pi + 2k\\pi$, $1 + \\cos x = 0$. In both cases $f(x)$ is undefined, so there are no stationary points."
+  },
+  {
+   "ref": "Q11(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.2.3"
+   ],
+   "question": "Show that the area between the curve $y = \\sin^2(kx)$ and the $x$-axis in the domain $0 \\leq x \\leq \\dfrac\\pi2$, where $k$ is an integer, is independent of $k$.",
+   "answer": "Taking $k \\neq 0$ (for $k = 0$ the curve is $y = 0$ and the question is not meaningful):\n$$\\int_0^{\\frac\\pi2}\\sin^2kx\\,dx = \\frac12\\int_0^{\\frac\\pi2}(1 - \\cos2kx)\\,dx = \\frac12\\left[x - \\frac{\\sin2kx}{2k}\\right]_0^{\\frac\\pi2} = \\frac12\\left(\\frac\\pi2 - \\frac{\\sin k\\pi}{2k}\\right) = \\frac\\pi4,$$\nsince $\\sin k\\pi = 0$ for every integer $k$. The area $\\frac\\pi4$ does not depend on $k$."
+  },
+  {
+   "ref": "Q11(e)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.3.2"
+   ],
+   "question": "A monic polynomial $P(x)$ has roots $\\alpha$, $\\beta$, $\\gamma$. The product of its roots is equal to one and the sum of its roots is equal to the sum of its reciprocals. Let the sum of its roots be $S$.\n\nProve that $x = 1$ is a root of the polynomial.",
+   "answer": "We have $\\alpha\\beta\\gamma = 1$ and $\\alpha + \\beta + \\gamma = S$. The sum of the reciprocals is\n$$\\frac1\\alpha + \\frac1\\beta + \\frac1\\gamma = \\frac{\\alpha\\beta + \\beta\\gamma + \\gamma\\alpha}{\\alpha\\beta\\gamma} = \\alpha\\beta + \\beta\\gamma + \\gamma\\alpha,$$\nand this equals $S$. So, as $P$ is monic,\n$$P(x) = x^3 - Sx^2 + Sx - 1.$$\nThen $P(1) = 1 - S + S - 1 = 0$, so $x = 1$ is a root."
+  },
+  {
+   "ref": "Q11(e)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.3.4",
+    "11.2.2.2"
+   ],
+   "question": "A monic polynomial $P(x)$ has roots $\\alpha$, $\\beta$, $\\gamma$. The product of its roots is equal to one and the sum of its roots is equal to the sum of its reciprocals. Let the sum of its roots be $S$, so that $P(x) = x^3 - Sx^2 + Sx - 1$ and $x = 1$ is a root.\n\nHence find all values of $S$ such that the polynomial has 3 real roots.",
+   "answer": "Factorise, using the root $x = 1$:\n$$P(x) = x^3 - 1 - Sx(x - 1) = (x - 1)\\left(x^2 + x + 1 - Sx\\right) = (x - 1)\\left(x^2 + (1 - S)x + 1\\right).$$\n$P$ has 3 real roots exactly when the quadratic factor has real roots, i.e. its discriminant is non-negative:\n$$(1 - S)^2 - 4 \\geq 0 \\implies |1 - S| \\geq 2 \\implies S \\leq -1 \\text{ or } S \\geq 3.$$"
+  },
+  {
+   "ref": "Q12(a)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.1.3"
+   ],
+   "question": "Consider a cylinder of height $h$ and radius $r$. From the point $C$ on the circumference of the top circle, lines are subtended down to the diameter $AB$ of the base circle. From $C$, a perpendicular is dropped down to the circumference of the base circle at $D$.\n\nLet the angle between $AC$ and $BC$ be $\\theta$. Let $DA$ and $DB$ be $x$ and $y$ respectively.\n\nProve that\n$$\\cos\\theta = \\frac{h^2}{\\sqrt{h^2 + x^2}\\sqrt{h^2 + y^2}}.$$",
+   "answer": "$AB$ is a diameter and $D$ lies on the base circle, so $\\angle ADB = 90^\\circ$ (angle in a semicircle) and $AB^2 = x^2 + y^2$. Also $CD = h$ is perpendicular to the base, so $\\triangle CDA$ and $\\triangle CDB$ are right-angled at $D$:\n$$CA^2 = h^2 + x^2, \\qquad CB^2 = h^2 + y^2.$$\nBy the cosine rule in $\\triangle ACB$,\n$$\\cos\\theta = \\frac{CA^2 + CB^2 - AB^2}{2\\cdot CA\\cdot CB} = \\frac{(h^2 + x^2) + (h^2 + y^2) - (x^2 + y^2)}{2\\sqrt{h^2 + x^2}\\sqrt{h^2 + y^2}} = \\frac{h^2}{\\sqrt{h^2 + x^2}\\sqrt{h^2 + y^2}}.$$",
+   "images": [
+    "assets/img/ext1-2013-bos/q12a.png"
+   ]
+  },
+  {
+   "ref": "Q12(a)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.1.3"
+   ],
+   "question": "In the cylinder of height $h$ shown, the angle $\\theta = \\angle ACB$ satisfies\n$$\\cos\\theta = \\frac{h^2}{\\sqrt{h^2 + x^2}\\sqrt{h^2 + y^2}},$$\nwhere $x = DA$ and $y = DB$.\n\nHence find the limiting value of $\\theta$ as $h \\to \\infty$.",
+   "answer": "Divide the numerator and denominator by $h^2$:\n$$\\cos\\theta = \\frac{1}{\\sqrt{1 + \\frac{x^2}{h^2}}\\sqrt{1 + \\frac{y^2}{h^2}}}.$$\nAs $h \\to \\infty$, $\\frac{x^2}{h^2} \\to 0$ and $\\frac{y^2}{h^2} \\to 0$ (with $x$ and $y$ at most $2r$), so $\\cos\\theta \\to 1$ and $\\theta \\to 0$.",
+   "images": [
+    "assets/img/ext1-2013-bos/q12a.png"
+   ]
+  },
+  {
+   "ref": "Q12(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.3"
+   ],
+   "question": "Prove algebraically that $n(n + 1)$ is even for all integers $n \\geq 1$.",
+   "answer": "If $n$ is even, $n = 2k$ for an integer $k$, and $n(n + 1) = 2k(2k + 1)$ is even.\n\nIf $n$ is odd, $n = 2k + 1$ for an integer $k$, and $n(n + 1) = (2k + 1)(2k + 2) = 2(2k + 1)(k + 1)$ is even.\n\nIn either case $n(n + 1)$ is even."
+  },
+  {
+   "ref": "Q12(b)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.1.1.3"
+   ],
+   "question": "Prove by mathematical induction that $n^3 + 3n^2 + 2n$ is divisible by 6 for all integers $n \\geq 1$. You may use the fact that $n(n + 1)$ is even for all integers $n \\geq 1$.",
+   "answer": "**Base case $n = 1$:** $1 + 3 + 2 = 6$, which is divisible by 6.\n\n**Assumption:** suppose $k^3 + 3k^2 + 2k = 6M$ for some integer $M$.\n\n**Step $n = k + 1$:**\n$$(k + 1)^3 + 3(k + 1)^2 + 2(k + 1) = (k^3 + 3k^2 + 2k) + (3k^2 + 9k + 6) = 6M + 3(k + 1)(k + 2).$$\nSince $(k + 1)(k + 2)$ is a product of the form $n(n + 1)$, it is even; write $(k + 1)(k + 2) = 2N$ for an integer $N$. Then the expression equals\n$$6M + 6N = 6(M + N),$$\nwhich is divisible by 6.\n\nBy induction, $n^3 + 3n^2 + 2n$ is divisible by 6 for all integers $n \\geq 1$."
+  },
+  {
+   "ref": "Q12(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.16"
+   ],
+   "question": "An island is currently dominated by a breed of pigeons, which has population $P_1$. A new breed of pigeons with population $P_2$ is introduced to the island, which competes against $P_1$ for food.\n\nThe rates at which $P_1$ and $P_2$ are changing are given respectively by\n$$\\frac{dP_1}{dt} = -\\alpha(P_1 - P_2), \\qquad \\frac{dP_2}{dt} = \\beta(P_1 - P_2),$$\nwhere $\\alpha$ and $\\beta$ are positive constants.\n\nBy differentiating $\\alpha P_2 + \\beta P_1$ with respect to $t$, show that $\\alpha P_2 + \\beta P_1 = k$, where $k$ is a constant.",
+   "answer": "$$\\frac{d}{dt}(\\alpha P_2 + \\beta P_1) = \\alpha\\frac{dP_2}{dt} + \\beta\\frac{dP_1}{dt} = \\alpha\\beta(P_1 - P_2) - \\alpha\\beta(P_1 - P_2) = 0.$$\nA function with zero derivative is constant, so $\\alpha P_2 + \\beta P_1 = k$ for some constant $k$."
+  },
+  {
+   "ref": "Q12(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.4.16"
+   ],
+   "question": "An island is currently dominated by a breed of pigeons, which has population $P_1$. A new breed with population $P_2$ is introduced, and\n$$\\frac{dP_1}{dt} = -\\alpha(P_1 - P_2), \\qquad \\frac{dP_2}{dt} = \\beta(P_1 - P_2),$$\nwhere $\\alpha$ and $\\beta$ are positive constants. It is known that $\\alpha P_2 + \\beta P_1 = k$ for a constant $k$, and that both populations approach a limit as $t \\to \\infty$.\n\nFind the limiting population of both pigeon breeds in terms of $\\alpha$, $\\beta$ and $k$.",
+   "answer": "If $P_1$ approaches a limit, its rate of change tends to zero: $\\frac{dP_1}{dt} \\to 0$. Since $\\alpha \\neq 0$, this requires $P_1 - P_2 \\to 0$, so both populations approach the same limit $L$.\n\nSubstituting into $\\alpha P_2 + \\beta P_1 = k$:\n$$(\\alpha + \\beta)L = k \\implies L = \\frac{k}{\\alpha + \\beta}.$$"
+  },
+  {
+   "ref": "Q12(e)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.2.2"
+   ],
+   "question": "A container in the shape of a rectangular prism has length $b$, height $a$ and width $c$, where $0 < b < a$.\n\nIt is initially full of water, but the angle it makes with the horizontal slowly increases at a constant rate $\\omega$ radians per second until the container is empty. Water pours out over the lower rim.\n\nA similar container is also pouring water out in a similar fashion (as in the second diagram, with the roles of $a$ and $b$ interchanged).\n\nLet the rate at which the first and second container lose water, in terms of $\\theta$, be $R_1$ and $R_2$ respectively.\n\nProve that $\\dfrac{R_1}{R_2} = \\dfrac{a^2}{b^2}$.",
+   "answer": "For the first container, the surface of the water passes through the lower rim. The empty part of the cross-section is a right-angled triangle with one leg of length $a$ (the top edge of the container) and the other leg of length $a\\tan\\theta$, where $\\theta$ is the angle of tilt. This holds while the surface still meets both of the long sides, i.e. $a\\tan\\theta \\leq b$ for the first container.\n\nThe volume of water is\n$$V_1 = abc - \\frac12a\\cdot a\\tan\\theta\\cdot c = abc - \\frac{a^2c}{2}\\tan\\theta.$$\nSince $\\frac{d\\theta}{dt} = \\omega$, by the chain rule\n$$\\frac{dV_1}{dt} = \\frac{dV_1}{d\\theta}\\cdot\\frac{d\\theta}{dt} = -\\frac{a^2c\\,\\omega}{2}\\sec^2\\theta,$$\nso the rate of loss is $R_1 = \\frac{a^2c\\,\\omega}{2}\\sec^2\\theta$.\n\nThe second container is the same with $a$ and $b$ interchanged, so $V_2 = abc - \\frac{b^2c}{2}\\tan\\theta$ and $R_2 = \\frac{b^2c\\,\\omega}{2}\\sec^2\\theta$. Hence\n$$\\frac{R_1}{R_2} = \\frac{a^2c\\,\\omega\\sec^2\\theta}{b^2c\\,\\omega\\sec^2\\theta} = \\frac{a^2}{b^2}.$$",
+   "images": [
+    "assets/img/ext1-2013-bos/q12e.png"
+   ]
+  },
+  {
+   "ref": "Q13(a)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.4",
+    "12.5.2.9"
+   ],
+   "question": "A particle moves in simple harmonic motion with amplitude $A$, period $\\dfrac{2\\pi}{n}$ and centre of motion at the origin. Initially, the particle starts from the origin and moves towards the positive extremity.\n\nFrancis claims that when the particle has displacement $\\dfrac1k$ of the positive extremity, the velocity is also $\\dfrac1k$ of the maximum velocity, where $k > 1$.\n\nProve that if the claim is true, then $k = \\sqrt2$.",
+   "answer": "The motion is $x = A\\sin nt$, so $v = An\\cos nt$ and the maximum speed is $An$.\n\nThe claim says that at some time, $x = \\frac Ak$ and $v = \\frac{An}{k}$:\n$$\\sin nt = \\frac1k, \\qquad \\cos nt = \\frac1k.$$\nUsing $\\sin^2nt + \\cos^2nt = 1$:\n$$\\frac{2}{k^2} = 1 \\implies k^2 = 2 \\implies k = \\sqrt2 \\quad(\\text{as } k > 1).$$",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q13(a)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.9"
+   ],
+   "question": "A particle moves in simple harmonic motion with amplitude $A$, period $T = \\dfrac{2\\pi}{n}$ and centre of motion at the origin, starting from the origin and moving towards the positive extremity. When the particle has displacement $\\dfrac{A}{\\sqrt2}$, its velocity is $\\dfrac{1}{\\sqrt2}$ of the maximum velocity.\n\nWhen do these conditions first occur, in terms of $T$?",
+   "answer": "$x = A\\sin nt = \\frac{A}{\\sqrt2}$ gives $\\sin nt = \\frac1{\\sqrt2}$, and the first time this happens is $nt = \\frac\\pi4$. At this time $\\cos nt = \\frac1{\\sqrt2}$ as well, so the velocity condition holds too.\n\n$$t = \\frac{\\pi}{4n} = \\frac{1}{8}\\cdot\\frac{2\\pi}{n} = \\frac T8.$$",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q13(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.1.6"
+   ],
+   "question": "By considering $\\sin\\left(\\sin^{-1}x + \\cos^{-1}x\\right)$, prove that\n$$\\sin^{-1}x + \\cos^{-1}x = \\frac\\pi2.$$",
+   "answer": "Let $\\alpha = \\sin^{-1}x$ and $\\beta = \\cos^{-1}x$, for $-1 \\leq x \\leq 1$. Then $\\sin\\alpha = x = \\cos\\beta$, and since $\\alpha \\in \\left[-\\frac\\pi2, \\frac\\pi2\\right]$ and $\\beta \\in [0, \\pi]$:\n$$\\cos\\alpha = \\sqrt{1 - x^2} \\geq 0, \\qquad \\sin\\beta = \\sqrt{1 - x^2} \\geq 0.$$\nThen\n$$\\sin(\\alpha + \\beta) = \\sin\\alpha\\cos\\beta + \\cos\\alpha\\sin\\beta = x^2 + (1 - x^2) = 1.$$\nNow $-\\frac\\pi2 \\leq \\alpha + \\beta \\leq \\frac{3\\pi}2$, and the only angle in this interval with sine equal to 1 is $\\frac\\pi2$. Hence $\\sin^{-1}x + \\cos^{-1}x = \\frac\\pi2$."
+  },
+  {
+   "ref": "Q13(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.2.3",
+    "12.3.2.4"
+   ],
+   "question": "Sketch the curve\n$$f(x) = \\sin^{-1}x + \\cos^{-1}x + \\tan^{-1}x - \\frac\\pi2,$$\nindicating any restrictions.",
+   "answer": "$\\sin^{-1}x$ and $\\cos^{-1}x$ are defined only for $-1 \\leq x \\leq 1$, so the domain of $f$ is $[-1, 1]$. On this domain $\\sin^{-1}x + \\cos^{-1}x = \\frac\\pi2$, so\n$$f(x) = \\tan^{-1}x, \\qquad -1 \\leq x \\leq 1.$$\nThis is the graph of $y = \\tan^{-1}x$ restricted to $[-1, 1]$, an odd function passing through the origin with endpoints $\\left(-1, -\\frac\\pi4\\right)$ and $\\left(1, \\frac\\pi4\\right)$.",
+   "answer_images": [
+    "assets/img/ext1-2013-bos/a13b.png"
+   ]
+  },
+  {
+   "ref": "Q13(b)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.2.4",
+    "12.4.2.1"
+   ],
+   "question": "Hence, or otherwise, evaluate\n$$\\int_{-1}^1\\left(\\sin^{-1}x + \\cos^{-1}x + \\tan^{-1}x\\right)dx.$$",
+   "answer": "The integrand is $f(x) + \\frac\\pi2 = \\tan^{-1}x + \\frac\\pi2$ on $[-1, 1]$. Since $\\tan^{-1}x$ is odd, $\\int_{-1}^1\\tan^{-1}x\\,dx = 0$, so\n$$\\int_{-1}^1\\left(\\tan^{-1}x + \\frac\\pi2\\right)dx = 0 + \\frac\\pi2\\cdot2 = \\pi.$$"
+  },
+  {
+   "ref": "Q14(a)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.6.5"
+   ],
+   "question": "A ball is dropped from rest at height $h$ onto a ramp inclined at an angle $\\alpha$ to the horizontal. It rebounds with the same angle $\\theta$ to the surface of the ramp at which it landed (so angle of reflection equals angle of incidence), and with the same speed $V$ at which it landed. Let $g$ be the acceleration due to gravity.\n\nShow that the ball initially lands on the ramp with speed $V = \\sqrt{2gh}$.",
+   "answer": "Take downwards as positive, with $\\ddot y = g$. Starting from rest, $\\dot y = gt$ and $y = \\frac12gt^2$. The ball lands when $y = h$:\n$$t = \\sqrt{\\frac{2h}{g}}, \\qquad V = g\\sqrt{\\frac{2h}{g}} = \\sqrt{2gh}.$$",
+   "images": [
+    "assets/img/ext1-2013-bos/q14a.png"
+   ]
+  },
+  {
+   "ref": "Q14(a)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.6.5",
+    "12.2.6.3"
+   ],
+   "question": "A ball is dropped from rest onto a ramp inclined at an angle $\\alpha$ to the horizontal. It rebounds with the same angle $\\theta$ to the ramp as it landed at, with the same speed $V$. Take the origin at the point of first impact, with $x$ horizontal and $y$ vertically upward, and let $t$ be the time since the rebound.\n\nProve the following equations of motion after the rebound.\n\n(1) $x = Vt\\sin2\\alpha$.\n\n(2) $y = -\\dfrac12gt^2 + Vt\\cos2\\alpha$.",
+   "answer": "From the diagram, the angle between the vertical and the ramp surface is $\\theta$, and in the right-angled triangle formed by the ramp, $\\theta + \\alpha = \\frac\\pi2$. The rebound velocity makes angle $\\theta$ with the ramp surface, which itself dips at $\\alpha$ below the horizontal, so it is directed at $\\theta - \\alpha = \\frac\\pi2 - 2\\alpha$ above the horizontal.\n\nHorizontally: $\\ddot x = 0$, $\\dot x = V\\cos(\\theta - \\alpha)$, $x = Vt\\cos(\\theta - \\alpha)$.\n\nVertically: $\\ddot y = -g$, $\\dot y = -gt + V\\sin(\\theta - \\alpha)$, $y = -\\frac12gt^2 + Vt\\sin(\\theta - \\alpha)$.\n\nWith $\\theta - \\alpha = \\frac\\pi2 - 2\\alpha$, $\\cos\\left(\\frac\\pi2 - 2\\alpha\\right) = \\sin2\\alpha$ and $\\sin\\left(\\frac\\pi2 - 2\\alpha\\right) = \\cos2\\alpha$, so\n$$x = Vt\\sin2\\alpha, \\qquad y = -\\frac12gt^2 + Vt\\cos2\\alpha.$$",
+   "images": [
+    "assets/img/ext1-2013-bos/q14a.png"
+   ]
+  },
+  {
+   "ref": "Q14(a)(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.2.6.6",
+    "12.2.6.7"
+   ],
+   "question": "A ball is dropped from rest at height $h$ onto a ramp inclined at an angle $\\alpha$. It rebounds with the same speed $V = \\sqrt{2gh}$, and after the rebound its motion (origin at the point of first impact) is given by\n$$x = Vt\\sin2\\alpha, \\qquad y = -\\frac12gt^2 + Vt\\cos2\\alpha.$$\nThe ball lands on the ramp again at some point $P$.\n\nProve that when $\\alpha = \\dfrac\\pi4$, the horizontal distance of $P$ from the point where the ball was dropped is maximised.",
+   "answer": "The ball was dropped from directly above the point of first impact, so the required distance is the $x$-coordinate of $P$.\n\nEliminate $t = \\frac{x}{V\\sin2\\alpha}$:\n$$y = -\\frac{gx^2}{2V^2\\sin^22\\alpha} + x\\frac{\\cos2\\alpha}{\\sin2\\alpha}.$$\nThe ramp, through the origin and sloping down at angle $\\alpha$, is $y = -x\\tan\\alpha$. Solving simultaneously:\n$$x\\left(-\\frac{gx}{2V^2\\sin^22\\alpha} + \\frac{\\cos2\\alpha}{\\sin2\\alpha} + \\tan\\alpha\\right) = 0.$$\n$x = 0$ is the first impact, so at $P$\n$$x = \\frac{2V^2\\sin^22\\alpha}{g}\\left(\\tan\\alpha + \\frac{\\cos2\\alpha}{\\sin2\\alpha}\\right) = \\frac{2V^2\\sin2\\alpha}{g}\\left(\\tan\\alpha\\sin2\\alpha + \\cos2\\alpha\\right).$$\nNow $\\tan\\alpha\\sin2\\alpha = 2\\sin^2\\alpha$ and $\\cos2\\alpha = 1 - 2\\sin^2\\alpha$, so the bracket equals $1$ and\n$$x = \\frac{2V^2\\sin2\\alpha}{g} = 4h\\sin2\\alpha.$$\nSince $h$ is fixed, $x$ is maximised when $\\sin2\\alpha = 1$, i.e. $\\alpha = \\frac\\pi4$.",
+   "images": [
+    "assets/img/ext1-2013-bos/q14a.png"
+   ]
+  },
+  {
+   "ref": "Q14(a)(iv)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.6.7"
+   ],
+   "question": "A ball is dropped from rest at height $h$ onto a ramp inclined at an angle $\\alpha$. It rebounds with the same speed $V$, and after the rebound its motion (origin at the point of first impact) is given by\n$$x = Vt\\sin2\\alpha, \\qquad y = -\\frac12gt^2 + Vt\\cos2\\alpha.$$\nThe ball lands on the ramp again with velocity $V_0$.\n\nProve that when the horizontal range is maximised, $V_0 = V\\sqrt5$.",
+   "answer": "The range is maximised when $\\alpha = \\frac\\pi4$, where $\\sin2\\alpha = 1$ and $\\cos2\\alpha = 0$:\n$$x = Vt, \\qquad y = -\\frac12gt^2.$$\nThe ramp is $y = -x\\tan\\frac\\pi4 = -x$, so at the second landing $-\\frac12gt^2 = -Vt$, giving $t = \\frac{2V}{g}$ (rejecting $t = 0$).\n\nThen $\\dot x = V$ and $\\dot y = -gt = -2V$, so\n$$V_0 = \\sqrt{\\dot x^2 + \\dot y^2} = \\sqrt{V^2 + 4V^2} = V\\sqrt5.$$",
+   "images": [
+    "assets/img/ext1-2013-bos/q14a.png"
+   ]
+  },
+  {
+   "ref": "Q14(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.1.12",
+    "11.4.1.17"
+   ],
+   "question": "A class has $r$ boys and $s$ girls. A group of $k$ prefects are to be selected.\n\nExplain why the number of ways of choosing $k$ prefects is $\\dbinom{r + s}{k}$.",
+   "answer": "The class has $r + s$ students in total, and the prefects are an unordered selection of $k$ of them, with no restriction. The number of such selections is $\\binom{r+s}{k}$."
+  },
+  {
+   "ref": "Q14(b)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.1.12",
+    "11.4.1.17"
+   ],
+   "question": "A class has $r$ boys and $s$ girls. A group of $k$ prefects are to be selected, and the number of ways of doing so is $\\dbinom{r + s}{k}$.\n\nBy finding another way of choosing $k$ prefects, explain why\n$$\\sum_{j=0}^k\\binom rj\\binom s{k - j} = \\binom{r + s}{k}.$$",
+   "answer": "Count the selections by the number $j$ of boys among the $k$ prefects, for $j = 0, 1, \\dots, k$. Then there are $\\binom rj$ ways to choose the $j$ boys and $\\binom s{k-j}$ ways to choose the remaining $k - j$ girls, giving $\\binom rj\\binom s{k-j}$ selections for each $j$.\n\nEvery selection has exactly one value of $j$, so summing over $j$ counts every selection exactly once. This is the same total as in (i), so the sum equals $\\binom{r+s}{k}$."
+  },
+  {
+   "ref": "Q14(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.1.19"
+   ],
+   "question": "A basket contains $N$ pieces of fruit, $M$ of which are old. From the basket, $n$ pieces of fruit are taken. Let $P(k)$ be the probability that $k$ of those pieces are old.\n\nExplain why\n$$P(k) = \\frac{\\dbinom Mk\\dbinom{N - M}{n - k}}{\\dbinom Nn}.$$",
+   "answer": "Each selection of $n$ pieces from the $N$ is equally likely, and there are $\\binom Nn$ of them. For exactly $k$ old pieces, choose the $k$ old pieces from the $M$ old ones in $\\binom Mk$ ways, and the other $n - k$ pieces, which must not be old, from the $N - M$ good ones in $\\binom{N-M}{n-k}$ ways. Dividing the favourable selections by the total gives the formula."
+  },
+  {
+   "ref": "Q14(c)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.1.13",
+    "11.4.1.17"
+   ],
+   "question": "Prove that $k\\dbinom Mk = M\\dbinom{M - 1}{k - 1}$.",
+   "answer": "$$k\\binom Mk = k\\cdot\\frac{M!}{k!\\,(M - k)!} = \\frac{M!}{(k - 1)!\\,(M - k)!} = M\\cdot\\frac{(M - 1)!}{(k - 1)!\\,\\big((M - 1) - (k - 1)\\big)!} = M\\binom{M - 1}{k - 1}.$$"
+  },
+  {
+   "ref": "Q14(c)(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "11.4.1.19",
+    "11.4.1.16"
+   ],
+   "question": "A basket contains $N$ pieces of fruit, $M$ of which are old. From the basket, $n$ pieces are taken, and $P(k)$ is the probability that exactly $k$ of them are old, where\n$$P(k) = \\frac{\\dbinom Mk\\dbinom{N - M}{n - k}}{\\dbinom Nn}.$$\nYou may use the results\n$$k\\binom Mk = M\\binom{M - 1}{k - 1} \\qquad\\text{and}\\qquad \\sum_{j=0}^k\\binom rj\\binom s{k - j} = \\binom{r + s}{k}.$$\n\nProve that\n$$\\frac1n\\sum_{k=0}^nk\\times P(k) = \\frac MN.$$",
+   "answer": "The $k = 0$ term is zero. Using $k\\binom Mk = M\\binom{M-1}{k-1}$,\n$$\\sum_{k=0}^nk\\,P(k) = \\frac{1}{\\binom Nn}\\sum_{k=1}^nM\\binom{M - 1}{k - 1}\\binom{N - M}{n - k} = \\frac{M}{\\binom Nn}\\sum_{k=1}^n\\binom{M - 1}{k - 1}\\binom{N - M}{n - k}.$$\nLet $j = k - 1$, so $j$ runs from $0$ to $n - 1$ and $n - k = (n - 1) - j$:\n$$\\sum_{j=0}^{n-1}\\binom{M - 1}{j}\\binom{N - M}{(n - 1) - j} = \\binom{N - 1}{n - 1},$$\nby the identity with $r = M - 1$, $s = N - M$ and $k \\to n - 1$ (so that $r + s = N - 1$). Hence\n$$\\sum_{k=0}^nk\\,P(k) = \\frac{M\\binom{N-1}{n-1}}{\\binom Nn}.$$\nBy the (ii) relation applied to $N$: $n\\binom Nn = N\\binom{N-1}{n-1}$, so $\\frac{\\binom{N-1}{n-1}}{\\binom Nn} = \\frac nN$. Therefore\n$$\\frac1n\\sum_{k=0}^nk\\,P(k) = \\frac1n\\cdot M\\cdot\\frac nN = \\frac MN.$$"
+  }
+ ]
+}
