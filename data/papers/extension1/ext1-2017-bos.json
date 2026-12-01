@@ -1,0 +1,498 @@
+{
+ "id": "ext1-2017-bos",
+ "course": "extension1",
+ "school": "Bored of Studies",
+ "year": 2017,
+ "type": "Trial",
+ "indexed": "2026-12-01",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q5",
+   "reason": "Not in 2024 syllabus: external division of an interval in a given ratio"
+  },
+  {
+   "ref": "Q12(c)(i)",
+   "reason": "Not in 2024 syllabus: Newton's method"
+  },
+  {
+   "ref": "Q12(c)(ii)",
+   "reason": "Not in 2024 syllabus: Newton's method"
+  },
+  {
+   "ref": "Q12(c)(iii)",
+   "reason": "Not in 2024 syllabus: Newton's method"
+  },
+  {
+   "ref": "Q13(a)(iv)",
+   "reason": "Not in 2024 syllabus: focal chords of the parabola"
+  },
+  {
+   "ref": "Q14(a)(i)",
+   "reason": "Not in 2024 syllabus: focal chords and tangents of the parabola with circle geometry"
+  },
+  {
+   "ref": "Q14(a)(ii)",
+   "reason": "Not in 2024 syllabus: focal chords and tangents of the parabola with circle geometry"
+  },
+  {
+   "ref": "Q14(a)(iii)",
+   "reason": "Not in 2024 syllabus: focal chords and tangents of the parabola with circle geometry"
+  },
+  {
+   "ref": "Q14(a)(iv)",
+   "reason": "Not in 2024 syllabus: focal chords and tangents of the parabola with circle geometry"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.5.1.6",
+    "11.5.1.2"
+   ],
+   "question": "For some positive integer $n$ and real $x$, suppose that\n$$(1-x)^{4n+2} = \\sum_{k=0}^{4n+2} a_k x^k.$$\nWhich of the following is greater than all the others?",
+   "answer": "**B.** $a_k = (-1)^k\\binom{4n+2}{k}$, so $a_k > 0$ for even $k$ and $a_k < 0$ for odd $k$. This rules out $a_{2n+1}$.\n\nThe binomial coefficients are largest at the middle term $k = 2n+1$ and decrease away from it. Among the even indices, $k = 2n$ is closest to the middle, so $\\binom{4n+2}{2n} > \\binom{4n+2}{0} = \\binom{4n+2}{4n+2} = 1$. Hence $a_{2n}$ is the greatest.",
+   "options": [
+    "$a_0$",
+    "$a_{2n}$",
+    "$a_{2n+1}$",
+    "$a_{4n+2}$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.1.2.12",
+    "11.1.2.9"
+   ],
+   "question": "Consider a function $f(x)$ and its inverse function $f^{-1}(x)$. The angle between the tangents of the two curves at their point of intersection is $\\dfrac\\pi6$. Which of the following is a possible value for the gradient of $f(x)$ at that point of intersection?",
+   "answer": "**A.** The curves meet on $y = x$, at $(\\alpha, \\alpha)$. If $f'(\\alpha) = m$, the gradient of the inverse there is $\\frac1m$.\n\nThe angle $\\frac\\pi6$ between the tangents gives\n$$\\tan\\frac\\pi6 = \\left|\\frac{m - \\frac1m}{1 + m\\cdot\\frac1m}\\right| \\implies \\frac{1}{\\sqrt3} = \\frac{\\left|m - \\frac1m\\right|}{2} \\implies \\left|m - \\frac1m\\right| = \\frac{2}{\\sqrt3}.$$\nTesting $m = \\frac1{\\sqrt3}$: $\\frac1{\\sqrt3} - \\sqrt3 = -\\frac{2}{\\sqrt3}$, which works. The other options do not satisfy it.",
+   "options": [
+    "$\\dfrac{1}{\\sqrt3}$",
+    "$\\dfrac{\\sqrt3}{2}$",
+    "$\\dfrac{2}{\\sqrt3}$",
+    "$3\\sqrt3$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.5",
+    "12.5.4.12"
+   ],
+   "question": "Suppose that a population of size $N$ undergoes exponential decay at time $t$ according to the differential equation\n$$\\frac{dN}{dt} = -k(N - A),$$\nwhere $A$ and $k$ are positive constants. The following properties are observed:\n\n- The initial population is $A + B$ for some positive constant $B$.\n- When $t = t_0$, the population is $2A$.\n- When $t = mt_0$, the population is $(n+1)A$ for some positive constants $m$ and $n$.\n\nWhich of the following is correct?",
+   "answer": "**B.** The solution is $N = A + Be^{-kt}$ (from $N(0) = A + B$).\n\nAt $t = t_0$: $Be^{-kt_0} = A$, so $e^{-kt_0} = \\frac AB$.\n\nAt $t = mt_0$: $Be^{-kmt_0} = nA$, so $B\\left(e^{-kt_0}\\right)^m = nA$, i.e. $B\\left(\\frac AB\\right)^m = nA$. Dividing by $A$: $\\left(\\frac AB\\right)^{m-1} = n$.",
+   "options": [
+    "$\\left(\\dfrac AB\\right)^{m-1} = n - 1$",
+    "$\\left(\\dfrac AB\\right)^{m-1} = n$",
+    "$\\left(\\dfrac AB\\right)^{m} = n - 1$",
+    "$\\left(\\dfrac AB\\right)^{m} = n$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.3.2"
+   ],
+   "question": "Which of the following is the maximum value of\n$$\\sqrt2\\sin x + \\cos\\left(x + \\frac\\pi4\\right)?$$",
+   "answer": "**D.** Expand $\\cos\\left(x + \\frac\\pi4\\right) = \\frac{1}{\\sqrt2}(\\cos x - \\sin x)$. Then\n$$\\sqrt2\\sin x + \\frac{\\cos x - \\sin x}{\\sqrt2} = \\left(\\sqrt2 - \\frac{1}{\\sqrt2}\\right)\\sin x + \\frac{1}{\\sqrt2}\\cos x = \\frac{1}{\\sqrt2}(\\sin x + \\cos x) = \\sin\\left(x + \\frac\\pi4\\right).$$\nThe maximum value is $1$.",
+   "options": [
+    "$1 + \\sqrt2$",
+    "$\\sqrt2$",
+    "$\\sqrt3$",
+    "$1$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.6",
+    "12.6.2.9"
+   ],
+   "question": "A game is constructed where the probability of winning at least twice in three attempts is greater than or equal to the probability of winning in one attempt. Assume winning and losing are the only outcomes of the game, and the probability of winning for each attempt is the same.\n\nWhich of the following can NOT be a possible probability of winning the game in one attempt?",
+   "answer": "**B.** Let $p$ be the probability of winning an attempt. The probability of winning at least twice in three attempts is $3p^2(1-p) + p^3 = 3p^2 - 2p^3$. The condition is\n$$3p^2 - 2p^3 \\geq p \\iff p(2p^2 - 3p + 1) \\leq 0 \\iff p(2p-1)(p-1) \\leq 0,$$\nso $p = 0$ or $\\frac12 \\leq p \\leq 1$. Of the options, only $p = \\frac13$ fails.",
+   "options": [
+    "$0$",
+    "$\\dfrac13$",
+    "$\\dfrac23$",
+    "$1$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.2.1",
+    "12.3.1.6"
+   ],
+   "question": "Which of the following is equal to $\\displaystyle\\int_a^b\\frac{dx}{\\sqrt{1-x^2}}$, where $-1 < a < 1$ and $-1 < b < 1$?",
+   "answer": "**C.** The integral equals $\\sin^{-1}b - \\sin^{-1}a$. Let $u = \\sin^{-1}a$ and $v = \\sin^{-1}b$, both in $\\left[-\\frac\\pi2, \\frac\\pi2\\right]$, so $\\cos u = \\sqrt{1-a^2}$ and $\\cos v = \\sqrt{1-b^2}$. Then\n$$\\sin(v - u) = \\sin v\\cos u - \\cos v\\sin u = b\\sqrt{1-a^2} - a\\sqrt{1-b^2}.$$\nSo $\\sin^{-1}b - \\sin^{-1}a = \\sin^{-1}\\left(b\\sqrt{1-a^2} - a\\sqrt{1-b^2}\\right)$, which is option C. (Strictly this requires $v - u \\in \\left[-\\frac\\pi2, \\frac\\pi2\\right]$, e.g. when $ab \\geq 0$ or the angles are close; C is the intended answer.)",
+   "options": [
+    "$\\sin^{-1}\\left(a\\sqrt{1-b^2} - b\\sqrt{1-a^2}\\right)$",
+    "$\\sin^{-1}\\left(a\\sqrt{1-b^2} + b\\sqrt{1-a^2}\\right)$",
+    "$\\sin^{-1}\\left(b\\sqrt{1-a^2} - a\\sqrt{1-b^2}\\right)$",
+    "$\\sin^{-1}\\left(b\\sqrt{1-a^2} + a\\sqrt{1-b^2}\\right)$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.2.5",
+    "11.2.2.2"
+   ],
+   "question": "When a monic cubic polynomial $P(x)$ is divided by $(x - 1)$, the remainder is $2$. Also, when $P(x)$ is divided by $(x^2 + 4x + 1)$, the remainder is $(x + 1)$.\n\nWhich of the following is a possible expression for $P(x)$?",
+   "answer": "**D.** Since $P$ is monic and cubic, $P(x) = (x + c)(x^2 + 4x + 1) + x + 1$. The remainder theorem gives $P(1) = 2$:\n$$(1 + c)(6) + 2 = 2 \\implies c = -1.$$\nSo $P(x) = (x - 1)(x^2 + 4x + 1) + x + 1 = x^3 + 3x^2 - 2x$.",
+   "options": [
+    "$x^3 - 3x^2 + 2x + 2$",
+    "$x^3 + 3x^2 + 2x - 4$",
+    "$x^3 - 3x^2 - 2x + 6$",
+    "$x^3 + 3x^2 - 2x$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.2"
+   ],
+   "question": "Consider a solid hemisphere with radius $r$. Suppose that the surface area of the hemisphere is growing at a constant rate of $k$ units per second.\n\nWhat is the rate of change of the volume of the hemisphere?",
+   "answer": "**B.** The surface area (curved part plus circular base) is $S = 3\\pi r^2$, and the volume is $V = \\frac23\\pi r^3$. Then\n$$\\frac{dV}{dt} = \\frac{dV}{dr}\\cdot\\frac{dr}{dS}\\cdot\\frac{dS}{dt} = 2\\pi r^2\\cdot\\frac{1}{6\\pi r}\\cdot k = \\frac{k}{3}r.$$",
+   "options": [
+    "$\\dfrac k2 r$",
+    "$\\dfrac k3 r$",
+    "$2kr$",
+    "$3kr$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.3.2",
+    "11.4.2.8"
+   ],
+   "question": "What is the value of\n$$\\lim_{h\\to0}\\left(\\frac1h\\int_{-h}^{h}e^{-x^2}\\,dx\\right)?$$",
+   "answer": "**C.** Let $F$ be a primitive of $e^{-x^2}$, so $F'(x) = e^{-x^2}$. Then\n$$\\lim_{h\\to0}\\frac{F(h) - F(-h)}{h} = 2\\lim_{2h\\to0}\\frac{F(h) - F(-h)}{2h} = 2F'(0) = 2e^0 = 2.$$\n(The quotient $\\frac{F(h) - F(-h)}{2h}$ is the first-principles form of the derivative of $F$ at $0$.)",
+   "course": "advanced",
+   "options": [
+    "$0$",
+    "$1$",
+    "$2$",
+    "$4$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q11(a)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.5"
+   ],
+   "question": "Let $t = \\tan\\left(\\dfrac\\theta2\\right)$ and consider the trigonometric equation\n$$\\sin2\\theta - \\sin\\theta + \\cos\\theta + 1 = 0.$$\nRewrite the above equation as a polynomial in terms of $t$.",
+   "answer": "Substitute $\\sin\\theta = \\frac{2t}{1+t^2}$ and $\\cos\\theta = \\frac{1-t^2}{1+t^2}$, with $\\sin2\\theta = 2\\sin\\theta\\cos\\theta = \\frac{4t(1-t^2)}{(1+t^2)^2}$. Multiplying through by $(1+t^2)^2$:\n$$4t(1-t^2) - 2t(1+t^2) + (1-t^2)(1+t^2) + (1+t^2)^2 = 0$$\n$$4t - 4t^3 - 2t - 2t^3 + 1 - t^4 + 1 + 2t^2 + t^4 = 0$$\n$$3t^3 - t^2 - t - 1 = 0.$$",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q11(a)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.5"
+   ],
+   "question": "Let $t = \\tan\\left(\\dfrac\\theta2\\right)$ and consider the trigonometric equation\n$$\\sin2\\theta - \\sin\\theta + \\cos\\theta + 1 = 0.$$\nIf $\\tan\\dfrac\\alpha2$, $\\tan\\dfrac\\beta2$ and $\\tan\\dfrac\\gamma2$ are roots of the polynomial in (i), show that $\\alpha + \\beta + \\gamma = 2k\\pi$, for some integer $k$.",
+   "answer": "For $3t^3 - t^2 - t - 1 = 0$, the sum of the roots is $\\tan\\frac\\alpha2 + \\tan\\frac\\beta2 + \\tan\\frac\\gamma2 = \\frac13$ and the product is $\\tan\\frac\\alpha2\\tan\\frac\\beta2\\tan\\frac\\gamma2 = \\frac13$.\n\nUsing the tangent addition formula:\n$$\\tan\\left(\\frac\\alpha2 + \\frac\\beta2\\right) = \\frac{\\tan\\frac\\alpha2 + \\tan\\frac\\beta2}{1 - \\tan\\frac\\alpha2\\tan\\frac\\beta2} = \\frac{\\frac13 - \\tan\\frac\\gamma2}{1 - \\frac{1}{3\\tan\\frac\\gamma2}} = \\frac{\\frac13 - \\tan\\frac\\gamma2}{\\frac{3\\tan\\frac\\gamma2 - 1}{3\\tan\\frac\\gamma2}} = -\\tan\\frac\\gamma2 = \\tan\\left(-\\frac\\gamma2\\right).$$\nSo $\\frac\\alpha2 + \\frac\\beta2 = k\\pi - \\frac\\gamma2$ for some integer $k$, i.e. $\\alpha + \\beta + \\gamma = 2k\\pi$.",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q11(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.1.3",
+    "12.3.2.1"
+   ],
+   "question": "Consider the function $f(x) = \\sin^{-1}\\sqrt x$.\n\nState the domain and range of $f(x)$.",
+   "answer": "The domain of $\\sin^{-1}u$ is $-1 \\leq u \\leq 1$, so $-1 \\leq \\sqrt x \\leq 1$. Since $\\sqrt x \\geq 0$ this is $0 \\leq x \\leq 1$.\n\nThe range is $0 \\leq y \\leq \\frac\\pi2$."
+  },
+  {
+   "ref": "Q11(b)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.6"
+   ],
+   "question": "Consider the function $f(x) = \\sin^{-1}\\sqrt x$.\n\nShow that $f(x)$ is increasing.",
+   "answer": "$$f'(x) = \\frac{1}{2\\sqrt x}\\times\\frac{1}{\\sqrt{1 - (\\sqrt x)^2}} = \\frac{1}{2\\sqrt{x(1-x)}}.$$\nFor $0 < x < 1$, $\\sqrt{x(1-x)} > 0$, so $f'(x) > 0$ and $f(x)$ is increasing."
+  },
+  {
+   "ref": "Q11(b)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.2.12",
+    "12.3.2.1"
+   ],
+   "question": "Consider the function $f(x) = \\sin^{-1}\\sqrt x$.\n\nSketch the graph of $y = f(x)$.",
+   "answer": "The graph starts at the origin $(0, 0)$ with a vertical tangent (since $f'(x) \\to \\infty$ as $x \\to 0^+$), increases, and ends at $\\left(1, \\frac\\pi2\\right)$, also with a vertical tangent.",
+   "answer_images": [
+    "assets/img/ext1-2017-bos/a11biii.png"
+   ]
+  },
+  {
+   "ref": "Q11(b)(iv)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.2.3",
+    "12.3.1.6"
+   ],
+   "question": "Consider the function $f(x) = \\sin^{-1}\\sqrt x$.\n\nHence, find the area of the region bounded by the curve $y = f(x)$, the $y$-axis and the line $y = \\dfrac\\pi4$.",
+   "answer": "For $y = \\sin^{-1}\\sqrt x$, $x = \\sin^2y$. The area is found by integrating with respect to $y$:\n$$A = \\int_0^{\\pi/4}x\\,dy = \\int_0^{\\pi/4}\\sin^2y\\,dy = \\int_0^{\\pi/4}\\frac{1 - \\cos2y}{2}\\,dy = \\left[\\frac y2 - \\frac{\\sin2y}{4}\\right]_0^{\\pi/4} = \\frac\\pi8 - \\frac14.$$"
+  },
+  {
+   "ref": "Q11(c)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.1.3"
+   ],
+   "question": "Consider a triangular pyramid with vertices $P$, $Q$, $R$ and $S$. Each of the faces of the pyramid are equilateral triangles with side length $s$.\n\nLet $O$ be the centre of the pyramid such that it is equidistant from each of the vertices with distance $a$. Let $\\theta$ be the obtuse angle between any two vertices subtended at $O$.\n\nShow that $s = a\\sqrt3\\sin\\theta$.",
+   "answer": "Extend $PO$ to meet the base $QRS$ at its centre $X$. By symmetry $X$ is the centre of equilateral $\\triangle QRS$, so $\\angle QXR = \\frac{2\\pi}{3}$ and $\\angle QRX = \\frac\\pi6$. The sine rule in $\\triangle QXR$ gives\n$$\\frac{s}{\\sin\\frac{2\\pi}{3}} = \\frac{XR}{\\sin\\frac\\pi6} \\implies s = \\sqrt3\\,XR.$$\nIn $\\triangle ROX$, $OR = a$ and $\\angle XOR = \\pi - \\theta$, so $XR = a\\sin(\\pi - \\theta) = a\\sin\\theta$. Hence $s = a\\sqrt3\\sin\\theta$.",
+   "images": [
+    "assets/img/ext1-2017-bos/q11c.png"
+   ]
+  },
+  {
+   "ref": "Q11(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.1.3"
+   ],
+   "question": "Consider a triangular pyramid with vertices $P$, $Q$, $R$ and $S$. Each of the faces of the pyramid are equilateral triangles with side length $s$.\n\nLet $O$ be the centre of the pyramid such that it is equidistant from each of the vertices with distance $a$. Let $\\theta$ be the obtuse angle between any two vertices subtended at $O$.\n\nHence show that $\\theta = \\cos^{-1}\\left(-\\dfrac13\\right)$.",
+   "answer": "In $\\triangle POR$ the cosine rule gives $PR^2 = PO^2 + RO^2 - 2(PO)(RO)\\cos\\theta$, so\n$$s^2 = 2a^2 - 2a^2\\cos\\theta.$$\nUsing (i), $s^2 = 3a^2\\sin^2\\theta$:\n$$3(1 - \\cos^2\\theta) = 2 - 2\\cos\\theta \\implies 3\\cos^2\\theta - 2\\cos\\theta - 1 = 0 \\implies (3\\cos\\theta + 1)(\\cos\\theta - 1) = 0.$$\nSince $\\theta$ is obtuse, $\\cos\\theta \\neq 1$, so $\\cos\\theta = -\\frac13$ and $\\theta = \\cos^{-1}\\left(-\\frac13\\right)$.",
+   "images": [
+    "assets/img/ext1-2017-bos/q11c.png"
+   ]
+  },
+  {
+   "ref": "Q12(a)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.2.2"
+   ],
+   "question": "Suppose that $f(x)$ is an even function and $a$ is some positive constant.\n\nUse the substitution $u = -x$ to show that\n$$\\int_{-a}^{a}\\frac{f(x)}{1 + e^x}\\,dx = \\int_0^a f(x)\\,dx.$$",
+   "answer": "Let $I = \\int_{-a}^{a}\\frac{f(x)}{1+e^x}dx$. With $u = -x$, $du = -dx$, and the limits $x = -a, a$ become $u = a, -a$:\n$$I = -\\int_{a}^{-a}\\frac{f(-u)}{1+e^{-u}}\\,du = \\int_{-a}^{a}\\frac{f(u)}{1+e^{-u}}\\,du = \\int_{-a}^{a}\\frac{e^uf(u)}{e^u+1}\\,du,$$\nusing $f(-u) = f(u)$. Renaming $u$ as $x$ and adding the two expressions for $I$:\n$$2I = \\int_{-a}^{a}\\frac{f(x)(1 + e^x)}{1 + e^x}\\,dx = \\int_{-a}^{a}f(x)\\,dx = 2\\int_0^a f(x)\\,dx,$$\nsince $f$ is even. Hence $I = \\int_0^a f(x)\\,dx$."
+  },
+  {
+   "ref": "Q12(a)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.4.2.2"
+   ],
+   "question": "Use part (i) and the substitution $u = 1 + e^x$ to evaluate\n$$\\int_{-1}^{1}\\frac{(1 - e^x)^2}{(1 + e^x)^3}\\,dx.$$",
+   "answer": "Write the integrand as $\\dfrac{f(x)}{1+e^x}$ with $f(x) = \\left(\\dfrac{1 - e^x}{1 + e^x}\\right)^2$. This is even, since $f(-x) = \\left(\\frac{1 - e^{-x}}{1 + e^{-x}}\\right)^2 = \\left(\\frac{e^x - 1}{e^x + 1}\\right)^2 = f(x)$. By (i),\n$$\\int_{-1}^{1}\\frac{(1 - e^x)^2}{(1 + e^x)^3}dx = \\int_0^1\\left(\\frac{1 - e^x}{1 + e^x}\\right)^2dx.$$\nLet $u = 1 + e^x$, so $du = e^x\\,dx$ and $dx = \\frac{du}{u-1}$; $x = 0 \\to u = 2$ and $x = 1 \\to u = 1 + e$. Also $1 - e^x = 2 - u$:\n$$\\int_2^{1+e}\\frac{(2-u)^2}{u^2(u-1)}\\,du = \\int_2^{1+e}\\frac{u^2 - 4(u-1)}{u^2(u-1)}\\,du = \\int_2^{1+e}\\left(\\frac{1}{u-1} - \\frac{4}{u^2}\\right)du$$\n$$= \\left[\\ln(u-1) + \\frac4u\\right]_2^{1+e} = \\left(1 + \\frac{4}{1+e}\\right) - 2 = \\frac{4}{1+e} - 1.$$"
+  },
+  {
+   "ref": "Q12(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.9"
+   ],
+   "question": "A particle moves on a number plane with the following horizontal and vertical acceleration equations\n$$\\ddot x = -x, \\qquad \\ddot y = -9y.$$\nThe particle is initially at the point $(a, b)$ on the number plane, where $a$ and $b$ are the maximum horizontal and vertical displacements respectively.\n\nFind the horizontal and vertical displacement equations of the particle at time $t$.",
+   "answer": "Each acceleration has the form $-n^2x$, so each motion is simple harmonic about the origin, with $n = 1$ for $x$ and $n = 3$ for $y$. Starting at the maximum displacements:\n$$x = a\\cos t, \\qquad y = b\\cos3t.$$",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q12(b)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.10"
+   ],
+   "question": "A particle moves on a number plane with the following horizontal and vertical acceleration equations\n$$\\ddot x = -x, \\qquad \\ddot y = -9y.$$\nThe particle is initially at the point $(a, b)$, where $a$ and $b$ are the maximum horizontal and vertical displacements respectively, and $x = a\\cos t$, $y = b\\cos3t$.\n\nBy finding the Cartesian equation of the particle's displacement, or otherwise, sketch the path of the particle's motion on the number plane.",
+   "answer": "Expand $\\cos3t = \\cos t(2\\cos^2t - 1) - 2\\sin^2t\\cos t = \\cos t(4\\cos^2t - 3)$. With $\\cos t = \\frac xa$:\n$$y = \\frac{bx}{a}\\left(\\frac{4x^2}{a^2} - 3\\right).$$\nThis is a cubic through the origin with domain $-a \\leq x \\leq a$ and range $-b \\leq y \\leq b$, running between $(-a, -b)$ and $(a, b)$.",
+   "course": "extension2",
+   "answer_images": [
+    "assets/img/ext1-2017-bos/a12bii.png"
+   ]
+  },
+  {
+   "ref": "Q12(b)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.10"
+   ],
+   "question": "A particle moves on a number plane with $x = a\\cos t$ and $y = b\\cos3t$, tracing the path $y = \\dfrac{bx}{a}\\left(\\dfrac{4x^2}{a^2} - 3\\right)$ for $-a \\leq x \\leq a$.\n\nHence, describe the motion of the particle over time.",
+   "answer": "The particle starts at $(a, b)$, travels along the curve to $(-a, -b)$, then reverses back along the same curve to $(a, b)$. This repeats periodically.",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q13(a)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.6.6",
+    "12.2.6.7"
+   ],
+   "question": "An object is fired from a cliff of height $h$ metres with initial velocity $V$ at an acute angle of $\\alpha$ from the horizontal. You may assume the following equations of motion.\n$$x = Vt\\cos\\alpha, \\qquad y = -\\frac{gt^2}{2} + Vt\\sin\\alpha + h.$$\nShow that the horizontal range of the motion is given by\n$$R = \\frac{V\\cos\\alpha}{g}\\left(V\\sin\\alpha + \\sqrt{V^2\\sin^2\\alpha + 2gh}\\right).$$",
+   "answer": "Eliminating $t = \\frac{x}{V\\cos\\alpha}$ gives $y = -\\frac{gx^2}{2V^2\\cos^2\\alpha} + x\\tan\\alpha + h$. At landing $y = 0$ and $x = R$:\n$$gR^2 - 2V^2\\sin\\alpha\\cos\\alpha\\,R - 2hV^2\\cos^2\\alpha = 0.$$\nBy the quadratic formula, taking the positive root since $R > 0$:\n$$R = \\frac{2V^2\\sin\\alpha\\cos\\alpha + \\sqrt{4V^4\\sin^2\\alpha\\cos^2\\alpha + 8ghV^2\\cos^2\\alpha}}{2g} = \\frac{V\\cos\\alpha}{g}\\left(V\\sin\\alpha + \\sqrt{V^2\\sin^2\\alpha + 2gh}\\right).$$"
+  },
+  {
+   "ref": "Q13(a)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.2.6.8",
+    "12.2.6.7"
+   ],
+   "question": "An object is fired from a cliff of height $h$ metres with initial velocity $V$ at an acute angle of $\\alpha$ from the horizontal. Let $\\alpha_{\\max}$ be the angle of projection that maximises the range $R$.\n\nShow that $\\tan^2\\alpha_{\\max} = \\dfrac{V^2}{V^2 + 2gh}$.",
+   "answer": "At landing $y = 0$ and $x = R(\\alpha)$, so $\\dfrac{gR^2}{2V^2}\\sec^2\\alpha - R\\tan\\alpha - h = 0$. Differentiate with respect to $\\alpha$:\n$$\\frac{gR}{V^2}\\sec^2\\alpha\\,R' + \\frac{gR^2}{V^2}\\sec^2\\alpha\\tan\\alpha - R'\\tan\\alpha - R\\sec^2\\alpha = 0.$$\nAt $\\alpha = \\alpha_{\\max}$, $R' = 0$, so $\\frac{gR^2}{V^2}\\sec^2\\alpha\\tan\\alpha = R\\sec^2\\alpha$ and, as $R \\neq 0$,\n$$R = \\frac{V^2}{g\\tan\\alpha_{\\max}}.$$\nSubstitute this into the equation above, with $T = \\tan^2\\alpha_{\\max}$ and $\\sec^2\\alpha_{\\max} = 1 + T$:\n$$\\frac{V^2(1+T)}{2gT} - \\frac{V^2}{g} - h = 0 \\implies V^2(1 + T) = 2V^2T + 2ghT \\implies V^2 = T(V^2 + 2gh).$$\nHence $\\tan^2\\alpha_{\\max} = \\dfrac{V^2}{V^2 + 2gh}$."
+  },
+  {
+   "ref": "Q13(a)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.2.6.7"
+   ],
+   "question": "An object is fired from a cliff of height $h$ metres with initial velocity $V$. Let $\\beta_{\\max}$ be the acute angle at which the object hits the ground when it is initially projected at angle $\\alpha_{\\max}$, where $\\tan^2\\alpha_{\\max} = \\dfrac{V^2}{V^2 + 2gh}$.\n\nShow that $\\alpha_{\\max} + \\beta_{\\max} = \\dfrac\\pi2$.",
+   "answer": "At landing, $\\dot x = V\\cos\\alpha$ and $\\dot y^2 = V^2\\sin^2\\alpha + 2gh$ (the particle has fallen $h$ below its start height, and $\\dot y < 0$). So\n$$\\tan\\beta = \\frac{-\\dot y}{\\dot x} = \\frac{\\sqrt{V^2\\sin^2\\alpha + 2gh}}{V\\cos\\alpha} = \\sqrt{\\tan^2\\alpha + \\frac{2gh}{V^2}\\sec^2\\alpha}.$$\nLet $T = \\tan^2\\alpha_{\\max} = \\frac{V^2}{V^2 + 2gh}$. Then $\\frac{2gh}{V^2} = \\frac{1-T}{T}$ and $\\sec^2\\alpha_{\\max} = 1 + T$, so\n$$\\tan^2\\beta_{\\max} = T + \\frac{(1-T)(1+T)}{T} = \\frac{T^2 + 1 - T^2}{T} = \\frac1T = \\frac{1}{\\tan^2\\alpha_{\\max}}.$$\nBoth angles are acute, so $\\tan\\beta_{\\max} = \\frac{1}{\\tan\\alpha_{\\max}} = \\tan\\left(\\frac\\pi2 - \\alpha_{\\max}\\right)$, i.e. $\\alpha_{\\max} + \\beta_{\\max} = \\frac\\pi2$."
+  },
+  {
+   "ref": "Q13(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.1.1.1"
+   ],
+   "question": "Suppose that $a$ and $b$ are positive real numbers.\n\nUse mathematical induction to prove that\n$$\\left(\\frac{a+b}{2}\\right)^n \\leq \\frac{a^n + b^n}{2},$$\nfor positive integer $n$.",
+   "answer": "**Base case** $n = 1$: LHS $= \\frac{a+b}{2} = $ RHS, so the statement holds.\n\n**Inductive step.** Assume $\\left(\\frac{a+b}{2}\\right)^k \\leq \\frac{a^k + b^k}{2}$ for some positive integer $k$. Since $\\frac{a+b}{2} > 0$,\n$$\\left(\\frac{a+b}{2}\\right)^{k+1} = \\left(\\frac{a+b}{2}\\right)^k\\cdot\\frac{a+b}{2} \\leq \\frac{a^k + b^k}{2}\\cdot\\frac{a+b}{2} = \\frac{a^{k+1} + b^{k+1} + a^kb + ab^k}{4}.$$\nNow\n$$\\frac{a^{k+1} + b^{k+1}}{2} - \\frac{a^{k+1} + b^{k+1} + a^kb + ab^k}{4} = \\frac{a^{k+1} + b^{k+1} - a^kb - ab^k}{4} = \\frac{(a^k - b^k)(a - b)}{4} \\geq 0,$$\nsince $a^k - b^k$ and $a - b$ have the same sign. Hence $\\left(\\frac{a+b}{2}\\right)^{k+1} \\leq \\frac{a^{k+1} + b^{k+1}}{2}$.\n\nThe statement is true for $n = 1$, and true for $n = k + 1$ whenever true for $n = k$, so it is true for all positive integers $n$ by induction."
+  },
+  {
+   "ref": "Q13(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.1.1"
+   ],
+   "question": "A particle is initially at rest on the number line at $x = \\dfrac12$. The particle moves continuously along the number line according to the acceleration equation\n$$\\ddot x = \\frac{1}{(x-1)^2} + \\frac{1}{x^3}.$$\nLet $v$ be the velocity of the particle at time $t$. Show that\n$$v^2 = -\\frac{2}{x-1} - \\frac{1}{x^2}.$$",
+   "answer": "Using $\\ddot x = \\frac{d}{dx}\\left(\\frac12v^2\\right)$:\n$$\\frac12v^2 = \\int\\left(\\frac{1}{(x-1)^2} + \\frac{1}{x^3}\\right)dx = -\\frac{1}{x-1} - \\frac{1}{2x^2} + C.$$\nWhen $x = \\frac12$, $v = 0$: $0 = 2 - 2 + C$, so $C = 0$. Therefore $v^2 = -\\frac{2}{x-1} - \\frac{1}{x^2}$.",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q13(c)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.1.1"
+   ],
+   "question": "A particle is initially at rest on the number line at $x = \\dfrac12$. The particle moves continuously along the number line according to the acceleration equation $\\ddot x = \\dfrac{1}{(x-1)^2} + \\dfrac{1}{x^3}$, with $v^2 = -\\dfrac{2}{x-1} - \\dfrac{1}{x^2}$.\n\nHence, or otherwise, find the range of possible values that the particle's displacement can be during its motion along the number line.",
+   "answer": "Since $v^2 \\geq 0$:\n$$-\\frac{2}{x-1} - \\frac1{x^2} \\geq 0 \\iff \\frac{2x^2 + x - 1}{x^2(x-1)} \\leq 0 \\iff \\frac{(2x-1)(x+1)}{x^2(x-1)} \\leq 0,$$\nwhich holds for $x \\leq -1$ or $\\frac12 \\leq x < 1$ (with $x \\neq 0$).\n\nThe acceleration and velocity are undefined at $x = 0$ and $x = 1$. Starting at $x = \\frac12$ and moving continuously, the particle cannot reach $x \\leq -1$ without passing through $x$-values where $v^2 < 0$ (or the undefined point $x = 0$). Hence $\\frac12 \\leq x < 1$.",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q14(d)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.1.17"
+   ],
+   "question": "A committee of $k$ is to be formed from a total of $n$ people. From the committee of $k$, a chairman and treasurer must be chosen. A single person may be both chairman and treasurer.\n\nExplain why the number of possible committees of $k$ people is $k^2\\dbinom nk$.",
+   "answer": "There are $\\binom nk$ ways to choose the $k$ committee members from the $n$ people. The chairman can then be chosen in $k$ ways, and the treasurer in $k$ ways (the same person may hold both roles). So the number is $k^2\\binom nk$."
+  },
+  {
+   "ref": "Q14(d)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.5.1.9",
+    "11.4.1.18"
+   ],
+   "question": "A committee of $k$ is to be formed from a total of $n$ people. From the committee, a chairman and treasurer must be chosen. A single person may be both chairman and treasurer.\n\nBy considering committees of all sizes, explain why\n$$\\sum_{k=1}^{n}k^2\\binom nk = n2^{n-1} + n(n-1)2^{n-2}.$$",
+   "answer": "By (i), summing $k^2\\binom nk$ over $k = 1$ to $n$ counts all possible (committee, chairman, treasurer) selections, for committees of every size.\n\nCount the same selections another way, choosing the officers first.\n\n- **Same person is chairman and treasurer:** $n$ ways to choose this person. Each of the other $n-1$ people is either in or out of the committee: $2^{n-1}$ ways. Total $n2^{n-1}$.\n- **Different people:** $n$ ways to choose the chairman and $n-1$ ways to choose the treasurer. Each of the other $n-2$ people is in or out: $2^{n-2}$ ways. Total $n(n-1)2^{n-2}$.\n\nThe cases are mutually exclusive, so the total is $n2^{n-1} + n(n-1)2^{n-2}$, which must equal $\\sum_{k=1}^{n}k^2\\binom nk$."
+  },
+  {
+   "ref": "Q14(d)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.1.12"
+   ],
+   "question": "Show that\n$$\\frac{\\binom{n-1}{k-1}}{\\binom nk} = \\frac kn.$$",
+   "answer": "$$\\frac{\\binom{n-1}{k-1}}{\\binom nk} = \\frac{(n-1)!}{(k-1)!\\,(n-k)!}\\times\\frac{k!\\,(n-k)!}{n!} = \\frac{k}{n}.$$"
+  },
+  {
+   "ref": "Q14(d)(iv)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "11.5.1.10",
+    "11.4.1.16"
+   ],
+   "question": "Using the results of parts (ii) and (iii), deduce that\n$$\\sum_{k=1}^{n}k^3\\binom nk = n^2(n+3)2^{n-3}.$$",
+   "answer": "From (iii), $k\\binom nk = n\\binom{n-1}{k-1}$, so $k^3\\binom nk = nk^2\\binom{n-1}{k-1}$. Let $j = k - 1$:\n$$\\sum_{k=1}^{n}k^3\\binom nk = n\\sum_{j=0}^{n-1}(j+1)^2\\binom{n-1}{j} = n\\left[\\sum_{j=0}^{n-1}j^2\\binom{n-1}{j} + 2\\sum_{j=0}^{n-1}j\\binom{n-1}{j} + \\sum_{j=0}^{n-1}\\binom{n-1}{j}\\right].$$\nThe three sums are:\n\n- by (ii) with $n - 1$ in place of $n$: $\\sum j^2\\binom{n-1}{j} = (n-1)2^{n-2} + (n-1)(n-2)2^{n-3} = (n-1)n\\,2^{n-3}$;\n- $\\sum j\\binom{n-1}{j} = (n-1)2^{n-2}$, since $j\\binom{n-1}{j} = (n-1)\\binom{n-2}{j-1}$ and $\\sum_j\\binom{n-2}{j-1} = 2^{n-2}$;\n- $\\sum\\binom{n-1}{j} = 2^{n-1}$.\n\nSo\n$$\\sum_{k=1}^{n}k^3\\binom nk = n\\left[n(n-1)2^{n-3} + (n-1)2^{n-1} + 2^{n-1}\\right] = n\\left[n(n-1)2^{n-3} + n2^{n-1}\\right] = n^22^{n-3}\\left[(n-1) + 4\\right] = n^2(n+3)2^{n-3}.$$"
+  }
+ ]
+}
