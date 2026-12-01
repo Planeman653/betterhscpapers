@@ -225,6 +225,17 @@ For each report, decide independently (re-solve it yourself, view the diagram, c
 - **Community questions** (id starting `fs-` or `community-`) live in Firestore (`fs-`) or `community-<course>.json`; fix the latter in the repo. A report on an `fs-` question cannot be edited from here: leave it open and mention it in the report.
 Then record the outcome: `python3 scripts/flags.py resolve <flag-id> "Fixed: <what changed>"` or `"No change: <why>"` (writes `data/flags_resolved.json`; the admin page then shows it as Resolved with your note). Commit it together with the fixes and push.
 
+## 5e. Provided PDFs: Bored of Studies Ext 1 trials (2012–2025)
+
+The user supplied 14 Bored of Studies (BoS) Mathematics Extension 1 trial papers with solutions, stored in
+`sources/bos-ext1/<year>-paper.pdf` and `<year>-solutions.pdf` (text layers are good). Index them as normal Ext 1 papers
+(`course: extension1`, `school: "Bored of Studies"`, `type: "Trial"`, paper id `ext1-<year>-bos`, no `thsc` field,
+label "Bored of Studies <year> Trial"), following §2–§4. Papers before 2019 follow the older syllabus, so expect some
+dropped parts (see the out-of-syllabus rules in §3); Advanced content goes to `"course": "advanced"`. Progress is
+recorded in `data/ledger.json` under `bos-ext1` (`python3 scripts/thsc.py mark bos-ext1 "<year>" indexed ext1-<year>-bos`).
+The bulk indexing task does these first (newest year first), one paper at a time, pushing after each; skip any year
+already marked.
+
 ## 6. Report
 
 Finish with a short summary: papers indexed (questions kept / dropped per paper), queued questions solved / skipped,
