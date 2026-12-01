@@ -212,10 +212,19 @@
     document.body.classList.add("printing");
     const prevTitle = document.title; document.title = title;
     const waits = [...root.querySelectorAll("img")].map((im) => (im.complete ? 0 : new Promise((r) => { im.onload = im.onerror = r; })));
-    Promise.all(waits).then(() => setTimeout(() => {
-      window.print();
-      setTimeout(() => { document.body.classList.remove("printing"); root.innerHTML = ""; document.title = prevTitle; }, 500);
-    }, 150));
+    Promise.all(waits).then(() => setTimeout(() => finishPrint(root, prevTitle), 150));
+  }
+  function finishPrint(root, prevTitle) {
+    const ios = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    const close = () => { document.body.classList.remove("printing"); root.innerHTML = ""; document.title = prevTitle; bar.remove(); window.scrollTo(0, 0); };
+    const bar = document.createElement("div");
+    bar.className = "print-bar";
+    bar.innerHTML = `<span>${ios ? "Tap Print, then pinch out on the preview and use Share → Save to Files to get the PDF." : "Print preview"}</span><button type="button" class="pb-print">Print / Save PDF</button><button type="button" class="pb-close">Close</button>`;
+    bar.querySelector(".pb-print").onclick = () => window.print();
+    bar.querySelector(".pb-close").onclick = close;
+    document.body.appendChild(bar);
+    window.scrollTo(0, 0);
+    if (!ios) { window.addEventListener("afterprint", close, { once: true }); window.print(); }
   }
 
   async function render() {

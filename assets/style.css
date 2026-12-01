@@ -537,3 +537,18 @@ html.panel-open .sheet-fab{display:none}
 .q-body table,.ans-body table{display:block;max-width:100%;overflow-x:auto}
 .q-body .katex-display,.ans-body .katex-display{max-width:100%;overflow-x:auto;overflow-y:hidden}
 .main,.doc,article.q{min-width:0;max-width:100%}
+
+/* on-screen print preview (iPad/iOS print is asynchronous, so the content must stay until the user closes it) */
+.print-bar{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;gap:10px;align-items:center;padding:10px 14px;background:#222;color:#fff;font:14px/1.3 var(--sans)}
+.print-bar span{flex:1}
+.print-bar button{font:inherit;font-weight:600;padding:8px 14px;border-radius:8px;border:0;cursor:pointer;background:#fff;color:#111}
+.print-bar .pb-print{background:var(--accent,#2563eb);color:#fff}
+body.printing > *:not(#print-root):not(.print-bar){display:none !important}
+body.printing{background:#e5e5e5}
+body.printing #print-root{display:block;max-width:210mm;margin:64px auto 24px;padding:16mm 15mm;background:#fff;color:#000;font-family:var(--serif);box-shadow:0 2px 12px rgba(0,0,0,.2)}
+body.printing #print-root img{max-width:100%}
+@media print{
+  .print-bar{display:none !important}
+  body.printing{background:#fff}
+  body.printing #print-root{margin:0;padding:0;max-width:none;box-shadow:none}
+}
