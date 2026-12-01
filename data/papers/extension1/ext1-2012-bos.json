@@ -1,0 +1,536 @@
+{
+ "id": "ext1-2012-bos",
+ "course": "extension1",
+ "school": "Bored of Studies",
+ "year": 2012,
+ "type": "Trial",
+ "indexed": "2026-12-01",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q7",
+   "reason": "Not in 2024 syllabus: Newton's method"
+  },
+  {
+   "ref": "Q8",
+   "reason": "Not in 2024 syllabus: internal division of an interval in a given ratio"
+  },
+  {
+   "ref": "Q12(c)(i)",
+   "reason": "Not in 2024 syllabus: parabola normals, chords and related geometry"
+  },
+  {
+   "ref": "Q12(c)(ii)",
+   "reason": "Not in 2024 syllabus: parabola normals, chords and related geometry"
+  },
+  {
+   "ref": "Q12(c)(iii)",
+   "reason": "Not in 2024 syllabus: parabola normals, chords and related geometry"
+  },
+  {
+   "ref": "Q12(d)(i)",
+   "reason": "Not in 2024 syllabus: circle geometry"
+  },
+  {
+   "ref": "Q12(d)(ii)",
+   "reason": "Not in 2024 syllabus: circle geometry"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.4",
+    "12.5.2.8"
+   ],
+   "question": "A particle is travelling in simple harmonic motion such that its velocity, in metres per second, is given by $v^2 = a^2 - b^2x^2$, where $a, b \\neq 0$.\n\nWhat is the period of motion?",
+   "answer": "**D.** Rewrite as $v^2 = b^2\\left(\\frac{a^2}{b^2} - x^2\\right)$. Comparing with $v^2 = n^2(A^2 - x^2)$ gives $n = |b|$, so the period is $\\frac{2\\pi}{n} = \\frac{2\\pi}{|b|}$.",
+   "course": "extension2",
+   "options": [
+    "$a$",
+    "$b$",
+    "$\\dfrac{2\\pi}{a}$",
+    "$\\dfrac{2\\pi}{b}$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.1.7"
+   ],
+   "question": "For what positive values of $n$ does the expansion of $\\left(x^2 - \\dfrac1x\\right)^n$ have a constant term?",
+   "answer": "**C.** The general term is $\\binom nk(x^2)^{n-k}\\left(-\\frac1x\\right)^k = \\binom nk(-1)^kx^{2n - 3k}$, where $0 \\leq k \\leq n$.\n\nA constant term needs $2n = 3k$, so $n$ must be a multiple of 3. Conversely, if $n = 3m$ then $k = 2m$ works, and $0 \\leq 2m \\leq 3m$.",
+   "options": [
+    "Odd values of $n$.",
+    "Even values of $n$.",
+    "Multiples of 3.",
+    "Multiples of 4."
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.4.2"
+   ],
+   "question": "Solve the following inequality for $x$, where $a$ and $k$ are positive real numbers.\n$$\\frac{a - x}{x} \\leq k.$$",
+   "answer": "**D.** The expression is undefined at $x = 0$. Split the numerator: $\\frac ax - 1 \\leq k$, so $\\frac ax \\leq k + 1$.\n\n- If $x > 0$: multiply by $x$ to get $a \\leq (k + 1)x$, so $x \\geq \\frac{a}{k + 1}$.\n- If $x < 0$: $\\frac ax < 0 < k + 1$, so the inequality always holds.\n\nThe solution is $x \\geq \\frac{a}{k + 1}$ or $x < 0$.",
+   "options": [
+    "$0 < x \\leq \\dfrac{a}{k + 1}$",
+    "$0 < x < \\dfrac{a}{k + 1}$",
+    "$x > \\dfrac{a}{k + 1}$ or $x < 0$",
+    "$x \\geq \\dfrac{a}{k + 1}$ or $x < 0$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.1.4",
+    "11.1.2.7"
+   ],
+   "question": "Consider the curve $y = \\cos^{-1}\\left(\\dfrac1x\\right)$. What is the domain and range?",
+   "answer": "**A.** $\\cos^{-1}u$ requires $|u| \\leq 1$. With $u = \\frac1x$, this needs $|x| \\geq 1$ (and $x \\neq 0$), so $x \\leq -1$ or $x \\geq 1$.\n\nThen $u = \\frac1x$ takes all values in $[-1, 0) \\cup (0, 1]$ (including $u = \\pm1$ at $x = \\pm1$), so $y = \\cos^{-1}u$ takes all values in $[0, \\pi]$ except $\\cos^{-1}0 = \\frac\\pi2$.",
+   "options": [
+    "Domain: $x \\leq -1$ or $x \\geq 1$. Range: $0 \\leq y \\leq \\pi$, $y \\neq \\dfrac\\pi2$.",
+    "Domain: $-1 \\leq x \\leq 1$. Range: $0 < y < \\pi$, $y \\neq \\dfrac\\pi2$.",
+    "Domain: $x < -1$ or $x > 1$. Range: $0 < y < \\pi$, $y \\neq \\dfrac\\pi2$.",
+    "Domain: $-1 < x < 1$. Range: $0 \\leq y \\leq \\pi$, $y \\neq \\dfrac\\pi2$."
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.4.6"
+   ],
+   "question": "The line $y = kx + 4$ makes an acute angle $\\theta$ with the line $y = -2x + 3$.\n\nFor what values of $k$ is $\\theta \\leq 45^\\circ$?",
+   "answer": "**C.** The acute angle between lines with gradients $m_1$ and $m_2$ satisfies $\\tan\\theta = \\left|\\frac{m_1 - m_2}{1 + m_1m_2}\\right|$, so\n$$\\tan\\theta = \\left|\\frac{k + 2}{1 - 2k}\\right| \\leq \\tan45^\\circ = 1.$$\nSquare both sides (with $k \\neq \\frac12$): $(k + 2)^2 \\leq (1 - 2k)^2$, so $k^2 + 4k + 4 \\leq 4k^2 - 4k + 1$, giving $3k^2 - 8k - 3 \\geq 0$, i.e. $(3k + 1)(k - 3) \\geq 0$.\n\nHence $k \\leq -\\frac13$ or $k \\geq 3$.",
+   "options": [
+    "$-\\dfrac13 \\leq k \\leq 3$",
+    "$\\dfrac13 \\leq k \\leq 3$",
+    "$k \\geq 3$ or $k \\leq -\\dfrac13$",
+    "$k \\geq 3$ or $k \\leq \\dfrac13$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.1.11",
+    "11.4.1.19"
+   ],
+   "question": "At their formal, two twin girls Elle and Daisy are to be seated in a circle with five other friends. However, the two of them insist that they be seated next to each other. They are all assigned seats randomly.\n\nWhat is the probability that such an arrangement is made?",
+   "answer": "**B.** There are 7 people in a circle, so $(7 - 1)! = 720$ equally likely arrangements.\n\nTreat the twins as one unit: 6 objects in a circle give $(6 - 1)! = 120$ arrangements, and the twins can be ordered in $2$ ways, so $240$ favourable arrangements.\n\n$$P = \\frac{240}{720} = \\frac13.$$",
+   "options": [
+    "$1/6$",
+    "$1/3$",
+    "$2/7$",
+    "$1/21$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.1.7",
+    "11.2.1.12"
+   ],
+   "question": "Which of the following equations best models the curve below? (The curve has a zero at $x = -4$ and touches the $x$-axis at the origin, where it flattens out.)",
+   "answer": "**B.** The graph crosses the $x$-axis at $x = -4$ and has a triple root (flat crossing) at $x = 0$, so the equation has factors $x^3(x + 4)$ up to a constant. The graph goes to $-\\infty$ at both ends, so the leading coefficient is negative: $y = -x^3(x + 4)$.\n\nCheck: for $-4 < x < 0$, $x^3 < 0$ and $x + 4 > 0$, so $y > 0$, matching the hump above the axis.",
+   "options": [
+    "$y = -x^3(x - 4)$",
+    "$y = -x^3(x + 4)$",
+    "$y = x^3(x - 4)$",
+    "$y = x^3(x + 4)$"
+   ],
+   "correct": "B",
+   "images": [
+    "assets/img/ext1-2012-bos/q9.png"
+   ]
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.6.2.6"
+   ],
+   "question": "An $n$ sided 'die' has each of its faces labelled with the numbers from 1 to $n$. It is tossed 3 times, and it is known that the probability of obtaining a particular number exactly 2 times is approximately $2\\%$.\n\nWhich of the following is the most likely number of faces that the 'die' has, assuming each number has equal probability?",
+   "answer": "**D.** The probability of a particular number appearing exactly twice in 3 tosses is\n$$\\binom32\\left(\\frac1n\\right)^2\\left(1 - \\frac1n\\right) = \\frac{3}{n^2}\\left(1 - \\frac1n\\right).$$\nFor $n = 6, 8, 10, 12$ this is about $6.9\\%$, $4.1\\%$, $2.7\\%$ and $1.9\\%$ respectively. The closest to $2\\%$ is $n = 12$.",
+   "options": [
+    "6",
+    "8",
+    "10",
+    "12"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.5"
+   ],
+   "question": "Solve for $0 \\leq \\theta \\leq 2\\pi$.\n$$\\sin\\theta - \\cos\\theta = \\tan\\left(\\frac\\theta2\\right).$$",
+   "answer": "Let $t = \\tan\\frac\\theta2$ (so $\\theta \\neq \\pi$, where $t$ is undefined; $\\theta = \\pi$ is not a solution since $\\tan\\frac\\pi2$ is undefined). Then $\\sin\\theta = \\frac{2t}{1 + t^2}$ and $\\cos\\theta = \\frac{1 - t^2}{1 + t^2}$:\n$$\\frac{2t - (1 - t^2)}{1 + t^2} = t \\implies t^2 + 2t - 1 = t + t^3 \\implies t^3 - t^2 - t + 1 = 0.$$\nFactorise: $t^2(t - 1) - (t - 1) = (t - 1)(t^2 - 1) = (t - 1)^2(t + 1) = 0$, so $t = 1$ or $t = -1$.\n\nFor $0 \\leq \\theta \\leq 2\\pi$ we have $0 \\leq \\frac\\theta2 \\leq \\pi$:\n- $\\tan\\frac\\theta2 = 1$ gives $\\frac\\theta2 = \\frac\\pi4$, so $\\theta = \\frac\\pi2$.\n- $\\tan\\frac\\theta2 = -1$ gives $\\frac\\theta2 = \\frac{3\\pi}4$, so $\\theta = \\frac{3\\pi}2$.\n\nCheck: $\\theta = \\frac\\pi2$: $1 - 0 = 1 = \\tan\\frac\\pi4$. $\\theta = \\frac{3\\pi}2$: $-1 - 0 = -1 = \\tan\\frac{3\\pi}4$.\n\n$$\\theta = \\frac\\pi2,\\ \\frac{3\\pi}2.$$",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q11(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.1.8"
+   ],
+   "question": "How many ways can the letters of the word HOLOMORPHIC be arranged if there are no restrictions?",
+   "answer": "There are 11 letters, with 2 H's and 3 O's repeated:\n$$\\frac{11!}{2!\\,3!} = 3\\,326\\,400.$$"
+  },
+  {
+   "ref": "Q11(b)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.1.9"
+   ],
+   "question": "How many ways can the letters of the word HOLOMORPHIC be arranged if the vowels are to be grouped together?",
+   "answer": "The vowels are O, O, O, I (4 vowels) and the consonants are H, L, M, R, P, H, C (7 consonants, with 2 H's).\n\nTreat the vowels as one block: arrange the 7 consonants and the block in $\\frac{8!}{2!}$ ways. Arrange the vowels within the block in $\\frac{4!}{3!}$ ways.\n$$\\frac{8!}{2!}\\times\\frac{4!}{3!} = 20\\,160\\times4 = 80\\,640.$$"
+  },
+  {
+   "ref": "Q11(b)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.4.1.9",
+    "11.4.1.18"
+   ],
+   "question": "How many ways can the letters of the word HOLOMORPHIC be arranged if no two vowels are next to each other?",
+   "answer": "Arrange the 7 consonants first: $\\frac{7!}{2!}$ ways (two H's). This creates 8 gaps (including the two ends). Choose 4 of the gaps for the vowels: $\\binom84$ ways. Arrange the vowels O, O, O, I in the chosen gaps: $\\frac{4!}{3!}$ ways.\n$$\\binom84\\times\\frac{4!}{3!}\\times\\frac{7!}{2!} = 70\\times4\\times2520 = 705\\,600.$$"
+  },
+  {
+   "ref": "Q11(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.2.2",
+    "12.4.2.3"
+   ],
+   "question": "Evaluate\n$$\\int_0^1\\frac{\\cos^2\\left(\\tan^{-1}x\\right)}{1 + x^2}\\,dx,$$\nusing the substitution $u = \\tan^{-1}x$.",
+   "answer": "$u = \\tan^{-1}x$, so $du = \\frac{dx}{1 + x^2}$. When $x = 0$, $u = 0$; when $x = 1$, $u = \\frac\\pi4$.\n$$\\int_0^{\\frac\\pi4}\\cos^2u\\,du = \\frac12\\int_0^{\\frac\\pi4}(1 + \\cos2u)\\,du = \\frac12\\left[u + \\frac12\\sin2u\\right]_0^{\\frac\\pi4} = \\frac12\\left(\\frac\\pi4 + \\frac12\\right) = \\frac\\pi8 + \\frac14.$$"
+  },
+  {
+   "ref": "Q11(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.2.5",
+    "11.2.2.2"
+   ],
+   "question": "A polynomial $P(x)$ has remainder $p$ when divided by $x - p$, and has remainder $q$ when divided by $x - q$, where $p$ and $q$ are real constants such that $p \\neq q$.\n\nShow that the remainder when $P(x)$ is divided by $(x - p)(x - q)$ is exactly $x$.",
+   "answer": "The remainder on division by a quadratic has degree at most 1, so\n$$P(x) = (x - p)(x - q)Q(x) + Ax + B.$$\nBy the remainder theorem, $P(p) = p$ and $P(q) = q$:\n$$Ap + B = p, \\qquad Aq + B = q.$$\nSubtracting: $A(p - q) = p - q$, so $A = 1$ (as $p \\neq q$). Then $B = p - Ap = 0$.\n\nThe remainder is $Ax + B = x$.\n\n(Note: the original paper printed \"exactly 1\" here, which appears to be a typo for $x$; the school solutions prove the remainder is $x$.)"
+  },
+  {
+   "ref": "Q11(e)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.1.3"
+   ],
+   "question": "Two people $A$ and $B$ observe a tower $OC$, which is $h$ metres high, with angles of elevation $\\alpha$ and $\\beta$ respectively. They are standing $d$ metres apart, such that $\\angle AOB = 90^\\circ$, where $O$ is the base of the tower.\n\nProve that\n$$h = \\frac{d\\tan\\alpha\\tan\\beta}{\\sqrt{\\tan^2\\alpha + \\tan^2\\beta}}.$$",
+   "answer": "$OC$ is vertical, so $\\triangle AOC$ and $\\triangle BOC$ are right-angled at $O$:\n$$OA = \\frac{h}{\\tan\\alpha}, \\qquad OB = \\frac{h}{\\tan\\beta}.$$\nSince $\\angle AOB = 90^\\circ$, Pythagoras in $\\triangle AOB$ gives $OA^2 + OB^2 = d^2$:\n$$h^2\\left(\\frac1{\\tan^2\\alpha} + \\frac1{\\tan^2\\beta}\\right) = d^2 \\implies h^2\\cdot\\frac{\\tan^2\\alpha + \\tan^2\\beta}{\\tan^2\\alpha\\tan^2\\beta} = d^2.$$\nSo $h^2 = \\frac{d^2\\tan^2\\alpha\\tan^2\\beta}{\\tan^2\\alpha + \\tan^2\\beta}$. The angles of elevation are acute, so $\\tan\\alpha, \\tan\\beta > 0$, and $h, d > 0$:\n$$h = \\frac{d\\tan\\alpha\\tan\\beta}{\\sqrt{\\tan^2\\alpha + \\tan^2\\beta}}.$$",
+   "images": [
+    "assets/img/ext1-2012-bos/q11e.png"
+   ]
+  },
+  {
+   "ref": "Q12(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.1.2"
+   ],
+   "question": "A small aeroplane travels with acceleration $\\ddot x = \\dfrac{k}{x + b}$, for some $b, k > 0$. When the plane initially starts, it has an acceleration of $3\\ \\text{m s}^{-2}$. It is known that once the plane has travelled 10 metres, its acceleration is $2\\ \\text{m s}^{-2}$ and it is travelling with a velocity of $10\\ \\text{m s}^{-1}$.\n\nThe pilot Jin lands his plane on an island that has a runway exactly 125 metres long, and now wishes to leave. It is known that $V_L = 17$, where $V_L$ is the minimum speed needed for take-off, in metres per second.\n\nDetermine if the runway is long enough for Jin to leave the island.",
+   "answer": "At $x = 0$: $3 = \\frac kb$, so $k = 3b$. At $x = 10$: $2 = \\frac{k}{10 + b}$, so $k = 20 + 2b$. Hence $3b = 20 + 2b$, so $b = 20$ and $k = 60$.\n\nThen $\\ddot x = \\frac{60}{x + 20}$, so $\\frac{d}{dx}\\left(\\frac12v^2\\right) = \\frac{60}{x + 20}$, giving\n$$\\frac12v^2 = 60\\ln(x + 20) + C.$$\nAt $x = 10$, $v = 10$: $50 = 60\\ln30 + C$, so $C = 50 - 60\\ln30$ and\n$$v^2 = 120\\ln\\left(\\frac{x + 20}{30}\\right) + 100.$$\nThe speed increases with $x$ (since $\\ddot x > 0$), so check the speed at the end of the runway, $x = 125$:\n$$v^2 = 120\\ln\\left(\\frac{145}{30}\\right) + 100 \\approx 289.06, \\qquad v \\approx 17.002\\ \\text{m s}^{-1}.$$\nThis is just above $V_L = 17$ (take-off speed is reached at $x \\approx 124.9$ m, slightly before the end of the runway). So the runway is just long enough.",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q12(b)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.1.1.2"
+   ],
+   "question": "Define $S(n) = \\displaystyle\\sum_{p=2}^n\\frac{1}{p^2 - 1}$.\n\nUse mathematical induction to prove that\n$$S(n) = \\frac{(n - 1)(3n + 2)}{4n(n + 1)}, \\qquad n \\geq 2.$$",
+   "answer": "**Base case $n = 2$:** LHS $= \\frac1{2^2 - 1} = \\frac13$. RHS $= \\frac{1\\cdot8}{4\\cdot2\\cdot3} = \\frac13$. True.\n\n**Assumption:** suppose $S(k) = \\frac{(k - 1)(3k + 2)}{4k(k + 1)}$ for some $k \\geq 2$.\n\n**Step $n = k + 1$:** we need $S(k + 1) = \\frac{k(3k + 5)}{4(k + 1)(k + 2)}$. Now\n$$S(k + 1) = S(k) + \\frac{1}{(k + 1)^2 - 1} = \\frac{(k - 1)(3k + 2)}{4k(k + 1)} + \\frac{1}{k(k + 2)}$$\n$$= \\frac{(k - 1)(3k + 2)(k + 2) + 4(k + 1)}{4k(k + 1)(k + 2)} = \\frac{3k^3 + 5k^2 - 4k - 4 + 4k + 4}{4k(k + 1)(k + 2)} = \\frac{k^2(3k + 5)}{4k(k + 1)(k + 2)} = \\frac{k(3k + 5)}{4(k + 1)(k + 2)}.$$\nSo the result holds for $n = k + 1$. By induction it is true for all integers $n \\geq 2$."
+  },
+  {
+   "ref": "Q12(b)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.2"
+   ],
+   "question": "Given that $\\displaystyle\\sum_{p=2}^n\\frac{1}{p^2 - 1} = \\frac{(n - 1)(3n + 2)}{4n(n + 1)}$, find the value of\n$$\\sum_{p=2}^\\infty\\frac{1}{p^2 - 1}.$$",
+   "answer": "$$\\lim_{n\\to\\infty}\\frac{(n - 1)(3n + 2)}{4n(n + 1)} = \\lim_{n\\to\\infty}\\frac{\\left(1 - \\frac1n\\right)\\left(3 + \\frac2n\\right)}{4\\left(1 + \\frac1n\\right)} = \\frac34.$$"
+  },
+  {
+   "ref": "Q13(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.4",
+    "12.5.4.13"
+   ],
+   "question": "An object with initial temperature $T_0$ is left to cool in a room with some environmental temperature $E$ such that $T_0 > E$. At some time $t_n$, the temperature is measured to be $T_n$, where $T_n < T_0$ for all positive integers $n$.\n\nAssuming that the object follows the differential equation\n$$\\frac{dT}{dt} = k(E - T),$$\nwhere $k$ is some positive real constant and $T$ is the temperature of the object at some time $t$, prove that\n$$k = \\frac{1}{t_n}\\ln\\left(\\frac{T_0 - E}{T_n - E}\\right).$$",
+   "answer": "Since $T - E$ satisfies $\\frac{d(T - E)}{dt} = -k(T - E)$, it keeps the same sign as $T_0 - E > 0$ (it cannot reach 0), so $T - E > 0$ throughout. Separating variables:\n$$\\int_{T_0}^{T_n}\\frac{dT}{T - E} = -k\\int_0^{t_n}dt \\implies \\Big[\\ln(T - E)\\Big]_{T_0}^{T_n} = -kt_n.$$\nSo $\\ln(T_n - E) - \\ln(T_0 - E) = -kt_n$, giving\n$$kt_n = \\ln\\left(\\frac{T_0 - E}{T_n - E}\\right) \\implies k = \\frac1{t_n}\\ln\\left(\\frac{T_0 - E}{T_n - E}\\right).$$"
+  },
+  {
+   "ref": "Q13(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.4.2"
+   ],
+   "question": "The diagram shows the graph of two curves $f(x) = \\dfrac{1}{\\sqrt{a^2 + b^2x^2}}$ and $g(x) = \\dfrac{1}{\\sqrt{b^2 + a^2x^2}}$, defined for $x \\geq 0$, where $a > b > 1$. Let $k$ be some $x$ coordinate such that $k > 1$.\n\nBriefly explain why for $0 \\leq x < 1$, $f(x) < g(x)$, and for $x \\geq 1$, $f(x) \\geq g(x)$.",
+   "answer": "Both functions are positive, so $f(x) < g(x)$ exactly when $\\sqrt{a^2 + b^2x^2} > \\sqrt{b^2 + a^2x^2}$, i.e.\n$$a^2 + b^2x^2 > b^2 + a^2x^2 \\iff (a^2 - b^2) > (a^2 - b^2)x^2 \\iff (a^2 - b^2)(1 - x^2) > 0.$$\nSince $a > b > 0$, $a^2 - b^2 > 0$, so this holds exactly when $x^2 < 1$, i.e. $0 \\leq x < 1$. For $x \\geq 1$ the inequality reverses (with equality at $x = 1$, where the curves meet): $f(x) \\geq g(x)$.",
+   "images": [
+    "assets/img/ext1-2012-bos/q13b.png"
+   ]
+  },
+  {
+   "ref": "Q13(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.3.4",
+    "12.4.2.1"
+   ],
+   "question": "The diagram shows the graph of two curves $f(x) = \\dfrac{1}{\\sqrt{a^2 + b^2x^2}}$ and $g(x) = \\dfrac{1}{\\sqrt{b^2 + a^2x^2}}$, defined for $x \\geq 0$, where $a > b > 1$. The curves meet at $x = 1$, with $f(x) < g(x)$ for $0 \\leq x < 1$.\n\nThe area bounded by the $y$ axis, the two curves and the line $x = 1$ is rotated about the $x$ axis to form a solid.\n\nProve that the solid has volume\n$$V = \\frac{\\pi}{ab}\\tan^{-1}\\left(\\frac{a^2 - b^2}{2ab}\\right).$$\nYou may assume, without proof, that $\\tan^{-1}x - \\tan^{-1}y = \\tan^{-1}\\left(\\dfrac{x - y}{1 + xy}\\right)$.",
+   "answer": "For $0 \\leq x \\leq 1$, $g \\geq f$, so\n$$V = \\pi\\int_0^1\\left(g^2 - f^2\\right)dx = \\pi\\int_0^1\\left(\\frac{1}{b^2 + a^2x^2} - \\frac{1}{a^2 + b^2x^2}\\right)dx.$$\nUsing $\\int\\frac{dx}{b^2 + a^2x^2} = \\frac{1}{ab}\\tan^{-1}\\frac{ax}{b}$ and $\\int\\frac{dx}{a^2 + b^2x^2} = \\frac{1}{ab}\\tan^{-1}\\frac{bx}{a}$:\n$$V = \\frac{\\pi}{ab}\\left[\\tan^{-1}\\frac{ax}{b} - \\tan^{-1}\\frac{bx}{a}\\right]_0^1 = \\frac{\\pi}{ab}\\left(\\tan^{-1}\\frac ab - \\tan^{-1}\\frac ba\\right).$$\nBy the given identity, with $x = \\frac ab$ and $y = \\frac ba$, $xy = 1$:\n$$V = \\frac{\\pi}{ab}\\tan^{-1}\\left(\\frac{\\frac ab - \\frac ba}{1 + 1}\\right) = \\frac\\pi{ab}\\tan^{-1}\\left(\\frac{a^2 - b^2}{2ab}\\right).$$",
+   "images": [
+    "assets/img/ext1-2012-bos/q13b.png"
+   ]
+  },
+  {
+   "ref": "Q13(b)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.3.4",
+    "12.4.2.1"
+   ],
+   "question": "The diagram shows the graph of two curves $f(x) = \\dfrac{1}{\\sqrt{a^2 + b^2x^2}}$ and $g(x) = \\dfrac{1}{\\sqrt{b^2 + a^2x^2}}$, defined for $x \\geq 0$, where $a > b > 1$. The curves meet at $x = 1$ and $f(x) \\geq g(x)$ for $x \\geq 1$. Let $k > 1$.\n\nThe area bounded by the two curves and the line $x = k$ is rotated about the $x$ axis to form another solid $V_k$.\n\nFind $V_k$ and hence prove that $\\displaystyle\\lim_{k\\to\\infty}V_k = V$, where $V = \\dfrac\\pi{ab}\\tan^{-1}\\left(\\dfrac{a^2 - b^2}{2ab}\\right)$ is the volume found in (ii).",
+   "answer": "For $1 \\leq x \\leq k$, $f \\geq g$, so\n$$V_k = \\pi\\int_1^k\\left(f^2 - g^2\\right)dx = \\frac\\pi{ab}\\left[\\tan^{-1}\\frac{bx}{a} - \\tan^{-1}\\frac{ax}{b}\\right]_1^k$$\n$$= \\frac{\\pi}{ab}\\left(\\tan^{-1}\\frac{bk}{a} - \\tan^{-1}\\frac{ak}{b} - \\tan^{-1}\\frac ba + \\tan^{-1}\\frac ab\\right).$$\nAs $k \\to \\infty$, $\\tan^{-1}\\frac{bk}{a} \\to \\frac\\pi2$ and $\\tan^{-1}\\frac{ak}{b} \\to \\frac\\pi2$ (as $a, b > 0$), so these cancel:\n$$\\lim_{k\\to\\infty}V_k = \\frac\\pi{ab}\\left(\\tan^{-1}\\frac ab - \\tan^{-1}\\frac ba\\right) = V,$$\nthe same expression as in (ii).",
+   "images": [
+    "assets/img/ext1-2012-bos/q13b.png"
+   ]
+  },
+  {
+   "ref": "Q13(c)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.5"
+   ],
+   "question": "A particle satisfies the displacement-time equation\n$$x = A\\cos^2\\left(\\frac{nt}{2}\\right) + B\\sin^2\\left(\\frac{nt}{2}\\right),$$\nwhere $A < B$.\n\nProve that the motion is simple harmonic.",
+   "answer": "Using $\\cos^2\\frac{nt}2 = \\frac{1 + \\cos nt}{2}$ and $\\sin^2\\frac{nt}2 = \\frac{1 - \\cos nt}{2}$:\n$$x = \\frac{A + B}{2} + \\frac{A - B}{2}\\cos nt.$$\nDifferentiating twice:\n$$\\dot x = -\\frac{n(A - B)}{2}\\sin nt, \\qquad \\ddot x = -n^2\\cdot\\frac{A - B}{2}\\cos nt = -n^2\\left(x - \\frac{A + B}{2}\\right).$$\nThis has the form $\\ddot x = -n^2(x - c)$, so the motion is simple harmonic, with centre $x = \\frac{A + B}{2}$.",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q13(c)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.4"
+   ],
+   "question": "A particle satisfies the displacement-time equation $x = A\\cos^2\\left(\\dfrac{nt}{2}\\right) + B\\sin^2\\left(\\dfrac{nt}{2}\\right)$, where $A < B$, and the motion is simple harmonic with centre $\\dfrac{A + B}{2}$.\n\nShow that $A \\leq x \\leq B$.",
+   "answer": "The amplitude is $\\frac{B - A}{2}$ and the centre is $\\frac{A + B}{2}$, so $x$ ranges between\n$$\\frac{A + B}{2} - \\frac{B - A}{2} = A \\quad\\text{and}\\quad \\frac{A + B}{2} + \\frac{B - A}{2} = B.$$\nHence $A \\leq x \\leq B$.",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q13(d)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.1"
+   ],
+   "question": "A point $A$ lies on the $y$ axis, 1 unit away from the origin in the positive direction. Another point $P$ lies on the line $y = x\\tan\\theta$, where $0^\\circ < \\theta < 90^\\circ$, and travels along the line with some speed $S$ m s$^{-1}$. Let $l$ be the distance from $P$ to the origin, and let $\\angle OAP = \\alpha$.\n\nProve that $l = \\dfrac{\\sin\\alpha}{\\cos(\\alpha - \\theta)}$.",
+   "answer": "In $\\triangle AOP$, $\\angle AOP = 90^\\circ - \\theta$ (between the $y$ axis and the line, which makes $\\theta$ with the $x$ axis), $\\angle OAP = \\alpha$, so\n$$\\angle APO = 180^\\circ - \\alpha - (90^\\circ - \\theta) = 90^\\circ - (\\alpha - \\theta).$$\nBy the sine rule, $\\frac{l}{\\sin\\alpha} = \\frac{OA}{\\sin\\angle APO} = \\frac{1}{\\sin\\left(90^\\circ - (\\alpha - \\theta)\\right)} = \\frac{1}{\\cos(\\alpha - \\theta)}$, so\n$$l = \\frac{\\sin\\alpha}{\\cos(\\alpha - \\theta)}.$$",
+   "images": [
+    "assets/img/ext1-2012-bos/q13d.png"
+   ]
+  },
+  {
+   "ref": "Q13(d)(ii)(1)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.2.1",
+    "12.5.2.2"
+   ],
+   "question": "A point $A$ lies on the $y$ axis, 1 unit from the origin. Another point $P$ lies on the line $y = x\\tan\\theta$, where $0^\\circ < \\theta < 90^\\circ$, and travels along the line with speed $S$ m s$^{-1}$. Let $l$ be the distance from $P$ to the origin, and let $\\angle OAP = \\alpha$, so that $l = \\dfrac{\\sin\\alpha}{\\cos(\\alpha - \\theta)}$. Let $\\dot\\alpha = \\dfrac{d\\alpha}{dt}$ and $\\ddot\\alpha = \\dfrac{d^2\\alpha}{dt^2}$.\n\nShow that when $\\alpha = 2\\theta$, $\\dot\\alpha = S\\cos\\theta$.",
+   "answer": "Differentiate $l$ with respect to $\\alpha$ using the quotient rule:\n$$\\frac{dl}{d\\alpha} = \\frac{\\cos\\alpha\\cos(\\alpha - \\theta) + \\sin\\alpha\\sin(\\alpha - \\theta)}{\\cos^2(\\alpha - \\theta)} = \\frac{\\cos\\left(\\alpha - (\\alpha - \\theta)\\right)}{\\cos^2(\\alpha - \\theta)} = \\frac{\\cos\\theta}{\\cos^2(\\alpha - \\theta)}.$$\nSince $P$ moves along the line with speed $S$, $\\frac{dl}{dt} = S$. By the chain rule,\n$$\\dot\\alpha = \\frac{d\\alpha}{dl}\\cdot\\frac{dl}{dt} = \\frac{\\cos^2(\\alpha - \\theta)}{\\cos\\theta}\\cdot S.$$\nWhen $\\alpha = 2\\theta$, $\\cos^2(\\alpha - \\theta) = \\cos^2\\theta$, so $\\dot\\alpha = \\frac{S\\cos^2\\theta}{\\cos\\theta} = S\\cos\\theta$.",
+   "images": [
+    "assets/img/ext1-2012-bos/q13d.png"
+   ]
+  },
+  {
+   "ref": "Q13(d)(ii)(2)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.2.1",
+    "12.5.2.2"
+   ],
+   "question": "A point $A$ lies on the $y$ axis, 1 unit from the origin. Another point $P$ lies on the line $y = x\\tan\\theta$, where $0^\\circ < \\theta < 90^\\circ$, and travels along the line with constant speed $S$ m s$^{-1}$. Let $l$ be the distance from $P$ to the origin, and let $\\angle OAP = \\alpha$, so that $l = \\dfrac{\\sin\\alpha}{\\cos(\\alpha - \\theta)}$ and $\\dot\\alpha = \\dfrac{S\\cos^2(\\alpha - \\theta)}{\\cos\\theta}$. Let $\\ddot\\alpha = \\dfrac{d^2\\alpha}{dt^2}$.\n\nShow that when $\\alpha = 2\\theta$, $\\ddot\\alpha = -\\dot\\alpha\\times S\\times l$.",
+   "answer": "Differentiate $\\dot\\alpha = \\frac{S}{\\cos\\theta}\\cos^2(\\alpha - \\theta)$ with respect to $t$ (with $S$ and $\\theta$ constant):\n$$\\ddot\\alpha = \\frac{S}{\\cos\\theta}\\cdot2\\cos(\\alpha - \\theta)\\cdot\\left(-\\sin(\\alpha - \\theta)\\right)\\dot\\alpha = -\\frac{2S\\dot\\alpha}{\\cos\\theta}\\sin(\\alpha - \\theta)\\cos(\\alpha - \\theta).$$\nWhen $\\alpha = 2\\theta$: $\\ddot\\alpha = -\\frac{2S\\dot\\alpha}{\\cos\\theta}\\sin\\theta\\cos\\theta = -2S\\dot\\alpha\\sin\\theta$.\n\nAlso, when $\\alpha = 2\\theta$, $l = \\frac{\\sin2\\theta}{\\cos\\theta} = 2\\sin\\theta$. Therefore\n$$\\ddot\\alpha = -\\dot\\alpha\\times S\\times(2\\sin\\theta) = -\\dot\\alpha\\times S\\times l.$$",
+   "images": [
+    "assets/img/ext1-2012-bos/q13d.png"
+   ]
+  },
+  {
+   "ref": "Q14(a)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.5.1.9"
+   ],
+   "question": "Let $k$, $m$ and $n$ be positive integers such that $n > m > k$.\n\nProve that\n$$\\binom m0\\binom{n - m}{k} + \\binom m1\\binom{n - m}{k - 1} + \\dots + \\binom mk\\binom{n - m}{0} = \\binom nk.$$",
+   "answer": "Consider the identity $(1 + x)^m(1 + x)^{n - m} = (1 + x)^n$ and compare the coefficients of $x^k$.\n\nOn the right, the coefficient of $x^k$ is $\\binom nk$.\n\nOn the left, $x^k$ arises by multiplying the $x^j$ term of $(1 + x)^m$, with coefficient $\\binom mj$, by the $x^{k - j}$ term of $(1 + x)^{n - m}$, with coefficient $\\binom{n - m}{k - j}$, for $j = 0, 1, \\dots, k$. So the coefficient is\n$$\\binom m0\\binom{n - m}{k} + \\binom m1\\binom{n - m}{k - 1} + \\dots + \\binom mk\\binom{n - m}{0}.$$\nEquating the two coefficients gives the result."
+  },
+  {
+   "ref": "Q14(a)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.1.10"
+   ],
+   "question": "Given that, for positive integers with $n \\geq m \\geq k$,\n$$\\sum_{j=0}^k\\binom mj\\binom{n - m}{k - j} = \\binom nk,$$\ndeduce that\n$$\\sum_{r=0}^n\\binom nr^2 = \\binom{2n}{n}.$$",
+   "answer": "Replace $n$ by $2n$, and $m$ and $k$ by $n$ (the identity holds for $n \\geq m \\geq k$, including $m = k$):\n$$\\sum_{j=0}^n\\binom nj\\binom{2n - n}{n - j} = \\binom{2n}n \\implies \\sum_{j=0}^n\\binom nj\\binom n{n - j} = \\binom{2n}n.$$\nSince $\\binom n{n - j} = \\binom nj$, this is\n$$\\sum_{r=0}^n\\binom nr^2 = \\binom{2n}n.$$"
+  },
+  {
+   "ref": "Q14(a)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "11.5.1.10"
+   ],
+   "question": "Given that $\\displaystyle\\sum_{r=0}^n\\binom nr^2 = \\binom{2n}n$, show that\n$$\\sum_{r=0}^nr\\binom nr^2 = \\frac n2\\binom{2n}n.$$",
+   "answer": "Replace $r$ by $n - r$ in the sum (the terms are summed in reverse order, and $\\binom n{n - r} = \\binom nr$):\n$$\\sum_{r=0}^nr\\binom nr^2 = \\sum_{r=0}^n(n - r)\\binom nr^2.$$\nAdding the two forms:\n$$2\\sum_{r=0}^nr\\binom nr^2 = \\sum_{r=0}^n\\left(r + (n - r)\\right)\\binom nr^2 = n\\sum_{r=0}^n\\binom nr^2 = n\\binom{2n}n.$$\nDividing by 2 gives $\\displaystyle\\sum_{r=0}^nr\\binom nr^2 = \\frac n2\\binom{2n}n$."
+  },
+  {
+   "ref": "Q14(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.6.7"
+   ],
+   "question": "A ball is projected from level ground with some initial velocity $V_0$ and angle $\\theta$. Upon landing, it bounces an infinite number of times.\n\nThe $n$th bounce has some new initial angle $\\alpha_n$, being the same acute angle at which it landed, and initial velocity $V_n$, where $n = 0, 1, 2, \\dots$. However, the velocity $V_n$ is given by the recurrence formula $V_n = kV_{n - 1}$, where $0 < k < 1$ and $n \\geq 1$.\n\nBriefly explain why $\\alpha_n = \\theta$ for all $n = 1, 2, 3, \\dots$",
+   "answer": "The path of a projectile over level ground is a parabola, symmetric about its highest point. So the ball lands at the same angle as its angle of projection. The first flight is projected at $\\theta$, so it lands at angle $\\theta$, and the ball rebounds at the same angle: $\\alpha_1 = \\theta$. By the same reasoning, the flight with angle $\\alpha_1$ lands at $\\alpha_1 = \\theta$, so $\\alpha_2 = \\theta$, and so on. Inductively, $\\alpha_n = \\theta$ for all $n$.",
+   "images": [
+    "assets/img/ext1-2012-bos/q14b.png"
+   ]
+  },
+  {
+   "ref": "Q14(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.6.7"
+   ],
+   "question": "A ball is projected from level ground with initial velocity $V_0$ at angle $\\theta$, and bounces an infinite number of times. Each bounce has the same angle $\\theta$, and initial velocity $V_n = kV_{n-1}$ where $0 < k < 1$. You may assume that the $n$th flight satisfies\n$$x = V_nt\\cos\\theta, \\qquad y = -\\frac12gt^2 + V_nt\\sin\\theta,$$\nwhere $g$ is the acceleration due to gravity and $t$ is time in seconds.\n\nLet $T_{V_0}$ be the total time taken to reach the limiting range $R$.\n\nShow that\n$$T_{V_0} = \\frac{2V_0\\sin\\theta}{g(1 - k)}.$$",
+   "answer": "The $n$th flight ends when $y = 0$, $t > 0$: $t\\left(-\\frac12gt + V_n\\sin\\theta\\right) = 0$, so the flight time is\n$$t_n = \\frac{2V_n\\sin\\theta}{g} = \\frac{2k^nV_0\\sin\\theta}{g}$$\nsince $V_n = k^nV_0$. The total time is the sum of an infinite geometric series with first term $\\frac{2V_0\\sin\\theta}{g}$ and ratio $k$, which converges as $0 < k < 1$:\n$$T_{V_0} = \\sum_{n=0}^\\infty\\frac{2k^nV_0\\sin\\theta}{g} = \\frac{2V_0\\sin\\theta}{g}\\cdot\\frac{1}{1 - k} = \\frac{2V_0\\sin\\theta}{g(1 - k)}.$$",
+   "images": [
+    "assets/img/ext1-2012-bos/q14b.png"
+   ]
+  },
+  {
+   "ref": "Q14(b)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.6.7"
+   ],
+   "question": "A ball is projected from level ground with initial velocity $V_0$ at angle $\\theta$, and bounces an infinite number of times. Each bounce has the same angle $\\theta$, and initial velocity $V_n = kV_{n-1}$ where $0 < k < 1$. The $n$th flight has duration $t_n = \\dfrac{2V_n\\sin\\theta}{g}$ and $x = V_nt\\cos\\theta$.\n\nProve that the total limiting range after infinite bounces is\n$$R = \\frac{V_0^2\\sin2\\theta}{g(1 - k^2)}.$$",
+   "answer": "The horizontal distance covered in the $n$th flight is\n$$x_n = V_nt_n\\cos\\theta = \\frac{2V_n^2\\sin\\theta\\cos\\theta}{g} = \\frac{V_n^2\\sin2\\theta}{g} = \\frac{k^{2n}V_0^2\\sin2\\theta}{g}.$$\nThe total is an infinite geometric series with first term $\\frac{V_0^2\\sin2\\theta}{g}$ and ratio $k^2$ (which satisfies $0 < k^2 < 1$):\n$$R = \\sum_{n=0}^\\infty\\frac{k^{2n}V_0^2\\sin2\\theta}{g} = \\frac{V_0^2\\sin2\\theta}{g(1 - k^2)}.$$",
+   "images": [
+    "assets/img/ext1-2012-bos/q14b.png"
+   ]
+  },
+  {
+   "ref": "Q14(b)(iv)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.2.6.7",
+    "12.2.6.8"
+   ],
+   "question": "A ball is projected from level ground with initial velocity $V_0$ at angle $\\theta$ and bounces infinitely often, with each bounce at the same angle $\\theta$ and speed multiplied by $k$ ($0 < k < 1$). The total time is $T_{V_0} = \\dfrac{2V_0\\sin\\theta}{g(1 - k)}$ and the limiting range is $R = \\dfrac{V_0^2\\sin2\\theta}{g(1 - k^2)}$.\n\nThe ball is now projected with the same initial angle $\\theta$, but with some velocity $V_R \\neq V_0$ such that when it lands, it lands with horizontal range $R$ in a single projection. Let $T_R$ be the time of flight for this single projection.\n\nShow that\n$$\\frac{T_R}{T_{V_0}} = \\sqrt{\\frac{1 - k}{1 + k}}.$$",
+   "answer": "For a single projection with speed $V_R$ at angle $\\theta$, the time of flight is $T_R = \\frac{2V_R\\sin\\theta}{g}$ and the range is $\\frac{V_R^2\\sin2\\theta}{g}$. Setting the range equal to $R$:\n$$\\frac{V_R^2\\sin2\\theta}{g} = \\frac{V_0^2\\sin2\\theta}{g(1 - k^2)} \\implies \\frac{V_R}{V_0} = \\frac{1}{\\sqrt{1 - k^2}}.$$\nThen\n$$\\frac{T_R}{T_{V_0}} = \\frac{2V_R\\sin\\theta/g}{2V_0\\sin\\theta/\\left(g(1 - k)\\right)} = \\frac{V_R}{V_0}(1 - k) = \\frac{1 - k}{\\sqrt{(1 - k)(1 + k)}} = \\sqrt{\\frac{1 - k}{1 + k}}.$$",
+   "images": [
+    "assets/img/ext1-2012-bos/q14b.png"
+   ]
+  },
+  {
+   "ref": "Q14(b)(v)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.6.7"
+   ],
+   "question": "A ball bounces infinitely often over level ground, reaching a limiting range $R$ in a total time $T_{V_0}$. If instead it is projected once, at the same angle, so that it lands at range $R$, the time of flight is $T_R$, and\n$$\\frac{T_R}{T_{V_0}} = \\sqrt{\\frac{1 - k}{1 + k}}, \\qquad 0 < k < 1.$$\n\nDeduce that for any $0 < k < 1$, we have $T_R < T_{V_0}$, and interpret this result physically.",
+   "answer": "For $0 < k < 1$: $0 < 1 - k < 1 + k$, so $0 < \\frac{1 - k}{1 + k} < 1$ and hence $0 < \\sqrt{\\frac{1 - k}{1 + k}} < 1$. Therefore $0 < \\frac{T_R}{T_{V_0}} < 1$, i.e. $T_R < T_{V_0}$.\n\nPhysically, it takes less time to get the ball to the position $R$ by projecting it there in one large flight than by bouncing it there with infinitely many smaller flights."
+  }
+ ]
+}
