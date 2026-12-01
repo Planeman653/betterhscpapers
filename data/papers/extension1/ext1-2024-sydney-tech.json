@@ -1,0 +1,510 @@
+{
+ "id": "ext1-2024-sydney-tech",
+ "course": "extension1",
+ "school": "Sydney Technical",
+ "year": 2024,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5338",
+  "title": "Sydney Tech 2024 w. sol"
+ },
+ "indexed": "2026-12-02",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q2",
+   "reason": "Not in 2024 syllabus: pigeonhole principle (minimum winning vote count)"
+  },
+  {
+   "ref": "Q3",
+   "reason": "Not in 2024 syllabus: classification of linear differential equations"
+  },
+  {
+   "ref": "Q13(d)(i)",
+   "reason": "Not in 2024 syllabus: sample proportions"
+  },
+  {
+   "ref": "Q13(d)(ii)",
+   "reason": "Not in 2024 syllabus: normal approximation for sample proportions"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.2.7",
+    "12.5.2.4"
+   ],
+   "question": "The temperature $T^\\circ$C of a cup of hot Milo at time $t$ seconds is modelled by Newton's law of cooling, $T(t)=21+64e^{-0.016t}$. What is the initial temperature of the cup of Milo?",
+   "answer": "$T(0)=21+64=85^\\circ$C.",
+   "options": [
+    "$-0.016^\\circ$C",
+    "$64^\\circ$C",
+    "$21^\\circ$C",
+    "$85^\\circ$C"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.1"
+   ],
+   "question": "The diagram shows the graphs $y=f(x)$ and $y=g(x)$. It is known that\n$$\\int_P^Sf(x)\\,dx=18,\\quad\\int_P^Sg(x)\\,dx=-5,\\quad\\int_P^Qg(x)\\,dx=2,\\quad\\int_Q^Rg(x)\\,dx=-9.$$\nWhat is the area between the curves $y=f(x)$ and $y=g(x)$ between $x=P$ and $x=S$?",
+   "answer": "$f(x)\\ge g(x)$ on $[P,S]$, so the area is $\\int_P^S(f-g)\\,dx=18-(-5)=23$ units².",
+   "options": [
+    "$13$ units²",
+    "$14$ units²",
+    "$21$ units²",
+    "$23$ units²"
+   ],
+   "correct": "D",
+   "images": [
+    "assets/img/ext1-2024-sydney-tech/q4.png"
+   ]
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.2.9",
+    "12.3.1.6"
+   ],
+   "question": "Which of the following is the value of $\\cos^{-1}(\\cos\\theta)$ given that $-\\frac\\pi2\\le\\theta\\le0$?",
+   "answer": "$\\cos\\theta=\\cos(-\\theta)$ and $-\\theta\\in[0,\\pi]$, so $\\cos^{-1}(\\cos\\theta)=-\\theta$.",
+   "options": [
+    "$\\theta-\\pi$",
+    "$\\pi-\\theta$",
+    "$\\theta$",
+    "$-\\theta$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.1.11"
+   ],
+   "question": "A group of $5$ Jets and $3$ Sharks is arranged in a circle. In how many ways can this be done if Tony and Riff, who are Jets, must be next to each other?",
+   "answer": "Treating Tony and Riff as one unit gives $7$ units round a circle: $6!$ ways, times $2!$ orders within the pair.",
+   "options": [
+    "$6!\\times2!$",
+    "$7!\\times2!$",
+    "$4!\\times3!\\times2!$",
+    "$4!\\times2!\\times2!$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.2.5",
+    "11.2.2.2"
+   ],
+   "question": "The polynomial $P(x)$ has a remainder of $5$ when divided by $x+1$, and $P(3)=13$. The remainder when $P(x)$ is divided by $x^2-2x-3$ is:",
+   "answer": "$P(x)=(x+1)(x-3)Q(x)+ax+b$ with $-a+b=5$ and $3a+b=13$, so $a=2$, $b=7$.",
+   "options": [
+    "$2x-3$",
+    "$7x-2$",
+    "$7x+2$",
+    "$2x+7$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.4.10"
+   ],
+   "question": "Let $\\mathbf{a}$ and $\\mathbf{b}$ be non-zero vectors and let the projection of $\\mathbf{a}$ onto $\\mathbf{b}$ be $\\mathbf{c}$. What is the projection of $10\\mathbf{a}$ onto $3\\mathbf{b}$?",
+   "answer": "$\\dfrac{10\\mathbf a\\cdot3\\mathbf b}{|3\\mathbf b|^2}\\,3\\mathbf b=10\\dfrac{\\mathbf a\\cdot\\mathbf b}{|\\mathbf b|^2}\\mathbf b=10\\mathbf c$: scaling the vector projected onto has no effect.",
+   "options": [
+    "$3\\mathbf{c}$",
+    "$3.\\dot3\\,\\mathbf{c}$",
+    "$10\\mathbf{c}$",
+    "$30\\mathbf{c}$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.2.1",
+    "11.1.1.2"
+   ],
+   "question": "Which statement is always true for real numbers $\\alpha$ and $\\beta$ where $-1\\le\\alpha<\\beta\\le1$?",
+   "answer": "Only $\\sin^{-1}x$ is increasing on the whole interval $[-1,1]$.",
+   "options": [
+    "$\\operatorname{cosec}\\alpha<\\operatorname{cosec}\\beta$",
+    "$\\sec\\alpha<\\sec\\beta$",
+    "$\\arccos\\alpha<\\arccos\\beta$",
+    "$\\sin^{-1}\\alpha<\\sin^{-1}\\beta$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.1.2.6",
+    "11.1.1.1"
+   ],
+   "question": "The graph of a function $y=f(x)$ is shown. For which of the following functions could the graph of its inverse relation meet the line $y=x$ at more than $2$ points?",
+   "answer": "Reflection in $y=x$ fixes points on that line, so we need $g(x)=x$ to have more than two solutions. $\\frac{1}{f(x)}$ has several branches (asymptotes at the three zeroes of $f$) and can meet $y=x$ four times; the other graphs meet it at most twice.",
+   "options": [
+    "$y=|f(x)|$",
+    "$y=\\sqrt{f(x)}$",
+    "$y=f(|x|)$",
+    "$y=\\dfrac{1}{f(x)}$"
+   ],
+   "correct": "D",
+   "images": [
+    "assets/img/ext1-2024-sydney-tech/q10.png"
+   ]
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.4.1.6"
+   ],
+   "question": "Differentiate $6\\tan^{-1}3x$.",
+   "answer": "$\\dfrac{d}{dx}\\,6\\tan^{-1}3x=6\\times\\dfrac{3}{1+9x^2}=\\dfrac{18}{1+9x^2}$."
+  },
+  {
+   "ref": "Q11(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.4.7"
+   ],
+   "question": "If $\\mathbf{u}=\\begin{pmatrix}3\\\\1\\end{pmatrix}$ and $\\mathbf{v}=\\begin{pmatrix}x\\\\-2\\end{pmatrix}$ are perpendicular, find the value of $x$.",
+   "answer": "$\\mathbf u\\cdot\\mathbf v=3x-2=0$, so $x=\\dfrac23$."
+  },
+  {
+   "ref": "Q11(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.2.4",
+    "12.3.1.6"
+   ],
+   "question": "Evaluate $\\sin\\left(2\\cos^{-1}\\frac35\\right)$ in exact form.",
+   "answer": "Let $\\theta=\\cos^{-1}\\frac35$, so $\\sin\\theta=\\frac45$. Then $\\sin2\\theta=2\\times\\frac45\\times\\frac35=\\dfrac{24}{25}$."
+  },
+  {
+   "ref": "Q11(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.1.8"
+   ],
+   "question": "In how many ways can the letters in the word CAESAREAN be arranged in a line?",
+   "answer": "There are $9$ letters with A repeated three times and E twice: $\\dfrac{9!}{3!\\,2!}=30\\,240$."
+  },
+  {
+   "ref": "Q11(e)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.3.4"
+   ],
+   "question": "Given that $\\alpha,\\beta,\\gamma$ are the zeroes of $P(x)=x^3+x^2-16x+20$, find the value of $\\alpha^2\\beta\\gamma+\\alpha\\beta^2\\gamma+\\alpha\\beta\\gamma^2$.",
+   "answer": "$\\alpha+\\beta+\\gamma=-1$ and $\\alpha\\beta\\gamma=-20$, so the expression $=\\alpha\\beta\\gamma(\\alpha+\\beta+\\gamma)=20$."
+  },
+  {
+   "ref": "Q11(e)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.3.4"
+   ],
+   "question": "Given that $\\alpha,\\beta,\\gamma$ are the zeroes of $P(x)=x^3+x^2-16x+20$, find the value of $\\alpha^2+\\beta^2+\\gamma^2$.",
+   "answer": "$\\alpha^2+\\beta^2+\\gamma^2=(\\alpha+\\beta+\\gamma)^2-2(\\alpha\\beta+\\beta\\gamma+\\gamma\\alpha)=(-1)^2-2(-16)=33$."
+  },
+  {
+   "ref": "Q11(f)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.4.11"
+   ],
+   "question": "Solve $y'=e^{3y}$, expressing $x$ as a function of $y$.",
+   "answer": "$\\dfrac{dx}{dy}=e^{-3y}$, so $x=-\\dfrac13e^{-3y}+C$."
+  },
+  {
+   "ref": "Q12(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.3.3"
+   ],
+   "question": "Solve $\\cos\\theta-\\sqrt3\\sin\\theta=1$ for $0\\le\\theta\\le2\\pi$.",
+   "answer": "$\\cos\\theta-\\sqrt3\\sin\\theta=2\\cos\\left(\\theta+\\frac\\pi3\\right)$, so $\\cos\\left(\\theta+\\frac\\pi3\\right)=\\frac12$.\n\n$\\theta+\\frac\\pi3=\\frac\\pi3,\\ \\frac{5\\pi}{3},\\ \\frac{7\\pi}{3}$, so $\\theta=0,\\ \\dfrac{4\\pi}{3},\\ 2\\pi$."
+  },
+  {
+   "ref": "Q12(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.2.2"
+   ],
+   "question": "Evaluate $\\displaystyle\\int_2^4\\frac{x+1}{\\sqrt{x-2}}\\,dx$ using the substitution $u=x-2$.",
+   "answer": "$du=dx$, $x+1=u+3$, and the limits become $0$ to $2$:\n$$\\int_0^2\\left(u^{1/2}+3u^{-1/2}\\right)du=\\left[\\tfrac23u^{3/2}+6u^{1/2}\\right]_0^2=\\frac{4\\sqrt2}{3}+6\\sqrt2=\\frac{22\\sqrt2}{3}.$$"
+  },
+  {
+   "ref": "Q12(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.3"
+   ],
+   "question": "Use mathematical induction to prove that $3^{2n}-2^{2n}$ is divisible by $5$ for all positive integers $n$.",
+   "answer": "**$n=1$:** $9-4=5$, divisible by $5$.\n\n**Assume** $3^{2k}-2^{2k}=5M$ for an integer $M$.\n\n**$n=k+1$:**\n$$3^{2k+2}-2^{2k+2}=9\\left(5M+2^{2k}\\right)-4\\cdot2^{2k}=5\\left(9M+2^{2k}\\right),$$\nwhich is divisible by $5$.\n\nHence by mathematical induction the statement is true for all positive integers $n$."
+  },
+  {
+   "ref": "Q12(d)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.3.6"
+   ],
+   "question": "$OABC$ is a parallelogram with $\\overrightarrow{OA}=\\mathbf{a}$ and $\\overrightarrow{OC}=\\mathbf{c}$. $CB$ is produced to $E$ so that $|\\overrightarrow{BE}|=|\\overrightarrow{OA}|$, and $OE$ meets $AB$ at $F$, as shown. Find an expression for $\\overrightarrow{OE}$ in terms of $\\mathbf a$ and $\\mathbf c$.",
+   "answer": "$\\overrightarrow{OE}=\\overrightarrow{OC}+\\overrightarrow{CB}+\\overrightarrow{BE}=\\mathbf c+\\mathbf a+\\mathbf a=2\\mathbf a+\\mathbf c$.",
+   "images": [
+    "assets/img/ext1-2024-sydney-tech/q12d.png"
+   ]
+  },
+  {
+   "ref": "Q12(d)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.4",
+    "12.2.3.6"
+   ],
+   "question": "$OABC$ is a parallelogram with $\\overrightarrow{OA}=\\mathbf{a}$ and $\\overrightarrow{OC}=\\mathbf{c}$. $CB$ is produced to $E$ so that $|\\overrightarrow{BE}|=|\\overrightarrow{OA}|$, and $OE$ meets $AB$ at $F$, as shown. Using $\\overrightarrow{OE}=2\\mathbf a+\\mathbf c$, show that $F$ is the midpoint of $OE$.",
+   "answer": "Since $F$ is on $OE$: $\\overrightarrow{OF}=\\lambda(2\\mathbf a+\\mathbf c)$.\n\nSince $F$ is on $AB$ and $\\overrightarrow{AB}=\\mathbf c$: $\\overrightarrow{OF}=\\mathbf a+\\mu\\mathbf c$.\n\n$\\mathbf a$ and $\\mathbf c$ are not parallel, so $2\\lambda=1$ and $\\lambda=\\mu=\\frac12$. Hence $\\overrightarrow{OF}=\\frac12\\overrightarrow{OE}$: $F$ is the midpoint of $OE$.",
+   "images": [
+    "assets/img/ext1-2024-sydney-tech/q12d.png"
+   ]
+  },
+  {
+   "ref": "Q12(e)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.13",
+    "12.5.4.5"
+   ],
+   "question": "Solve the differential equation $\\dfrac{dy}{dx}=3xy$, given that $\\dfrac{dy}{dx}=12$ when $x=2$.",
+   "answer": "$\\displaystyle\\int\\frac{dy}{y}=\\int3x\\,dx$, so $\\ln|y|=\\frac32x^2+c$.\n\nWhen $x=2$: $12=3(2)y$, so $y=2$. Then $\\ln2=6+c$, so $c=\\ln2-6$ and\n$$y=2e^{\\frac32x^2-6}.$$"
+  },
+  {
+   "ref": "Q13(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.4.2"
+   ],
+   "question": "Solve $\\dfrac{3x}{x-1}\\ge2$.",
+   "answer": "$x\\ne1$. Multiply by $(x-1)^2$:\n$$3x(x-1)\\ge2(x-1)^2\\ \\Rightarrow\\ (x-1)(x+2)\\ge0.$$\nHence $x\\le-2$ or $x>1$."
+  },
+  {
+   "ref": "Q13(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.2.6",
+    "12.6.2.9"
+   ],
+   "question": "The probability of contracting chicken pox after exposure is $0.85$ for an unvaccinated person and $0.18$ for a person who has had one dose of the vaccine. A group of $9$ students, none of whom has had chicken pox, are all exposed; $5$ have been vaccinated and $4$ have not. Find an expression for the probability that exactly $3$ of the $5$ vaccinated students contract chicken pox.",
+   "answer": "$\\dbinom53(0.18)^3(0.82)^2$."
+  },
+  {
+   "ref": "Q13(b)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.2.9"
+   ],
+   "question": "The probability of contracting chicken pox after exposure is $0.85$ for an unvaccinated person and $0.18$ for a person who has had one dose of the vaccine. A group of $9$ students, none of whom has had chicken pox, are all exposed; $5$ have been vaccinated and $4$ have not. Find the probability that exactly $3$ of the $5$ vaccinated students and all of the unvaccinated students contract chicken pox, correct to $2$ decimal places.",
+   "answer": "$\\dbinom53(0.18)^3(0.82)^2\\times(0.85)^4\\approx0.02$."
+  },
+  {
+   "ref": "Q13(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.4.1.16",
+    "11.4.1.15"
+   ],
+   "question": "Given that ${}^{n+1}C_{k+1}={}^nC_k+{}^nC_{k+1}$ for all integers $1\\le k+1\\le n$, find a possible set of values of $n$ and $r$ such that $${}^{2025}C_{1940}+{}^{2024}C_{83}+{}^{2024}C_{84}={}^nC_r.$$",
+   "answer": "${}^{2024}C_{83}+{}^{2024}C_{84}={}^{2025}C_{84}$, and by symmetry ${}^{2025}C_{1940}={}^{2025}C_{85}$.\n\nSo the sum is ${}^{2025}C_{84}+{}^{2025}C_{85}={}^{2026}C_{85}$. Hence $n=2026$, $r=85$ (or $r=1941$)."
+  },
+  {
+   "ref": "Q13(e)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.3"
+   ],
+   "question": "A pot plant self-watering system is formed by rotating the parabola $y=9x^2$ about the $y$-axis between $y=0$ and $y=D$. The point $(r,D)$ lies on the parabola. Show that the volume of water at depth $D$ is $V=\\dfrac92\\pi r^4$.",
+   "answer": "$$V=\\pi\\int_0^Dx^2\\,dy=\\pi\\int_0^D\\frac y9\\,dy=\\frac{\\pi D^2}{18}.$$\nSince $D=9r^2$, $V=\\dfrac{81\\pi r^4}{18}=\\dfrac92\\pi r^4$.",
+   "images": [
+    "assets/img/ext1-2024-sydney-tech/q13e.png"
+   ]
+  },
+  {
+   "ref": "Q13(e)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.2"
+   ],
+   "question": "A pot plant self-watering system is formed by rotating the parabola $y=9x^2$ about the $y$-axis between $y=0$ and $y=D$. The point $(r,D)$ lies on the parabola. Water seeps into the soil. The volume of water when its upper surface has radius $r$ cm is $V=\\frac92\\pi r^4$ cm³. Given $\\dfrac{dr}{dt}=-0.5$ cm per day, find the rate of change of the volume when the radius is $4$ cm.",
+   "answer": "$\\dfrac{dV}{dt}=\\dfrac{dV}{dr}\\cdot\\dfrac{dr}{dt}=18\\pi r^3\\times(-0.5)$. At $r=4$: $\\dfrac{dV}{dt}=-576\\pi$ cm³/day.",
+   "images": [
+    "assets/img/ext1-2024-sydney-tech/q13e.png"
+   ]
+  },
+  {
+   "ref": "Q14(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.4",
+    "12.4.1.2"
+   ],
+   "question": "Find $\\displaystyle\\int\\sin5x\\cos4x\\,dx$.",
+   "answer": "$\\sin5x\\cos4x=\\frac12(\\sin9x+\\sin x)$, so\n$$\\int\\sin5x\\cos4x\\,dx=-\\frac{\\cos9x}{18}-\\frac{\\cos x}{2}+C.$$",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q14(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.6"
+   ],
+   "question": "Consider $f(x)=\\arccos(2x-1)-2\\arccos\\sqrt x+3$ for $0\\le x\\le1$. Show that $f'(x)=0$ for $0<x<1$.",
+   "answer": "$$f'(x)=\\frac{-2}{\\sqrt{1-(2x-1)^2}}+\\frac{2}{\\sqrt{1-x}}\\cdot\\frac{1}{2\\sqrt x}=\\frac{-2}{2\\sqrt{x-x^2}}+\\frac{1}{\\sqrt{x-x^2}}=0.$$"
+  },
+  {
+   "ref": "Q14(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.2.12",
+    "12.3.1.6"
+   ],
+   "question": "Consider $f(x)=\\arccos(2x-1)-2\\arccos\\sqrt x+3$ for $0\\le x\\le1$. Given that $f'(x)=0$ on this interval, sketch the graph of $y=f(x)$.",
+   "answer": "$f$ is constant. $f(0)=\\pi-\\pi+3=3$, so the graph is the horizontal segment $y=3$ from $(0,3)$ to $(1,3)$, both endpoints included.",
+   "answer_images": [
+    "assets/img/ext1-2024-sydney-tech/a14bii.png"
+   ]
+  },
+  {
+   "ref": "Q14(c)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.1"
+   ],
+   "question": "Consider the monic polynomial $P(x)=x^{m+1}-(m+1)x+m$, where $m$ is a positive integer. Show that $P(x)$ has a double zero at $x=1$.",
+   "answer": "$P(1)=1-(m+1)+m=0$ and $P'(x)=(m+1)x^m-(m+1)$ gives $P'(1)=0$. Also $P''(1)=m(m+1)\\ne0$, so $x=1$ is a zero of multiplicity exactly $2$."
+  },
+  {
+   "ref": "Q14(c)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.3"
+   ],
+   "question": "Consider the monic polynomial $P(x)=x^{m+1}-(m+1)x+m$, where $m$ is a positive integer. By considering $P'(x)$, show that $P(x)\\ge0$ for all $x\\ge0$.",
+   "answer": "$P'(x)=(m+1)(x^m-1)$ is negative for $0\\le x<1$ and positive for $x>1$. So on $x\\ge0$ the minimum value of $P$ is at $x=1$, where $P(1)=0$. Hence $P(x)\\ge0$."
+  },
+  {
+   "ref": "Q14(d)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.1.18",
+    "11.5.1.8"
+   ],
+   "question": "In how many ways can $n$ students be placed in two distinct rooms so that neither room is empty? Give your answer in simplest form.",
+   "answer": "Each student has $2$ choices, giving $2^n$ placements. Removing the $2$ with an empty room gives $2^n-2$."
+  },
+  {
+   "ref": "Q14(d)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.4.1.18"
+   ],
+   "question": "In how many ways can five students be placed in three distinct rooms so that no room is empty?",
+   "answer": "Room sizes are $3,1,1$ or $2,2,1$ in some order.\n\n- $3,1,1$: $3\\times\\dbinom53\\times2=60$\n- $2,2,1$: $3\\times\\dbinom52\\dbinom32=90$\n\nTotal $=150$."
+  },
+  {
+   "ref": "Q14(e)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.3",
+    "12.4.1.4"
+   ],
+   "question": "The table shows some values of a strictly increasing differentiable function $f(x)$ and its derivative.\n\n| $x$ | $-1$ | $0$ |\n|---|---|---|\n| $f(x)$ | $-6$ | $-1$ |\n| $f'(x)$ | $4$ | $3$ |\n\nFind the gradient of the tangent to $y=f^{-1}(x)$ at $x=-1$.",
+   "answer": "Since $f(0)=-1$, $f^{-1}(-1)=0$. Then $\\left(f^{-1}\\right)'(-1)=\\dfrac{1}{f'(0)}=\\dfrac13$."
+  }
+ ]
+}
