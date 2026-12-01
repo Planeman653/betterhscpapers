@@ -1,0 +1,493 @@
+{
+ "id": "ext1-2020-bos",
+ "course": "extension1",
+ "school": "Bored of Studies",
+ "year": 2020,
+ "type": "Trial",
+ "indexed": "2026-12-01",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q10",
+   "reason": "Normal approximation to the binomial is not in the 2024 syllabus"
+  },
+  {
+   "ref": "Q11(c)",
+   "reason": "Improper integral using the standard normal density is not in the 2024 syllabus"
+  },
+  {
+   "ref": "Q12(b)",
+   "reason": "Continuous random variables and cumulative distribution functions are not in the 2024 syllabus"
+  },
+  {
+   "ref": "Q12(c)",
+   "reason": "Pigeonhole principle is not in the 2024 syllabus"
+  },
+  {
+   "ref": "Q14(a)",
+   "reason": "Chebyshev-type inequality, variance of discrete random variables and the law of large numbers for sample proportions are not in the 2024 syllabus"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.4.9",
+    "12.5.4.4"
+   ],
+   "question": "Which of the following differential equations best represents the following direction field?",
+   "answer": "**C.** The field shows slopes that depend only on $x$, are positive and approach $0$ as $x \\to \\pm\\infty$, with the steepest slope at $x = 0$. Only $e^{-x^2}$ has this behaviour: $\\cos x$ is periodic and changes sign, $1 - x^2$ becomes very negative and $\\ln(x^2+e)$ grows without bound.",
+   "options": [
+    "$\\dfrac{dy}{dx} = \\cos x$",
+    "$\\dfrac{dy}{dx} = 1 - x^2$",
+    "$\\dfrac{dy}{dx} = e^{-x^2}$",
+    "$\\dfrac{dy}{dx} = \\ln(x^2 + e)$"
+   ],
+   "correct": "C",
+   "images": [
+    "assets/img/ext1-2020-bos/q1.png"
+   ]
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.4.6"
+   ],
+   "question": "What is the angle between the vectors $\\begin{pmatrix}9\\\\-2\\end{pmatrix}$ and $\\begin{pmatrix}7\\\\6\\end{pmatrix}$?",
+   "answer": "**C.** $\\cos\\theta = \\dfrac{63 - 12}{\\sqrt{85}\\sqrt{85}} = \\dfrac{51}{85} = 0.6$, so $\\theta = \\cos^{-1}(0.6)$. Then $\\sin\\theta = \\sqrt{1 - 0.36} = 0.8$, so $\\theta = \\sin^{-1}(0.8)$ (as $\\theta$ is acute).",
+   "options": [
+    "$\\sin^{-1}(0.08)$",
+    "$\\cos^{-1}(0.08)$",
+    "$\\sin^{-1}(0.8)$",
+    "$\\cos^{-1}(0.8)$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.1.9",
+    "11.2.1.10"
+   ],
+   "question": "A monic cubic polynomial $P(x)$ has a maximum turning point located at the origin.\n\nWhich quadrant does the other turning point lie in?",
+   "answer": "**D.** A maximum at the origin means $P(x) = x^2(x - \\alpha)$ for some constant $\\alpha$. As the leading coefficient is positive, the maximum occurs at a smaller $x$ than the minimum, so the minimum has $x > 0$. The minimum cannot be higher than the maximum (which is at $y = 0$), so $y < 0$. The other turning point is in the 4th quadrant.",
+   "options": [
+    "1st quadrant",
+    "2nd quadrant",
+    "3rd quadrant",
+    "4th quadrant"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.6",
+    "12.5.4.4"
+   ],
+   "question": "Which of the following graphs represents a solution to the differential equation below?\n$$\\frac{dy}{dx} = 1 + y^2$$",
+   "answer": "**D.** Since $y^2 \\geq 0$, $\\frac{dy}{dx} \\geq 1$ always, so every solution is strictly increasing with gradient at least $1$. This rules out (A) (turning point) and (B) (turning point). The gradient is smallest where $y = 0$ (equal to $1$) and larger elsewhere, so (D), which steepens away from the origin, fits and (C), which flattens, does not.",
+   "options": [
+    "Graph (A)",
+    "Graph (B)",
+    "Graph (C)",
+    "Graph (D)"
+   ],
+   "correct": "D",
+   "images": [
+    "assets/img/ext1-2020-bos/q4.png"
+   ]
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.2.1",
+    "11.2.1.10"
+   ],
+   "question": "Let $P(x) = x^2 + ax + b$ for some non-zero real values $a$ and $b$. Suppose that\n$$\\int\\frac{dx}{P(x)} = K\\tan^{-1}(Ax + B) + C$$\nfor some real constants $A$, $B$, $C$ and $K$.\n\nWhich of the following must always be true?",
+   "answer": "**C.** The reciprocal of a quadratic integrates to an inverse tangent only when the quadratic has no real roots, so the discriminant is negative: $a^2 - 4b < 0$, i.e. $b > \\frac{a^2}{4}$. As $a \\neq 0$, $a^2 > 0$, so $b > 0$ is necessary. The sign of $a$ is not determined.",
+   "options": [
+    "$a > 0$",
+    "$a < 0$",
+    "$b > 0$",
+    "$b < 0$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.3.7",
+    "12.2.2.6"
+   ],
+   "question": "An object is subject to two forces. One force acts in the direction of $\\underset{\\sim}{j}$ with a magnitude of $1$ newton. The other force acts in the direction of $\\sqrt3\\underset{\\sim}{i} - \\underset{\\sim}{j}$ with a magnitude of $4$ newtons.\n\nWhat is the magnitude of the total force on the object, in newtons?",
+   "answer": "**B.** The unit vector in the direction of $\\sqrt3\\underset{\\sim}{i} - \\underset{\\sim}{j}$ is $\\frac{\\sqrt3}{2}\\underset{\\sim}{i} - \\frac12\\underset{\\sim}{j}$. The net force is $\\underset{\\sim}{j} + 4\\left(\\frac{\\sqrt3}{2}\\underset{\\sim}{i} - \\frac12\\underset{\\sim}{j}\\right) = 2\\sqrt3\\underset{\\sim}{i} - \\underset{\\sim}{j}$, with magnitude $\\sqrt{(2\\sqrt3)^2 + 1^2} = \\sqrt{13}$.",
+   "options": [
+    "$\\sqrt3$",
+    "$\\sqrt{13}$",
+    "$3$",
+    "$5$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.1.9",
+    "11.1.1.1"
+   ],
+   "question": "A curve in the $x$-$y$ plane is represented by the graph of $y = \\dfrac{P(x)}{Q(x)}$ where $P(x)$ is a cubic polynomial and $Q(x)$ is a quadratic polynomial. $P(x)$ and $Q(x)$ have no common factors.\n\nWhat is the minimum number of asymptotes that this curve can have?",
+   "answer": "**B.** By polynomial division, $\\frac{P(x)}{Q(x)} = A(x) + \\frac{R(x)}{Q(x)}$ where $A(x)$ is a polynomial of degree $1$ (the quotient of a cubic by a quadratic) and $\\deg R < 2$. The line $y = A(x)$ is always an oblique asymptote. So there is always at least one asymptote, and one is possible when $Q$ has no real roots (no vertical asymptotes).",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.4.3",
+    "11.1.4.2"
+   ],
+   "question": "What is the solution set to $|x - 3| \\geq \\dfrac{1}{x - 1}$?",
+   "answer": "**D.** If $x < 1$ then $|x - 3| > 0 > \\frac{1}{x-1}$, so every $x < 1$ is in the solution set. Only option (D) contains all $x < 1$.",
+   "options": [
+    "$\\{x < -2,\\ x = \\sqrt2 - 2,\\ x > 1\\}$",
+    "$\\{x > 1,\\ x = -2,\\ x \\leq -2 - \\sqrt2\\}$",
+    "$\\{x \\leq -1,\\ x = \\sqrt2 - 2,\\ x \\geq 2\\}$",
+    "$\\{x < 1,\\ x = 2,\\ x \\geq 2 + \\sqrt2\\}$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.5.8",
+    "12.2.5.3"
+   ],
+   "question": "A particle moves along a number plane at time $t$ according to the displacement vector $\\underset{\\sim}{r} = (t\\sin t)\\underset{\\sim}{i} - (t\\cos t)\\underset{\\sim}{j}$. The particle is initially at the origin. Let $\\theta$ be the acute angle at which the path of the particle first crosses the $x$-axis after leaving the origin.\n\nWhat is the value of $\\theta$?",
+   "answer": "**C.** For $0 < t < \\frac\\pi2$ the $y$-value $-t\\cos t$ is negative, and it first returns to $0$ at $t = \\frac\\pi2$. The angle at which the path crosses the $x$-axis is given by $\\tan\\theta = \\left|\\frac{\\dot y}{\\dot x}\\right|$, where $\\dot x = \\sin t + t\\cos t$ and $\\dot y = -\\cos t + t\\sin t$. At $t = \\frac\\pi2$, $\\dot x = 1$ and $\\dot y = \\frac\\pi2$, so $\\tan\\theta = \\frac\\pi2$ and $\\theta = \\tan^{-1}\\frac\\pi2$.",
+   "options": [
+    "$\\dfrac\\pi2$",
+    "$\\pi$",
+    "$\\tan^{-1}\\dfrac\\pi2$",
+    "$\\tan^{-1}\\pi$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.4",
+    "12.4.1.2"
+   ],
+   "question": "Evaluate $\\displaystyle\\int\\cos^24x\\cos^2x\\,dx$.",
+   "answer": "Use $\\cos^2\\theta = \\frac{1 + \\cos2\\theta}{2}$ and then convert the product of cosines into a sum:\n$$\\int\\frac{1 + \\cos8x}{2}\\cdot\\frac{1 + \\cos2x}{2}\\,dx = \\frac14\\int\\left(1 + \\cos2x\\cos8x + \\cos2x + \\cos8x\\right)dx$$\n$$= \\frac14\\int\\left(1 + \\frac{\\cos10x + \\cos6x}{2} + \\cos2x + \\cos8x\\right)dx = \\frac14\\left(x + \\frac{\\sin10x}{20} + \\frac{\\sin6x}{12} + \\frac{\\sin2x}{2} + \\frac{\\sin8x}{8}\\right) + c.$$",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q11(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.6.7",
+    "12.2.6.8"
+   ],
+   "question": "A particle is launched from the ground with speed $V$ at an angle of projection of $\\theta$. Let $g$ be the acceleration due to gravity. The equations of motion at time $t$ are\n$$x = Vt\\cos\\theta, \\qquad y = Vt\\sin\\theta - \\frac{gt^2}{2}. \\quad\\text{(Do NOT prove this)}$$\nLet $D$ be the distance between the particle and its initial launch point.\n\nShow that if $D$ increases throughout the particle's entire trajectory then $\\sin^2\\theta < \\dfrac89$.",
+   "answer": "$$D^2 = x^2 + y^2 = V^2t^2\\cos^2\\theta + \\left(Vt\\sin\\theta - \\frac{gt^2}{2}\\right)^2 = V^2t^2 - gVt^3\\sin\\theta + \\frac{g^2t^4}{4}.$$\nDifferentiating, $\\frac{d(D^2)}{dt} = 2V^2t - 3gVt^2\\sin\\theta + g^2t^3$, and since $\\frac{d(D^2)}{dt} = 2D\\frac{dD}{dt}$,\n$$\\frac{dD}{dt} = \\frac{t\\left(g^2t^2 - 3gVt\\sin\\theta + 2V^2\\right)}{2D}.$$\n$D$ is increasing for all $t > 0$ if $g^2t^2 - 3gVt\\sin\\theta + 2V^2 > 0$ for all $t > 0$. This quadratic in $t$ has positive leading coefficient $g^2$, so it needs a negative discriminant:\n$$\\Delta = 9g^2V^2\\sin^2\\theta - 8g^2V^2 = g^2V^2(9\\sin^2\\theta - 8) < 0 \\implies \\sin^2\\theta < \\frac89.$$"
+  },
+  {
+   "ref": "Q11(d)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.15",
+    "12.5.4.16"
+   ],
+   "question": "A model which approximates the spread of a virus in a population over time can be described by the differential equation\n$$\\frac{dI}{dt} = \\frac{\\beta SI}{N} - \\gamma I$$\nwhere\n- $I$ is the number of infected people which varies over time $t$\n- $S$ is the number of non-infected people which varies over time $t$\n- $N$ is the total constant population where $N = S + I$\n- $\\beta$ and $\\gamma$ are positive constants and $\\beta \\neq \\gamma$.\n\nShow that\n$$\\frac{dt}{dI} = \\frac{1}{\\beta - \\gamma}\\left(\\frac1I + \\frac{\\beta}{N(\\beta-\\gamma) - \\beta I}\\right).$$",
+   "answer": "Substitute $S = N - I$:\n$$\\frac{dI}{dt} = \\frac{\\beta I(N-I) - \\gamma NI}{N} = \\frac{I\\left((\\beta-\\gamma)N - \\beta I\\right)}{N},$$\nso\n$$\\frac{dt}{dI} = \\frac{N}{I\\left((\\beta-\\gamma)N - \\beta I\\right)} = \\frac{1}{\\beta-\\gamma}\\cdot\\frac{(\\beta-\\gamma)N - \\beta I + \\beta I}{I\\left((\\beta-\\gamma)N - \\beta I\\right)} = \\frac{1}{\\beta-\\gamma}\\left(\\frac1I + \\frac{\\beta}{N(\\beta-\\gamma) - \\beta I}\\right).$$"
+  },
+  {
+   "ref": "Q11(d)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.4.15",
+    "12.5.4.11"
+   ],
+   "question": "For the virus model $\\dfrac{dI}{dt} = \\dfrac{\\beta SI}{N} - \\gamma I$ with $S = N - I$, where $\\dfrac{dt}{dI} = \\dfrac{1}{\\beta-\\gamma}\\left(\\dfrac1I + \\dfrac{\\beta}{N(\\beta-\\gamma) - \\beta I}\\right)$, use integration to show that the general solution is given by\n$$I = \\frac{N(\\beta-\\gamma)}{\\beta + Ae^{-(\\beta-\\gamma)t}}$$\nwhere $A$ is some constant.",
+   "answer": "Integrating with respect to $I$:\n$$t = \\frac{1}{\\beta-\\gamma}\\left[\\ln I - \\ln\\left(N(\\beta-\\gamma) - \\beta I\\right)\\right] + c,$$\nso\n$$(\\beta-\\gamma)(t - c) = \\ln\\frac{I}{N(\\beta-\\gamma) - \\beta I} \\implies e^{-(\\beta-\\gamma)(t-c)} = \\frac{N(\\beta-\\gamma) - \\beta I}{I}.$$\nThen $\\beta + e^{(\\beta-\\gamma)c}e^{-(\\beta-\\gamma)t} = \\frac{N(\\beta-\\gamma)}{I}$, and with $A = e^{(\\beta-\\gamma)c}$,\n$$I = \\frac{N(\\beta-\\gamma)}{\\beta + Ae^{-(\\beta-\\gamma)t}}.$$"
+  },
+  {
+   "ref": "Q11(d)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.14",
+    "12.5.4.15"
+   ],
+   "question": "For the virus model with general solution $I = \\dfrac{N(\\beta-\\gamma)}{\\beta + Ae^{-(\\beta-\\gamma)t}}$, on two separate sets of axes, sketch the graphs of the number of infected people $I$ over time for the two separate cases when $\\beta > \\gamma$ and $\\beta < \\gamma$. Indicate any intercepts and asymptotes in terms of $A$, $N$, $\\beta$ and $\\gamma$.",
+   "answer": "Let $k = \\beta - \\gamma$. The $I$-intercept is $I(0) = \\frac{N(\\beta-\\gamma)}{\\beta + A}$.\n\n- **$\\beta > \\gamma$ ($k > 0$):** as $t \\to \\infty$, $e^{-kt} \\to 0$ so $I \\to \\frac{N(\\beta-\\gamma)}{\\beta}$. $I$ increases from $\\frac{N(\\beta-\\gamma)}{\\beta+A}$ towards the horizontal asymptote $I = \\frac{N(\\beta-\\gamma)}{\\beta}$.\n- **$\\beta < \\gamma$ ($k < 0$):** as $t \\to \\infty$, $e^{-kt} \\to \\infty$ so $I \\to 0$. $I$ decreases from $\\frac{N(\\beta-\\gamma)}{\\beta+A}$ towards the asymptote $I = 0$.",
+   "answer_images": [
+    "assets/img/ext1-2020-bos/a11diii.png"
+   ]
+  },
+  {
+   "ref": "Q11(d)(iv)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.4.16",
+    "12.5.4.15"
+   ],
+   "question": "For the virus model with $I = \\dfrac{N(\\beta-\\gamma)}{\\beta + Ae^{-(\\beta-\\gamma)t}}$ (where $\\beta$ and $\\gamma$ are positive constants), explain the physical significance of the ratio $\\dfrac\\beta\\gamma$ with regards to how it affects the number of infected people in the population over time.",
+   "answer": "When $\\frac\\beta\\gamma > 1$ (i.e. $\\beta > \\gamma$), the number of infections increases and levels off at a long-term infected number $\\frac{N(\\beta-\\gamma)}{\\beta}$. When $\\frac\\beta\\gamma < 1$ (i.e. $\\beta < \\gamma$), the number of infections decreases towards zero. So $\\frac\\beta\\gamma$ (the reproductive number of the virus) determines whether the virus persists in the population or dies out."
+  },
+  {
+   "ref": "Q12(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.2",
+    "12.5.2.1"
+   ],
+   "question": "Two resistors $A$ and $B$ in circuit are connected in parallel such that their effective resistance $R_E$ is given by\n$$\\frac{1}{R_E} = \\frac{1}{R_A} + \\frac{1}{R_B}$$\nwhere $R_A$ and $R_B$ are the resistances of $A$ and $B$ respectively. Suppose that the resistance of $A$ is increasing at a constant rate of $1$ ohm per minute and the resistance of $B$ is decreasing at a constant rate of $1$ ohm per minute.\n\nShow that the rate of change of the effective resistance (in ohms per minute) is given by\n$$\\frac{dR_E}{dt} = R_E\\left(\\frac{1}{R_A} - \\frac{1}{R_B}\\right).$$",
+   "answer": "Differentiate with respect to $t$, using the chain rule: $-\\frac{1}{R_E^2}\\frac{dR_E}{dt} = -\\frac{1}{R_A^2}\\frac{dR_A}{dt} - \\frac{1}{R_B^2}\\frac{dR_B}{dt}$. With $\\frac{dR_A}{dt} = 1$ and $\\frac{dR_B}{dt} = -1$,\n$$-\\frac{1}{R_E^2}\\frac{dR_E}{dt} = -\\frac{1}{R_A^2} + \\frac{1}{R_B^2} \\implies \\frac{dR_E}{dt} = R_E^2\\left(\\frac{1}{R_A^2} - \\frac{1}{R_B^2}\\right) = R_E^2\\left(\\frac1{R_A} + \\frac1{R_B}\\right)\\left(\\frac1{R_A} - \\frac1{R_B}\\right).$$\nSince $\\frac{1}{R_A} + \\frac{1}{R_B} = \\frac{1}{R_E}$, $\\frac{dR_E}{dt} = R_E\\left(\\frac{1}{R_A} - \\frac{1}{R_B}\\right)$."
+  },
+  {
+   "ref": "Q12(d)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.3.2",
+    "11.3.2.4"
+   ],
+   "question": "Show that\n$$\\frac{\\sin1^\\circ + \\sin2^\\circ + \\sin3^\\circ + \\cdots + \\sin44^\\circ}{\\cos1^\\circ + \\cos2^\\circ + \\cos3^\\circ + \\cdots + \\cos44^\\circ} = \\sqrt2 - 1.$$",
+   "answer": "Use $\\sin\\theta + \\cos\\theta = \\sqrt2\\cos(45^\\circ - \\theta)$. Let $N$ and $D$ be the numerator and denominator. Then\n$$N + D = \\sum_{k=1}^{44}(\\sin k^\\circ + \\cos k^\\circ) = \\sqrt2\\sum_{k=1}^{44}\\cos(45^\\circ - k^\\circ) = \\sqrt2\\left(\\cos44^\\circ + \\cos43^\\circ + \\cdots + \\cos1^\\circ\\right) = \\sqrt2D.$$\nSo $N = (\\sqrt2 - 1)D$ and $\\dfrac ND = \\sqrt2 - 1$."
+  },
+  {
+   "ref": "Q12(e)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.6",
+    "12.2.2.9"
+   ],
+   "question": "Consider the distinct points $A$ and $B$ on the $x$-$y$ plane with position vectors $\\underset{\\sim}{a}$ and $\\underset{\\sim}{b}$ respectively. Let $P$ be a point that lies strictly within the interval $AB$ such that\n$$\\frac{AP}{BP} = \\frac{1-\\mu}{\\mu},$$\nfor some $0 < \\mu < 1$.\n\nShow that the position vector of the point $P$ is represented by $\\underset{\\sim}{p} = \\mu\\underset{\\sim}{a} + (1-\\mu)\\underset{\\sim}{b}$.",
+   "answer": "$\\overrightarrow{AP}$ and $\\overrightarrow{AB}$ point in the same direction, and since $\\frac{AP}{BP} = \\frac{1-\\mu}{\\mu}$, $AP = (1-\\mu)AB$. So\n$$\\underset{\\sim}{p} - \\underset{\\sim}{a} = (1-\\mu)\\left(\\underset{\\sim}{b} - \\underset{\\sim}{a}\\right) \\implies \\underset{\\sim}{p} = \\mu\\underset{\\sim}{a} + (1-\\mu)\\underset{\\sim}{b}.$$"
+  },
+  {
+   "ref": "Q12(e)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.2.3.6",
+    "12.2.3.4"
+   ],
+   "question": "Consider the distinct points $A$ and $B$ on the $x$-$y$ plane with position vectors $\\underset{\\sim}{a}$ and $\\underset{\\sim}{b}$, and a point $P$ strictly within the interval $AB$ with position vector $\\underset{\\sim}{p} = \\mu\\underset{\\sim}{a} + (1-\\mu)\\underset{\\sim}{b}$ for some $0 < \\mu < 1$.\n\nLet two other distinct points $C$ and $D$ lie in the plane with position vectors $\\underset{\\sim}{c}$ and $\\underset{\\sim}{d}$ respectively. Suppose that no three points of $A$, $B$, $C$ and $D$ are collinear and the intervals $AB$ and $CD$ have a point of intersection.\n\nUsing this result, show that there exist some non-zero real numbers $\\lambda_1$, $\\lambda_2$, $\\lambda_3$ and $\\lambda_4$ such that\n$$\\lambda_1\\underset{\\sim}{a} + \\lambda_2\\underset{\\sim}{b} + \\lambda_3\\underset{\\sim}{c} + \\lambda_4\\underset{\\sim}{d} = \\underset{\\sim}{0},$$\nwhere $\\lambda_1 + \\lambda_2 + \\lambda_3 + \\lambda_4 = 0$ and $\\underset{\\sim}{0} = 0\\underset{\\sim}{i} + 0\\underset{\\sim}{j}$.",
+   "answer": "Let $P$ be the point where $AB$ and $CD$ intersect. Since no three of the points are collinear, $P$ lies strictly inside both intervals, so there are $\\mu, \\nu \\in (0, 1)$ with\n$$\\underset{\\sim}{p} = \\mu\\underset{\\sim}{a} + (1-\\mu)\\underset{\\sim}{b}, \\qquad \\underset{\\sim}{p} = \\nu\\underset{\\sim}{c} + (1-\\nu)\\underset{\\sim}{d}.$$\nSubtracting, $\\mu\\underset{\\sim}{a} + (1-\\mu)\\underset{\\sim}{b} - \\nu\\underset{\\sim}{c} - (1-\\nu)\\underset{\\sim}{d} = \\underset{\\sim}{0}$. Let $\\lambda_1 = \\mu$, $\\lambda_2 = 1-\\mu$, $\\lambda_3 = -\\nu$, $\\lambda_4 = -(1-\\nu)$. These are all non-zero (as $0 < \\mu, \\nu < 1$) and\n$$\\lambda_1 + \\lambda_2 + \\lambda_3 + \\lambda_4 = \\mu + 1 - \\mu - \\nu - (1-\\nu) = 0.$$"
+  },
+  {
+   "ref": "Q12(f)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.4.1.5"
+   ],
+   "question": "Suppose that the trigonometric equation $a\\sin4\\theta + b\\cos4\\theta = c$ has distinct solutions $\\theta_1$, $\\theta_2$, $\\theta_3$ and $\\theta_4$ for non-zero constants $a$, $b$ and $c$. Define\n$$S = \\tan\\theta_1 + \\tan\\theta_2 + \\tan\\theta_3 + \\tan\\theta_4$$\n$$T = \\tan\\theta_2\\tan\\theta_3\\tan\\theta_4 + \\tan\\theta_1\\tan\\theta_3\\tan\\theta_4 + \\tan\\theta_1\\tan\\theta_2\\tan\\theta_4 + \\tan\\theta_1\\tan\\theta_2\\tan\\theta_3.$$\nShow that $S + T = 0$.",
+   "answer": "Let $t = \\tan\\theta$. Using $\\sin4\\theta = 2\\sin2\\theta\\cos2\\theta$, $\\cos4\\theta = 2\\cos^22\\theta - 1$, and the $t$-formulas $\\sin2\\theta = \\frac{2t}{1+t^2}$, $\\cos2\\theta = \\frac{1-t^2}{1+t^2}$:\n$$2a\\left(\\frac{2t}{1+t^2}\\right)\\left(\\frac{1-t^2}{1+t^2}\\right) + b\\left(2\\left(\\frac{1-t^2}{1+t^2}\\right)^2 - 1\\right) = c.$$\nMultiplying by $(1+t^2)^2$: $4at(1-t^2) + 2b(1-t^2)^2 - b(1+t^2)^2 = c(1+t^2)^2$, which simplifies to\n$$(b - c)t^4 - 4at^3 - 2(3b + c)t^2 + 4at + (b - c) = 0.$$\nThis quartic has roots $\\tan\\theta_1, \\ldots, \\tan\\theta_4$. By the sum and product relations of roots, $S = \\frac{4a}{b-c}$ and $T = -\\frac{4a}{b-c}$ (the sum of the products of three roots is $-\\frac{4a}{b-c}$). Hence $S + T = 0$.",
+   "course": "extension2"
+  },
+  {
+   "ref": "Q13(a)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.7",
+    "12.4.1.5"
+   ],
+   "question": "Let $f(x) = \\tan^{-1}x$ and $g(x) = \\dfrac{x}{x^2+1}$.\n\nShow that $f'(x) > g'(x)$ for the domain $x > 0$.",
+   "answer": "$f'(x) = \\frac{1}{x^2+1}$ and, by the quotient rule, $g'(x) = \\frac{(x^2+1) - 2x^2}{(x^2+1)^2} = \\frac{1-x^2}{(x^2+1)^2}$. Then\n$$f'(x) - g'(x) = \\frac{x^2 + 1 - 1 + x^2}{(x^2+1)^2} = \\frac{2x^2}{(x^2+1)^2} > 0 \\quad\\text{for } x > 0.$$"
+  },
+  {
+   "ref": "Q13(a)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.7",
+    "11.1.4.1"
+   ],
+   "question": "Let $f(x) = \\tan^{-1}x$ and $g(x) = \\dfrac{x}{x^2+1}$, where $f'(x) > g'(x)$ for $x > 0$.\n\nHence, show that $\\dfrac{\\sqrt{\\tan^{-1}x}}{x} > \\dfrac{1}{\\sqrt{x(x^2+1)}}$ for the domain $x > 0$.",
+   "answer": "$f(0) = g(0) = 0$ and $f'(x) > g'(x)$ for $x > 0$, so $f(x) > g(x)$ for $x > 0$: $\\tan^{-1}x > \\frac{x}{x^2+1}$. Both sides are positive, so taking square roots (an increasing function) preserves the inequality:\n$$\\sqrt{\\tan^{-1}x} > \\sqrt{\\frac{x}{x^2+1}} \\implies \\frac{\\sqrt{\\tan^{-1}x}}{x} > \\frac{1}{\\sqrt{x(x^2+1)}}.$$\n(dividing both sides by $x > 0$ and using $\\frac{\\sqrt x}{x\\sqrt{x^2+1}} = \\frac{1}{\\sqrt{x(x^2+1)}}$)."
+  },
+  {
+   "ref": "Q13(a)(iii)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.4.1.7",
+    "12.3.2.3"
+   ],
+   "question": "Using calculus to investigate the behaviour of each of the curves, sketch\n$$y = \\frac{1}{\\sqrt{x(x^2+1)}} \\quad\\text{and}\\quad y = \\frac{\\sqrt{\\tan^{-1}x}}{x}$$\non the same set of axes.",
+   "answer": "Take $x > 0$ throughout.\n\n**$y = \\frac{1}{\\sqrt{x(x^2+1)}}$:** $\\frac{dy}{dx} = -\\frac12(x^3+x)^{-3/2}(3x^2+1) = -\\frac{3x^2+1}{2(x^3+x)^{3/2}} < 0$, so it is decreasing. As $x \\to 0^+$, $y \\to \\infty$ and as $x \\to \\infty$, $y \\to 0$.\n\n**$y = \\frac{\\sqrt{\\tan^{-1}x}}{x}$:**\n$$\\frac{dy}{dx} = \\frac{x - 2(1+x^2)\\tan^{-1}x}{2x^2(1+x^2)\\sqrt{\\tan^{-1}x}}.$$\nFrom part (ii), $\\frac{(1+x^2)\\tan^{-1}x}{x} > 1$, so $2(1+x^2)\\tan^{-1}x > 2x$ and $x - 2(1+x^2)\\tan^{-1}x < -x < 0$. The denominator is positive, so the curve is decreasing. As $x \\to \\infty$, $y \\to 0$ (since $\\tan^{-1}x \\to \\frac\\pi2$), and as $x \\to 0^+$, $y \\to \\infty$ (as it lies above the first curve by part (ii)).\n\nBoth curves are decreasing from $+\\infty$ to $0$, with $y = \\frac{\\sqrt{\\tan^{-1}x}}{x}$ always above $y = \\frac{1}{\\sqrt{x(x^2+1)}}$.",
+   "answer_images": [
+    "assets/img/ext1-2020-bos/a13aiii.png"
+   ]
+  },
+  {
+   "ref": "Q13(a)(iv)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.3.4",
+    "12.4.1.7"
+   ],
+   "question": "The region bounded by the curves $y = \\dfrac{1}{\\sqrt{x(x^2+1)}}$ and $y = \\dfrac{\\sqrt{\\tan^{-1}x}}{x}$ over the domain $[1, \\sqrt3]$ is rotated about the $x$-axis to form a solid of revolution. Find the volume of this solid.",
+   "answer": "$$V = \\pi\\int_1^{\\sqrt3}\\left[\\left(\\frac{\\sqrt{\\tan^{-1}x}}{x}\\right)^2 - \\left(\\frac{1}{\\sqrt{x(x^2+1)}}\\right)^2\\right]dx = \\pi\\int_1^{\\sqrt3}\\left(\\frac{\\tan^{-1}x}{x^2} - \\frac{1}{x(x^2+1)}\\right)dx.$$\nSince $\\frac{d}{dx}\\left(\\frac1x\\right) = -\\frac{1}{x^2}$ and $\\frac{d}{dx}(\\tan^{-1}x) = \\frac{1}{x^2+1}$, the integrand is $\\frac{d}{dx}\\left(-\\frac{\\tan^{-1}x}{x}\\right)$ (as $\\frac{d}{dx}\\left(-\\frac{\\tan^{-1}x}{x}\\right) = \\frac{\\tan^{-1}x}{x^2} - \\frac{1}{x(x^2+1)}$). So\n$$V = \\pi\\left[-\\frac{\\tan^{-1}x}{x}\\right]_1^{\\sqrt3} = \\pi\\left(\\frac\\pi4 - \\frac{\\pi}{3\\sqrt3}\\right) = \\pi^2\\left(\\frac14 - \\frac{1}{3\\sqrt3}\\right)\\text{ cubic units}.$$"
+  },
+  {
+   "ref": "Q13(b)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.1.1.1",
+    "11.2.3.2"
+   ],
+   "question": "Let $a$, $b$, $p$ and $q$ be real constants and let $x_n$ be a sequence defined by the following relation for integers $n \\geq 2$.\n$$x_n = ax_{n-1} + bx_{n-2},$$\nwhere $x_1 = p$ and $x_0 = q$.\n\nProve by mathematical induction for integers $n \\geq 0$\n$$\\alpha^n(p - \\beta q) = x_{n+1} - \\beta x_n$$\nwhere $\\alpha$ and $\\beta$ are the real roots of the equation $x^2 = ax + b$ and $\\alpha \\neq \\beta$.",
+   "answer": "**$n = 0$:** LHS $= p - \\beta q$; RHS $= x_1 - \\beta x_0 = p - \\beta q$. True.\n\n**Inductive step:** assume $\\alpha^k(p - \\beta q) = x_{k+1} - \\beta x_k$. Since $\\alpha, \\beta$ are the roots of $x^2 - ax - b = 0$, $\\alpha + \\beta = a$ and $\\alpha\\beta = -b$. Then\n$$\\alpha^{k+1}(p - \\beta q) = \\alpha\\left(x_{k+1} - \\beta x_k\\right) = \\alpha x_{k+1} - \\alpha\\beta x_k = (a - \\beta)x_{k+1} + bx_k = ax_{k+1} + bx_k - \\beta x_{k+1} = x_{k+2} - \\beta x_{k+1}.$$\nThis is the statement for $n = k+1$. By mathematical induction it is true for all integers $n \\geq 0$."
+  },
+  {
+   "ref": "Q13(b)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.1.1.1",
+    "11.2.3.2"
+   ],
+   "question": "Let $x_n = ax_{n-1} + bx_{n-2}$ with $x_1 = p$, $x_0 = q$, where $\\alpha$ and $\\beta$ are the distinct real roots of $x^2 = ax + b$, and $\\alpha^n(p - \\beta q) = x_{n+1} - \\beta x_n$.\n\nHence, show that\n$$x_n = \\frac{(\\alpha^n - \\beta^n)p + (\\alpha^{n-1} - \\beta^{n-1})bq}{\\alpha - \\beta}.$$",
+   "answer": "The roots are interchangeable in the result of part (i), so also $\\beta^n(p - \\alpha q) = x_{n+1} - \\alpha x_n$. Subtracting the two results:\n$$\\alpha^n(p - \\beta q) - \\beta^n(p - \\alpha q) = (\\alpha - \\beta)x_n \\implies (\\alpha - \\beta)x_n = (\\alpha^n - \\beta^n)p + \\left(\\alpha\\beta^n - \\alpha^n\\beta\\right)q.$$\nSince $\\alpha\\beta = -b$, $\\alpha\\beta^n - \\alpha^n\\beta = \\alpha\\beta\\left(\\beta^{n-1} - \\alpha^{n-1}\\right) = b\\left(\\alpha^{n-1} - \\beta^{n-1}\\right)$. Hence\n$$x_n = \\frac{(\\alpha^n - \\beta^n)p + (\\alpha^{n-1} - \\beta^{n-1})bq}{\\alpha - \\beta}.$$"
+  },
+  {
+   "ref": "Q14(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.4.1.11",
+    "11.4.1.18"
+   ],
+   "question": "Consider a polyhedron which has $n$ faces and is assigned a distinct colour to each face. Define a \"colouring\" as a specific arrangement of colours on the faces of the solid. Any rotations of a solid with this specific arrangement are considered the same \"colouring\".\n\nFind the total number of colourings for a cube.",
+   "answer": "There are $6!$ ways to colour the 6 faces, but this overcounts since rotations of the cube give the same colouring. Fix one face on top: there are $6$ choices for which face is on top, and the cube can then be rotated about the vertical axis in $4$ ways. So each colouring is counted $6 \\times 4 = 24$ times. The number of colourings is\n$$\\frac{6!}{6\\times4} = 30.$$"
+  },
+  {
+   "ref": "Q14(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.4.1.11",
+    "11.4.1.18"
+   ],
+   "question": "Consider a polyhedron which has $n$ faces and is assigned a distinct colour to each face. Define a \"colouring\" as a specific arrangement of colours on the faces of the solid. Any rotations of a solid with this specific arrangement are considered the same \"colouring\".\n\nFind the total number of colourings for a regular octahedron. For reference, a diagram of a regular octahedron is provided below. All 8 faces are equilateral triangles, and all 12 edges are equal in length.",
+   "answer": "There are $8!$ ways to colour the 8 faces. Fix a reference vertex at the top: there are $6$ choices of vertex to place on top, and the octahedron can then be rotated about the vertical axis in $4$ ways (the 4 faces meeting at the top vertex). Each colouring is counted $6 \\times 4 = 24$ times, so the number of colourings is\n$$\\frac{8!}{6\\times4} = 1680.$$",
+   "images": [
+    "assets/img/ext1-2020-bos/q14b.png"
+   ]
+  },
+  {
+   "ref": "Q14(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.1.18"
+   ],
+   "question": "Leonardo is in St. Peter's Basilica and encounters a staircase consisting of $n$ stairs. He is able to \"step\" up one stair at a time, or \"lunge\" up two stairs at a time. Let $\\psi(n)$ be the number of ways Leonardo can ascend an $n$-stair staircase.\n\nExplain why $\\psi(n) = \\psi(n-1) + \\psi(n-2)$ for $n \\geq 3$.",
+   "answer": "Consider the last move. Every path that reaches stair $n-1$ can only finish with a \"step\", giving $\\psi(n-1)$ ways. Every path that reaches stair $n-2$ can finish with a \"lunge\" (two \"steps\" would pass through stair $n-1$, which is already counted), giving $\\psi(n-2)$ ways. These cases are disjoint and cover every path, so $\\psi(n) = \\psi(n-1) + \\psi(n-2)$."
+  },
+  {
+   "ref": "Q14(c)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.1"
+   ],
+   "question": "Leonardo ascends an $n$-stair staircase by \"step\" (one stair) or \"lunge\" (two stairs), and $\\psi(n) = \\psi(n-1) + \\psi(n-2)$ for $n \\geq 3$, where $\\psi(n)$ is the number of ways.\n\nThe Fibonacci sequence $F_k$ is defined by the following relation $F_k = F_{k-1} + F_{k-2}$, where $F_0 = 0$ and $F_1 = 1$.\n\nShow that $\\psi(n) = F_{n+1}$.",
+   "answer": "$\\psi(1) = 1$ (one step) and $\\psi(2) = 2$ (two steps, or one lunge). From the definition, $F_2 = 1 + 0 = 1$ and $F_3 = 1 + 1 = 2$, so $\\psi(1) = F_2$ and $\\psi(2) = F_3$. Since $\\psi(n)$ and $F_{n+1}$ satisfy the same recurrence ($\\psi(n) = \\psi(n-1)+\\psi(n-2)$ and $F_{n+1} = F_n + F_{n-1}$) and agree for $n = 1, 2$, $\\psi(n) = F_{n+1}$ for all $n \\geq 1$."
+  },
+  {
+   "ref": "Q14(c)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.4.1.17",
+    "11.4.1.18"
+   ],
+   "question": "Leonardo ascends an $n$-stair staircase by \"step\" (one stair) or \"lunge\" (two stairs). He wishes to lunge exactly $k$ times, where $k$ is an integer satisfying $0 \\leq k \\leq \\frac n2$ for even $n$, and $0 \\leq k \\leq \\frac{n-1}{2}$ for odd $n$.\n\nFind the number of ways he can do this for a fixed value of $k$.",
+   "answer": "$k$ lunges cover $2k$ stairs, so the remaining $n - 2k$ stairs are covered by \"steps\". A path is an arrangement of $n - 2k$ steps and $k$ lunges, which is $n - k$ moves in total. The number of arrangements is\n$$\\frac{(n-k)!}{(n-2k)!\\,k!} = \\binom{n-k}{k}.$$"
+  },
+  {
+   "ref": "Q14(c)(iv)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.4.1.18",
+    "11.4.1.17"
+   ],
+   "question": "Using $\\psi(n) = F_{n+1}$ and the fact that the number of ways to ascend $n$ stairs with exactly $k$ lunges is $\\dbinom{n-k}{k}$, deduce that\n$$F_{n+1} = \\begin{cases}\\dbinom n0 + \\dbinom{n-1}{1} + \\dbinom{n-2}{2} + \\cdots + \\dbinom{\\frac n2}{\\frac n2}, & n \\text{ even}\\\\[3mm] \\dbinom n0 + \\dbinom{n-1}{1} + \\dbinom{n-2}{2} + \\cdots + \\dbinom{\\frac{n+1}{2}}{\\frac{n-1}{2}}, & n \\text{ odd}\\end{cases}$$",
+   "answer": "Every way of ascending the staircase has some number $k$ of lunges, so summing over all possible $k$ gives $\\psi(n)$.\n\nFor even $n$, $k$ runs from $0$ to $\\frac n2$:\n$$\\psi(n) = \\binom n0 + \\binom{n-1}{1} + \\binom{n-2}{2} + \\cdots + \\binom{n - \\frac n2}{\\frac n2} = \\binom n0 + \\binom{n-1}{1} + \\cdots + \\binom{\\frac n2}{\\frac n2}.$$\nFor odd $n$, $k$ runs from $0$ to $\\frac{n-1}{2}$, and the last term is $\\binom{n - \\frac{n-1}{2}}{\\frac{n-1}{2}} = \\binom{\\frac{n+1}{2}}{\\frac{n-1}{2}}$. Since $\\psi(n) = F_{n+1}$, the result follows."
+  }
+ ]
+}
