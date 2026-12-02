@@ -23,7 +23,7 @@
     sel: new Set(),                       // selected dot point ids (all selected by default)
     diff: new Set([1, 2, 3, 4, 5]),
     kinds: new Set(["mc", "written"]),
-    papers: new Set(),                    // selected paper ids (all selected by default)
+    papers: new Set(),                    // UNselected paper ids (empty = every paper ticked)
     search: "",
     sort: "syllabus",
     group: "subtopic",
@@ -142,7 +142,7 @@
   function passesNonTopic(q) {
     if (!S.diff.has(q.difficulty)) return false;
     if (!S.kinds.has(q.kind)) return false;
-    if (S.papers.size && !S.papers.has(q.paper)) return false;
+    if (S.papers.has(q.paper)) return false;
     if (S.search) for (const w of S.search.split(/\s+/)) if (w && !q._text.includes(w)) return false;
     return true;
   }
@@ -235,8 +235,12 @@
     const papers = Object.values(S.data.papers).sort((a, b) => b.year - a.year || a.school.localeCompare(b.school));
     const counts = {};
     for (const q of S.data.questions) counts[q.paper] = (counts[q.paper] || 0) + 1;
+    const isBos = (p) => /bored of studies/i.test(p.school);
+    const bos = papers.filter(isBos);
+    const rows = papers.filter((p) => !isBos(p));
+    const bosRow = bos.length ? `<label class="switch" style="font-size:13.5px;margin:3px 0"><input type="checkbox" data-paper-group="bos" data-ids="${bos.map((p) => p.id).join(",")}" ${bos.every((p) => !S.papers.has(p.id)) ? "checked" : ""}> Bored of Studies trials <span class="cnt" style="color:var(--faint)">${bos.reduce((n, p) => n + (counts[p.id] || 0), 0)}</span></label>` : "";
     document.getElementById("papers").innerHTML = papers.length
-      ? papers.map((p) => `<label class="switch" style="font-size:13.5px;margin:3px 0"><input type="checkbox" data-paper="${p.id}" ${S.papers.has(p.id) ? "checked" : ""}> ${esc(p.label)}${p.course !== COURSE ? ` <span class="cnt">(${esc(shortCourse(p.course))} paper)</span>` : ""} <span class="cnt" style="color:var(--faint)">${counts[p.id] || 0}</span></label>`).join("")
+      ? bosRow + rows.map((p) => `<label class="switch" style="font-size:13.5px;margin:3px 0"><input type="checkbox" data-paper="${p.id}" ${!S.papers.has(p.id) ? "checked" : ""}> ${esc(p.label)}${p.course !== COURSE ? ` <span class="cnt">(${esc(shortCourse(p.course))} paper)</span>` : ""} <span class="cnt" style="color:var(--faint)">${counts[p.id] || 0}</span></label>`).join("")
       : `<span class="cnt">None yet</span>`;
   }
   const shortCourse = (c) => ({ standard2: "Std 2", advanced: "Adv", extension1: "Ext 1", extension2: "Ext 2", physics: "Physics", chemistry: "Chemistry", biology: "Biology" }[c] || c);
@@ -663,7 +667,11 @@
       else if (t.dataset.group) { for (const id of dpsUnder(t.dataset.group)) t.checked ? S.sel.add(id) : S.sel.delete(id); refresh(true); }
     });
     $("tree").addEventListener("click", (e) => { if (e.target.matches("summary input")) e.stopPropagation(); }, true);
-    $("papers").addEventListener("change", (e) => { const id = e.target.dataset.paper; if (!id) return; e.target.checked ? S.papers.add(id) : S.papers.delete(id); refresh(true); });
+    $("papers").addEventListener("change", (e) => {
+      const g = e.target.dataset.paperGroup;
+      if (g) { for (const id of e.target.dataset.ids.split(",")) e.target.checked ? S.papers.delete(id) : S.papers.add(id); refresh(true); return; }
+      const id = e.target.dataset.paper; if (!id) return; e.target.checked ? S.papers.delete(id) : S.papers.add(id); refresh(true);
+    });
     $("questions").addEventListener("click", (e) => {
       const pv = e.target.closest("[data-prev]");
       if (pv) { const id = pv.dataset.prev; S.prevOpen.has(id) ? S.prevOpen.delete(id) : S.prevOpen.add(id); rerenderQ(id); return; }
