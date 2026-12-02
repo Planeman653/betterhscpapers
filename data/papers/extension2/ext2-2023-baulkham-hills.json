@@ -1,0 +1,703 @@
+{
+ "id": "ext2-2023-baulkham-hills",
+ "course": "extension2",
+ "school": "Baulkham Hills",
+ "year": 2023,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5348",
+  "title": "Baulkham Hills 2023 w. sol"
+ },
+ "indexed": "2026-12-03",
+ "answers": "worked",
+ "dropped": [],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.1.1"
+   ],
+   "question": "If $\\overrightarrow{AB}=\\begin{pmatrix}1\\\\2\\\\2\\end{pmatrix}$ and $B$ is at $(3,4,3)$, how far is $A$ from the origin?",
+   "answer": "$\\overrightarrow{OA}=\\overrightarrow{OB}-\\overrightarrow{AB}=(3,4,3)-(1,2,2)=(2,2,1)$, so $|OA|=\\sqrt{4+4+1}=3$.",
+   "options": [
+    "$\\sqrt7$",
+    "$3$",
+    "$4\\sqrt3$",
+    "$6$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.2.2",
+    "12.1.1.6"
+   ],
+   "question": "Only one of these statements is FALSE. Which statement is FALSE?",
+   "answer": "Use a counterexample: let $x=-3,\\ y=2$. Then $x^2-y^2=9-4=5>0$ but $x-y=-5<0$, so D is false. (B is true since $x=2$ gives $9+16=25$.)",
+   "options": [
+    "If $x$ is odd, $x^2$ is also odd",
+    "$\\exists x\\in\\mathbb{R},\\ 3^x+4^x=5^x$",
+    "$5^{2n}-1$ is divisible by $8$ for all positive integers $n$",
+    "$\\forall x,y\\in\\mathbb{R}$, if $x^2-y^2>0$ then $x-y>0$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.13"
+   ],
+   "question": "Which expression is equivalent to $\\displaystyle\\int 3\\sqrt{x}\\,\\ln x\\,dx$ ?",
+   "answer": "By parts with $u=\\ln x$, $v'=3x^{1/2}$: $\\int 3\\sqrt x\\ln x\\,dx=2x^{3/2}\\ln x-\\int 2x^{1/2}dx=2x^{3/2}\\ln x-\\tfrac43x^{3/2}+C=2x\\sqrt x\\left(\\ln x-\\tfrac23\\right)+C$.",
+   "options": [
+    "$2x\\sqrt{x}\\left(\\ln x-\\dfrac23\\right)+C$",
+    "$2x\\sqrt{x}\\left(\\ln x+\\dfrac23\\right)+C$",
+    "$\\dfrac{1}{\\sqrt x}\\left(\\dfrac32\\ln x-1\\right)+C$",
+    "$\\dfrac{1}{\\sqrt x}\\left(\\dfrac32\\ln x+1\\right)+C$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.9"
+   ],
+   "question": "Which expression is equivalent to $\\displaystyle\\int\\frac{1}{x^2+6x+25}\\,dx$ ?",
+   "answer": "Complete the square: $x^2+6x+25=(x+3)^2+4^2$, so the integral is $\\dfrac14\\tan^{-1}\\dfrac{x+3}{4}+C$.",
+   "options": [
+    "$\\dfrac14\\tan^{-1}\\left(\\dfrac{x+3}{4}\\right)+C$",
+    "$\\dfrac{1}{x+3}\\ln\\left(x^2+6x+25\\right)+C$",
+    "$\\tan^{-1}\\left(\\dfrac{x+3}{4}\\right)+C$",
+    "$\\ln\\left(x^2+6x+25\\right)+C$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.1.1"
+   ],
+   "question": "The velocity of a body moving in a straight line is given by $v=f(x)$ where $x$ metres is the displacement relative to the origin and $v$ is the velocity in metres per second. What is the acceleration of the body in metres per second squared?",
+   "answer": "$a=v\\dfrac{dv}{dx}=f(x)\\,f'(x)$.",
+   "options": [
+    "$f'(x)$",
+    "$f'(v)$",
+    "$xf'(x)$",
+    "$f(x)f'(x)$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.2.1"
+   ],
+   "question": "The points $P$, $Q$ and $R$ have position vectors $\\overrightarrow{OP}=\\begin{pmatrix}4\\\\2\\\\-3\\end{pmatrix}$, $\\overrightarrow{OQ}=\\begin{pmatrix}6\\\\3\\\\-1\\end{pmatrix}$ and $\\overrightarrow{OR}=\\begin{pmatrix}5\\\\1\\\\0\\end{pmatrix}$. What is the size of $\\angle QPR$, correct to the nearest degree?",
+   "answer": "$\\overrightarrow{PQ}=(2,1,2)$, $\\overrightarrow{PR}=(1,-1,3)$. $\\cos\\theta=\\dfrac{2-1+6}{\\sqrt9\\sqrt{11}}=\\dfrac{7}{3\\sqrt{11}}$, so $\\theta\\approx45^\\circ$.",
+   "options": [
+    "$25^\\circ$",
+    "$42^\\circ$",
+    "$45^\\circ$",
+    "$49^\\circ$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.7",
+    "12.3.4.5"
+   ],
+   "question": "If the cube roots of unity are $1$, $\\omega$ and $\\omega^2$, then what are the roots of the equation $(x-1)^3+8=0$?",
+   "answer": "$(x-1)^3=-8$. The cube roots of $-8$ are $-2,\\,-2\\omega,\\,-2\\omega^2$, so $x-1=-2,-2\\omega,-2\\omega^2$ and $x=-1,\\ 1-2\\omega,\\ 1-2\\omega^2$.",
+   "options": [
+    "$-1,\\ -1+2\\omega,\\ -1-2\\omega^2$",
+    "$-1,\\ -1,\\ -1$",
+    "$-1,\\ 1-2\\omega,\\ 1-2\\omega^2$",
+    "$-1,\\ 1+2\\omega,\\ 1+2\\omega^2$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.3"
+   ],
+   "question": "Two bodies of masses $m_1$ and $m_2$ are connected by a light inextensible string and pass over a smooth pulley. If the mass $m_1$ is coming down, what is the acceleration of the mass $m_2$?",
+   "answer": "$m_1a=m_1g-T$ and $m_2a=T-m_2g$. Adding: $(m_1+m_2)a=(m_1-m_2)g$, so $a=\\dfrac{g(m_1-m_2)}{m_1+m_2}$.",
+   "options": [
+    "$\\dfrac{g(m_1+m_2)}{m_1-m_2}$",
+    "$\\dfrac{g(m_1-m_2)}{m_1+m_2}$",
+    "$\\dfrac{g\\,m_1m_2}{m_1-m_2}$",
+    "$\\dfrac{g\\,m_1m_2}{m_1+m_2}$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.1.8",
+    "12.3.1.10"
+   ],
+   "question": "For how many values of $x$ is $\\sin x+i\\cos 2x$ conjugate to $\\cos x-i\\sin 2x$?",
+   "answer": "The conjugate of $\\sin x+i\\cos2x$ is $\\sin x-i\\cos 2x$. Equating real and imaginary parts: $\\sin x=\\cos x$ and $\\cos2x=\\sin2x$, i.e. $\\tan x=1$ and $\\tan 2x=1$. But if $\\tan x=1$ then $\\tan2x=\\dfrac{2\\tan x}{1-\\tan^2x}$ is undefined, so no $x$ satisfies both.",
+   "options": [
+    "No value of $x$",
+    "Only 1 value of $x$",
+    "Two values of $x$",
+    "An infinite number of values of $x$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.5.3",
+    "12.3.5.5"
+   ],
+   "question": "The area of the region enclosed by the curve $z\\overline{z}+a(z+\\overline{z})+a=0$ is $2\\pi$ square units. If $a^2-7a+10=0$, what is the area, in square units, of the region enclosed by $z\\overline{z}+2a(z+\\overline{z})+a=0$?",
+   "answer": "With $z=x+iy$: $x^2+y^2+2ax+a=0\\Rightarrow (x+a)^2+y^2=a^2-a$. Area $=\\pi(a^2-a)=2\\pi$ gives $a^2-a-2=0$, so $a=2$ or $-1$. Also $a^2-7a+10=0$ gives $a=2$ or $5$, so $a=2$. The second curve is $(x+2a)^2+y^2=4a^2-a=14$, with area $14\\pi$.",
+   "options": [
+    "$4\\pi$",
+    "$10\\pi$",
+    "$14\\pi$",
+    "$22\\pi$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.10"
+   ],
+   "question": "Find $\\displaystyle\\int\\frac{x^2}{x^2+1}\\,dx$.",
+   "answer": "$\\dfrac{x^2}{x^2+1}=\\dfrac{(x^2+1)-1}{x^2+1}=1-\\dfrac{1}{x^2+1}$, so $\\displaystyle\\int\\frac{x^2}{x^2+1}dx=x-\\tan^{-1}x+C$."
+  },
+  {
+   "ref": "Q11(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.3.1.13"
+   ],
+   "question": "Let $z=\\dfrac{1-7i}{3+4i}$. Express $z$ in the form $a+ib$.",
+   "answer": "$z=\\dfrac{(1-7i)(3-4i)}{(3+4i)(3-4i)}=\\dfrac{3-4i-21i+28i^2}{25}=\\dfrac{-25-25i}{25}=-1-i$."
+  },
+  {
+   "ref": "Q11(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.2.3",
+    "12.3.2.5"
+   ],
+   "question": "Let $z=\\dfrac{1-7i}{3+4i}=-1-i$. Find $\\operatorname{Arg}\\left(z^2\\right)$.",
+   "answer": "$z^2=(-1-i)^2=1+2i+i^2=2i$, so $\\operatorname{Arg}(z^2)=\\dfrac{\\pi}{2}$. (Alternatively $2\\times\\left(-\\tfrac{3\\pi}{4}\\right)=-\\tfrac{3\\pi}{2}$, which is outside $(-\\pi,\\pi]$, so add $2\\pi$ to get $\\tfrac{\\pi}{2}$.)"
+  },
+  {
+   "ref": "Q11(c)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.7"
+   ],
+   "question": "Find real numbers $a$, $b$ and $c$ such that $\\dfrac{5x^2-4x-9}{(x-2)(x^2-3)}\\equiv\\dfrac{a}{x-2}+\\dfrac{bx+c}{x^2-3}$.",
+   "answer": "$5x^2-4x-9\\equiv a(x^2-3)+(x-2)(bx+c)$. Let $x=2$: $20-8-9=3=a$, so $a=3$. Compare $x^2$: $5=a+b\\Rightarrow b=2$. Compare constants: $-9=-3a-2c=-9-2c\\Rightarrow c=0$. So $a=3,\\ b=2,\\ c=0$."
+  },
+  {
+   "ref": "Q11(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.8"
+   ],
+   "question": "Given that $\\dfrac{5x^2-4x-9}{(x-2)(x^2-3)}\\equiv\\dfrac{3}{x-2}+\\dfrac{2x}{x^2-3}$, show that $\\displaystyle\\int_3^4\\frac{5x^2-4x-9}{(x-2)(x^2-3)}\\,dx=\\ln\\frac{52}{3}$.",
+   "answer": "$\\displaystyle\\int_3^4\\left(\\frac{3}{x-2}+\\frac{2x}{x^2-3}\\right)dx=\\Big[3\\ln|x-2|+\\ln|x^2-3|\\Big]_3^4=(3\\ln2+\\ln13)-(3\\ln1+\\ln6)=\\ln\\frac{8\\times13}{6}=\\ln\\frac{52}{3}$."
+  },
+  {
+   "ref": "Q11(d)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.2.5",
+    "12.3.2.6"
+   ],
+   "question": "It is given that $z_1=\\cos\\dfrac{\\pi}{3}+i\\sin\\dfrac{\\pi}{3}$ and $z_2=1+i$. Express $z_1z_2$ in polar (modulus–argument) form.",
+   "answer": "$z_2=\\sqrt2\\left(\\cos\\tfrac{\\pi}{4}+i\\sin\\tfrac{\\pi}{4}\\right)$. Multiplying moduli and adding arguments: $z_1z_2=\\sqrt2\\left(\\cos\\tfrac{7\\pi}{12}+i\\sin\\tfrac{7\\pi}{12}\\right)$."
+  },
+  {
+   "ref": "Q11(d)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.4.3",
+    "12.3.2.5"
+   ],
+   "question": "It is given that $z_1z_2=\\sqrt2\\left(\\cos\\dfrac{7\\pi}{12}+i\\sin\\dfrac{7\\pi}{12}\\right)$. Find the smallest positive integer value of $n$ for which $(z_1z_2)^n$ is a purely imaginary number.",
+   "answer": "By de Moivre, $(z_1z_2)^n=2^{n/2}\\left(\\cos\\tfrac{7n\\pi}{12}+i\\sin\\tfrac{7n\\pi}{12}\\right)$. This is purely imaginary when $\\cos\\tfrac{7n\\pi}{12}=0$, i.e. $\\dfrac{7n\\pi}{12}=\\dfrac{\\pi}{2}+k\\pi$ for an integer $k$, so $n=\\dfrac{6+12k}{7}$. We need $n$ a positive integer: $6+12k\\equiv0\\pmod 7$ gives $5k\\equiv1\\pmod7$, so $k=3$ (smallest $k\\ge0$ that works), giving $n=\\dfrac{42}{7}=6$. Check: $(z_1z_2)^6=8\\left(\\cos\\tfrac{7\\pi}{2}+i\\sin\\tfrac{7\\pi}{2}\\right)=-8i$. **Answer: $n=6$.**\\n\\n*Note: the school's solution writes $\\tfrac{7n\\pi}{12}=\\tfrac{k\\pi}{2}$ and concludes $n=\\tfrac67$, which is not an integer and does not give a purely imaginary number (it would include real values for even $k$). The correct smallest positive integer is $n=6$.*"
+  },
+  {
+   "ref": "Q11(e)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.1.11"
+   ],
+   "question": "Consider the statement about a real number $x$: “if $x^5+4x^3+5x\\ge 8x^4+2x^2+17$ then $x\\ge0$”. Write down the contrapositive of the statement.",
+   "answer": "If $x<0$, then $x^5+4x^3+5x<8x^4+2x^2+17$."
+  },
+  {
+   "ref": "Q11(e)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.12",
+    "12.1.3.1"
+   ],
+   "question": "Prove the statement “$\\forall x\\in\\mathbb{R}$, if $x^5+4x^3+5x\\ge 8x^4+2x^2+17$ then $x\\ge 0$”. (Hint: consider its contrapositive.)",
+   "answer": "We prove the contrapositive: if $x<0$ then $x^5+4x^3+5x<8x^4+2x^2+17$. Let $x<0$. Then $x^5<0,\\ 4x^3<0,\\ 5x<0$, so $x^5+4x^3+5x<0$. Also $8x^4+2x^2+17>0$ for all real $x$. Hence $x^5+4x^3+5x<0<8x^4+2x^2+17$. The contrapositive is true, so the original statement is true."
+  },
+  {
+   "ref": "Q12(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.5",
+    "12.4.1.6"
+   ],
+   "question": "Use the substitution $t=\\tan\\dfrac{x}{2}$ to show that $\\displaystyle\\int_{\\pi/3}^{2\\pi/3}\\frac{dx}{1+\\sin x}=4-2\\sqrt3$.",
+   "answer": "$t=\\tan\\frac x2$, $\\sin x=\\dfrac{2t}{1+t^2}$, $dx=\\dfrac{2\\,dt}{1+t^2}$. When $x=\\tfrac{\\pi}{3}$, $t=\\tfrac{1}{\\sqrt3}$; when $x=\\tfrac{2\\pi}{3}$, $t=\\sqrt3$. Then $$\\int\\frac{dx}{1+\\sin x}=\\int_{1/\\sqrt3}^{\\sqrt3}\\frac{1}{1+\\frac{2t}{1+t^2}}\\cdot\\frac{2\\,dt}{1+t^2}=\\int_{1/\\sqrt3}^{\\sqrt3}\\frac{2\\,dt}{t^2+2t+1}=2\\int_{1/\\sqrt3}^{\\sqrt3}(t+1)^{-2}dt=-2\\left[\\frac{1}{t+1}\\right]_{1/\\sqrt3}^{\\sqrt3}.$$ So the value is $-2\\left(\\dfrac{1}{\\sqrt3+1}-\\dfrac{\\sqrt3}{1+\\sqrt3}\\right)=-2\\cdot\\dfrac{1-\\sqrt3}{1+\\sqrt3}=-2\\cdot\\dfrac{(1-\\sqrt3)^2}{1-3}=(1-\\sqrt3)^2=4-2\\sqrt3$."
+  },
+  {
+   "ref": "Q12(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.5.5"
+   ],
+   "question": "On an Argand diagram, shade the region containing all the points representing $z$ such that both $|z-1|\\le1$ and $0\\le\\arg z\\le\\dfrac{\\pi}{6}$.",
+   "answer": "$|z-1|\\le1$ is the disc of radius $1$ centred at $1$ (it passes through $0$ and $2$). $0\\le\\arg z\\le\\frac{\\pi}{6}$ is the wedge between the positive real axis and the ray at $30^\\circ$. The region is the part of the disc inside this wedge, bounded by the real axis, the ray, and the arc of the circle from $\\sqrt3\\,\\text{cis}\\frac{\\pi}{6}$ to $2$ (shown shaded).",
+   "answer_images": [
+    "assets/img/ext2-2023-baulkham-hills/q12bi-ans.png"
+   ]
+  },
+  {
+   "ref": "Q12(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.5.5"
+   ],
+   "question": "Find the area of the region on the Argand diagram containing all points $z$ such that both $|z-1|\\le 1$ and $0\\le\\arg z\\le\\dfrac{\\pi}{6}$, in simplest exact form.",
+   "answer": "The ray $\\arg z=\\frac{\\pi}{6}$ meets the circle $|z-1|=1$ again at $P=\\sqrt3\\,\\text{cis}\\frac{\\pi}{6}=\\left(\\tfrac32,\\tfrac{\\sqrt3}{2}\\right)$. Let $C=1$ be the centre. Triangle $OCP$ is isosceles ($CO=CP=1$) with base angles $\\tfrac{\\pi}{6}$, so $\\angle OCP=\\tfrac{2\\pi}{3}$ and its area is $\\tfrac12(1)(1)\\sin\\tfrac{2\\pi}{3}=\\tfrac{\\sqrt3}{4}$. The remaining part is a sector centred at $C$ with angle $\\tfrac{\\pi}{3}$ (from $CP$ to the real axis), area $\\tfrac12(1)^2\\tfrac{\\pi}{3}=\\tfrac{\\pi}{6}$. Total area $=\\dfrac{\\sqrt3}{4}+\\dfrac{\\pi}{6}$ square units."
+  },
+  {
+   "ref": "Q12(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.4",
+    "12.2.2.5"
+   ],
+   "question": "Point $A$ has position vector $2\\mathbf{i}-6\\mathbf{j}+5\\mathbf{k}$ and point $B$ has position vector $\\mathbf{i}-4\\mathbf{j}-3\\mathbf{k}$. The point $X$ lies on the line $AB$ and divides $AB$ in the ratio $3:1$ (that is, $AX:XB=3:1$). Find the position vector of $X$.",
+   "answer": "$\\overrightarrow{AB}=(-1,2,-8)$. $\\overrightarrow{OX}=\\overrightarrow{OA}+\\tfrac34\\overrightarrow{AB}=(2,-6,5)+\\left(-\\tfrac34,\\tfrac32,-6\\right)=\\left(\\tfrac54,-\\tfrac92,-1\\right)$, i.e. $\\tfrac54\\mathbf{i}-\\tfrac92\\mathbf{j}-\\mathbf{k}$."
+  },
+  {
+   "ref": "Q12(d)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.4.3",
+    "12.3.3.2"
+   ],
+   "question": "If $\\alpha$ and $\\beta$ are the roots of $x^2-2x+4=0$, prove that $\\alpha^n+\\beta^n=2^{n+1}\\cos\\dfrac{n\\pi}{3}$.",
+   "answer": "$x=\\dfrac{2\\pm\\sqrt{4-16}}{2}=1\\pm\\sqrt3\\,i$. Let $\\alpha=1+\\sqrt3i=2\\,\\text{cis}\\frac{\\pi}{3}$ and $\\beta=1-\\sqrt3i=2\\,\\text{cis}\\left(-\\frac{\\pi}{3}\\right)$. By de Moivre, $\\alpha^n+\\beta^n=2^n\\left(\\cos\\tfrac{n\\pi}{3}+i\\sin\\tfrac{n\\pi}{3}\\right)+2^n\\left(\\cos\\tfrac{n\\pi}{3}-i\\sin\\tfrac{n\\pi}{3}\\right)=2^{n+1}\\cos\\dfrac{n\\pi}{3}$, using that $\\cos$ is even and $\\sin$ is odd."
+  },
+  {
+   "ref": "Q12(e)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.11",
+    "12.3.4.9"
+   ],
+   "question": "The points $A$, $B$, $C$ and $D$ form a quadrilateral and represent the complex numbers $z_1$, $z_2$, $z_3$ and $z_4$ respectively. It is given that $z_1-z_2+z_3-z_4=0$. Determine what type of quadrilateral $ABCD$ is, giving reasons for your answer.",
+   "answer": "$z_1-z_2+z_3-z_4=0\\Rightarrow z_1-z_2=z_4-z_3$. The vector $\\overrightarrow{BA}$ is represented by $z_1-z_2$ and $\\overrightarrow{CD}$ by $z_4-z_3$, so $\\overrightarrow{BA}=\\overrightarrow{CD}$. Hence $AB\\parallel DC$ and $|AB|=|DC|$: one pair of opposite sides is equal and parallel, so $ABCD$ is a **parallelogram**."
+  },
+  {
+   "ref": "Q13(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.6",
+    "12.4.1.8"
+   ],
+   "question": "Find $\\displaystyle\\int\\frac{e^x\\,dx}{e^{2x}-1}$.",
+   "answer": "Let $u=e^x$, $du=e^xdx$: $\\displaystyle\\int\\frac{du}{u^2-1}=\\int\\frac{du}{(u-1)(u+1)}=\\frac12\\int\\left(\\frac{1}{u-1}-\\frac{1}{u+1}\\right)du=\\frac12\\ln\\left|\\frac{u-1}{u+1}\\right|+C=\\frac12\\ln\\left|\\frac{e^x-1}{e^x+1}\\right|+C$."
+  },
+  {
+   "ref": "Q13(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.5",
+    "12.5.1.1"
+   ],
+   "question": "The velocity of a particle moving along the $x$-axis is given by $v^2=12+8x-4x^2$, where $x$ is the displacement of the particle in metres. Prove that the particle moves in simple harmonic motion.",
+   "answer": "$\\ddot x=\\dfrac{d}{dx}\\left(\\tfrac12v^2\\right)=\\dfrac{d}{dx}\\left(6+4x-2x^2\\right)=4-4x=-4(x-1)$. This has the form $\\ddot x=-n^2(x-c)$ with $n=2$, $c=1$, so the motion is simple harmonic."
+  },
+  {
+   "ref": "Q13(b)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.4",
+    "12.5.2.8"
+   ],
+   "question": "The velocity of a particle moving along the $x$-axis is given by $v^2=12+8x-4x^2$, where $x$ is the displacement in metres, and its motion is simple harmonic with $\\ddot x=-4(x-1)$. Find the amplitude, the centre of oscillation and the period.",
+   "answer": "The particle is at rest at the extremes: $v=0\\Rightarrow 4x^2-8x-12=0\\Rightarrow x^2-2x-3=0\\Rightarrow x=-1$ or $3$. Amplitude $=\\tfrac{3-(-1)}{2}=2$ m. From $\\ddot x=-4(x-1)$: centre $x=1$ and $n=2$, so period $=\\dfrac{2\\pi}{2}=\\pi$ s."
+  },
+  {
+   "ref": "Q13(b)(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.9",
+    "12.5.2.10"
+   ],
+   "question": "A particle moves along the $x$-axis in simple harmonic motion with $v^2=12+8x-4x^2$ ($x$ in metres), centre $x=1$, amplitude $2$ and $n=2$. Initially the particle is at $x=3$. Calculate the time taken for the particle to travel a distance of $1$ metre from $x=3$, and the velocity when it has travelled $1$ metre.",
+   "answer": "The particle starts at rest at the right-hand extreme, so $x=1+2\\cos2t$. After travelling 1 m, $x=2$: $1+2\\cos 2t=2\\Rightarrow\\cos2t=\\tfrac12\\Rightarrow 2t=\\tfrac{\\pi}{3}$, $t=\\dfrac{\\pi}{6}$ s. Velocity: $\\dot x=-4\\sin2t=-4\\sin\\tfrac{\\pi}{3}=-2\\sqrt3$ m/s. (Check: at $x=2$, $v^2=12+16-16=12$; the particle moves in the negative direction.) So it takes $\\tfrac{\\pi}{6}$ s and the velocity is $-2\\sqrt3$ m/s."
+  },
+  {
+   "ref": "Q13(c)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.2.5",
+    "12.2.1.3"
+   ],
+   "question": "The figure shows the rectangle $ABCD$, where $C$ has coordinates $(3,7,12)$ and $D$ has coordinates $(5,1,4)$. The point $E(2,1,0)$ is such that $BDE$ and $EC$ are straight lines. Use vector methods to determine the coordinates of $A$.",
+   "answer": "$B$ lies on line $ED$ extended: $\\overrightarrow{DE}=(2,1,0)-(5,1,4)=(-3,0,-4)$, so $B=(2,1,0)+\\lambda(-3,0,-4)=(2-3\\lambda,\\ 1,\\ -4\\lambda)$. In the rectangle $CB\\perp CD$. $\\overrightarrow{CB}=(-1-3\\lambda,\\,-6,\\,-4\\lambda-12)$ and $\\overrightarrow{CD}=(2,-6,-8)$. $\\overrightarrow{CB}\\cdot\\overrightarrow{CD}=0$: $-2-6\\lambda+36+32\\lambda+96=0\\Rightarrow 26\\lambda=-130\\Rightarrow\\lambda=-5$. So $B=(17,1,20)$. Since $\\overrightarrow{BA}=\\overrightarrow{CD}=(2,-6,-8)$, $A=(17,1,20)+(2,-6,-8)=(19,-5,12)$.",
+   "images": [
+    "assets/img/ext2-2023-baulkham-hills/q13c.png"
+   ]
+  },
+  {
+   "ref": "Q14(a)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.1.2.1",
+    "12.1.2.3"
+   ],
+   "question": "Prove, by contradiction, that there are no positive integers $p$ and $q$ such that $4p^2-q^2=25$.",
+   "answer": "Suppose positive integers $p,q$ exist with $4p^2-q^2=25$. Then $(2p-q)(2p+q)=25$. Both factors are integers and $2p+q>2p-q$ since $q>0$, with $2p+q>0$, so $2p-q>0$ too. The factor pairs of $25$ with the first smaller are $(1,25)$ only (the pair $(5,5)$ would need $q=0$). So $2p-q=1$ and $2p+q=25$. Adding: $4p=26$, $p=6\\tfrac12$, which is not an integer. This is a contradiction, so no such positive integers exist."
+  },
+  {
+   "ref": "Q14(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.3.5",
+    "12.1.3.6"
+   ],
+   "question": "Three numbers $a$, $b$ and $c$ are all positive. Use the arithmetic/geometric mean inequality, or otherwise, to prove that $(a+b+c)^3\\ge27abc$.",
+   "answer": "By the AM–GM inequality for three positive numbers, $\\dfrac{a+b+c}{3}\\ge\\sqrt[3]{abc}$. Cubing both sides: $\\dfrac{(a+b+c)^3}{27}\\ge abc$, so $(a+b+c)^3\\ge27abc$."
+  },
+  {
+   "ref": "Q14(b)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.1.3.6"
+   ],
+   "question": "Three positive numbers $a$, $b$, $c$ satisfy $(a+b+c)^3\\ge27abc$ (or equivalently $\\frac{a+b+c}{3}\\ge\\sqrt[3]{abc}$). Hence, or otherwise, if $a$, $b$ and $c$ multiply to give $1$, prove that $a^5c^4+b^5a^4+c^5b^4\\ge3$.",
+   "answer": "Apply the inequality to the positive numbers $x=\\dfrac{a}{b^4},\\ y=\\dfrac{b}{c^4},\\ z=\\dfrac{c}{a^4}$. Then $xyz=\\dfrac{abc}{(abc)^4}=1$ (as $abc=1$), so $\\dfrac{x+y+z}{3}\\ge\\sqrt[3]{xyz}=1$, i.e. $\\dfrac{a}{b^4}+\\dfrac{b}{c^4}+\\dfrac{c}{a^4}\\ge3$. Multiply both sides by $a^4b^4c^4=(abc)^4=1$: $\\dfrac{a}{b^4}a^4b^4c^4=a^5c^4$, $\\dfrac{b}{c^4}a^4b^4c^4=b^5a^4$, $\\dfrac{c}{a^4}a^4b^4c^4=c^5b^4$. Hence $a^5c^4+b^5a^4+c^5b^4\\ge3$."
+  },
+  {
+   "ref": "Q14(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.12",
+    "12.3.4.5"
+   ],
+   "question": "Let the points $A_1,A_2,\\dots,A_n$ represent the $n$th roots of unity $\\omega_1,\\omega_2,\\dots,\\omega_n$ ($n\\ge 2$). Prove that $\\omega_1+\\omega_2+\\dots+\\omega_n=0$.",
+   "answer": "The $\\omega_k$ are the roots of $z^n-1=0$. The coefficient of $z^{n-1}$ is $0$ (for $n\\ge2$), so the sum of the roots is $-\\dfrac{0}{1}=0$."
+  },
+  {
+   "ref": "Q14(c)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.1.11",
+    "12.3.2.9"
+   ],
+   "question": "Let the points $A_1,A_2,\\dots,A_n$ represent the $n$th roots of unity $\\omega_1,\\dots,\\omega_n$, and let $P$ represent a complex number $z$ with $|z|=1$. Show that $PA_k^{\\,2}=(z-\\omega_k)(\\overline z-\\overline{\\omega_k})$ for $k=1,2,\\dots,n$.",
+   "answer": "$PA_k=|z-\\omega_k|$, so $PA_k^{\\,2}=|z-\\omega_k|^2=(z-\\omega_k)\\overline{(z-\\omega_k)}=(z-\\omega_k)(\\overline z-\\overline{\\omega_k})$."
+  },
+  {
+   "ref": "Q14(c)(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.3.4.12",
+    "12.3.4.11"
+   ],
+   "question": "Let the points $A_1,\\dots,A_n$ represent the $n$th roots of unity $\\omega_1,\\dots,\\omega_n$, and let $P$ represent a complex number $z$ with $|z|=1$. Given that $\\omega_1+\\dots+\\omega_n=0$ and $PA_k^{\\,2}=(z-\\omega_k)(\\overline z-\\overline{\\omega_k})$, prove that $\\displaystyle\\sum_{k=1}^{n}PA_k^{\\,2}=2n$.",
+   "answer": "$PA_k^2=z\\overline z-z\\overline{\\omega_k}-\\overline z\\omega_k+\\omega_k\\overline{\\omega_k}=|z|^2+|\\omega_k|^2-z\\overline{\\omega_k}-\\overline z\\omega_k=2-z\\overline{\\omega_k}-\\overline z\\omega_k$, since $|z|=|\\omega_k|=1$. Summing over $k$: $\\displaystyle\\sum PA_k^2=2n-z\\,\\overline{\\sum\\omega_k}-\\overline z\\sum\\omega_k=2n-z\\cdot\\overline0-\\overline z\\cdot0=2n$."
+  },
+  {
+   "ref": "Q15(a)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.5.1"
+   ],
+   "question": "A particle of mass $m$ falls vertically from rest at a height of $H$ metres above the Earth's surface, against a resistive force $mkv$ when its speed is $v$ m/s ($k$ is a positive constant). Let $x$ metres be the distance the particle has fallen and $g$ m/s$^2$ the acceleration due to gravity. Show that the acceleration is $a=g-kv$.",
+   "answer": "Taking downwards as positive, the forces are $mg$ down and $mkv$ up: $ma=mg-mkv$, so $a=g-kv$."
+  },
+  {
+   "ref": "Q15(a)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.5.5"
+   ],
+   "question": "A particle of mass $m$ falls vertically from rest against a resistive force $mkv$ when its speed is $v$ m/s ($k>0$), so its acceleration is $a=g-kv$. Calculate the terminal velocity of the particle.",
+   "answer": "At terminal velocity $a=0$: $g-kv=0$, so $v=\\dfrac{g}{k}$ m/s."
+  },
+  {
+   "ref": "Q15(a)(iii)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.5.2"
+   ],
+   "question": "A particle falls from rest at a height of $H$ metres above the ground with acceleration $a=g-kv$ ($k>0$), where $v$ is its speed and $x$ the distance fallen. If the particle reaches the ground with speed $V_0$, show that $\\ln\\left(1-\\dfrac{kV_0}{g}\\right)+\\dfrac{kV_0}{g}+\\dfrac{k^2H}{g}=0$.",
+   "answer": "$v\\dfrac{dv}{dx}=g-kv\\Rightarrow \\displaystyle\\int_0^H dx=\\int_0^{V_0}\\frac{v}{g-kv}\\,dv$. Write $\\dfrac{v}{g-kv}=-\\dfrac1k+\\dfrac{g/k}{g-kv}$. So $H=\\left[-\\dfrac vk-\\dfrac{g}{k^2}\\ln|g-kv|\\right]_0^{V_0}=-\\dfrac{V_0}{k}-\\dfrac{g}{k^2}\\ln\\left|\\dfrac{g-kV_0}{g}\\right|=-\\dfrac{V_0}{k}-\\dfrac{g}{k^2}\\ln\\left(1-\\dfrac{kV_0}{g}\\right)$ (note $kV_0<g$). Multiply by $\\dfrac{k^2}{g}$ and rearrange: $\\ln\\left(1-\\dfrac{kV_0}{g}\\right)+\\dfrac{kV_0}{g}+\\dfrac{k^2H}{g}=0$."
+  },
+  {
+   "ref": "Q15(a)(iv)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.5.2"
+   ],
+   "question": "A particle falls from rest with acceleration $a=g-kv$ ($k>0$) and reaches the ground with speed $V_0$ after time $T$. Show that $T=\\dfrac1k\\ln\\left(\\dfrac{g}{g-kV_0}\\right)$.",
+   "answer": "$\\dfrac{dv}{dt}=g-kv\\Rightarrow\\displaystyle\\int_0^T dt=\\int_0^{V_0}\\frac{dv}{g-kv}$. So $T=-\\dfrac1k\\Big[\\ln|g-kv|\\Big]_0^{V_0}=-\\dfrac1k\\ln\\left(\\dfrac{g-kV_0}{g}\\right)=\\dfrac1k\\ln\\left(\\dfrac{g}{g-kV_0}\\right)$."
+  },
+  {
+   "ref": "Q15(a)(v)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.5.2"
+   ],
+   "question": "A particle falls from rest at height $H$ and reaches the ground with speed $V_0$ after time $T$. It is known that $\\ln\\left(1-\\dfrac{kV_0}{g}\\right)+\\dfrac{kV_0}{g}+\\dfrac{k^2H}{g}=0$ and $T=\\dfrac1k\\ln\\left(\\dfrac{g}{g-kV_0}\\right)$. Show that $V_0=gT-kH$.",
+   "answer": "From the time result, $kT=\\ln\\dfrac{g}{g-kV_0}=-\\ln\\left(1-\\dfrac{kV_0}{g}\\right)$. Substituting $\\ln\\left(1-\\dfrac{kV_0}{g}\\right)=-kT$ in the first equation: $-kT+\\dfrac{kV_0}{g}+\\dfrac{k^2H}{g}=0$. Multiplying by $\\dfrac gk$: $-gT+V_0+kH=0$, so $V_0=gT-kH$."
+  },
+  {
+   "ref": "Q15(a)(vi)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.5.6",
+    "12.5.5.4"
+   ],
+   "question": "A particle falls from rest at height $H$ with acceleration $a=g-kv$ ($k>0$), reaching the ground with speed $V_0$ after time $T$, where $V_0=gT-kH$. Hence prove that $T<\\dfrac1k+\\dfrac{kH}{g}$.",
+   "answer": "The speed is always less than the terminal velocity $\\dfrac gk$, so $V_0<\\dfrac gk$. Then $gT-kH<\\dfrac gk\\Rightarrow gT<\\dfrac gk+kH\\Rightarrow T<\\dfrac1k+\\dfrac{kH}{g}$."
+  },
+  {
+   "ref": "Q15(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.1.3",
+    "12.2.1.12"
+   ],
+   "question": "A person standing at a fixed origin $O$ observes an insect taking off from a point $A$ on level horizontal ground. The position vector of the insect $t$ seconds after taking off is $\\mathbf r=(t+1)\\mathbf i+\\left(2t+\\tfrac12\\right)\\mathbf j+2t\\mathbf k$. All distances are in metres and the axes $x,y,z$ point due east, due north and vertically upwards respectively. Find the bearing of the insect's flight path, correct to the nearest degree.",
+   "answer": "$\\mathbf r=\\left(1,\\tfrac12,0\\right)+t(1,2,2)$, so the direction is $(1,2,2)$: $1$ east for every $2$ north. The angle east of north is $\\tan^{-1}\\dfrac12\\approx27^\\circ$. The bearing is $027^\\circ$T."
+  },
+  {
+   "ref": "Q15(b)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.3",
+    "12.2.2.1"
+   ],
+   "question": "An insect takes off from level horizontal ground, with position vector $\\mathbf r=(t+1)\\mathbf i+\\left(2t+\\tfrac12\\right)\\mathbf j+2t\\mathbf k$ ($\\mathbf i,\\mathbf j,\\mathbf k$ pointing east, north and up). Calculate the angle between the flight path and the horizontal ground, to the nearest degree.",
+   "answer": "The direction vector is $(1,2,2)$. Its horizontal component has magnitude $\\sqrt{1^2+2^2}=\\sqrt5$ and its vertical component is $2$. $\\tan\\phi=\\dfrac{2}{\\sqrt5}$, so $\\phi\\approx42^\\circ$."
+  },
+  {
+   "ref": "Q15(b)(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.2.5",
+    "12.2.1.3"
+   ],
+   "question": "An insect takes off from $A$ on level ground, with position vector $\\mathbf r=(t+1)\\mathbf i+\\left(2t+\\tfrac12\\right)\\mathbf j+2t\\mathbf k$ (metres). A bird is waiting on a shed roof at the point $B\\left(5,\\tfrac92,3\\right)$. Let $D$ be the point on the insect's path which is closest to the bird. By first finding the projection of $\\overrightarrow{AB}$ onto the insect's flight path, calculate the shortest distance between the bird and the insect's path.",
+   "answer": "$A=\\left(1,\\tfrac12,0\\right)$ ($t=0$), so $\\overrightarrow{AB}=(4,4,3)$ and $|\\overrightarrow{AB}|=\\sqrt{41}$. With direction $\\mathbf d=(1,2,2)$, $|\\mathbf d|^2=9$: $\\text{proj}_{\\mathbf d}\\overrightarrow{AB}=\\dfrac{(4,4,3)\\cdot(1,2,2)}{9}(1,2,2)=\\dfrac{18}{9}(1,2,2)=(2,4,4)$, with magnitude $6$ (this is $\\overrightarrow{AD}$). By Pythagoras in the right triangle $ADB$: $BD=\\sqrt{41-36}=\\sqrt5$. The shortest distance is $\\sqrt5$ m."
+  },
+  {
+   "ref": "Q16(a)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.14",
+    "12.4.1.13"
+   ],
+   "question": "Let $I_n=\\displaystyle\\int_0^{\\lambda}x^ne^{-x}\\,dx$ for positive integers $n>0$. Show that $I_n=nI_{n-1}-e^{-\\lambda}\\lambda^n$ for $n\\ge1$.",
+   "answer": "By parts with $u=x^n$, $v'=e^{-x}$ ($u'=nx^{n-1}$, $v=-e^{-x}$): $I_n=\\Big[-x^ne^{-x}\\Big]_0^\\lambda+n\\displaystyle\\int_0^\\lambda x^{n-1}e^{-x}dx=-\\lambda^ne^{-\\lambda}+nI_{n-1}$."
+  },
+  {
+   "ref": "Q16(a)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.14"
+   ],
+   "question": "Let $I_n=\\displaystyle\\int_0^{\\lambda}x^ne^{-x}\\,dx$, where $I_n=nI_{n-1}-e^{-\\lambda}\\lambda^n$ for $n\\ge1$. If $J_n=\\displaystyle\\lim_{\\lambda\\to\\infty}I_n$, show that $J_n=nJ_{n-1}$ for $n\\ge1$.",
+   "answer": "$J_n=\\displaystyle\\lim_{\\lambda\\to\\infty}\\left(nI_{n-1}-\\lambda^ne^{-\\lambda}\\right)=n\\lim_{\\lambda\\to\\infty}I_{n-1}-0=nJ_{n-1}$, since $\\lambda^ne^{-\\lambda}\\to0$ as $\\lambda\\to\\infty$."
+  },
+  {
+   "ref": "Q16(a)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.14"
+   ],
+   "question": "Let $I_n=\\displaystyle\\int_0^{\\lambda}x^ne^{-x}\\,dx$ and $J_n=\\displaystyle\\lim_{\\lambda\\to\\infty}I_n$, where $J_n=nJ_{n-1}$ for $n\\ge1$. Deduce that $J_n=n!$ for $n\\ge1$.",
+   "answer": "$J_0=\\displaystyle\\lim_{\\lambda\\to\\infty}\\int_0^\\lambda e^{-x}dx=\\lim_{\\lambda\\to\\infty}\\left(1-e^{-\\lambda}\\right)=1$. Repeatedly applying $J_n=nJ_{n-1}$: $J_n=n(n-1)J_{n-2}=\\dots=n(n-1)\\cdots 1\\cdot J_0=n!$."
+  },
+  {
+   "ref": "Q16(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.3.2",
+    "12.1.3.5"
+   ],
+   "question": "Given $p$ and $q$ are positive real numbers, prove that $\\dfrac12(p+q)\\ge\\sqrt{pq}$.",
+   "answer": "$\\left(\\sqrt p-\\sqrt q\\right)^2\\ge0\\Rightarrow p-2\\sqrt{pq}+q\\ge0\\Rightarrow p+q\\ge2\\sqrt{pq}\\Rightarrow\\dfrac12(p+q)\\ge\\sqrt{pq}$."
+  },
+  {
+   "ref": "Q16(b)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.3.6"
+   ],
+   "question": "Given $p$ and $q$ are positive real numbers and $\\dfrac12(p+q)\\ge\\sqrt{pq}$, deduce that $\\sqrt p\\le\\dfrac12\\left(\\dfrac{p}{\\sqrt q}+\\sqrt q\\right)$.",
+   "answer": "Divide both sides of $\\sqrt{pq}\\le\\tfrac12(p+q)$ by $\\sqrt q>0$: $\\sqrt p\\le\\dfrac12\\left(\\dfrac{p}{\\sqrt q}+\\dfrac{q}{\\sqrt q}\\right)=\\dfrac12\\left(\\dfrac{p}{\\sqrt q}+\\sqrt q\\right)$."
+  },
+  {
+   "ref": "Q16(c)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.1.4.1"
+   ],
+   "question": "Given $0<b_1\\le b_2\\le\\dots\\le b_n$ and $B_n=b_1+b_2+\\dots+b_n$, prove, by mathematical induction for all positive integers $n$, that $$\\frac{1}{\\sqrt{b_n}}B_n+\\left(\\frac{1}{\\sqrt{b_{n-1}}}-\\frac{1}{\\sqrt{b_n}}\\right)B_{n-1}+\\left(\\frac{1}{\\sqrt{b_{n-2}}}-\\frac{1}{\\sqrt{b_{n-1}}}\\right)B_{n-2}+\\dots+\\left(\\frac{1}{\\sqrt{b_1}}-\\frac{1}{\\sqrt{b_2}}\\right)B_1=\\sqrt{b_1}+\\sqrt{b_2}+\\dots+\\sqrt{b_n}.$$",
+   "answer": "Let $S_n$ denote the left-hand side. **$n=1$:** $S_1=\\dfrac{1}{\\sqrt{b_1}}B_1=\\dfrac{b_1}{\\sqrt{b_1}}=\\sqrt{b_1}$, which equals the right-hand side. **Assume true for $n=k$:** $S_k=\\sqrt{b_1}+\\dots+\\sqrt{b_k}$. **Prove for $n=k+1$:** $$S_{k+1}=\\frac{B_{k+1}}{\\sqrt{b_{k+1}}}+\\left(\\frac{1}{\\sqrt{b_k}}-\\frac{1}{\\sqrt{b_{k+1}}}\\right)B_k+\\left(\\frac{1}{\\sqrt{b_{k-1}}}-\\frac{1}{\\sqrt{b_k}}\\right)B_{k-1}+\\dots+\\left(\\frac{1}{\\sqrt{b_1}}-\\frac{1}{\\sqrt{b_2}}\\right)B_1.$$ Let $R$ denote the common bracket $\\left(\\frac{1}{\\sqrt{b_{k-1}}}-\\frac{1}{\\sqrt{b_k}}\\right)B_{k-1}+\\dots+\\left(\\frac{1}{\\sqrt{b_1}}-\\frac{1}{\\sqrt{b_2}}\\right)B_1$. Then $S_k=\\dfrac{B_k}{\\sqrt{b_k}}+R$ and $S_{k+1}=\\dfrac{B_{k+1}}{\\sqrt{b_{k+1}}}+\\dfrac{B_k}{\\sqrt{b_k}}-\\dfrac{B_k}{\\sqrt{b_{k+1}}}+R$. Hence $S_{k+1}=S_k+\\dfrac{B_{k+1}-B_k}{\\sqrt{b_{k+1}}}=\\sqrt{b_1}+\\dots+\\sqrt{b_k}+\\dfrac{b_{k+1}}{\\sqrt{b_{k+1}}}=\\sqrt{b_1}+\\dots+\\sqrt{b_{k+1}}$. So the result is true for $n=k+1$ whenever it is true for $n=k$. Since it is true for $n=1$, it is true for all positive integers $n$ by induction."
+  },
+  {
+   "ref": "Q16(c)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.1.3.6"
+   ],
+   "question": "Given $0<b_1\\le b_2\\le\\dots\\le b_n$, $A_r\\le B_r$ for $r=1,\\dots,n$ (where $A_n=a_1+\\dots+a_n$, $B_n=b_1+\\dots+b_n$, all $a_r,b_r>0$), and $$\\frac{a_1}{\\sqrt{b_1}}+\\dots+\\frac{a_n}{\\sqrt{b_n}}=\\frac{1}{\\sqrt{b_n}}A_n+\\left(\\frac{1}{\\sqrt{b_{n-1}}}-\\frac{1}{\\sqrt{b_n}}\\right)A_{n-1}+\\dots+\\left(\\frac{1}{\\sqrt{b_1}}-\\frac{1}{\\sqrt{b_2}}\\right)A_1,$$ and $\\dfrac{1}{\\sqrt{b_n}}B_n+\\left(\\dfrac{1}{\\sqrt{b_{n-1}}}-\\dfrac{1}{\\sqrt{b_n}}\\right)B_{n-1}+\\dots+\\left(\\dfrac{1}{\\sqrt{b_1}}-\\dfrac{1}{\\sqrt{b_2}}\\right)B_1=\\sqrt{b_1}+\\dots+\\sqrt{b_n}$, show that $\\displaystyle\\sum_{r=1}^n\\frac{a_r}{\\sqrt{b_r}}\\le\\sum_{r=1}^n\\sqrt{b_r}$.",
+   "answer": "Because $b_1\\le\\dots\\le b_n$, each coefficient $\\dfrac{1}{\\sqrt{b_n}}$ and $\\dfrac{1}{\\sqrt{b_{r-1}}}-\\dfrac{1}{\\sqrt{b_r}}$ is non-negative. Since $A_r\\le B_r$ for every $r$, replacing each $A_r$ by $B_r$ in the given expression cannot decrease it: $\\displaystyle\\sum\\frac{a_r}{\\sqrt{b_r}}\\le\\frac{B_n}{\\sqrt{b_n}}+\\left(\\frac{1}{\\sqrt{b_{n-1}}}-\\frac{1}{\\sqrt{b_n}}\\right)B_{n-1}+\\dots+\\left(\\frac{1}{\\sqrt{b_1}}-\\frac{1}{\\sqrt{b_2}}\\right)B_1=\\sum_{r=1}^n\\sqrt{b_r}$ by part (i)."
+  },
+  {
+   "ref": "Q16(c)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.1.3.6"
+   ],
+   "question": "Given positive real numbers $a_r,b_r$ with $\\displaystyle\\sum_{r=1}^n\\frac{a_r}{\\sqrt{b_r}}\\le\\sum_{r=1}^n\\sqrt{b_r}$ and, for positive reals $p,q$, $\\sqrt p\\le\\dfrac12\\left(\\dfrac{p}{\\sqrt q}+\\sqrt q\\right)$, deduce that $\\displaystyle\\sum_{r=1}^n\\sqrt{a_r}\\le\\sum_{r=1}^n\\sqrt{b_r}$.",
+   "answer": "Apply the inequality with $p=a_r$, $q=b_r$: $\\sqrt{a_r}\\le\\dfrac12\\left(\\dfrac{a_r}{\\sqrt{b_r}}+\\sqrt{b_r}\\right)$. Summing over $r=1,\\dots,n$: $\\displaystyle\\sum\\sqrt{a_r}\\le\\frac12\\left(\\sum\\frac{a_r}{\\sqrt{b_r}}+\\sum\\sqrt{b_r}\\right)\\le\\frac12\\left(\\sum\\sqrt{b_r}+\\sum\\sqrt{b_r}\\right)=\\sum_{r=1}^n\\sqrt{b_r}$."
+  }
+ ]
+}
