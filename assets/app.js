@@ -500,7 +500,22 @@
     (el || document.getElementById("questions")).scrollIntoView({ block: "start" });
   }
 
-  function refresh(tree) { S.page = 0; if (tree) buildTree(); else syncGroupBoxes(); render(); updateBasket(); updateProgress(); }
+  function saveFilters() {
+    store.set("filters:" + COURSE, { off: Object.keys(S.dp).filter((d) => !S.sel.has(d)), diff: [...S.diff], kinds: [...S.kinds], papers: [...S.papers],
+      sort: S.sort, group: S.group, hideEmpty: S.hideEmpty, search: S.search });
+  }
+  function restoreFilters() {
+    const f = store.get("filters:" + COURSE, null); if (!f) return;
+    if (Array.isArray(f.off)) for (const d of f.off) S.sel.delete(d);
+    if (Array.isArray(f.diff)) S.diff = new Set(f.diff);
+    if (Array.isArray(f.kinds)) S.kinds = new Set(f.kinds);
+    if (Array.isArray(f.papers)) S.papers = new Set(f.papers.filter((id) => S.data.papers[id]));
+    if (["syllabus", "diff-asc", "diff-desc", "newest", "marks"].includes(f.sort)) S.sort = f.sort;
+    if (["subtopic", "dotpoint", "none"].includes(f.group)) S.group = f.group;
+    if (typeof f.hideEmpty === "boolean") S.hideEmpty = f.hideEmpty;
+    if (typeof f.search === "string") S.search = f.search;
+  }
+  function refresh(tree) { saveFilters(); S.page = 0; if (tree) buildTree(); else syncGroupBoxes(); render(); updateBasket(); updateProgress(); }
 
   /* ---------------- basket / PDF ---------------- */
   function updateBasket() {
@@ -648,7 +663,10 @@
     $("group").addEventListener("change", (e) => { S.group = e.target.value; refresh(); });
     $("answers").checked = S.showAnswers;
     $("answers").addEventListener("change", (e) => { S.showAnswers = e.target.checked; store.set("showAnswers", S.showAnswers); refresh(); });
-    $("hide-empty").addEventListener("change", (e) => { S.hideEmpty = e.target.checked; buildTree(); });
+    $("hide-empty").checked = S.hideEmpty; $("sort").value = S.sort; $("group").value = S.group; $("search").value = S.search;
+    document.querySelectorAll("[data-diff]").forEach((b) => b.classList.toggle("on", S.diff.has(+b.dataset.diff)));
+    document.querySelectorAll("[data-kind]").forEach((b) => b.classList.toggle("on", S.kinds.has(b.dataset.kind)));
+    $("hide-empty").addEventListener("change", (e) => { S.hideEmpty = e.target.checked; saveFilters(); buildTree(); });
     if ($("y11-only")) {
       $("y11-only").checked = S.y11only;
       $("y11-only").addEventListener("change", (e) => { S.y11only = e.target.checked; store.set("y11only", S.y11only); refresh(false); });
@@ -736,7 +754,7 @@
     document.getElementById("sources").textContent = ps.length
       ? `${S.data.questions.length} questions from ${ps.length} paper${ps.length === 1 ? "" : "s"}, tagged to the ${S.syl.syllabus} ${COURSE_NAME} syllabus. Content outside that syllabus has been removed.`
       : "No papers indexed yet — new trial papers are added daily.";
-    buildPapers(); buildTree(); bind(); render(); updateBasket(); updateProgress();
+    restoreFilters(); buildPapers(); buildTree(); bind(); render(); updateBasket(); updateProgress();
     const h = decodeURIComponent(location.hash.slice(1));
     if (h && !document.getElementById(h)) { const p = pageOf(h); if (p > 0) { S.page = p; render(); } }
     if (h && document.getElementById(h)) setTimeout(() => document.getElementById(h).scrollIntoView({ block: "start" }), 50);
