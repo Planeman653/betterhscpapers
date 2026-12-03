@@ -272,7 +272,6 @@
       ${A.enabled ? `<div class="q-tools"><button class="mini done-btn${isDone(q.id) ? " on" : ""}" data-done="${q.id}" title="Tick off questions you've done">${isDone(q.id) ? "✓ Done" : "Mark done"}</button><button class="mini save-btn${isSaved(q.id) ? " on" : ""}" data-save="${q.id}" title="Save to your question bank">${isSaved(q.id) ? "★ Saved" : "☆ Save"}</button>${canEdit(q) ? `<a class="mini" href="submit.html?edit=${encodeURIComponent(q.id)}&amp;course=${COURSE}">Edit</a><button class="mini danger" data-qdel="${q.id}">Delete</button>` : ""}${q.edited && A.isAdmin ? '<span class="tag">Edited</span>' : ""}</div>` : ""}
       ${prevBlock}<div class="q-body">${md(q.question)}${imgs}</div>${opts}
       <div class="src">${q.mine ? '<span class="tag">Yours</span> ' : q.source ? '<span class="tag">Community</span> ' : ""}Source: ${sourceOf(q)}${q.kind === "mc" ? " (multiple choice)" : ""} · Dot point${q.dotpoints.length > 1 ? "s" : ""} ${dpChips(COURSE, q.dotpoints)}</div>
-      ${S.dpShown ? "" : `<div class="dp-reveals">${q.dotpoints.filter((d) => S.dp[d]).map((d) => `<div class="dp-reveal" data-id="${esc(d)}"><div><b class="dpid">${esc(d)}</b> <span class="md-inline" data-md="${esc(S.dp[d].text)}">${md(S.dp[d].text, true)}</span></div></div>`).join("")}</div>`}
       ${S.showAnswers ? "" : `<div class="ans-toggle"><button class="linkish" data-ans="${q.id}">${show ? "Hide" : "Show"} ${ansLabel.toLowerCase()}</button></div>`}
       ${ans}${A.enabled ? `<button class="report-btn${isFlagged(q.id) ? " on" : ""}" data-flag="${q.id}" title="${isFlagged(q.id) ? "You reported this question" : "Report a problem with this question"}" aria-label="Report a problem with this question">⚠</button>` : ""}</article>`;
   }
@@ -417,8 +416,7 @@
       for (const [t, v] of seen) contents += `<li><a href="#topic-${t}" data-topic="${t}" data-tpage="${Math.floor(v.i / perPage())}">${nm(S.topic[t].name)}</a> <span class="n">(${v.n})</span></li>`;
     }
     let html = pagerHtml(all.length, pages), lastT = null, lastG = null, lastK = null, open = false;
-    const dpHeads = S.group === "subtopic" && S.sort === "syllabus";   // dot-point groups inside each subtopic
-    S.dpShown = S.group === "dotpoint" || dpHeads;   // otherwise each question lists its own dot points
+    const dpHeads = S.group === "subtopic";   // dot-point groups inside each subtopic
     const attrs = (h, t, sb, dp) => `data-h="${h}" data-t="${esc(t)}"${sb ? ` data-s="${esc(sb)}"` : ""}${dp ? ` data-dp="${esc(dp)}"` : ""}`;
     // each run of questions under one dot point is boxed together under its heading
     const dpOf = (x) => (S.group === "dotpoint" ? x.g : dpHeads && S.dp[x.q.dotpoints[0]] ? x.q.dotpoints[0] : null);
