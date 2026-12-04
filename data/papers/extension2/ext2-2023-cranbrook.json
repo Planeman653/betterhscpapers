@@ -1,0 +1,681 @@
+{
+ "id": "ext2-2023-cranbrook",
+ "course": "extension2",
+ "school": "Cranbrook",
+ "year": 2023,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5348",
+  "title": "Cranbrook 2023 w. sol"
+ },
+ "indexed": "2026-12-05",
+ "answers": "worked",
+ "dropped": [],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.3.5.3"
+   ],
+   "question": "In an Argand diagram the points $A(-3,2)$ and $B(5,-4)$ lie at opposite ends of a diameter of a circle. What is the equation of the circle?",
+   "answer": "The centre is the midpoint of $AB$, i.e. $1-i$. The radius is $\\frac12\\sqrt{8^2+6^2}=5$. So the circle is $|z-(1-i)|=5$, i.e. $|z-1+i|=5$.",
+   "options": [
+    "$|z-1+i|=5$",
+    "$|z+1-i|=5$",
+    "$|z-1+i|=10$",
+    "$|z+1-i|=10$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "course": "extension1",
+   "dotpoints": [
+    "12.2.4.6"
+   ],
+   "question": "What is the size of the acute angle $\\theta$ between the vectors $\\mathbf{a}=2\\mathbf{i}-\\mathbf{j}-\\mathbf{k}$ and $\\mathbf{b}=2\\mathbf{i}-2\\mathbf{k}$?",
+   "answer": "$\\mathbf{a}\\cdot\\mathbf{b}=4+0+2=6$, $|\\mathbf{a}|=\\sqrt6$, $|\\mathbf{b}|=2\\sqrt2$. So $\\cos\\theta=\\dfrac{6}{\\sqrt6\\times2\\sqrt2}=\\dfrac{\\sqrt3}{2}$ and $\\theta=\\dfrac{\\pi}{6}$.",
+   "options": [
+    "$\\theta=\\dfrac{\\pi}{6}$",
+    "$\\theta=\\dfrac{\\pi}{5}$",
+    "$\\theta=\\dfrac{\\pi}{4}$",
+    "$\\theta=\\dfrac{\\pi}{3}$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.9"
+   ],
+   "question": "Which of the following is an expression for $\\displaystyle\\int\\frac{1}{x^2-\\sqrt3x+1}\\,dx$?",
+   "answer": "Completing the square, $x^2-\\sqrt3x+1=\\left(x-\\frac{\\sqrt3}{2}\\right)^2+\\frac14=\\frac14\\left[(2x-\\sqrt3)^2+1\\right]$. Hence\n$$\\int\\frac{4}{(2x-\\sqrt3)^2+1}\\,dx=2\\tan^{-1}(2x-\\sqrt3)+c.$$",
+   "options": [
+    "$\\tan^{-1}\\left(x-\\sqrt3\\right)+c$",
+    "$2\\tan^{-1}\\left(x-\\sqrt3\\right)+c$",
+    "$\\tan^{-1}\\left(2x-\\sqrt3\\right)+c$",
+    "$2\\tan^{-1}\\left(2x-\\sqrt3\\right)+c$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "course": "extension1",
+   "dotpoints": [
+    "12.2.4.2"
+   ],
+   "question": "The amounts of apples, bananas and oranges sold by a fruit seller over a year are shown in the table below.\n\n| Fruit | Amount sold (tonnes) | Profit (\\$/tonne) |\n|---|---|---|\n| Apples | 25 | 530 |\n| Bananas | 55 | 380 |\n| Oranges | 10 | 410 |\n\nLet $\\mathbf{a}=\\begin{pmatrix}25\\\\55\\\\10\\end{pmatrix}$, $\\mathbf{b}=\\begin{pmatrix}530\\\\380\\\\410\\end{pmatrix}$ and $\\mathbf{c}=\\begin{pmatrix}1\\\\1\\\\1\\end{pmatrix}$.\n\nWhich of the following expressions calculates the average profit in dollars per tonne of fruit sold over the year?",
+   "answer": "Total profit is $\\mathbf{a}\\cdot\\mathbf{b}$ (amount times profit per tonne, summed) and the total number of tonnes sold is $\\mathbf{a}\\cdot\\mathbf{c}$. So the average profit per tonne is $\\dfrac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{a}\\cdot\\mathbf{c}}$.",
+   "options": [
+    "$\\dfrac{\\mathbf{a}\\cdot\\mathbf{c}}{\\mathbf{b}\\cdot\\mathbf{c}}$",
+    "$\\dfrac{\\mathbf{b}\\cdot\\mathbf{c}}{\\mathbf{a}\\cdot\\mathbf{c}}$",
+    "$\\dfrac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{b}\\cdot\\mathbf{c}}$",
+    "$\\dfrac{\\mathbf{a}\\cdot\\mathbf{b}}{\\mathbf{a}\\cdot\\mathbf{c}}$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.13"
+   ],
+   "question": "Which of the following expressions is equivalent to $\\displaystyle\\int\\ln\\left(x^2+1\\right)dx$?",
+   "answer": "By parts with $u=\\ln(x^2+1)$, $dv=dx$:\n$$x\\ln(x^2+1)-\\int\\frac{2x^2}{x^2+1}\\,dx=x\\ln(x^2+1)-2\\int\\left(1-\\frac{1}{x^2+1}\\right)dx=x\\ln(x^2+1)-2x+2\\tan^{-1}x+c.$$",
+   "options": [
+    "$x\\ln\\left(x^2+1\\right)-2x+2\\tan^{-1}x+c$",
+    "$x\\ln\\left(x^2+1\\right)-2\\ln\\left(x^2+1\\right)+c$",
+    "$\\ln\\left(x^2+1\\right)-2x+2\\tan^{-1}x+c$",
+    "$\\ln\\left(x^2+1\\right)-x\\ln\\left(x^2+1\\right)+c$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.12"
+   ],
+   "question": "Consider the non-real cube roots of unity $\\omega$ and $\\omega^2$.\n\nWhat is the value of $\\left(1-\\omega+\\omega^2\\right)\\left(1+\\omega-\\omega^2\\right)$?",
+   "answer": "Since $1+\\omega+\\omega^2=0$, the product is $(-2\\omega)(-2\\omega^2)=4\\omega^3=4$.",
+   "options": [
+    "$0$",
+    "$1$",
+    "$2$",
+    "$4$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.7",
+    "12.3.4.6"
+   ],
+   "question": "The complex numbers $a$, $b$, $c$, $d$ and $z$ are solutions to $z^7=1$ as shown in the Argand diagram below.\n\nWhich of the following is a cube root of $z$?",
+   "answer": "From the diagram, $\\arg a=0$, $\\arg b=\\frac{4\\pi}{7}$, $\\arg c=\\frac{8\\pi}{7}$, $\\arg d=\\frac{12\\pi}{7}$ and $\\arg z=\\frac{10\\pi}{7}$. All have modulus 1. Since $3\\times\\frac{8\\pi}{7}=\\frac{24\\pi}{7}=\\frac{10\\pi}{7}+2\\pi$, we have $c^3=z$.",
+   "options": [
+    "$a$",
+    "$b$",
+    "$c$",
+    "$d$"
+   ],
+   "correct": "C",
+   "images": [
+    "assets/img/ext2-2023-cranbrook/q7.png"
+   ]
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.2.9",
+    "12.3.1.10"
+   ],
+   "question": "A sequence of complex numbers $z_1,z_2,z_3,z_4,\\ldots$ is given by the rule $z_1=Z$ and $z_{n+1}=c\\,\\overline{z_n}+c-1$ for $n\\in\\mathbb{Z}^+$, where $c$ is a complex number with modulus 1. What is the value of $z_3$?",
+   "answer": "$z_2=c\\overline{Z}+c-1$, so $\\overline{z_2}=\\overline{c}Z+\\overline{c}-1$. Using $c\\overline{c}=|c|^2=1$,\n$$z_3=c\\left(\\overline{c}Z+\\overline{c}-1\\right)+c-1=Z+1-c+c-1=Z.$$",
+   "options": [
+    "$z_3=Z$",
+    "$z_3=-2+Z$",
+    "$z_3=2c+Z$",
+    "$z_3=-2+2c+Z$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.3"
+   ],
+   "question": "Consider a line that passes through the point $(5,2,1)$ and is parallel to both the $xy$-plane and the $xz$-plane.\n\nWhich of the following is the vector equation of the line?",
+   "answer": "Parallel to the $xy$-plane means the direction has zero $z$-component; parallel to the $xz$-plane means it has zero $y$-component. So the line is parallel to the $x$-axis, with direction $\\begin{pmatrix}1\\\\0\\\\0\\end{pmatrix}$.",
+   "options": [
+    "$\\begin{pmatrix}5\\\\2\\\\1\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\\\1\\\\0\\end{pmatrix}$",
+    "$\\begin{pmatrix}5\\\\2\\\\1\\end{pmatrix}+\\lambda\\begin{pmatrix}0\\\\1\\\\1\\end{pmatrix}$",
+    "$\\begin{pmatrix}5\\\\2\\\\1\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\\\0\\\\0\\end{pmatrix}$",
+    "$\\begin{pmatrix}5\\\\2\\\\1\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\\\0\\\\1\\end{pmatrix}$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "course": "advanced",
+   "dotpoints": [
+    "12.4.3.2",
+    "12.4.1.1"
+   ],
+   "question": "The function $F(x)$ is a primitive of $f(x)$, that is $F'(x)=f(x)$. Which of the following is true?",
+   "answer": "$\\displaystyle\\int_a^bf(x)\\,dx=F(b)-F(a)$ is a constant. In C, integrating this constant gives $[F(b)-F(a)]x+k$, and differentiating gives $F(b)-F(a)$, so C is true.\n\nA gives $0$ before integrating (the derivative of a constant); B gives $\\displaystyle\\int_a^bf(x)\\,dx=F(b)-F(a)$, not $f(b)-f(a)$; D differentiates a constant, giving $0$.",
+   "options": [
+    "$\\displaystyle\\int\\left(\\frac{d}{dx}\\int_a^bf(x)\\,dx\\right)dx=f(b)-f(a)$",
+    "$\\displaystyle\\int_a^b\\left(\\frac{d}{dx}\\int f(x)\\,dx\\right)dx=f(b)-f(a)$",
+    "$\\displaystyle\\frac{d}{dx}\\int\\left(\\int_a^bf(x)\\,dx\\right)dx=F(b)-F(a)$",
+    "$\\displaystyle\\frac{d}{dx}\\int_a^b\\left(\\int f(x)\\,dx\\right)dx=F(b)-F(a)$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.3.2.6"
+   ],
+   "question": "Express $2\\sqrt2\\left(\\cos\\left(-\\dfrac{3\\pi}{4}\\right)+i\\sin\\left(-\\dfrac{3\\pi}{4}\\right)\\right)$ in the form $x+iy$.",
+   "answer": "$$2\\sqrt2\\left(\\cos\\left(-\\frac{3\\pi}{4}\\right)+i\\sin\\left(-\\frac{3\\pi}{4}\\right)\\right)=2\\sqrt2\\left(-\\frac{1}{\\sqrt2}-\\frac{i}{\\sqrt2}\\right)=-2-2i.$$"
+  },
+  {
+   "ref": "Q11(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "course": "extension1",
+   "dotpoints": [
+    "12.2.2.11"
+   ],
+   "question": "Consider the two points $A(2,2,2)$ and $B(2,-2,2)$. Find $\\overrightarrow{AB}$.",
+   "answer": "$$\\overrightarrow{AB}=\\overrightarrow{OB}-\\overrightarrow{OA}=\\begin{pmatrix}0\\\\-4\\\\0\\end{pmatrix}=-4\\mathbf{j}.$$"
+  },
+  {
+   "ref": "Q11(b)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "course": "extension1",
+   "dotpoints": [
+    "12.2.3.7"
+   ],
+   "question": "Consider the two points $A(2,2,2)$ and $B(2,-2,2)$. Find $\\left|\\overrightarrow{AB}\\right|$.",
+   "answer": "$\\overrightarrow{AB}=-4\\mathbf{j}$, so $\\left|\\overrightarrow{AB}\\right|=4$."
+  },
+  {
+   "ref": "Q11(b)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "course": "extension1",
+   "dotpoints": [
+    "12.2.4.6"
+   ],
+   "question": "Consider the two points $A(2,2,2)$ and $B(2,-2,2)$, and the origin $O$. Find $\\angle AOB$. Give your answer to the nearest degree.",
+   "answer": "$$\\cos\\theta=\\frac{\\overrightarrow{OA}\\cdot\\overrightarrow{OB}}{|\\overrightarrow{OA}|\\,|\\overrightarrow{OB}|}=\\frac{4-4+4}{2\\sqrt3\\times2\\sqrt3}=\\frac13,$$\nso $\\angle AOB=\\cos^{-1}\\frac13\\approx71^\\circ$."
+  },
+  {
+   "ref": "Q11(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.9",
+    "12.3.1.10",
+    "12.3.2.1"
+   ],
+   "question": "Consider the complex number $z=2(\\cos0.4+i\\sin0.4)$. On an Argand diagram, draw the circle $|z|=2$ and clearly label the four points representing $z$, $\\overline{z}$, $-\\overline{z}$ and $z-\\overline{z}$.",
+   "answer": "Write $z=x+iy$ with $x=2\\cos0.4\\approx1.84$ and $y=2\\sin0.4\\approx0.78$.\n\n- $z=x+iy$ lies on the circle at angle $0.4$ in the first quadrant.\n- $\\overline{z}=x-iy$ is the reflection of $z$ in the real axis (on the circle, fourth quadrant).\n- $-\\overline{z}=-x+iy$ is the reflection of $z$ in the imaginary axis (on the circle, second quadrant), diametrically opposite $\\overline{z}$.\n- $z-\\overline{z}=2iy\\approx1.56i$ lies on the positive imaginary axis, inside the circle (below $2i$).",
+   "answer_images": [
+    "assets/img/ext2-2023-cranbrook/q11c-ans.png"
+   ]
+  },
+  {
+   "ref": "Q11(d)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.6",
+    "12.4.1.5"
+   ],
+   "question": "Use the substitution $t=\\tan\\dfrac{x}{2}$ to find $\\displaystyle\\int\\frac{1}{1+\\sin x}\\,dx$.",
+   "answer": "With $t=\\tan\\frac x2$, $x=2\\tan^{-1}t$, so $dx=\\dfrac{2\\,dt}{1+t^2}$ and $\\sin x=\\dfrac{2t}{1+t^2}$.\n$$\\int\\frac{1}{1+\\frac{2t}{1+t^2}}\\cdot\\frac{2\\,dt}{1+t^2}=\\int\\frac{2}{(t+1)^2}\\,dt=-\\frac{2}{t+1}+c=-\\frac{2}{\\tan\\frac x2+1}+c.$$"
+  },
+  {
+   "ref": "Q11(e)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.2.9"
+   ],
+   "question": "Show that for any complex numbers $z$ and $w$, $\\overline{zw}=\\overline{z}\\times\\overline{w}$.",
+   "answer": "Let $z=a+ib$ and $w=x+iy$, where $a,b,x,y$ are real.\n\n$zw=(ax-by)+i(ay+bx)$, so $\\overline{zw}=(ax-by)-i(ay+bx)$.\n\n$\\overline{z}\\,\\overline{w}=(a-ib)(x-iy)=ax-iay-ibx-by=(ax-by)-i(ay+bx)$.\n\nHence $\\overline{zw}=\\overline{z}\\times\\overline{w}$."
+  },
+  {
+   "ref": "Q12(a)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.1.7"
+   ],
+   "question": "Consider the two lines $L_1:\\ \\mathbf{r}=\\begin{pmatrix}7\\\\-1\\\\2\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\\\3\\\\-5\\end{pmatrix}$ and $L_2:\\ \\mathbf{r}=\\begin{pmatrix}-1\\\\2\\\\-6\\end{pmatrix}+\\mu\\begin{pmatrix}2\\\\-3\\\\6\\end{pmatrix}$. Find the value of $k$ given that $B(9,k,24)$ lies on $L_2$.",
+   "answer": "Equating $x$-components: $-1+2\\mu=9$, so $\\mu=5$.\n\nThen $k=2-3(5)=-13$. (Check: $z=-6+6(5)=24$.)"
+  },
+  {
+   "ref": "Q12(a)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.10"
+   ],
+   "question": "Consider the two lines $L_1:\\ \\mathbf{r}=\\begin{pmatrix}7\\\\-1\\\\2\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\\\3\\\\-5\\end{pmatrix}$ and $L_2:\\ \\mathbf{r}=\\begin{pmatrix}-1\\\\2\\\\-6\\end{pmatrix}+\\mu\\begin{pmatrix}2\\\\-3\\\\6\\end{pmatrix}$. Find the point of intersection of $L_1$ and $L_2$.",
+   "answer": "From the $x$- and $y$-components:\n$$7+\\lambda=-1+2\\mu,\\qquad -1+3\\lambda=2-3\\mu,$$\nthat is $\\lambda-2\\mu=-8$ and $\\lambda+\\mu=1$. So $\\mu=3$, $\\lambda=-2$.\n\nCheck $z$: $2-5(-2)=12$ and $-6+6(3)=12$, which agree, so the lines intersect.\n\nThe point of intersection is $(5,-7,12)$."
+  },
+  {
+   "ref": "Q12(b)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.6"
+   ],
+   "question": "Find $\\displaystyle\\int_0^{\\frac{1}{\\sqrt2}}\\frac{x^3}{\\sqrt{1-x^2}}\\,dx$.",
+   "answer": "Let $x=\\sin\\theta$, $dx=\\cos\\theta\\,d\\theta$. When $x=0$, $\\theta=0$; when $x=\\frac1{\\sqrt2}$, $\\theta=\\frac\\pi4$.\n$$I=\\int_0^{\\pi/4}\\frac{\\sin^3\\theta}{\\cos\\theta}\\cos\\theta\\,d\\theta=\\int_0^{\\pi/4}\\sin\\theta\\,(1-\\cos^2\\theta)\\,d\\theta=\\left[-\\cos\\theta+\\frac{\\cos^3\\theta}{3}\\right]_0^{\\pi/4}$$\n$$=\\left(-\\frac1{\\sqrt2}+\\frac{1}{6\\sqrt2}\\right)-\\left(-1+\\frac13\\right)=\\frac{8-5\\sqrt2}{12}.$$"
+  },
+  {
+   "ref": "Q12(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.3.1",
+    "12.3.1.14"
+   ],
+   "question": "Solve $z^2+(7-i)z+16+4i=0$.",
+   "answer": "$$\\Delta=(7-i)^2-4(16+4i)=(49-14i-1)-64-16i=-16-30i.$$\n\nLet $(x+iy)^2=-16-30i$ with $x,y$ real: $x^2-y^2=-16$ and $2xy=-30$. Then $x^2-\\dfrac{225}{x^2}=-16$, so $x^4+16x^2-225=0$, $(x^2+25)(x^2-9)=0$. Hence $x=\\pm3$, $y=\\mp5$, and $\\sqrt\\Delta=\\pm(3-5i)$.\n$$z=\\frac{-(7-i)\\pm(3-5i)}{2},$$\nso $z=-2-2i$ or $z=-5+3i$."
+  },
+  {
+   "ref": "Q12(d)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.10",
+    "12.4.1.8"
+   ],
+   "question": "Find $\\displaystyle\\int\\frac{x^3-2}{x^3-x}\\,dx$.",
+   "answer": "The numerator and denominator have the same degree, so let\n$$\\frac{x^3-2}{x(x-1)(x+1)}=A+\\frac{B}{x}+\\frac{C}{x+1}+\\frac{D}{x-1}.$$\nThen $x^3-2=Ax(x-1)(x+1)+B(x-1)(x+1)+Cx(x-1)+Dx(x+1)$.\n\n$x=0$: $B=2$. $x=1$: $D=-\\frac12$. $x=-1$: $C=-\\frac32$. Comparing coefficients of $x^3$: $A=1$.\n$$\\int\\frac{x^3-2}{x^3-x}\\,dx=x+2\\ln|x|-\\frac32\\ln|x+1|-\\frac12\\ln|x-1|+c.$$"
+  },
+  {
+   "ref": "Q13(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.5.5"
+   ],
+   "question": "On an Argand diagram, shade the region containing all points representing the complex numbers $z$ that satisfy both $|z-2i|\\le2$ and $\\dfrac{\\pi}{6}\\le\\arg z\\le\\dfrac{\\pi}{4}$.",
+   "answer": "$|z-2i|\\le2$ is the closed disc with centre $2i$ and radius $2$, which passes through the origin. The second condition is the wedge between the rays from the origin at angles $\\frac\\pi6$ and $\\frac\\pi4$.\n\nThe ray $\\arg z=\\frac\\pi6$ meets the circle again at $(\\sqrt3,1)$ and the ray $\\arg z=\\frac\\pi4$ meets it at $(2,2)$.\n\nThe region is bounded by the two ray segments from $O$ to these points and the arc of the circle joining them. All of this boundary is included except the origin (open circle), where $\\arg z$ is undefined.\n\n*Note: the school's sketch shades only a small wedge near the origin; the region extends all the way out to the arc of the circle between $(\\sqrt3,1)$ and $(2,2)$.*",
+   "answer_images": [
+    "assets/img/ext2-2023-cranbrook/q13a-ans.png"
+   ]
+  },
+  {
+   "ref": "Q13(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.1.4"
+   ],
+   "question": "The graph of the polynomial function $f(x)=(x+3)(x-2)(x^2+bx+c)$ has a $y$-intercept of $-6$ and passes through $(1,-4)$. Find the two non-real roots of the equation $f(x)=0$.",
+   "answer": "$f(0)=-6c=-6$, so $c=1$.\n\n$f(1)=(4)(-1)(2+b)=-4$, so $2+b=1$ and $b=-1$.\n\nThe non-real roots satisfy $x^2-x+1=0$:\n$$x=\\frac{1\\pm\\sqrt{1-4}}{2}=\\frac{1\\pm i\\sqrt3}{2}.$$"
+  },
+  {
+   "ref": "Q13(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.2.6"
+   ],
+   "question": "The polynomial equation $(x+3)(x-2)(x^2-x+1)=0$ has two non-real roots, $\\dfrac{1\\pm i\\sqrt3}{2}$. Express these two roots in the form $r(\\cos\\theta+i\\sin\\theta)$.",
+   "answer": "Each has modulus $\\sqrt{\\frac14+\\frac34}=1$, and the arguments are $\\pm\\frac\\pi3$. So the roots are\n$$\\cos\\frac\\pi3+i\\sin\\frac\\pi3\\quad\\text{and}\\quad\\cos\\left(-\\frac\\pi3\\right)+i\\sin\\left(-\\frac\\pi3\\right).$$"
+  },
+  {
+   "ref": "Q13(b)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.3.2.1"
+   ],
+   "question": "Plot all four solutions of $(x+3)(x-2)(x^2-x+1)=0$ on an Argand diagram.",
+   "answer": "The solutions are $-3$ and $2$ (on the real axis) and $\\frac12\\pm\\frac{\\sqrt3}{2}i$ (a conjugate pair on the unit circle, at angles $\\pm\\frac\\pi3$).",
+   "answer_images": [
+    "assets/img/ext2-2023-cranbrook/q13biii-ans.png"
+   ]
+  },
+  {
+   "ref": "Q13(b)(iv)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.11",
+    "12.3.2.1"
+   ],
+   "question": "The four points representing $-3$, $2$, $\\dfrac12+\\dfrac{\\sqrt3}{2}i$ and $\\dfrac12-\\dfrac{\\sqrt3}{2}i$ on an Argand diagram are the vertices of a quadrilateral. Write down the name of this quadrilateral.",
+   "answer": "A **kite**: it is symmetric about the real axis, so there are two pairs of equal adjacent sides, and its diagonals are perpendicular."
+  },
+  {
+   "ref": "Q13(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.1.17"
+   ],
+   "question": "Consider the sphere with vector equation $\\left|\\mathbf{r}-\\begin{pmatrix}3\\\\-12\\\\4\\end{pmatrix}\\right|=3$. Show that the point $(5,-10,3)$ lies on the sphere.",
+   "answer": "$$\\left|\\begin{pmatrix}5-3\\\\-10+12\\\\3-4\\end{pmatrix}\\right|=\\left|\\begin{pmatrix}2\\\\2\\\\-1\\end{pmatrix}\\right|=\\sqrt{4+4+1}=3,$$ so the point satisfies the equation and lies on the sphere."
+  },
+  {
+   "ref": "Q13(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.1.18",
+    "12.2.1.17"
+   ],
+   "question": "Consider the sphere with vector equation $\\left|\\mathbf{r}-\\begin{pmatrix}3\\\\-12\\\\4\\end{pmatrix}\\right|=3$. Find the point on the sphere farthest from the origin.",
+   "answer": "The farthest point lies on the line from the origin through the centre $C$, on the far side of $C$.\n\n$|\\overrightarrow{OC}|=\\sqrt{3^2+12^2+4^2}=13$, so the farthest point is at distance $13+3=16$ from $O$ in the direction of $\\overrightarrow{OC}$:\n$$\\frac{16}{13}\\begin{pmatrix}3\\\\-12\\\\4\\end{pmatrix},\\quad\\text{i.e.}\\quad\\left(\\frac{48}{13},-\\frac{192}{13},\\frac{64}{13}\\right).$$"
+  },
+  {
+   "ref": "Q13(d)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.4.2"
+   ],
+   "question": "Prove by mathematical induction that $3n^2-3n\\le2^n-1$ for integers $n\\ge7$.",
+   "answer": "**$n=7$:** LHS $=147-21=126$, RHS $=2^7-1=127$. Since $126\\le127$, the statement is true.\n\n**Assume** it is true for $n=k\\ge7$: $3k^2-3k\\le2^k-1$.\n\n**$n=k+1$:** we need $3(k+1)^2-3(k+1)\\le2^{k+1}-1$.\n$$3(k+1)^2-3(k+1)=3k^2+3k=(3k^2-3k)+6k\\le2^k-1+6k.$$\nIt remains to check that $6k\\le2^k$. From the assumption, $2^k\\ge3k^2-3k+1$, and\n$$(3k^2-3k+1)-6k=3k(k-3)+1>0\\quad\\text{for }k\\ge7,$$\nso $2^k>6k$. Therefore\n$$3(k+1)^2-3(k+1)\\le2^k+2^k-1=2^{k+1}-1.$$\nSo the statement is true for $n=k+1$, and by mathematical induction it is true for all integers $n\\ge7$."
+  },
+  {
+   "ref": "Q14(a)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.12"
+   ],
+   "question": "The number $z$ is a fifth root of unity with $z\\ne1$, that is $z^5=1$. Show that $\\left(z+z^{-1}\\right)^2+\\left(z+z^{-1}\\right)-1=0$.",
+   "answer": "LHS $=z^2+2+z^{-2}+z+z^{-1}-1=z^2+z+1+z^{-1}+z^{-2}$.\n\nSince $z^5=1$, $z^{-1}=z^4$ and $z^{-2}=z^3$, so LHS $=1+z+z^2+z^3+z^4$.\n\nAs $z\\ne1$,\n$$1+z+z^2+z^3+z^4=\\frac{z^5-1}{z-1}=0.$$"
+  },
+  {
+   "ref": "Q14(a)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.3.2.4",
+    "12.3.4.2"
+   ],
+   "question": "If $z=\\cos\\theta+i\\sin\\theta$, show that $\\cos\\theta=\\dfrac{z+z^{-1}}{2}$.",
+   "answer": "By de Moivre's theorem, $z^{-1}=\\cos(-\\theta)+i\\sin(-\\theta)=\\cos\\theta-i\\sin\\theta$.\n\nSo $z+z^{-1}=2\\cos\\theta$, giving $\\cos\\theta=\\dfrac{z+z^{-1}}{2}$."
+  },
+  {
+   "ref": "Q14(a)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.12"
+   ],
+   "question": "Let $z$ be a fifth root of unity with $z\\ne1$. It is known that $\\left(z+z^{-1}\\right)^2+\\left(z+z^{-1}\\right)-1=0$, and that if $z=\\cos\\theta+i\\sin\\theta$ then $z+z^{-1}=2\\cos\\theta$. Hence show that $\\cos\\dfrac{2\\pi}{5}=\\dfrac{\\sqrt5-1}{4}$.",
+   "answer": "Let $x=z+z^{-1}$. Then $x^2+x-1=0$, so $x=\\dfrac{-1\\pm\\sqrt5}{2}$.\n\nTake $z=\\cos\\frac{2\\pi}{5}+i\\sin\\frac{2\\pi}{5}$, which is a fifth root of unity other than $1$ (by de Moivre, $z^5=\\cos2\\pi+i\\sin2\\pi=1$). Then $x=2\\cos\\frac{2\\pi}{5}$.\n\nSince $\\frac{2\\pi}{5}$ is acute, $x>0$, so $2\\cos\\frac{2\\pi}{5}=\\dfrac{\\sqrt5-1}{2}$ and hence\n$$\\cos\\frac{2\\pi}{5}=\\frac{\\sqrt5-1}{4}.$$"
+  },
+  {
+   "ref": "Q14(a)(iv)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.4.12",
+    "12.3.4.6"
+   ],
+   "question": "Consider the five fifth roots of unity $z_1,z_2,z_3,z_4$ and $z_5$ as shown in the diagram. You may use the result $\\cos\\dfrac{2\\pi}{5}=\\dfrac{\\sqrt5-1}{4}$.\n\nShow that $\\left|\\dfrac{z_3-z_1}{z_2-z_1}\\right|=\\dfrac{1+\\sqrt5}{2}$.",
+   "answer": "$|z_3-z_1|$ and $|z_2-z_1|$ are chords of the unit circle subtending angles $\\frac{4\\pi}{5}$ and $\\frac{2\\pi}{5}$ at $O$. By the cosine rule,\n$$|z_3-z_1|^2=2-2\\cos\\frac{4\\pi}{5},\\qquad|z_2-z_1|^2=2-2\\cos\\frac{2\\pi}{5}.$$\nLet $c=\\cos\\frac{2\\pi}{5}$, so $\\cos\\frac{4\\pi}{5}=2c^2-1$. Then\n$$\\left|\\frac{z_3-z_1}{z_2-z_1}\\right|^2=\\frac{1-(2c^2-1)}{1-c}=\\frac{2(1-c)(1+c)}{1-c}=2(1+c)=2+\\frac{\\sqrt5-1}{2}=\\frac{3+\\sqrt5}{2}.$$\nSince $\\left(\\dfrac{1+\\sqrt5}{2}\\right)^2=\\dfrac{6+2\\sqrt5}{4}=\\dfrac{3+\\sqrt5}{2}$ and moduli are positive,\n$$\\left|\\frac{z_3-z_1}{z_2-z_1}\\right|=\\frac{1+\\sqrt5}{2}.$$",
+   "images": [
+    "assets/img/ext2-2023-cranbrook/q14a-iv.png"
+   ]
+  },
+  {
+   "ref": "Q14(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.1.12"
+   ],
+   "question": "The position of an object after $t$ seconds is given by the vector equation $$\\mathbf{r}=\\cos\\frac{\\pi t}{4}\\,\\mathbf{i}+\\left(\\cos\\frac{\\pi t}{4}+\\sin\\frac{\\pi t}{4}\\right)\\mathbf{j}+\\sin\\frac{\\pi t}{4}\\,\\mathbf{k}.$$ What is the position of the object after 3 seconds?",
+   "answer": "With $\\cos\\frac{3\\pi}{4}=-\\frac1{\\sqrt2}$ and $\\sin\\frac{3\\pi}{4}=\\frac1{\\sqrt2}$,\n$$\\mathbf{r}(3)=-\\frac1{\\sqrt2}\\mathbf{i}+0\\mathbf{j}+\\frac1{\\sqrt2}\\mathbf{k}=\\frac1{\\sqrt2}\\begin{pmatrix}-1\\\\0\\\\1\\end{pmatrix}.$$"
+  },
+  {
+   "ref": "Q14(b)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.1.12",
+    "12.2.1.3"
+   ],
+   "question": "The position of an object after $t$ seconds is given by the vector equation $$\\mathbf{r}=\\cos\\frac{\\pi t}{4}\\,\\mathbf{i}+\\left(\\cos\\frac{\\pi t}{4}+\\sin\\frac{\\pi t}{4}\\right)\\mathbf{j}+\\sin\\frac{\\pi t}{4}\\,\\mathbf{k}.$$ Find the vector equation of the tangent to the path taken by the object at the point it reaches after 3 seconds.",
+   "answer": "A direction vector for the tangent is the derivative at $t=3$:\n$$\\frac{d\\mathbf{r}}{dt}=\\frac\\pi4\\left[-\\sin\\frac{\\pi t}{4}\\,\\mathbf{i}+\\left(\\cos\\frac{\\pi t}{4}-\\sin\\frac{\\pi t}{4}\\right)\\mathbf{j}+\\cos\\frac{\\pi t}{4}\\,\\mathbf{k}\\right].$$\nAt $t=3$:\n$$\\frac{d\\mathbf{r}}{dt}=\\frac{\\pi}{4\\sqrt2}\\begin{pmatrix}-1\\\\-2\\\\-1\\end{pmatrix},$$\nwhich is parallel to $\\begin{pmatrix}1\\\\2\\\\1\\end{pmatrix}$. The tangent passes through $\\mathbf{r}(3)$, so its equation is\n$$\\mathbf{r}=\\frac1{\\sqrt2}\\begin{pmatrix}-1\\\\0\\\\1\\end{pmatrix}+\\lambda\\begin{pmatrix}1\\\\2\\\\1\\end{pmatrix},\\quad\\lambda\\in\\mathbb{R}.$$"
+  },
+  {
+   "ref": "Q14(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.6"
+   ],
+   "question": "Find $\\displaystyle\\int_0^9\\frac{1}{\\sqrt{1+\\sqrt x}}\\,dx$.",
+   "answer": "Let $u=1+\\sqrt x$, so $x=(u-1)^2$ and $dx=2(u-1)\\,du$. When $x=0$, $u=1$; when $x=9$, $u=4$.\n$$I=\\int_1^4\\frac{2(u-1)}{\\sqrt u}\\,du=2\\int_1^4\\left(u^{\\frac12}-u^{-\\frac12}\\right)du=2\\left[\\frac23u^{\\frac32}-2u^{\\frac12}\\right]_1^4$$\n$$=2\\left[\\left(\\frac{16}{3}-4\\right)-\\left(\\frac23-2\\right)\\right]=\\frac{16}{3}.$$"
+  },
+  {
+   "ref": "Q15(a)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.13",
+    "12.4.1.15"
+   ],
+   "question": "Consider the function $f(x)=e^{-x}\\cos x$ with domain $x\\in\\left[0,\\dfrac{3\\pi}{2}\\right]$. Show that the ratio of the area between the curve and the $x$-axis lying above the $x$-axis to the area lying below the $x$-axis is $$\\dfrac{e^{\\pi}\\left(e^{\\frac{\\pi}{2}}+1\\right)}{e^{\\pi}+1}.$$",
+   "answer": "Let $I=\\displaystyle\\int e^{-x}\\cos x\\,dx$. Integrating by parts twice,\n$$I=e^{-x}\\sin x+\\int e^{-x}\\sin x\\,dx=e^{-x}\\sin x-e^{-x}\\cos x-I,$$\nso $I=\\dfrac{e^{-x}}{2}(\\sin x-\\cos x)+C$.\n\n$f(x)>0$ on $\\left[0,\\frac\\pi2\\right)$ and $f(x)<0$ on $\\left(\\frac\\pi2,\\frac{3\\pi}{2}\\right)$.\n\nArea above: $A_1=\\left[\\dfrac{e^{-x}}{2}(\\sin x-\\cos x)\\right]_0^{\\pi/2}=\\dfrac12\\left(e^{-\\pi/2}+1\\right)$.\n\nArea below: $A_2=-\\left[\\dfrac{e^{-x}}{2}(\\sin x-\\cos x)\\right]_{\\pi/2}^{3\\pi/2}=\\dfrac12\\left(e^{-3\\pi/2}+e^{-\\pi/2}\\right)$.\n\n$$\\frac{A_1}{A_2}=\\frac{e^{-\\pi/2}+1}{e^{-3\\pi/2}+e^{-\\pi/2}}.$$\nMultiplying numerator and denominator by $e^{3\\pi/2}$:\n$$\\frac{A_1}{A_2}=\\frac{e^{\\pi}+e^{3\\pi/2}}{1+e^{\\pi}}=\\frac{e^{\\pi}\\left(e^{\\pi/2}+1\\right)}{e^{\\pi}+1}.$$"
+  },
+  {
+   "ref": "Q15(b)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.4.5",
+    "12.1.4.4"
+   ],
+   "question": "A sequence is defined by $T_n=6T_{n-1}-9T_{n-2}$ for $n\\ge2$, where $T_0=1$ and $T_1=6$. Use mathematical induction to prove that $T_n=3^n+n\\times3^n$.",
+   "answer": "**$n=0$:** $3^0+0=1=T_0$. **$n=1$:** $3^1+1\\times3^1=6=T_1$. So the result is true for $n=0$ and $n=1$.\n\n**Assume** it is true for $n=k-1$ and $n=k$, where $k\\ge1$:\n$$T_{k-1}=3^{k-1}+(k-1)3^{k-1},\\qquad T_k=3^k+k\\,3^k.$$\n\n**Prove** it for $n=k+1$:\n$$T_{k+1}=6T_k-9T_{k-1}=6\\left(3^k+k\\,3^k\\right)-9\\left(3^{k-1}+(k-1)3^{k-1}\\right)$$\n$$=6\\cdot3^k+6k\\cdot3^k-3\\cdot3^k-3(k-1)3^k=3\\cdot3^k+(3k+3)3^k$$\n$$=3^{k+1}+(k+1)3^{k+1}.$$\nSo the result is true for $n=k+1$, and by mathematical induction it is true for all integers $n\\ge0$."
+  },
+  {
+   "ref": "Q15(c)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.2"
+   ],
+   "question": "Show that $\\cos\\left((n-2)x\\right)-\\cos nx=2\\sin\\left((n-1)x\\right)\\sin x$.",
+   "answer": "Use $2\\sin A\\sin B=\\cos(A-B)-\\cos(A+B)$ with $A=(n-1)x$ and $B=x$:\n$$2\\sin\\left((n-1)x\\right)\\sin x=\\cos\\left((n-2)x\\right)-\\cos nx.$$"
+  },
+  {
+   "ref": "Q15(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.2",
+    "12.4.1.11"
+   ],
+   "question": "Let $I_n=\\displaystyle\\int\\frac{\\cos nx}{\\sin x}\\,dx$. Using the identity $\\cos\\left((n-2)x\\right)-\\cos nx=2\\sin\\left((n-1)x\\right)\\sin x$, show that for $n\\ne1$, $$I_n-I_{n-2}=\\frac{2\\cos\\left((n-1)x\\right)}{n-1}+c.$$",
+   "answer": "$$I_n-I_{n-2}=\\int\\frac{\\cos nx-\\cos\\left((n-2)x\\right)}{\\sin x}\\,dx=\\int\\frac{-2\\sin\\left((n-1)x\\right)\\sin x}{\\sin x}\\,dx$$\n$$=-2\\int\\sin\\left((n-1)x\\right)dx=\\frac{2\\cos\\left((n-1)x\\right)}{n-1}+c.$$"
+  },
+  {
+   "ref": "Q15(c)(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.15",
+    "12.4.1.14"
+   ],
+   "question": "Let $I_n=\\displaystyle\\int\\frac{\\cos nx}{\\sin x}\\,dx$, where $I_n-I_{n-2}=\\dfrac{2\\cos\\left((n-1)x\\right)}{n-1}+c$. Hence, or otherwise, evaluate $$\\int_0^{\\frac\\pi3}\\frac{\\cos2x-\\cos6x}{\\sin x}\\,dx.$$",
+   "answer": "The integral is the definite form of $I_2-I_6=-\\left[(I_6-I_4)+(I_4-I_2)\\right]$. (The integrand $\\dfrac{\\cos2x-\\cos6x}{\\sin x}\\to0$ as $x\\to0$, so the integral is well defined.)\n$$\\int_0^{\\pi/3}\\frac{\\cos2x-\\cos6x}{\\sin x}\\,dx=-\\left[\\frac{2\\cos5x}{5}+\\frac{2\\cos3x}{3}\\right]_0^{\\pi/3}$$\n$$=-\\left[\\left(\\frac15-\\frac23\\right)-\\left(\\frac25+\\frac23\\right)\\right]=\\frac{23}{15}.$$"
+  },
+  {
+   "ref": "Q16(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.1.4.6"
+   ],
+   "question": "Consider the tile shown, consisting of three equilateral triangles of side length 1 unit.\n\nProve the following result for positive integers $n$, using mathematical induction:\n\n*An equilateral triangle of side length $2^n$ units may be covered by these tiles (in any orientation) such that a single equilateral triangle of side length 1 unit is left over at one of the vertices. The tiles may not overlap.*",
+   "answer": "**$n=1$:** a triangle of side $2$ consists of four unit triangles. One tile covers the central one and two of the corner ones, leaving a unit triangle at the third vertex. So the result is true.\n\n**Assume** it is true for $n=k$: a triangle of side $2^k$ can be tiled leaving one unit triangle at a vertex. By rotating the tiling, the uncovered triangle can be placed at whichever vertex we choose.\n\n**$n=k+1$:** join the midpoints of the sides of the triangle of side $2^{k+1}$, splitting it into four equilateral triangles of side $2^k$ (three corner triangles and one central one). Let $M$ be the midpoint of one side. Three of the small triangles meet at $M$: two corner triangles and the central triangle.\n\n- Tile each of these three using the assumption, with its uncovered unit triangle at $M$.\n- Tile the fourth (the remaining corner triangle) with its uncovered unit triangle at its vertex that is also a vertex of the large triangle.\n\nThe three uncovered unit triangles around $M$ lie side by side in a half-hexagon, which is exactly the shape of one tile, so one more tile covers them. The only uncovered unit triangle is then at a vertex of the large triangle.\n\nSo the result is true for $n=k+1$, and by mathematical induction it is true for all positive integers $n$.",
+   "images": [
+    "assets/img/ext2-2023-cranbrook/q16a.png"
+   ],
+   "answer_images": [
+    "assets/img/ext2-2023-cranbrook/q16a-ans.png"
+   ]
+  },
+  {
+   "ref": "Q16(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.3",
+    "12.3.2.5"
+   ],
+   "question": "The limiting sum of a geometric series is $S=\\dfrac{a}{1-r}$, where $a$ is the first term and $r$ is the common ratio; it exists only when $|r|<1$. Let $z=\\cos\\theta+i\\sin\\theta$. Show that the limiting sum $S$ of the series $$1+\\dfrac12(\\cos\\theta+i\\sin\\theta)+\\dfrac14(\\cos2\\theta+i\\sin2\\theta)+\\dfrac18(\\cos3\\theta+i\\sin3\\theta)+\\cdots$$ is given by $S=\\dfrac{2}{2-z}$.",
+   "answer": "By de Moivre's theorem $z^n=\\cos n\\theta+i\\sin n\\theta$, so the series is $1+\\dfrac z2+\\left(\\dfrac z2\\right)^2+\\left(\\dfrac z2\\right)^3+\\cdots$.\n\nIt is geometric with $a=1$ and $r=\\dfrac z2$, where $|r|=\\dfrac12<1$, so the limiting sum exists:\n$$S=\\frac{1}{1-\\frac z2}=\\frac{2}{2-z}.$$\n\n*Note: the paper states that the limiting sum exists when $|r|\\le1$; the correct condition is $|r|<1$.*"
+  },
+  {
+   "ref": "Q16(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.4",
+    "12.3.1.13"
+   ],
+   "question": "The limiting sum of the series $$1+\\dfrac12(\\cos\\theta+i\\sin\\theta)+\\dfrac14(\\cos2\\theta+i\\sin2\\theta)+\\dfrac18(\\cos3\\theta+i\\sin3\\theta)+\\cdots$$ is $S=\\dfrac{2}{2-(\\cos\\theta+i\\sin\\theta)}$. Hence show that $$\\frac12\\sin\\theta+\\frac14\\sin2\\theta+\\frac18\\sin3\\theta+\\cdots=\\frac{2\\sin\\theta}{5-4\\cos\\theta}.$$",
+   "answer": "The left-hand side is $\\operatorname{Im}(S)$.\n$$S=\\frac{2}{(2-\\cos\\theta)-i\\sin\\theta}\\times\\frac{(2-\\cos\\theta)+i\\sin\\theta}{(2-\\cos\\theta)+i\\sin\\theta}=\\frac{2(2-\\cos\\theta)+2i\\sin\\theta}{(2-\\cos\\theta)^2+\\sin^2\\theta}=\\frac{2(2-\\cos\\theta)+2i\\sin\\theta}{5-4\\cos\\theta}.$$\nTaking imaginary parts,\n$$\\frac12\\sin\\theta+\\frac14\\sin2\\theta+\\frac18\\sin3\\theta+\\cdots=\\frac{2\\sin\\theta}{5-4\\cos\\theta}.$$"
+  },
+  {
+   "ref": "Q16(b)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.1.13",
+    "12.3.1.5"
+   ],
+   "question": "Let $S=\\dfrac{2}{2-(\\cos\\theta+i\\sin\\theta)}$. Show that there are no real values of $\\theta$ such that $S$ is purely imaginary.",
+   "answer": "Realising the denominator,\n$$\\operatorname{Re}(S)=\\frac{2(2-\\cos\\theta)}{5-4\\cos\\theta}.$$\nSince $-1\\le\\cos\\theta\\le1$, $2-\\cos\\theta\\ge1>0$ and $5-4\\cos\\theta\\ge1>0$. So $\\operatorname{Re}(S)>0$ for every real $\\theta$, and $S$ can never be purely imaginary."
+  },
+  {
+   "ref": "Q16(c)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.12"
+   ],
+   "question": "An ant follows a spiral path up a cylindrical column from $P(0,7,0)$ to the point $Q$ as shown in the diagram. The ant's position $\\mathbf{r}$, in centimetres, after $t$ seconds is given by $$\\mathbf{r}(t)=7\\sin\\frac{\\pi t}{32}\\,\\mathbf{i}+7\\cos\\frac{\\pi t}{32}\\,\\mathbf{j}+\\frac{t}{15}\\,\\mathbf{k}.$$ Find the coordinates of the point $Q$ if $\\left|\\overrightarrow{OQ}\\right|=25$.",
+   "answer": "$$|\\mathbf{r}(t)|^2=49\\left(\\sin^2\\frac{\\pi t}{32}+\\cos^2\\frac{\\pi t}{32}\\right)+\\frac{t^2}{225}=49+\\frac{t^2}{225}=625.$$\nSo $t^2=576\\times225$ and $t=360$ (as $t>0$).\n\n$\\dfrac{360\\pi}{32}=\\dfrac{45\\pi}{4}=10\\pi+\\dfrac{5\\pi}{4}$, so\n$$Q=\\mathbf{r}(360)=\\left(-\\frac{7}{\\sqrt2},\\,-\\frac{7}{\\sqrt2},\\,24\\right).$$",
+   "images": [
+    "assets/img/ext2-2023-cranbrook/q16c.png"
+   ]
+  },
+  {
+   "ref": "Q16(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.1.12"
+   ],
+   "question": "An ant follows a spiral path up a cylindrical column from $P(0,7,0)$ to the point $Q$ as shown in the diagram. The ant's position $\\mathbf{r}$, in centimetres, after $t$ seconds is given by $$\\mathbf{r}(t)=7\\sin\\frac{\\pi t}{32}\\,\\mathbf{i}+7\\cos\\frac{\\pi t}{32}\\,\\mathbf{j}+\\frac{t}{15}\\,\\mathbf{k}.$$ The ant stops at $Q$, where $\\left|\\overrightarrow{OQ}\\right|=25$. How many times has the ant crossed the line on the column where $x=7$ on its journey to $Q$?",
+   "answer": "$\\left|\\overrightarrow{OQ}\\right|=25$ gives $49+\\dfrac{t^2}{225}=625$, so the ant reaches $Q$ at $t=360$.\n\n$x=7$ when $\\sin\\dfrac{\\pi t}{32}=1$, that is $\\dfrac{\\pi t}{32}=\\dfrac\\pi2,\\dfrac{5\\pi}{2},\\dfrac{9\\pi}{2},\\ldots$, so $t=16,80,144,208,272,336,400,\\ldots$\n\nThe values with $t\\le360$ are $16,80,144,208,272,336$, so the ant crosses the line **6 times**.",
+   "images": [
+    "assets/img/ext2-2023-cranbrook/q16c.png"
+   ]
+  },
+  {
+   "ref": "Q16(c)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.1.12"
+   ],
+   "question": "An ant follows a spiral path up a cylindrical column from $P(0,7,0)$ to the point $Q$ as shown in the diagram. The ant's position $\\mathbf{r}$, in centimetres, after $t$ seconds is given by $$\\mathbf{r}(t)=7\\sin\\frac{\\pi t}{32}\\,\\mathbf{i}+7\\cos\\frac{\\pi t}{32}\\,\\mathbf{j}+\\frac{t}{15}\\,\\mathbf{k}.$$ Here $Q=\\left(-\\dfrac{7}{\\sqrt2},-\\dfrac{7}{\\sqrt2},24\\right)$. The ant crawls back from $Q$ to $P$ along the shortest possible path on the surface of the column. How far did it crawl on this leg of its journey? Give your answer correct to one decimal place.",
+   "answer": "Looking down the $z$-axis, $P$ is at angle $\\frac\\pi2$ and $Q$ is at angle $\\frac{5\\pi}{4}$ from the positive $x$-axis on a circle of radius $7$. The smaller angle between them is $\\frac{3\\pi}{4}$, giving an arc length of\n$$7\\times\\frac{3\\pi}{4}=\\frac{21\\pi}{4}.$$\nThe height difference is $24$ cm. Unrolling the curved surface into a flat rectangle, the shortest path is the straight line with horizontal side $\\frac{21\\pi}{4}$ and vertical side $24$:\n$$d=\\sqrt{24^2+\\left(\\frac{21\\pi}{4}\\right)^2}\\approx29.1\\text{ cm}.$$",
+   "images": [
+    "assets/img/ext2-2023-cranbrook/q16c.png"
+   ]
+  }
+ ]
+}
