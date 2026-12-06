@@ -500,12 +500,16 @@
     (el || document.getElementById("questions")).scrollIntoView({ block: "start" });
   }
 
-  function saveFilters() {
-    store.set("filters:" + COURSE, { off: Object.keys(S.dp).filter((d) => !S.sel.has(d)), diff: [...S.diff], kinds: [...S.kinds], papers: [...S.papers],
-      sort: S.sort, group: S.group, hideEmpty: S.hideEmpty, search: S.search });
+  function getFilters() {
+    return { off: Object.keys(S.dp).filter((d) => !S.sel.has(d)), diff: [...S.diff], kinds: [...S.kinds], papers: [...S.papers],
+      sort: S.sort, group: S.group, hideEmpty: S.hideEmpty, search: S.search, strictDp: S.strictDp, y11only: S.y11only };
   }
-  function restoreFilters() {
-    const f = store.get("filters:" + COURSE, null); if (!f) return;
+  function saveFilters() { store.set("filters:" + COURSE, getFilters()); }
+  function restoreFilters(f) {
+    if (!f) f = store.get("filters:" + COURSE, null); if (!f) return;
+    S.sel = new Set(Object.keys(S.dp));
+    if (typeof f.strictDp === "boolean") S.strictDp = f.strictDp;
+    if (typeof f.y11only === "boolean") S.y11only = f.y11only;
     if (Array.isArray(f.off)) for (const d of f.off) S.sel.delete(d);
     if (Array.isArray(f.diff)) S.diff = new Set(f.diff);
     if (Array.isArray(f.kinds)) S.kinds = new Set(f.kinds);
@@ -514,6 +518,34 @@
     if (["subtopic", "dotpoint", "none"].includes(f.group)) S.group = f.group;
     if (typeof f.hideEmpty === "boolean") S.hideEmpty = f.hideEmpty;
     if (typeof f.search === "string") S.search = f.search;
+  }
+  // Named filter presets, kept in this browser per course.
+  function presetUI() {
+    const $ = (id) => document.getElementById(id);
+    const host = $("reset").parentElement;
+    host.insertAdjacentHTML("beforebegin", `<div id="presets" style="margin-top:14px"><div class="panel-title">Saved filters</div>
+      <select id="preset-sel" style="width:100%;margin:6px 0"></select>
+      <div style="display:flex;gap:6px;flex-wrap:wrap"><button class="btn" id="preset-load">Load</button><button class="btn" id="preset-save">Save current…</button><button class="btn" id="preset-del">Delete</button></div></div>`);
+    const key = "presets:" + COURSE;
+    const fill = (sel) => { const p = store.get(key, {}); $("preset-sel").innerHTML = Object.keys(p).length ? Object.keys(p).map((n) => `<option ${n === sel ? "selected" : ""}>${esc(n)}</option>`).join("") : `<option value="">(none saved yet)</option>`; };
+    fill();
+    $("preset-save").addEventListener("click", () => {
+      const n = (prompt("Name for these filter settings:") || "").trim(); if (!n) return;
+      const p = store.get(key, {}); p[n] = getFilters(); store.set(key, p); fill(n);
+    });
+    $("preset-load").addEventListener("click", () => {
+      const f = store.get(key, {})[$("preset-sel").value]; if (!f) return;
+      restoreFilters(f);
+      $("hide-empty").checked = S.hideEmpty; $("sort").value = S.sort; $("group").value = S.group; $("search").value = S.search;
+      $("strict-dp").checked = S.strictDp; store.set("strictDp", S.strictDp);
+      if ($("y11-only")) { $("y11-only").checked = S.y11only; store.set("y11only", S.y11only); }
+      document.querySelectorAll("[data-diff]").forEach((b) => b.classList.toggle("on", S.diff.has(+b.dataset.diff)));
+      document.querySelectorAll("[data-kind]").forEach((b) => b.classList.toggle("on", S.kinds.has(b.dataset.kind)));
+      buildPapers(); refresh(true);
+    });
+    $("preset-del").addEventListener("click", () => {
+      const n = $("preset-sel").value; if (!n) return; const p = store.get(key, {}); delete p[n]; store.set(key, p); fill();
+    });
   }
   function refresh(tree) { saveFilters(); S.page = 0; if (tree) buildTree(); else syncGroupBoxes(); render(); updateBasket(); updateProgress(); }
 
@@ -754,7 +786,7 @@
     document.getElementById("sources").textContent = ps.length
       ? `${S.data.questions.length} questions from ${ps.length} paper${ps.length === 1 ? "" : "s"}, tagged to the ${S.syl.syllabus} ${COURSE_NAME} syllabus. Content outside that syllabus has been removed.`
       : "No papers indexed yet — new trial papers are added daily.";
-    restoreFilters(); buildPapers(); buildTree(); bind(); render(); updateBasket(); updateProgress();
+    restoreFilters(); buildPapers(); buildTree(); bind(); presetUI(); render(); updateBasket(); updateProgress();
     const h = decodeURIComponent(location.hash.slice(1));
     if (h && !document.getElementById(h)) { const p = pageOf(h); if (p > 0) { S.page = p; render(); } }
     if (h && document.getElementById(h)) setTimeout(() => document.getElementById(h).scrollIntoView({ block: "start" }), 50);
