@@ -1,0 +1,737 @@
+{
+ "id": "ext2-2023-hurlstone",
+ "course": "extension2",
+ "school": "Hurlstone",
+ "year": 2023,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5348",
+  "title": "Hurlstone 2023 w. sol"
+ },
+ "indexed": "2026-12-08",
+ "answers": "worked",
+ "dropped": [],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.3.2.6",
+    "12.3.2.4"
+   ],
+   "question": "Which of the following is equivalent to $2\\,\\mathrm{cis}\\dfrac{5\\pi}{6}$?",
+   "answer": "$2\\left(\\cos\\dfrac{5\\pi}6+i\\sin\\dfrac{5\\pi}6\\right)=2\\left(-\\dfrac{\\sqrt3}2+\\dfrac12i\\right)=-\\sqrt3+i$ (second quadrant).\n\n*The paper writes this as $2e^{\\frac{5\\pi i}{6}}$; restated in polar form.*",
+   "options": [
+    "$\\sqrt3-i$",
+    "$\\sqrt3+i$",
+    "$-\\sqrt3-i$",
+    "$-\\sqrt3+i$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.12",
+    "12.3.4.5"
+   ],
+   "question": "Let $\\omega$ be a non-real cube root of unity. What is $\\left(1+\\omega-\\omega^2\\right)^{2020}$ equal to?",
+   "answer": "Since $1+\\omega+\\omega^2=0$, $1+\\omega-\\omega^2=-2\\omega^2$. Then $(-2\\omega^2)^{2020}=2^{2020}\\omega^{4040}$ (even power). As $4040=3(1346)+2$ and $\\omega^3=1$, $\\omega^{4040}=\\omega^2$. So the result is $2^{2020}\\omega^2$.",
+   "options": [
+    "$-2^{2020}\\omega$",
+    "$2^{2020}\\omega$",
+    "$-2^{2020}\\omega^2$",
+    "$2^{2020}\\omega^2$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.2.8",
+    "12.3.4.11"
+   ],
+   "question": "Which diagram represents $z$ such that $\\arg\\left(\\dfrac{z+2i}{z-2i}\\right)=\\dfrac{3\\pi}{4}$?",
+   "answer": "$\\arg\\left(\\dfrac{z+2i}{z-2i}\\right)=\\arg(z+2i)-\\arg(z-2i)=\\dfrac{3\\pi}4$: the angle from the vector $\\overrightarrow{(2i)z}$ to the vector $\\overrightarrow{(-2i)z}$, measured anticlockwise, is $\\dfrac{3\\pi}{4}$, which is obtuse. Points on an arc subtending a fixed obtuse angle at the chord joining $2i$ and $-2i$ lie on a **minor** arc. Testing a point: for $z=0.83$ (right of the axis), $\\arg(z+2i)\\approx67.5^\\circ$ and $\\arg(z-2i)\\approx-67.5^\\circ$, a difference of $+135^\\circ$ ✓. For points on the left minor arc the difference is $-135^\\circ$. So $z$ lies on the minor arc to the right of the imaginary axis: (D).",
+   "options": [
+    "![Option A](assets/img/ext2-2023-hurlstone/q3a.png)",
+    "![Option B](assets/img/ext2-2023-hurlstone/q3b.png)",
+    "![Option C](assets/img/ext2-2023-hurlstone/q3c.png)",
+    "![Option D](assets/img/ext2-2023-hurlstone/q3d.png)"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.2.8",
+    "12.3.2.7"
+   ],
+   "question": "The diagram shows the complex number $z$ in the fourth quadrant of the complex plane. The modulus of $z$ is $2$. Which of the points marked $A$, $B$, $C$ or $D$ best shows the position of $\\dfrac1z$?",
+   "answer": "$\\left|\\dfrac1z\\right|=\\dfrac12$, so $\\dfrac1z$ lies inside the unit circle, and $\\arg\\dfrac1z=-\\arg z$, which is positive since $z$ is in the fourth quadrant. So $\\dfrac1z$ is in the first quadrant, inside the unit circle: point $C$.",
+   "options": [
+    "Point $A$",
+    "Point $B$",
+    "Point $C$",
+    "Point $D$"
+   ],
+   "correct": "C",
+   "images": [
+    "assets/img/ext2-2023-hurlstone/q4.png"
+   ]
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.4.7",
+    "12.2.4.2"
+   ],
+   "question": "$OABC$ is a rectangle with $\\overrightarrow{OA}=3\\mathbf i-2\\mathbf j+2\\mathbf k$ and $\\overrightarrow{OC}=6\\mathbf i+4\\mathbf j+a\\mathbf k$ for some constant $a$. What is the value of $a$?",
+   "answer": "Adjacent sides of a rectangle are perpendicular, so $\\overrightarrow{OA}\\cdot\\overrightarrow{OC}=0$: $3(6)-2(4)+2a=0$, so $10+2a=0$ and $a=-5$.",
+   "options": [
+    "$-2$",
+    "$-3$",
+    "$-5$",
+    "$-6$"
+   ],
+   "correct": "C",
+   "course": "extension1"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.17",
+    "12.2.1.18"
+   ],
+   "question": "The vector equation of a sphere is $\\left|\\mathbf r-\\begin{pmatrix}3\\\\0\\\\-2\\end{pmatrix}\\right|=52$. Where does the point with position vector $\\begin{pmatrix}-3\\\\0\\\\2\\end{pmatrix}$ lie with respect to the sphere?",
+   "answer": "The centre is $(3,0,-2)$ and the radius is $52$. The distance from the centre to the point is $\\sqrt{(-3-3)^2+0^2+(2+2)^2}=\\sqrt{52}\\approx7.2<52$, so the point is inside the sphere, but it is not the centre.",
+   "options": [
+    "At the centre of the sphere.",
+    "Within the sphere, but not at the centre.",
+    "On the surface of the sphere.",
+    "Outside of the sphere."
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.15",
+    "12.4.1.6"
+   ],
+   "question": "Which of the following is false?",
+   "answer": "(A): $x^3e^{-x^2}$ is odd, so the integral over $[-3,3]$ is $0$ (true). (B): $\\dfrac{x^2}{x^2+4}$ is even, so the integral over $[-4,4]$ is twice that over $[0,4]$ (true). (C): $\\sin^4\\theta\\ge0$ gives a positive integral, while $\\int_0^\\pi\\sin4\\theta\\,d\\theta=0$ (true). (D): for $0<x<1$, $x^4>x^5$, so $\\displaystyle\\int_0^1x^4\\,dx>\\int_0^1x^5\\,dx$ (indeed $\\tfrac15>\\tfrac16$); the stated inequality is false.",
+   "options": [
+    "$\\displaystyle\\int_{-3}^{3}x^3e^{-x^2}\\,dx=0$",
+    "$\\displaystyle\\int_{-4}^{4}\\frac{x^2}{x^2+4}\\,dx=2\\int_0^4\\frac{x^2}{x^2+4}\\,dx$",
+    "$\\displaystyle\\int_0^{\\pi}\\sin^4\\theta\\,d\\theta>\\int_0^{\\pi}\\sin4\\theta\\,d\\theta$",
+    "$\\displaystyle\\int_0^1x^4\\,dx<\\int_0^1x^5\\,dx$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.6"
+   ],
+   "question": "Which of the following uses a correct substitution for $\\displaystyle\\int_0^{\\sqrt3}\\frac{\\ln(\\tan^{-1}x)}{1+x^2}\\,dx$?",
+   "answer": "Let $u=\\tan^{-1}x$, so $du=\\dfrac{dx}{1+x^2}$. When $x=0$, $u=0$; when $x=\\sqrt3$, $u=\\dfrac\\pi3$. The integral becomes $\\displaystyle\\int_0^{\\pi/3}\\ln u\\,du$.",
+   "options": [
+    "$\\displaystyle\\int_0^{\\pi/3}\\ln u\\,du$",
+    "$\\displaystyle\\int_0^{\\pi/3}\\frac{\\ln u}{1+\\tan^2u}\\,du$",
+    "$\\displaystyle\\int_0^{\\sqrt3}\\ln u\\,du$",
+    "$\\displaystyle\\int_0^{\\sqrt3}\\frac{\\ln u}{1+\\tan^2u}\\,du$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.2.2",
+    "12.1.1.6"
+   ],
+   "question": "Which of the following statements is true?",
+   "answer": "A “for all” statement claims there is no counter-example, so a single counter-example disproves it. Examples cannot prove a “for all” statement, and a “there exists” statement is proved by one example and disproved only by showing that none exists.",
+   "options": [
+    "An example is enough to prove a “for all” ($\\forall$) statement.",
+    "An example is enough to disprove a “there exists” ($\\exists$) statement.",
+    "A counter-example is enough to disprove a “for all” ($\\forall$) statement.",
+    "A counter-example is enough to disprove a “there exists” ($\\exists$) statement."
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.1.11",
+    "12.1.1.12"
+   ],
+   "question": "Consider the statement: “If I pass the exam, then you will pass the exam.” Which of the following is logically equivalent to this statement?",
+   "answer": "An implication $P\\Rightarrow Q$ is equivalent to its contrapositive $\\neg Q\\Rightarrow\\neg P$: “If you do not pass, then I will not pass.” (A) is the inverse, (B) the converse, and (D) is also the converse.",
+   "options": [
+    "If I do not pass the exam, then you will not pass the exam.",
+    "If you pass the exam, then I will pass the exam.",
+    "If you do not pass the exam, then I will not pass the exam.",
+    "You will pass the exam only if I pass the exam."
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.3.1.9",
+    "12.3.1.10"
+   ],
+   "question": "Let $z=2-3i$ and $w=-1+i$. Find $z^2-\\overline{w}$ in the form $x+iy$ where $x$ and $y$ are real numbers.",
+   "answer": "$z^2=(2-3i)^2=4-12i-9=-5-12i$ and $\\overline w=-1-i$.\n\n$z^2-\\overline w=-5-12i+1+i=-4-11i$."
+  },
+  {
+   "ref": "Q11(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.3.1.13"
+   ],
+   "question": "The complex numbers $1+3i$ and $4+2i$ are denoted by $u$ and $v$ respectively. Find $\\dfrac uv$ in the form $x+iy$.",
+   "answer": "$\\dfrac uv=\\dfrac{1+3i}{4+2i}\\times\\dfrac{4-2i}{4-2i}=\\dfrac{4-2i+12i+6}{16+4}=\\dfrac{10+10i}{20}=\\dfrac12+\\dfrac12i$."
+  },
+  {
+   "ref": "Q11(b)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.2.8",
+    "12.3.2.2"
+   ],
+   "question": "The complex numbers $u=1+3i$ and $v=4+2i$ satisfy $\\dfrac uv=\\dfrac12+\\dfrac12i$. Hence justify why $\\tan^{-1}3-\\tan^{-1}\\dfrac12=\\dfrac\\pi4$.",
+   "answer": "$u$ and $v$ are in the first quadrant, so $\\arg u=\\tan^{-1}3$ and $\\arg v=\\tan^{-1}\\dfrac24=\\tan^{-1}\\dfrac12$. \n$\\arg\\dfrac uv=\\arg u-\\arg v=\\tan^{-1}3-\\tan^{-1}\\dfrac12$. \nBut $\\dfrac uv=\\dfrac12+\\dfrac12i$ has argument $\\tan^{-1}1=\\dfrac\\pi4$. Hence $\\tan^{-1}3-\\tan^{-1}\\dfrac12=\\dfrac\\pi4$.\n\n*The school's solution writes “mod” where it means “arg”.*"
+  },
+  {
+   "ref": "Q11(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.3.2",
+    "12.3.3.4"
+   ],
+   "question": "Consider $f(x)=x^4+2x^3+2x^2+26x+169$. Given $f(2+3i)=0$, fully factorise $f(x)$ over the set of complex numbers.",
+   "answer": "$f$ has real coefficients, so the conjugate $2-3i$ is also a root. The corresponding quadratic factor is $(x-(2+3i))(x-(2-3i))=x^2-4x+13$.\n\nLet $f(x)=(x^2-4x+13)(x^2+bx+c)$. Constant term: $13c=169$, so $c=13$. Coefficient of $x^3$: $b-4=2$, so $b=6$. (Check $x$: $13b-4c=78-52=26$ ✓.)\n\n$x^2+6x+13=0\\Rightarrow x=-3\\pm2i$. Hence\n$$f(x)=\\big(x-(2+3i)\\big)\\big(x-(2-3i)\\big)\\big(x+3+2i\\big)\\big(x+3-2i\\big).$$"
+  },
+  {
+   "ref": "Q11(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.3.5.2"
+   ],
+   "question": "Sketch on an Argand diagram $|z+3i|=|z-i|$.",
+   "answer": "The locus is the set of points equidistant from $-3i$ and $i$: the perpendicular bisector of the segment joining them, the horizontal line $\\mathrm{Im}(z)=-1$. (Algebraically: $x^2+(y+3)^2=x^2+(y-1)^2\\Rightarrow8y+8=0\\Rightarrow y=-1$.)",
+   "answer_images": [
+    "assets/img/ext2-2023-hurlstone/a11d.png"
+   ]
+  },
+  {
+   "ref": "Q11(e)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.2.9",
+    "12.3.2.6",
+    "12.3.1.13"
+   ],
+   "question": "Let $z^2=4+4i$. If $z^2w=z^2-\\overline{z}^{\\,2}\\sqrt3$, find $w$ and express it in modulus-argument form.",
+   "answer": "$\\overline z^{\\,2}=\\overline{z^2}=4-4i$. Then\n$$w=1-\\frac{\\overline z^{\\,2}}{z^2}\\sqrt3=1-\\sqrt3\\cdot\\frac{4-4i}{4+4i}=1-\\sqrt3\\cdot\\frac{(1-i)^2}{2}=1-\\sqrt3(-i)=1+i\\sqrt3.$$\n(since $\\dfrac{1-i}{1+i}=\\dfrac{(1-i)^2}{2}=-i$.) So $w=2\\left(\\cos\\dfrac\\pi3+i\\sin\\dfrac\\pi3\\right)$."
+  },
+  {
+   "ref": "Q11(e)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.7",
+    "12.3.2.8"
+   ],
+   "question": "Let $z^2=4+4i$. Find all solutions for $\\mathrm{Arg}(z)$.",
+   "answer": "$z^2=4+4i=4\\sqrt2\\,\\mathrm{cis}\\dfrac\\pi4$, so $z=\\pm\\sqrt{4\\sqrt2}\\,\\mathrm{cis}\\dfrac\\pi8$, i.e. $z$ has argument $\\dfrac\\pi8$ or $\\dfrac\\pi8+\\pi$. The principal arguments are\n$$\\mathrm{Arg}(z)=\\frac\\pi8\\quad\\text{or}\\quad-\\frac{7\\pi}8.$$\n\n*The school's solution gives only $\\dfrac\\pi8$; the second root $-z$ has principal argument $-\\dfrac{7\\pi}8$.*"
+  },
+  {
+   "ref": "Q11(e)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.4.12",
+    "12.3.4.3"
+   ],
+   "question": "Let $z^2=4+4i$, where $\\mathrm{Arg}(z)=\\dfrac\\pi8$. If $iz$ is a solution to $x^n+k=0$, where $k$ and $n$ are positive integers, find a possible value of $n$.",
+   "answer": "$\\arg(iz)=\\dfrac\\pi8+\\dfrac\\pi2=\\dfrac{5\\pi}8$. Since $(iz)^n=-k$ is a negative real number, $\\arg\\left((iz)^n\\right)=\\dfrac{5n\\pi}8$ must equal $\\pi+2j\\pi$ for an integer $j$: $5n=8+16j$. \n$n=8$ works ($j=2$): $5\\times8=40=8+32$ ✓.\n\nSo a possible value is $n=8$ (in general $n\\equiv8\\pmod{16}$ works)."
+  },
+  {
+   "ref": "Q12(a)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.5"
+   ],
+   "question": "By solving the equation $z^3+1=0$, find the three cube roots of $-1$.",
+   "answer": "$z^3=-1=\\mathrm{cis}\\,\\pi$, so $z=\\mathrm{cis}\\left(\\dfrac{\\pi+2k\\pi}3\\right)$, $k=0,1,2$ (principal arguments $\\dfrac\\pi3,\\ \\pi,\\ -\\dfrac\\pi3$):\n$$z=-1,\\quad \\mathrm{cis}\\frac\\pi3=\\frac12+\\frac{\\sqrt3}2i,\\quad \\mathrm{cis}\\left(-\\frac\\pi3\\right)=\\frac12-\\frac{\\sqrt3}2i.$$"
+  },
+  {
+   "ref": "Q12(a)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.12",
+    "12.3.3.1"
+   ],
+   "question": "Let $\\omega$ be a non-real cube root of $-1$. Show that $\\omega^2=\\omega-1$.",
+   "answer": "$\\omega^3+1=0\\Rightarrow(\\omega+1)(\\omega^2-\\omega+1)=0$. Since $\\omega\\neq-1$, $\\omega^2-\\omega+1=0$, so $\\omega^2=\\omega-1$."
+  },
+  {
+   "ref": "Q12(a)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.12"
+   ],
+   "question": "Let $\\omega$ be a non-real cube root of $-1$, so that $\\omega^3=-1$ and $\\omega^2=\\omega-1$. Hence simplify $(1-\\omega)^6$.",
+   "answer": "$1-\\omega=-(\\omega-1)=-\\omega^2$. So $(1-\\omega)^6=(-\\omega^2)^6=\\omega^{12}=(\\omega^3)^4=(-1)^4=1$."
+  },
+  {
+   "ref": "Q12(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.4.7",
+    "12.3.2.4"
+   ],
+   "question": "By first writing $\\sqrt3-i$ in polar form, find the roots of the equation $z^4=\\sqrt3-i$. Give your answers in polar form using principal arguments.",
+   "answer": "$|\\sqrt3-i|=2$ and $\\arg(\\sqrt3-i)=-\\dfrac\\pi6$, so $z^4=2\\,\\mathrm{cis}\\left(-\\dfrac\\pi6\\right)$.\n\n$$z=\\sqrt[4]2\\,\\mathrm{cis}\\left(-\\frac\\pi{24}+\\frac{k\\pi}2\\right),\\ k=0,1,2,3$$\nThe principal arguments (in $(-\\pi,\\pi]$) are $-\\dfrac\\pi{24},\\ \\dfrac{11\\pi}{24},\\ \\dfrac{23\\pi}{24},\\ -\\dfrac{13\\pi}{24}$:\n$$z=\\sqrt[4]2\\,\\mathrm{cis}\\left(-\\frac\\pi{24}\\right),\\ \\sqrt[4]2\\,\\mathrm{cis}\\frac{11\\pi}{24},\\ \\sqrt[4]2\\,\\mathrm{cis}\\frac{23\\pi}{24},\\ \\sqrt[4]2\\,\\mathrm{cis}\\left(-\\frac{13\\pi}{24}\\right).$$\n\n*The paper asks for exponential form; restated in polar form.*"
+  },
+  {
+   "ref": "Q12(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.3"
+   ],
+   "question": "If $z=6\\,\\mathrm{cis}\\dfrac\\pi3$, simplify $z^4$. Give your answer in modulus and (principal) argument form.",
+   "answer": "By de Moivre's theorem, $z^4=6^4\\,\\mathrm{cis}\\dfrac{4\\pi}3=1296\\,\\mathrm{cis}\\dfrac{4\\pi}3$. The principal argument is $\\dfrac{4\\pi}3-2\\pi=-\\dfrac{2\\pi}3$:\n$$z^4=1296\\,\\mathrm{cis}\\left(-\\frac{2\\pi}3\\right)=1296\\left(\\cos\\left(-\\frac{2\\pi}3\\right)+i\\sin\\left(-\\frac{2\\pi}3\\right)\\right).$$"
+  },
+  {
+   "ref": "Q12(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.12",
+    "12.3.4.6"
+   ],
+   "question": "Let $\\omega=\\mathrm{cis}\\dfrac{2\\pi}3$. Evaluate $1+\\omega+\\omega^2+\\omega^3+\\cdots+\\omega^{3n}$.",
+   "answer": "$1,\\ \\omega,\\ \\omega^2$ are the cube roots of unity, so $1+\\omega+\\omega^2=0$. The sum has $3n+1$ terms. Group terms in threes: $(1+\\omega+\\omega^2)+\\omega^3(1+\\omega+\\omega^2)+\\cdots$, with $n$ such groups each equal to $0$, leaving the last term $\\omega^{3n}$:\n$$\\omega^{3n}=\\mathrm{cis}(2n\\pi)=1.$$\nSo the sum equals $1$."
+  },
+  {
+   "ref": "Q12(e)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.10",
+    "12.3.4.11"
+   ],
+   "question": "The diagram shows the points $O$, $A$, $B$, $M$ and $N$ on the complex plane, corresponding to the complex numbers $0$, $a$, $b$, $m$ and $n$ respectively. The triangles $OAB$ and $OMN$ are equilateral. Let $\\alpha=\\mathrm{cis}\\dfrac\\pi3$. Explain why $m=\\alpha n$.",
+   "answer": "Triangle $OMN$ is equilateral, so $|m|=|n|$ and $\\angle NOM=\\dfrac\\pi3$. In the diagram $M$ is obtained from $N$ by an anticlockwise rotation of $\\dfrac\\pi3$ about $O$. Multiplying by $\\alpha=\\mathrm{cis}\\dfrac\\pi3$ rotates a complex number anticlockwise by $\\dfrac\\pi3$ without changing its modulus, so $m=\\alpha n$.",
+   "images": [
+    "assets/img/ext2-2023-hurlstone/q12e.png"
+   ]
+  },
+  {
+   "ref": "Q12(e)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.4.11",
+    "12.3.2.7"
+   ],
+   "question": "The diagram shows the points $O$, $A$, $B$, $M$ and $N$ on the complex plane, corresponding to the complex numbers $0$, $a$, $b$, $m$ and $n$ respectively. The triangles $OAB$ and $OMN$ are equilateral. Let $\\alpha=\\mathrm{cis}\\dfrac\\pi3$. Show that $AM=BN$.",
+   "answer": "By the same reasoning as in (i), $A$ is obtained from $B$ by an anticlockwise rotation of $\\dfrac\\pi3$ about $O$, so $a=\\alpha b$.\n\n$AM=|m-a|=|\\alpha n-\\alpha b|=|\\alpha|\\,|n-b|=1\\cdot|n-b|=BN$, since $|\\alpha|=1$. $\\blacksquare$",
+   "images": [
+    "assets/img/ext2-2023-hurlstone/q12e.png"
+   ]
+  },
+  {
+   "ref": "Q13(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.4.9",
+    "12.2.4.10"
+   ],
+   "question": "Let $\\mathbf u=\\begin{pmatrix}2\\\\-1\\\\-2\\end{pmatrix}$ and $\\mathbf v=\\begin{pmatrix}a\\\\2\\\\-1\\end{pmatrix}$. Given that the vector projection of $\\mathbf v$ in the direction of $\\mathbf u$ is $\\begin{pmatrix}\\frac49\\\\-\\frac29\\\\-\\frac49\\end{pmatrix}$, find the value of $a$.",
+   "answer": "$\\text{proj}_{\\mathbf u}\\mathbf v=\\dfrac{\\mathbf v\\cdot\\mathbf u}{\\mathbf u\\cdot\\mathbf u}\\mathbf u=\\dfrac{2a-2+2}{4+1+4}\\mathbf u=\\dfrac{2a}9\\begin{pmatrix}2\\\\-1\\\\-2\\end{pmatrix}.$\n\nThis equals $\\begin{pmatrix}\\frac49\\\\-\\frac29\\\\-\\frac49\\end{pmatrix}=\\dfrac29\\begin{pmatrix}2\\\\-1\\\\-2\\end{pmatrix}$, so $\\dfrac{2a}9=\\dfrac29$ and $a=1$.",
+   "course": "extension1"
+  },
+  {
+   "ref": "Q13(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.1.8",
+    "12.2.1.3"
+   ],
+   "question": "The points $A$, $B$, $C$ are collinear where $\\overrightarrow{OA}=\\mathbf i-\\mathbf j$, $\\overrightarrow{OB}=-3\\mathbf i-\\mathbf k$ and $\\overrightarrow{OC}=2\\mathbf i+a\\mathbf j+b\\mathbf k$ for some constants $a$ and $b$. What are the values of $a$ and $b$?",
+   "answer": "$\\overrightarrow{AB}=(-3,0,-1)-(1,-1,0)=(-4,1,-1)$ and $\\overrightarrow{BC}=(2,a,b)-(-3,0,-1)=(5,a,b+1)$.\n\nCollinear means $\\overrightarrow{BC}=\\lambda\\overrightarrow{AB}$: $5=-4\\lambda$, $a=\\lambda$, $b+1=-\\lambda$. So $\\lambda=-\\dfrac54$, giving\n$$a=-\\frac54,\\qquad b=\\frac54-1=\\frac14.$$"
+  },
+  {
+   "ref": "Q13(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.17"
+   ],
+   "question": "A sphere $S_1$ has centre $C(-3,-5,10)$ and passes through the point $A(3,-3,6)$. Show that the vector equation of $S_1$ is $\\left|\\mathbf r-\\begin{pmatrix}-3\\\\-5\\\\10\\end{pmatrix}\\right|=2\\sqrt{14}$.",
+   "answer": "The radius is $|\\overrightarrow{CA}|=\\sqrt{(3+3)^2+(-3+5)^2+(6-10)^2}=\\sqrt{36+4+16}=\\sqrt{56}=2\\sqrt{14}$. With centre $(-3,-5,10)$ the equation is $\\left|\\mathbf r-\\begin{pmatrix}-3\\\\-5\\\\10\\end{pmatrix}\\right|=2\\sqrt{14}$."
+  },
+  {
+   "ref": "Q13(c)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.1.17"
+   ],
+   "question": "A sphere $S_1$ has vector equation $\\left|\\mathbf r-\\begin{pmatrix}-3\\\\-5\\\\10\\end{pmatrix}\\right|=2\\sqrt{14}$. Write down the Cartesian equation of $S_1$.",
+   "answer": "$(x+3)^2+(y+5)^2+(z-10)^2=56$."
+  },
+  {
+   "ref": "Q13(c)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.1.18",
+    "12.2.1.17"
+   ],
+   "question": "A sphere $S_1$ has centre $(-3,-5,10)$ and radius $2\\sqrt{14}$. Another sphere $S_2$ has vector equation $\\left|\\mathbf r-\\begin{pmatrix}-9\\\\4\\\\7\\end{pmatrix}\\right|=\\sqrt{14}$. Prove that the two spheres $S_1$ and $S_2$ touch each other at a single point.",
+   "answer": "The distance between the centres is $\\sqrt{(-3+9)^2+(-5-4)^2+(10-7)^2}=\\sqrt{36+81+9}=\\sqrt{126}=3\\sqrt{14}$.\n\nThe sum of the radii is $2\\sqrt{14}+\\sqrt{14}=3\\sqrt{14}$, which equals the distance between the centres. Hence the spheres touch externally at exactly one point. $\\blacksquare$"
+  },
+  {
+   "ref": "Q13(c)(iv)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.1.18",
+    "12.2.1.17"
+   ],
+   "question": "A sphere $S_1$ has vector equation $\\left|\\mathbf r-\\begin{pmatrix}-3\\\\-5\\\\10\\end{pmatrix}\\right|=2\\sqrt{14}$. The vector equation of the line $m$ is $\\mathbf r=\\begin{pmatrix}-6\\\\-3\\\\11\\end{pmatrix}+\\lambda\\begin{pmatrix}2\\\\1\\\\1\\end{pmatrix}$, where $\\lambda\\in\\mathbb R$. Find the value(s) of $\\lambda$ where the line $m$ intersects the sphere $S_1$.",
+   "answer": "Substitute the line into the sphere equation: $\\mathbf r-\\begin{pmatrix}-3\\\\-5\\\\10\\end{pmatrix}=\\begin{pmatrix}-3+2\\lambda\\\\2+\\lambda\\\\1+\\lambda\\end{pmatrix}$, so\n$$(-3+2\\lambda)^2+(2+\\lambda)^2+(1+\\lambda)^2=56$$\n$$9-12\\lambda+4\\lambda^2+4+4\\lambda+\\lambda^2+1+2\\lambda+\\lambda^2=56\\ \\Rightarrow\\ 6\\lambda^2-6\\lambda-42=0\\ \\Rightarrow\\ \\lambda^2-\\lambda-7=0.$$\n$$\\lambda=\\frac{1\\pm\\sqrt{29}}2.$$"
+  },
+  {
+   "ref": "Q13(d)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.2.5",
+    "12.2.2.4"
+   ],
+   "question": "In triangle $OAB$, $BE$ is the altitude from $B$ to $OA$, and $AF$ is the altitude from $A$ to $OB$. Let $\\overrightarrow{OA}=\\mathbf a$ and $\\overrightarrow{OB}=\\mathbf b$. Given that $M$ and $N$ are the midpoints of $OA$ and $OB$ respectively, use vector methods to show that $\\left|\\overrightarrow{OM}\\right|\\times\\left|\\overrightarrow{OE}\\right|=\\left|\\overrightarrow{ON}\\right|\\times\\left|\\overrightarrow{OF}\\right|$.",
+   "answer": "$E$ lies on $OA$ and $F$ lies on $OB$, so $\\overrightarrow{OE}=\\lambda\\mathbf a$ and $\\overrightarrow{OF}=\\mu\\mathbf b$ for some scalars $\\lambda,\\mu$.\n\n$BE\\perp OA$: $\\mathbf a\\cdot(\\overrightarrow{OE}-\\mathbf b)=0\\Rightarrow\\lambda\\,\\mathbf a\\cdot\\mathbf a=\\mathbf a\\cdot\\mathbf b$. \n$AF\\perp OB$: $\\mathbf b\\cdot(\\overrightarrow{OF}-\\mathbf a)=0\\Rightarrow\\mu\\,\\mathbf b\\cdot\\mathbf b=\\mathbf a\\cdot\\mathbf b$.\n\nNow $\\left|\\overrightarrow{OM}\\right|\\left|\\overrightarrow{OE}\\right|=\\tfrac12|\\mathbf a|\\cdot|\\lambda||\\mathbf a|=\\tfrac12|\\lambda\\,\\mathbf a\\cdot\\mathbf a|=\\tfrac12|\\mathbf a\\cdot\\mathbf b|$, and similarly $\\left|\\overrightarrow{ON}\\right|\\left|\\overrightarrow{OF}\\right|=\\tfrac12|\\mu||\\mathbf b|^2=\\tfrac12|\\mathbf a\\cdot\\mathbf b|$.\n\nHence $\\left|\\overrightarrow{OM}\\right|\\times\\left|\\overrightarrow{OE}\\right|=\\left|\\overrightarrow{ON}\\right|\\times\\left|\\overrightarrow{OF}\\right|$. $\\blacksquare$",
+   "images": [
+    "assets/img/ext2-2023-hurlstone/q13d.png"
+   ]
+  },
+  {
+   "ref": "Q14(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.9"
+   ],
+   "question": "Find $\\displaystyle\\int\\frac{dx}{x^2+6x+13}$.",
+   "answer": "$x^2+6x+13=(x+3)^2+4$, so\n$$\\int\\frac{dx}{(x+3)^2+2^2}=\\frac12\\tan^{-1}\\frac{x+3}2+C.$$"
+  },
+  {
+   "ref": "Q14(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.13"
+   ],
+   "question": "Use integration by parts to find $\\displaystyle\\int x\\,3^x\\,dx$.",
+   "answer": "Let $u=x$, $dv=3^x\\,dx$; then $du=dx$, $v=\\dfrac{3^x}{\\ln3}$.\n$$\\int x3^x\\,dx=\\frac{x3^x}{\\ln3}-\\frac1{\\ln3}\\int3^x\\,dx=\\frac{x3^x}{\\ln3}-\\frac{3^x}{(\\ln3)^2}+C=\\frac{3^x}{\\ln3}\\left(x-\\frac1{\\ln3}\\right)+C.$$"
+  },
+  {
+   "ref": "Q14(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.11"
+   ],
+   "question": "Prove that $\\sqrt x\\left(1-\\sqrt x\\right)^{n-1}=\\left(1-\\sqrt x\\right)^{n-1}-\\left(1-\\sqrt x\\right)^n$.",
+   "answer": "$\\sqrt x=1-(1-\\sqrt x)$, so \n$$\\sqrt x(1-\\sqrt x)^{n-1}=\\big[1-(1-\\sqrt x)\\big](1-\\sqrt x)^{n-1}=(1-\\sqrt x)^{n-1}-(1-\\sqrt x)^n.\\ \\blacksquare$$"
+  },
+  {
+   "ref": "Q14(c)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.14",
+    "12.4.1.12"
+   ],
+   "question": "Let $I_n=\\displaystyle\\int_0^1\\left(1-\\sqrt x\\right)^n dx$ where $n=1,2,3,\\dots$ Using $\\sqrt x\\left(1-\\sqrt x\\right)^{n-1}=\\left(1-\\sqrt x\\right)^{n-1}-\\left(1-\\sqrt x\\right)^n$ if needed, show that $I_n=\\dfrac n{n+2}I_{n-1}$.",
+   "answer": "By parts with $u=(1-\\sqrt x)^n$, $dv=dx$: $du=n(1-\\sqrt x)^{n-1}\\cdot\\left(-\\dfrac1{2\\sqrt x}\\right)dx$, $v=x$.\n$$I_n=\\Big[x(1-\\sqrt x)^n\\Big]_0^1+\\frac n2\\int_0^1\\frac{x}{\\sqrt x}(1-\\sqrt x)^{n-1}dx=0+\\frac n2\\int_0^1\\sqrt x(1-\\sqrt x)^{n-1}dx.$$\nUsing the identity $\\sqrt x(1-\\sqrt x)^{n-1}=(1-\\sqrt x)^{n-1}-(1-\\sqrt x)^n$:\n$$I_n=\\frac n2\\left(I_{n-1}-I_n\\right)\\ \\Rightarrow\\ \\left(1+\\frac n2\\right)I_n=\\frac n2I_{n-1}\\ \\Rightarrow\\ I_n=\\frac n{n+2}I_{n-1}.\\ \\blacksquare$$"
+  },
+  {
+   "ref": "Q14(c)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.14"
+   ],
+   "question": "Let $I_n=\\displaystyle\\int_0^1\\left(1-\\sqrt x\\right)^n dx$ where $n=1,2,3,\\dots$, and $I_n=\\dfrac n{n+2}I_{n-1}$. Hence evaluate $I_{2023}$.",
+   "answer": "$I_1=\\displaystyle\\int_0^1\\left(1-\\sqrt x\\right)dx=\\left[x-\\tfrac23x^{3/2}\\right]_0^1=\\tfrac13$.\n\n$$I_{2023}=\\frac{2023}{2025}\\cdot\\frac{2022}{2024}\\cdots\\frac{2}{4}\\,I_1=\\frac{2023!}{4\\cdot5\\cdots2025}\\cdot\\frac13=\\frac{6\\cdot2023!}{2025!}\\cdot\\frac13=\\frac{2}{2025\\times2024}=\\frac1{2025\\times1012}=\\frac1{2\\,049\\,300}.$$\n\n*Note: the school's final answer is $\\dfrac1{2\\,047\\,276}$ (from $\\dfrac{3\\times2}{2025\\times2024}\\times\\dfrac13$ evaluated incorrectly); the correct value is $\\dfrac{1}{2\\,049\\,300}$.*"
+  },
+  {
+   "ref": "Q14(d)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.6"
+   ],
+   "question": "Use the substitution $u=\\cos2\\theta$ to evaluate $\\displaystyle\\int_{1/2}^{1}\\sqrt{\\frac{1-u}{1+u}}\\,du$.",
+   "answer": "$u=\\cos2\\theta\\Rightarrow du=-2\\sin2\\theta\\,d\\theta$. When $u=1$, $\\theta=0$; when $u=\\dfrac12$, $2\\theta=\\dfrac\\pi3$, so $\\theta=\\dfrac\\pi6$.\n\n$$\\sqrt{\\frac{1-\\cos2\\theta}{1+\\cos2\\theta}}=\\sqrt{\\frac{2\\sin^2\\theta}{2\\cos^2\\theta}}=\\tan\\theta\\quad\\left(0\\le\\theta\\le\\tfrac\\pi6\\right)$$\n$$I=\\int_{\\pi/6}^{0}\\tan\\theta\\,(-2\\sin2\\theta)\\,d\\theta=\\int_0^{\\pi/6}\\frac{\\sin\\theta}{\\cos\\theta}\\cdot4\\sin\\theta\\cos\\theta\\,d\\theta=4\\int_0^{\\pi/6}\\sin^2\\theta\\,d\\theta=2\\int_0^{\\pi/6}(1-\\cos2\\theta)\\,d\\theta$$\n$$=2\\left[\\theta-\\tfrac12\\sin2\\theta\\right]_0^{\\pi/6}=2\\left(\\frac\\pi6-\\frac12\\cdot\\frac{\\sqrt3}2\\right)=\\frac\\pi3-\\frac{\\sqrt3}2.$$"
+  },
+  {
+   "ref": "Q15(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.2.3",
+    "12.1.1.6"
+   ],
+   "question": "Prove that the statement “there exist odd integers $a,b,c$ such that $a^2+b^3=c$” is false.",
+   "answer": "Let $a=2k+1$ and $b=2j+1$ be any odd integers. Then\n$$a^2+b^3=(4k^2+4k+1)+(8j^3+12j^2+6j+1)=2\\left(2k^2+2k+4j^3+6j^2+3j+1\\right),$$\nwhich is even. So $a^2+b^3$ can never equal an odd integer $c$, and the statement is false. $\\blacksquare$"
+  },
+  {
+   "ref": "Q15(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.2.3",
+    "12.1.1.10"
+   ],
+   "question": "Prove that a 3-digit integer is divisible by $9$ if and only if the sum of all its digits is also divisible by $9$.",
+   "answer": "Let the number have digits $a,b,c$, so its value is $N=100a+10b+c=99a+9b+(a+b+c)$.\n\n($\\Leftarrow$) If $a+b+c=9M$, then $N=9(11a+b+M)$, divisible by $9$.\n\n($\\Rightarrow$) If $N=9K$, then $a+b+c=9K-99a-9b=9(K-11a-b)$, divisible by $9$.\n\nBoth directions hold, so $N$ is divisible by $9$ if and only if $a+b+c$ is. $\\blacksquare$"
+  },
+  {
+   "ref": "Q15(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.3.2"
+   ],
+   "question": "Prove that $(a+b)^2\\ge4ab$ where $a,b\\in\\mathbb R$.",
+   "answer": "$(a+b)^2-4ab=a^2-2ab+b^2=(a-b)^2\\ge0$, so $(a+b)^2\\ge4ab$. $\\blacksquare$"
+  },
+  {
+   "ref": "Q15(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.3.6",
+    "12.1.3.2"
+   ],
+   "question": "Using $(a+b)^2\\ge4ab$ for real $a,b$, or otherwise, prove that $\\left(x^2+3x+2+\\dfrac1{x+1}\\right)^2\\ge4x$, where $x\\in\\mathbb R$ and $x\\neq-1$.",
+   "answer": "Let $a=x^2+3x+2=(x+1)(x+2)$ and $b=\\dfrac1{x+1}$. Then $ab=x+2$ (as $x\\ne-1$), and by the inequality\n$$\\left(x^2+3x+2+\\frac1{x+1}\\right)^2\\ge4(x+2)=4x+8>4x.$$\nHence the required inequality holds for all real $x\\neq-1$. $\\blacksquare$"
+  },
+  {
+   "ref": "Q15(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.1.2.1",
+    "12.1.2.3"
+   ],
+   "question": "Prove that $\\log_xy$ is irrational if $x$ is even, $y$ is odd and $x,y\\in\\mathbb Z^+$ (with $y>1$ so that $\\log_xy\\neq0$).",
+   "answer": "Suppose $\\log_xy=\\dfrac pq$ with $p,q\\in\\mathbb Z^+$ having no common factor. Then $x^p=y^q$.\n\nSince $x$ is even, $x^p$ is even. Since $y$ is odd, $y^q$ is odd. An even number cannot equal an odd number: contradiction. Hence $\\log_xy$ is irrational. $\\blacksquare$\n\n*Note: if $y=1$ then $\\log_xy=0$, which is rational, so the original statement needs $y>1$ (the paper's solution implicitly assumes this by taking $p>0$).*"
+  },
+  {
+   "ref": "Q15(e)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.4.3"
+   ],
+   "question": "Prove by mathematical induction that, for all positive integers $n$, $\\dfrac{d^n}{dx^n}\\left[(x+1)e^{x-1}\\right]=(x+n+1)e^{x-1}$.",
+   "answer": "**$n=1$:** $\\dfrac d{dx}\\left[(x+1)e^{x-1}\\right]=(x+1)e^{x-1}+e^{x-1}=(x+2)e^{x-1}$ ✓.\n\n**Assume** $\\dfrac{d^k}{dx^k}\\left[(x+1)e^{x-1}\\right]=(x+k+1)e^{x-1}$.\n\n**Then** $\\dfrac{d^{k+1}}{dx^{k+1}}\\left[(x+1)e^{x-1}\\right]=\\dfrac d{dx}\\left[(x+k+1)e^{x-1}\\right]=(x+k+1)e^{x-1}+e^{x-1}=(x+k+2)e^{x-1}$ ✓.\n\nBy induction the result holds for all positive integers $n$. $\\blacksquare$"
+  },
+  {
+   "ref": "Q15(f)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.1.4.2"
+   ],
+   "question": "Use mathematical induction to prove that $e^{-x}<\\dfrac1x$ for all $x>0$, $x\\in\\mathbb Z$.",
+   "answer": "**$x=1$:** $e^{-1}=\\dfrac1e<1=\\dfrac11$ since $e>1$ ✓.\n\n**Assume** $e^{-k}<\\dfrac1k$ for some integer $k\\ge1$.\n\n**Then** $e^{-(k+1)}=e^{-k}\\cdot e^{-1}<\\dfrac1k\\cdot\\dfrac1e<\\dfrac1{2k}$ (as $e>2$) $\\le\\dfrac1{k+1}$ (as $2k\\ge k+1$ for $k\\ge1$). So $e^{-(k+1)}<\\dfrac1{k+1}$ ✓.\n\nBy induction, the result holds for all positive integers $x$. $\\blacksquare$"
+  },
+  {
+   "ref": "Q16(a)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.5.2"
+   ],
+   "question": "Let $P(x,y)$ represent the complex number $z$ on the Argand diagram, and let $Q$ be the point $(-4,8)$. Sketch the graph of the solution to $\\left|\\overrightarrow{QP}\\right|=|z|$. Include labels of the points where the solution crosses the $x$ and $y$ axes.",
+   "answer": "$|\\overrightarrow{QP}|=|z|=|\\overrightarrow{OP}|$, so $P$ is equidistant from $Q(-4,8)$ and the origin $O$: $P$ lies on the perpendicular bisector of $OQ$. Algebraically, $(x+4)^2+(y-8)^2=x^2+y^2\\Rightarrow8x-16y+80=0\\Rightarrow x-2y+10=0$. \nThis is a line through the midpoint $(-2,4)$ of $OQ$, with gradient $\\dfrac12$, crossing the $x$-axis at $(-10,0)$ and the $y$-axis at $(0,5)$.",
+   "answer_images": [
+    "assets/img/ext2-2023-hurlstone/a16a.png"
+   ]
+  },
+  {
+   "ref": "Q16(a)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.5.2",
+    "12.3.1.8"
+   ],
+   "question": "Solve $z+4-8i=|z|$.",
+   "answer": "Method 1: $z-(-4+8i)=|z|$ means that $\\overrightarrow{QP}$ is a positive real number, so $P$ is horizontally to the right of $Q$, i.e. $y=8$. On the line $x-2y+10=0$ with $y=8$: $x=6$, so $z=6+8i$ (check: $|z|=10$ and $z+4-8i=10$ ✓).\n\nMethod 2: Let $z=x+iy$. Then $x+4+i(y-8)=\\sqrt{x^2+y^2}$; equating imaginary parts gives $y=8$, and equating real parts gives $\\sqrt{x^2+64}=x+4$. Squaring: $x^2+64=x^2+8x+16$, so $x=6$ and $z=6+8i$."
+  },
+  {
+   "ref": "Q16(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.8",
+    "12.5.2.4"
+   ],
+   "question": "The velocity of a body moving in simple harmonic motion along the $x$-axis is given by $v^2=21-4x-x^2$. Find the amplitude of this motion.",
+   "answer": "$v^2=21-4x-x^2=25-(x+2)^2$, which has the form $n^2\\left[A^2-(x-c)^2\\right]$ with $n=1$, $c=-2$ and $A^2=25$. Amplitude $=5$.\n\n(Alternatively the extremes are where $v=0$: $(7+x)(3-x)=0$, so $x=-7$ and $x=3$, and the amplitude is half the distance $10$.)"
+  },
+  {
+   "ref": "Q16(c)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.5",
+    "12.5.2.4"
+   ],
+   "question": "A particle moves in a straight line so that its position at time $t$ seconds ($t\\ge0$) is $x=5\\cos\\left(3t+\\dfrac\\pi4\\right)$. Show that the motion of the particle is simple harmonic motion, and hence state the period of this motion.",
+   "answer": "$\\dot x=-15\\sin\\left(3t+\\dfrac\\pi4\\right)$ and $\\ddot x=-45\\cos\\left(3t+\\dfrac\\pi4\\right)=-9x$.\n\nThis has the form $\\ddot x=-n^2x$ with $n=3$, so the motion is simple harmonic, with period $\\dfrac{2\\pi}n=\\dfrac{2\\pi}3$ seconds."
+  },
+  {
+   "ref": "Q16(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.10",
+    "12.5.2.9"
+   ],
+   "question": "A particle moves in a straight line so that its position at time $t$ seconds ($t\\ge0$) is $x=5\\cos\\left(3t+\\dfrac\\pi4\\right)$. Find the first $2$ times that the particle reaches its greatest speed. Give your answers correct to three decimal places.",
+   "answer": "The speed $|\\dot x|=15\\left|\\sin\\left(3t+\\frac\\pi4\\right)\\right|$ is greatest when $\\left|\\sin\\left(3t+\\frac\\pi4\\right)\\right|=1$, i.e. at the centre, where $\\cos\\left(3t+\\frac\\pi4\\right)=0$.\n\n$3t+\\dfrac\\pi4=\\dfrac\\pi2\\Rightarrow t=\\dfrac\\pi{12}\\approx0.262$ s. \n$3t+\\dfrac\\pi4=\\dfrac{3\\pi}2\\Rightarrow t=\\dfrac{5\\pi}{12}\\approx1.309$ s (half a period, $\\dfrac\\pi3$, later)."
+  },
+  {
+   "ref": "Q16(d)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.4",
+    "12.3.4.2"
+   ],
+   "question": "Let $z=\\cos\\theta+i\\sin\\theta$. Show that $z^n-\\dfrac1{z^n}=2i\\sin(n\\theta)$.",
+   "answer": "By de Moivre's theorem $z^n=\\cos n\\theta+i\\sin n\\theta$ and $\\dfrac1{z^n}=z^{-n}=\\cos n\\theta-i\\sin n\\theta$. Subtracting,\n$$z^n-\\frac1{z^n}=2i\\sin n\\theta.\\ \\blacksquare$$\n\n*The paper writes $z=e^{i\\theta}$; restated with $z=\\cos\\theta+i\\sin\\theta$.*"
+  },
+  {
+   "ref": "Q16(d)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.4"
+   ],
+   "question": "Show that $\\left(z-\\dfrac1z\\right)^5=\\left(z^5-\\dfrac1{z^5}\\right)-5\\left(z^3-\\dfrac1{z^3}\\right)+10\\left(z-\\dfrac1z\\right)$.",
+   "answer": "By the binomial theorem,\n$$\\left(z-\\frac1z\\right)^5=z^5-5z^3+10z-\\frac{10}z+\\frac5{z^3}-\\frac1{z^5}=\\left(z^5-\\frac1{z^5}\\right)-5\\left(z^3-\\frac1{z^3}\\right)+10\\left(z-\\frac1z\\right).\\ \\blacksquare$$"
+  },
+  {
+   "ref": "Q16(d)(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.4.4",
+    "12.4.1.15"
+   ],
+   "question": "Let $z=\\cos\\theta+i\\sin\\theta$, so that $z^n-\\dfrac1{z^n}=2i\\sin n\\theta$, and $\\left(z-\\dfrac1z\\right)^5=\\left(z^5-\\dfrac1{z^5}\\right)-5\\left(z^3-\\dfrac1{z^3}\\right)+10\\left(z-\\dfrac1z\\right)$. Hence find $\\displaystyle\\int\\sin^5\\theta\\,d\\theta$.",
+   "answer": "Using $z^n-z^{-n}=2i\\sin n\\theta$: \n$$(2i\\sin\\theta)^5=2i\\sin5\\theta-5(2i\\sin3\\theta)+10(2i\\sin\\theta)$$\n$$32i\\sin^5\\theta=2i\\left(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta\\right)\\ \\Rightarrow\\ \\sin^5\\theta=\\frac1{16}\\left(\\sin5\\theta-5\\sin3\\theta+10\\sin\\theta\\right).$$\n$$\\int\\sin^5\\theta\\,d\\theta=\\frac1{16}\\left(-\\frac{\\cos5\\theta}5+\\frac{5\\cos3\\theta}3-10\\cos\\theta\\right)+C.$$"
+  }
+ ]
+}
