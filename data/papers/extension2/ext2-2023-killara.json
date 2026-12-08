@@ -1,0 +1,613 @@
+{
+ "id": "ext2-2023-killara",
+ "course": "extension2",
+ "school": "Killara",
+ "year": 2023,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5348",
+  "title": "Killara 2023 w. sol"
+ },
+ "indexed": "2026-12-09",
+ "answers": "worked",
+ "dropped": [],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.1.8",
+    "12.1.1.1"
+   ],
+   "question": "During an election, politician A declares that creating more jobs will reduce crime. Politician B declares instead that reducing crime will create jobs. Politician B's statement is the ________ of politician A's statement.",
+   "options": [
+    "Negation",
+    "Inverse",
+    "Converse",
+    "Contrapositive"
+   ],
+   "correct": "C",
+   "answer": "A: jobs $\\Rightarrow$ less crime. B: less crime $\\Rightarrow$ jobs. Swapping the hypothesis and conclusion gives the converse."
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.11",
+    "12.1.1.7"
+   ],
+   "question": "The contrapositive of the statement “If $xy$ and $x-y$ are even, then both $x$ and $y$ are even” is best given by:",
+   "options": [
+    "If either $x$ or $y$ is odd, then either $xy$ or $x-y$ is odd",
+    "If both $x$ and $y$ are odd, then both $xy$ and $x-y$ are odd",
+    "If either $xy$ or $x-y$ is odd, then either $x$ or $y$ is odd",
+    "If both $xy$ and $x-y$ are odd, then both $x$ and $y$ are odd"
+   ],
+   "correct": "A",
+   "answer": "The contrapositive of $P\\Rightarrow Q$ is $\neg Q\\Rightarrow\neg P$. By De Morgan: (“$x$ odd or $y$ odd”) $\\Rightarrow$ (“$xy$ odd or $x-y$ odd”).\n\n*The school's answer key gives (C), which is the inverse, not the contrapositive.*"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.5"
+   ],
+   "question": "The acute angle between two diagonals of a cube is:",
+   "options": [
+    "$\\cos^{-1}\\dfrac19$",
+    "$\\cos^{-1}\\dfrac13$",
+    "$\\cos^{-1}\\dfrac1{\\sqrt3}$",
+    "$\\cos^{-1}\\dfrac{\\sqrt3}2$"
+   ],
+   "correct": "B",
+   "answer": "Take diagonals with direction vectors $(1,1,1)$ and $(-1,1,1)$: $\\cos\\theta=\\dfrac{-1+1+1}{\\sqrt3\\sqrt3}=\\dfrac13$."
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.5"
+   ],
+   "question": "A metal sphere is hung by a string fixed to a wall. The sphere is pushed away from the wall by a stick. The forces acting on the sphere are shown in the second diagram.\n\nWhich of the following statements is **incorrect**?",
+   "options": [
+    "$P=W\\tan\\theta$",
+    "$\\vec T+\\vec P+\\vec W=\\vec 0$",
+    "$T^2=P^2+W^2$",
+    "$\\vec T=\\vec P+\\vec W$"
+   ],
+   "correct": "D",
+   "answer": "The sphere is in equilibrium, so $\\vec T+\\vec P+\\vec W=\\vec 0$, i.e. $\\vec T=-(\\vec P+\\vec W)$. Hence (D) is incorrect. (Resolving, $T\\cos\\theta=W$ and $T\\sin\\theta=P$ give (A) and (C).)",
+   "images": [
+    "assets/img/ext2-2023-killara/q4.png"
+   ]
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.5.2"
+   ],
+   "question": "The complex numbers $z=x+iy$ which satisfy $\\left|\\dfrac{z-3i}{z+3i}\\right|=1$ lie on",
+   "options": [
+    "a circle with centre $(0,0)$ and radius $3$",
+    "a circle passing through the origin",
+    "the straight line $y=3$",
+    "the $x$-axis"
+   ],
+   "correct": "D",
+   "answer": "$|z-3i|=|z+3i|$, so $z$ is equidistant from $3i$ and $-3i$: the perpendicular bisector, which is the $x$-axis."
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.5.2",
+    "12.3.4.12"
+   ],
+   "question": "The roots of the equation $z^n=(z+1)^n$",
+   "options": [
+    "are collinear",
+    "are vertices of a regular polygon",
+    "lie on a circle",
+    "lie on a parabola with vertex $\\left(-\\frac12,0\\right)$"
+   ],
+   "correct": "A",
+   "answer": "Taking moduli, $|z|^n=|z+1|^n$, so $|z|=|z+1|$. Every root lies on the line $x=-\\dfrac12$."
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.2.5"
+   ],
+   "question": "$\\mathbf{a},\\mathbf{b},\\mathbf{c}$ are three vectors, every pair of which is non-collinear. If $\\mathbf{a}+\\mathbf{b}$ is collinear with $\\mathbf{c}$ and $\\mathbf{b}+\\mathbf{c}$ is collinear with $\\mathbf{a}$, then",
+   "options": [
+    "$\\mathbf{a}+\\mathbf{b}+\\mathbf{c}$ is the zero vector",
+    "$\\mathbf{a}+\\mathbf{b}+\\mathbf{c}$ is a unit vector",
+    "$\\mathbf{a}+\\mathbf{b}+\\mathbf{c}$ has magnitude $2$ units",
+    "$\\mathbf{a}+\\mathbf{b}+\\mathbf{c}$ has magnitude $3$ units"
+   ],
+   "correct": "A",
+   "answer": "$\\mathbf a+\\mathbf b=\\lambda\\mathbf c$ and $\\mathbf b+\\mathbf c=\\mu\\mathbf a$, so $\\mathbf a+\\mathbf b+\\mathbf c=(1+\\lambda)\\mathbf c=(1+\\mu)\\mathbf a$. As $\\mathbf a,\\mathbf c$ are not collinear, $\\lambda=\\mu=-1$, so the sum is $\\mathbf 0$."
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.13",
+    "12.4.1.6"
+   ],
+   "question": "If $\\displaystyle\\int f(x)\\,dx=F(x)$, then $\\displaystyle\\int x^3f(x^2)\\,dx$ is equal to",
+   "options": [
+    "$\\dfrac12\\left[x^2F(x)-\\dfrac12\\displaystyle\\int(F(x))^2dx\\right]$",
+    "$\\dfrac12\\left[x^3F(x^2)-3\\displaystyle\\int x^2F(x^2)\\,dx\\right]$",
+    "$\\dfrac12\\left[x^2(F(x))^2-\\displaystyle\\int(F(x))^2dx\\right]$",
+    "$\\dfrac12\\left[x^2F(x^2)-\\displaystyle\\int F(x^2)\\,d(x^2)\\right]$"
+   ],
+   "correct": "D",
+   "answer": "With $u=x^2$: $\\displaystyle\\int x^3f(x^2)dx=\\frac12\\int uf(u)\\,du=\\frac12\\left[uF(u)-\\int F(u)\\,du\\right]$."
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.3.1"
+   ],
+   "question": "The diagram represents a setup for demonstrating motion. When the lever is released, the support rod withdraws from ball B, allowing it to fall. At the same instant the rod contacts ball A, propelling it horizontally to the left.\n\nWhich statement describes the motion observed after the lever is released and the balls fall? (Neglect air resistance and friction.)",
+   "options": [
+    "Ball A travels at constant velocity",
+    "Ball A hits the tabletop at the same time as ball B",
+    "Ball B hits the tabletop before ball A",
+    "Ball B travels with an increasing acceleration"
+   ],
+   "correct": "B",
+   "answer": "Both balls start with zero vertical velocity at the same height and have the same vertical acceleration $g$, so they land together.",
+   "images": [
+    "assets/img/ext2-2023-killara/q9.png"
+   ]
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.2.1",
+    "12.2.2.5"
+   ],
+   "question": "Unit vectors $\\mathbf{a}$ and $\\mathbf{b}$ are inclined at an angle $2\\theta$ such that $|\\mathbf{a}-\\mathbf{b}|<1$ and $0\\le\\theta\\le\\pi$. Then $\\theta$ can lie in the interval:",
+   "options": [
+    "$\\left[\\dfrac\\pi6,\\dfrac\\pi2\\right]$",
+    "$\\left[\\dfrac\\pi6,\\pi\\right]$",
+    "$\\left[\\dfrac\\pi2,\\dfrac{5\\pi}6\\right]$",
+    "$\\left(\\dfrac{5\\pi}6,\\pi\\right]$"
+   ],
+   "correct": "D",
+   "answer": "$|\\mathbf a-\\mathbf b|^2=2-2\\cos2\\theta=4\\sin^2\\theta<1$, so $\\sin\\theta<\\dfrac12$: $0\\le\\theta<\\dfrac\\pi6$ or $\\dfrac{5\\pi}6<\\theta\\le\\pi$."
+  },
+  {
+   "ref": "Q11(a)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.2.5",
+    "12.3.2.6"
+   ],
+   "question": "The complex numbers $z_1,z_2,z_3$ are such that $z_1=3-i\\sqrt3$, $z_2=\\dfrac12\\left(\\cos\\dfrac{2\\pi}5+i\\sin\\dfrac{2\\pi}5\\right)$ and $z_3=z_1z_2$.\n\nFind exactly the modulus and argument of $z_3$.",
+   "answer": "$|z_1|=\\sqrt{9+3}=2\\sqrt3$ and $\\arg z_1=-\\dfrac\\pi6$.\n\n$|z_3|=|z_1||z_2|=2\\sqrt3\\times\\dfrac12=\\sqrt3$.\n\n$\\arg z_3=\\arg z_1+\\arg z_2=-\\dfrac\\pi6+\\dfrac{2\\pi}5=\\dfrac{7\\pi}{30}$."
+  },
+  {
+   "ref": "Q11(a)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.2.1",
+    "12.3.2.4"
+   ],
+   "question": "The complex numbers $z_1,z_2,z_3$ are such that $z_1=3-i\\sqrt3$, $z_2=\\dfrac12\\left(\\cos\\dfrac{2\\pi}5+i\\sin\\dfrac{2\\pi}5\\right)$ and $z_3=z_1z_2$.\n\nSketch an Argand diagram showing $z_1$, $z_2$ and $z_3$.",
+   "answer": "* $z_1=3-i\\sqrt3$: modulus $2\\sqrt3$, argument $-\\dfrac\\pi6$.\n* $z_2$: modulus $\\dfrac12$, argument $\\dfrac{2\\pi}5$.\n* $z_3$: modulus $\\sqrt3$, argument $\\dfrac{7\\pi}{30}$ (that is, $z_1$ rotated anticlockwise by $\\dfrac{2\\pi}5$ and its length halved).",
+   "answer_images": [
+    "assets/img/ext2-2023-killara/ans-q11a.png"
+   ]
+  },
+  {
+   "ref": "Q11(a)(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.3"
+   ],
+   "question": "The complex number $z_3$ has modulus $\\sqrt3$ and argument $\\dfrac{7\\pi}{30}$. Find the smallest positive integer $n$ for which $z_3^{\\,n}$ is purely imaginary. State the modulus of $z_3^{\\,n}$ in this case, in surd form.",
+   "answer": "By de Moivre, $z_3^n=(\\sqrt3)^n\\left(\\cos\\dfrac{7n\\pi}{30}+i\\sin\\dfrac{7n\\pi}{30}\\right)$.\n\nPurely imaginary requires $\\cos\\dfrac{7n\\pi}{30}=0$, so $\\dfrac{7n\\pi}{30}=\\dfrac{(2k+1)\\pi}2$, giving $n=\\dfrac{15(2k+1)}7$.\n\nThe smallest positive integer $n$ occurs when $2k+1=7$: $n=15$.\n\n$|z_3^{15}|=(\\sqrt3)^{15}=3^7\\sqrt3=2187\\sqrt3$."
+  },
+  {
+   "ref": "Q11(b)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.8",
+    "12.4.1.9"
+   ],
+   "question": "Use partial fractions to find $\\displaystyle\\int\\frac{2x^2+5x+9}{(x-1)(x^2+2x+5)}\\,dx$.",
+   "answer": "Let $\\dfrac{2x^2+5x+9}{(x-1)(x^2+2x+5)}=\\dfrac{A}{x-1}+\\dfrac{Bx+C}{x^2+2x+5}$, so $2x^2+5x+9=A(x^2+2x+5)+(Bx+C)(x-1)$.\n\n$x=1$: $16=8A\\Rightarrow A=2$. Coefficient of $x^2$: $A+B=2\\Rightarrow B=0$. Constant: $9=5A-C\\Rightarrow C=1$.\n\n$$\\int\\left(\\frac2{x-1}+\\frac1{(x+1)^2+4}\\right)dx=2\\ln|x-1|+\\frac12\\tan^{-1}\\frac{x+1}2+c$$"
+  },
+  {
+   "ref": "Q11(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.5",
+    "12.4.1.6"
+   ],
+   "question": "Find $\\displaystyle\\int_0^{\\pi/3}\\frac{d\\theta}{1+\\sin\\theta}$.",
+   "answer": "Let $t=\\tan\\dfrac\\theta2$, so $d\\theta=\\dfrac{2\\,dt}{1+t^2}$; the limits are $t=0$ and $t=\\dfrac1{\\sqrt3}$.\n\n$$\\int_0^{1/\\sqrt3}\\frac{2\\,dt/(1+t^2)}{1+\\frac{2t}{1+t^2}}=\\int_0^{1/\\sqrt3}\\frac{2\\,dt}{(1+t)^2}=\\left[\\frac{-2}{1+t}\\right]_0^{1/\\sqrt3}=2-\\frac{2\\sqrt3}{\\sqrt3+1}=\\sqrt3-1$$"
+  },
+  {
+   "ref": "Q12(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.2.3"
+   ],
+   "question": "Prove that if $a$ and $b$ are integers such that $7$ divides $a+b$ and $a^2+b^2$, then $7$ divides both $a$ and $b$.",
+   "answer": "Since $7\\mid(a+b)$, $7\\mid(a+b)^2$. Also $7\\mid(a^2+b^2)$, so $7$ divides the difference $(a+b)^2-(a^2+b^2)=2ab$.\n\n$7$ does not divide $2$, so $7\\mid ab$, and since $7$ is prime, $7\\mid a$ or $7\\mid b$.\n\nIf $7\\mid a$ then $7\\mid\\big((a+b)-a\\big)=b$; similarly if $7\\mid b$ then $7\\mid a$. Hence $7$ divides both $a$ and $b$."
+  },
+  {
+   "ref": "Q12(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.3.9"
+   ],
+   "question": "Show that $x\\ge\\ln(1+x)$ for all $x>-1$, stating clearly when equality holds.",
+   "answer": "Let $f(x)=x-\\ln(1+x)$ for $x>-1$. Then $f'(x)=1-\\dfrac1{1+x}=\\dfrac{x}{1+x}$.\n\n$f'(x)<0$ for $-1<x<0$ and $f'(x)>0$ for $x>0$, so $f$ has an absolute minimum at $x=0$, where $f(0)=0$.\n\nHence $f(x)\\ge0$, i.e. $x\\ge\\ln(1+x)$, with equality if and only if $x=0$."
+  },
+  {
+   "ref": "Q12(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.6"
+   ],
+   "question": "Find $\\displaystyle\\int\\frac{\\sqrt{1+x^2}}{x^4}\\,dx$.",
+   "answer": "Let $x=\\tan\\theta$, $dx=\\sec^2\\theta\\,d\\theta$, $\\sqrt{1+x^2}=\\sec\\theta$:\n\n$$\\int\\frac{\\sec^3\\theta}{\\tan^4\\theta}d\\theta=\\int\\frac{\\cos\\theta}{\\sin^4\\theta}d\\theta=-\\frac1{3\\sin^3\\theta}+c$$\n\nSince $\\sin\\theta=\\dfrac{x}{\\sqrt{1+x^2}}$, the integral is $-\\dfrac{(1+x^2)^{3/2}}{3x^3}+c$."
+  },
+  {
+   "ref": "Q12(d)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.2.1",
+    "12.1.2.3"
+   ],
+   "question": "Let $a,b,c$ be positive integers forming a Pythagorean triple, that is $a^2+b^2=c^2$. Prove that $a$, $b$ and $c$ cannot all be odd.",
+   "answer": "Suppose, for a contradiction, that $a,b,c$ are all odd. Write $a=2s+1$ and $b=2t+1$ for integers $s,t$. Then\n\n$$a^2+b^2=4(s^2+s+t^2+t)+2,$$\n\nwhich is even. But $c$ is odd, so $c^2$ is odd. Hence $a^2+b^2\\ne c^2$, a contradiction. Therefore $a,b,c$ cannot all be odd."
+  },
+  {
+   "ref": "Q12(e)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.10",
+    "12.5.1.4"
+   ],
+   "question": "In an engine, the piston undergoes vertical simple harmonic motion with amplitude $7$ cm. A washer of mass $m$ kg rests on top of the piston and moves with it. The motor speed is slowly increased.\n\nFind the frequency of the piston at which the washer no longer stays in contact with the piston. (Take $g=9.8\\ \\text{m s}^{-2}$.)",
+   "answer": "With $x=0.07\\sin(\\omega t+\\phi)$ (upwards positive), $\\ddot x=-\\omega^2x$.\n\nFor the washer, $m\\ddot x=N-mg$, so $N=m(g+\\ddot x)$. $N$ is smallest at the top of the motion, where $\\ddot x=-0.07\\omega^2$. Contact is lost when $N=0$:\n\n$$0.07\\,\\omega^2=g\\;\\Rightarrow\\;\\omega=\\sqrt{\\frac{9.8}{0.07}}=\\sqrt{140}\\ \\text{rad s}^{-1}$$\n\n$$f=\\frac{\\omega}{2\\pi}=\\frac{\\sqrt{140}}{2\\pi}\\approx1.88\\ \\text{Hz}$$\n\n*The school's solution takes $g=10$, giving $f\\approx1.90$ Hz.*"
+  },
+  {
+   "ref": "Q13(a)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.3.3.3",
+    "12.3.3.4"
+   ],
+   "question": "It is given that $-1+2i$ is a root of $z^3+2(1+i)z^2+(5+4i)z+10i=0$. Explain why it does not automatically follow that $-1-2i$ is also a root.",
+   "answer": "The conjugate root theorem applies only to polynomials with real coefficients. This polynomial has non-real coefficients, so the conjugate of a root need not be a root."
+  },
+  {
+   "ref": "Q13(a)(ii)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.3.1"
+   ],
+   "question": "Solve $z^3+2(1+i)z^2+(5+4i)z+10i=0$, given that $-1+2i$ is a root. Give your answers in the form $a+ib$.",
+   "answer": "Write the polynomial as $(z+1-2i)(z^2+Az+B)$.\n\nConstants: $(1-2i)B=10i\\Rightarrow B=\\dfrac{10i(1+2i)}{5}=-4+2i$.\n\nCoefficient of $z^2$: $A+1-2i=2+2i\\Rightarrow A=1+4i$.\n\nFor $z^2+(1+4i)z+(-4+2i)=0$: $\\Delta=(1+4i)^2-4(-4+2i)=1$, so $z=\\dfrac{-1-4i\\pm1}2$.\n\nThe roots are $z=-1+2i,\\;-2i,\\;-1-2i$."
+  },
+  {
+   "ref": "Q13(a)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.3.1"
+   ],
+   "question": "The roots of $z^3+2(1+i)z^2+(5+4i)z+10i=0$ are $-1+2i$, $-2i$ and $-1-2i$. Hence solve $iz^3+2(1+i)z^2+(4-5i)z-10i=0$.",
+   "answer": "Replacing $z$ with $iz$ in the first equation gives $-iz^3-2(1+i)z^2+(-4+5i)z+10i=0$, which is the second equation multiplied by $-1$.\n\nSo $iz$ equals a root of the first equation, i.e. $z=-iw$ for $w\\in\\{-1+2i,\\,-2i,\\,-1-2i\\}$:\n\n$$z=2+i,\\quad -2,\\quad -2+i$$"
+  },
+  {
+   "ref": "Q13(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.2.5"
+   ],
+   "question": "In the diagram, $C,D,E,F$ are points in a plane with $\\overrightarrow{CD}=\\mathbf{a}$, $\\overrightarrow{DE}=\\mathbf{b}$ and $\\overrightarrow{FC}=\\mathbf{a}-\\mathbf{b}$. $M$ is the midpoint of $DE$ and $X$ is the point on $FM$ such that $FX:XM=n:1$.\n\nExpress $\\overrightarrow{FE}$ in terms of $\\mathbf{a}$ and $\\mathbf{b}$.",
+   "answer": "$\\overrightarrow{FE}=\\overrightarrow{FC}+\\overrightarrow{CD}+\\overrightarrow{DE}=(\\mathbf a-\\mathbf b)+\\mathbf a+\\mathbf b=2\\mathbf a$.",
+   "images": [
+    "assets/img/ext2-2023-killara/q13b.png"
+   ]
+  },
+  {
+   "ref": "Q13(b)(ii)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.2.5",
+    "12.2.1.8"
+   ],
+   "question": "In the diagram, $C,D,E,F$ are points in a plane with $\\overrightarrow{CD}=\\mathbf{a}$, $\\overrightarrow{DE}=\\mathbf{b}$ and $\\overrightarrow{FC}=\\mathbf{a}-\\mathbf{b}$. $M$ is the midpoint of $DE$ and $X$ is the point on $FM$ such that $FX:XM=n:1$.\n\nGiven that $CXE$ is a straight line, find the value of $n$.",
+   "answer": "Taking $F$ as origin: $\\overrightarrow{FC}=\\mathbf a-\\mathbf b$, $\\overrightarrow{FE}=2\\mathbf a$ and $\\overrightarrow{FM}=\\overrightarrow{FC}+\\mathbf a+\\tfrac12\\mathbf b=2\\mathbf a-\\tfrac12\\mathbf b$.\n\n$X$ on $FM$: $\\overrightarrow{FX}=t\\left(2\\mathbf a-\\tfrac12\\mathbf b\\right)$.\n\n$X$ on $CE$: $\\overrightarrow{FX}=\\overrightarrow{FC}+s\\,\\overrightarrow{CE}=\\mathbf a-\\mathbf b+s(\\mathbf a+\\mathbf b)$.\n\nEquating coefficients: $2t=1+s$ and $-\\tfrac12t=s-1$, so $t=\\dfrac45$, $s=\\dfrac35$.\n\nThen $FX:XM=t:(1-t)=4:1$, so $n=4$.",
+   "images": [
+    "assets/img/ext2-2023-killara/q13b.png"
+   ]
+  },
+  {
+   "ref": "Q13(b)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.1.9",
+    "12.2.2.5"
+   ],
+   "question": "In the diagram, $C,D,E,F$ are points in a plane with $\\overrightarrow{CD}=\\mathbf{a}$, $\\overrightarrow{DE}=\\mathbf{b}$ and $\\overrightarrow{FC}=\\mathbf{a}-\\mathbf{b}$. $M$ is the midpoint of $DE$ and $X$ is the point on $FM$ such that $FX:XM=n:1$.\n\nThe lines $CD$ and $FM$, produced, meet at $P$. Find the position of $P$ (give $\\overrightarrow{FP}$ in terms of $\\mathbf{a}$ and $\\mathbf{b}$).",
+   "answer": "Taking $F$ as origin, $\\overrightarrow{FM}=2\\mathbf a-\\tfrac12\\mathbf b$.\n\nLine $CD$: $\\mathbf r=\\mathbf a-\\mathbf b+\\lambda\\mathbf a$. Line $FM$: $\\mathbf r=\\mu\\left(2\\mathbf a-\\tfrac12\\mathbf b\\right)$.\n\nCoefficients of $\\mathbf b$: $-1=-\\tfrac12\\mu\\Rightarrow\\mu=2$. Coefficients of $\\mathbf a$: $1+\\lambda=2\\mu=4\\Rightarrow\\lambda=3$.\n\nSo $\\overrightarrow{FP}=4\\mathbf a-\\mathbf b$: $P$ is on $CD$ produced with $\\overrightarrow{CP}=3\\overrightarrow{CD}$ (and $M$ is the midpoint of $FP$).",
+   "images": [
+    "assets/img/ext2-2023-killara/q13b.png"
+   ]
+  },
+  {
+   "ref": "Q14(a)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.1.3.6",
+    "12.1.3.3"
+   ],
+   "question": "Let $x_1\\ge x_2\\ge\\dots\\ge x_n$ and $y_1\\ge y_2\\ge\\dots\\ge y_n$ be real numbers. Prove that if $z_1,z_2,\\dots,z_n$ is any permutation of $y_1,y_2,\\dots,y_n$, then $$\\sum_{i=1}^n(x_i-y_i)^2\\le\\sum_{i=1}^n(x_i-z_i)^2.$$",
+   "answer": "Expanding both sides, and using $\\sum y_i^2=\\sum z_i^2$ (the $z_i$ are a rearrangement of the $y_i$), the result is equivalent to\n\n$$\\sum_{i=1}^n x_iy_i\\ge\\sum_{i=1}^n x_iz_i.$$\n\nSuppose the $z_i$ are not in non-increasing order. Then there are $p<q$ with $z_p<z_q$. Swapping $z_p$ and $z_q$ changes $\\sum x_iz_i$ by\n\n$$(x_pz_q+x_qz_p)-(x_pz_p+x_qz_q)=(x_p-x_q)(z_q-z_p)\\ge0,$$\n\nsince $x_p\\ge x_q$ and $z_q>z_p$. So the swap never decreases the sum.\n\nRepeatedly swapping out-of-order pairs (for example, move the largest value to position 1, then the next largest to position 2, and so on) reaches the order $y_1,\\dots,y_n$ in at most $n-1$ swaps without ever decreasing the sum. Hence $\\sum x_iz_i\\le\\sum x_iy_i$, which proves the result."
+  },
+  {
+   "ref": "Q14(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.3.5",
+    "12.1.3.2"
+   ],
+   "question": "For $a,b>0$, prove that $\\dfrac ab+\\dfrac ba\\ge2$.",
+   "answer": "$$\\frac ab+\\frac ba-2=\\frac{a^2+b^2-2ab}{ab}=\\frac{(a-b)^2}{ab}\\ge0$$\n\nsince $ab>0$. Hence $\\dfrac ab+\\dfrac ba\\ge2$."
+  },
+  {
+   "ref": "Q14(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.3.6",
+    "12.1.3.5"
+   ],
+   "question": "Let $a_1,a_2,\\dots,a_n$ be positive real numbers such that $a_1a_2\\cdots a_n=1$. Prove that $(1+a_1)(1+a_2)\\cdots(1+a_n)\\ge2^n$.",
+   "answer": "By AM–GM, $1+a_i\\ge2\\sqrt{a_i}$ for each $i$. All terms are positive, so multiplying the $n$ inequalities:\n\n$$(1+a_1)(1+a_2)\\cdots(1+a_n)\\ge2^n\\sqrt{a_1a_2\\cdots a_n}=2^n.$$"
+  },
+  {
+   "ref": "Q14(b)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.3.6",
+    "12.1.3.5"
+   ],
+   "question": "Prove that for $a,b,c,d>0$, $$\\frac{a^2}b+\\frac{b^2}c+\\frac{c^2}d+\\frac{d^2}a\\ge a+b+c+d.$$",
+   "answer": "Since $(a-b)^2\\ge0$ we have $a^2\\ge2ab-b^2$, and dividing by $b>0$: $\\dfrac{a^2}b+b\\ge2a$.\n\nSimilarly $\\dfrac{b^2}c+c\\ge2b$, $\\dfrac{c^2}d+d\\ge2c$, $\\dfrac{d^2}a+a\\ge2d$.\n\nAdding the four and subtracting $a+b+c+d$ from both sides gives the result.\n\n*The school's solution assumes an ordering $a\\le b\\le c\\le d$ and uses an unjustified chain of inequalities; the proof above replaces it.*"
+  },
+  {
+   "ref": "Q14(c)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.14"
+   ],
+   "question": "Let $\\displaystyle I_n=\\int\\text{cosec}^n x\\,dx$ for integers $n$. Prove that for $n\\ge2$, $$I_n=\\frac{n-2}{n-1}I_{n-2}-\\frac{\\text{cosec}^{n-2}x\\cot x}{n-1}.$$",
+   "answer": "$I_n=\\displaystyle\\int\\text{cosec}^{n-2}x\\,\\text{cosec}^2x\\,dx$. By parts with $u=\\text{cosec}^{n-2}x$, $v'=\\text{cosec}^2x$, $v=-\\cot x$:\n\n$$I_n=-\\text{cosec}^{n-2}x\\cot x-(n-2)\\int\\text{cosec}^{n-2}x\\cot^2x\\,dx$$\n\n$$=-\\text{cosec}^{n-2}x\\cot x-(n-2)\\int\\text{cosec}^{n-2}x(\\text{cosec}^2x-1)\\,dx$$\n\n$$=-\\text{cosec}^{n-2}x\\cot x-(n-2)I_n+(n-2)I_{n-2}.$$\n\nHence $(n-1)I_n=(n-2)I_{n-2}-\\text{cosec}^{n-2}x\\cot x$, which gives the result."
+  },
+  {
+   "ref": "Q14(c)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.14"
+   ],
+   "question": "Given that $\\displaystyle\\int\\text{cosec}^nx\\,dx=\\frac{n-2}{n-1}\\int\\text{cosec}^{n-2}x\\,dx-\\frac{\\text{cosec}^{n-2}x\\cot x}{n-1}$ for $n\\ge2$, show that $$\\int_{\\pi/3}^{\\pi/2}\\text{cosec}^6x\\,dx=\\frac{56}{135}\\sqrt3.$$",
+   "answer": "Let $J_n$ be the integral from $\\frac\\pi3$ to $\\frac\\pi2$. At $x=\\frac\\pi3$: $\\text{cosec}\\,x=\\dfrac2{\\sqrt3}$, $\\cot x=\\dfrac1{\\sqrt3}$; at $x=\\frac\\pi2$, $\\cot x=0$.\n\n$J_2=\\big[-\\cot x\\big]_{\\pi/3}^{\\pi/2}=\\dfrac{\\sqrt3}3$\n\n$J_4=\\dfrac23J_2+\\dfrac13\\cdot\\dfrac43\\cdot\\dfrac1{\\sqrt3}=\\dfrac{2\\sqrt3}9+\\dfrac{4\\sqrt3}{27}=\\dfrac{10\\sqrt3}{27}$\n\n$J_6=\\dfrac45J_4+\\dfrac15\\cdot\\dfrac{16}9\\cdot\\dfrac1{\\sqrt3}=\\dfrac{8\\sqrt3}{27}+\\dfrac{16\\sqrt3}{135}=\\dfrac{56\\sqrt3}{135}$"
+  },
+  {
+   "ref": "Q15(a)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.1",
+    "12.2.2.5"
+   ],
+   "question": "Part of a gas pipeline passes under a river in a straight line between points $P$ and $Q$. Relative to an origin at the gas field, with the $x$-, $y$- and $z$-axes pointing east, north and vertically up (units in metres), $\\overrightarrow{OP}=\\begin{pmatrix}1136\\\\92\\\\p\\end{pmatrix}$ and $\\overrightarrow{OQ}=\\begin{pmatrix}200\\\\20\\\\-15\\end{pmatrix}$.\n\nThe length of $PQ$ is $939$ metres and $P$ is lower than $Q$. Find the value of $p$.",
+   "answer": "$\\overrightarrow{PQ}=(-936,\\,-72,\\,-15-p)$, so $936^2+72^2+(p+15)^2=939^2$.\n\n$(p+15)^2=441\\Rightarrow p=6$ or $p=-36$. Since $P$ is below $Q$ (which has $z=-15$), $p=-36$."
+  },
+  {
+   "ref": "Q15(a)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.5",
+    "12.2.2.1"
+   ],
+   "question": "A thin layer of rock is modelled as a plane containing the points $A(400,600,-20)$, $B(500,200,-70)$ and $C(600,-340,-50)$. Find a vector $\\mathbf{n}$ perpendicular to both $\\overrightarrow{AB}$ and $\\overrightarrow{BC}$.",
+   "answer": "$\\overrightarrow{AB}=(100,-400,-50)=-50(-2,8,1)$ and $\\overrightarrow{BC}=(100,-540,20)=20(5,-27,1)$.\n\nLet $\\mathbf n=(a,b,c)$. Then $-2a+8b+c=0$ and $5a-27b+c=0$. Subtracting: $7a-35b=0$, so $a=5b$ and $c=2b$.\n\nTaking $b=1$: $\\mathbf n=\\begin{pmatrix}5\\\\1\\\\2\\end{pmatrix}$."
+  },
+  {
+   "ref": "Q15(a)(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.1.3",
+    "12.2.2.5"
+   ],
+   "question": "Part of a gas pipeline passes under a river in a straight line between points $P$ and $Q$. Relative to an origin at the gas field, with the $x$-, $y$- and $z$-axes pointing east, north and vertically up (units in metres), $P(1136,92,-36)$ and $Q(200,20,-15)$. A layer of rock is modelled as the plane through $A(400,600,-20)$ with normal vector $\\mathbf{n}=(5,1,2)$. (A point $R$ lies in this plane if $\\overrightarrow{AR}\\cdot\\mathbf{n}=0$.)\n\nFind the point at which the pipeline meets the rock.",
+   "answer": "$\\overrightarrow{PQ}=(-936,-72,21)=-3(312,24,-7)$, so the line $PQ$ is $\\mathbf r=(200,20,-15)+\\lambda(312,24,-7)$.\n\nOn the plane, $\\mathbf r\\cdot\\mathbf n=\\overrightarrow{OA}\\cdot\\mathbf n=2560$:\n\n$990+1570\\lambda=2560\\Rightarrow\\lambda=1$.\n\nThe pipeline meets the rock at $(512,\\,44,\\,-22)$."
+  },
+  {
+   "ref": "Q15(a)(iv)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.5"
+   ],
+   "question": "Part of a gas pipeline passes under a river in a straight line between points $P$ and $Q$. Relative to an origin at the gas field, with the $x$-, $y$- and $z$-axes pointing east, north and vertically up (units in metres), $P(1136,92,-36)$ and $Q(200,20,-15)$.\n\nFind the angle that the pipeline $PQ$ makes with the horizontal.",
+   "answer": "A direction vector of $PQ$ is $\\mathbf d=(312,24,-7)$, with $|\\mathbf d|=313$.\n\nThe angle $\\theta$ with the horizontal satisfies $\\sin\\theta=\\dfrac{|\\mathbf d\\cdot\\mathbf k|}{|\\mathbf d|}=\\dfrac7{313}$, so $\\theta\\approx1.28^\\circ$."
+  },
+  {
+   "ref": "Q15(b)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.13"
+   ],
+   "question": "Let $n>0$. Using integration by parts, show that $$\\int_0^{2\\pi}\\sin x\\,\\ln(x+n)\\,dx=-\\ln\\left(1+\\frac{2\\pi}n\\right)+\\int_0^{2\\pi}\\frac{\\sin x}{(x+n)^2}\\,dx.$$",
+   "answer": "With $u=\\ln(x+n)$, $v'=\\sin x$:\n\n$$I=\\big[-\\cos x\\ln(x+n)\\big]_0^{2\\pi}+\\int_0^{2\\pi}\\frac{\\cos x}{x+n}dx=-\\ln(2\\pi+n)+\\ln n+\\int_0^{2\\pi}\\frac{\\cos x}{x+n}dx$$\n\nBy parts again with $u=\\dfrac1{x+n}$, $v'=\\cos x$:\n\n$$\\int_0^{2\\pi}\\frac{\\cos x}{x+n}dx=\\left[\\frac{\\sin x}{x+n}\\right]_0^{2\\pi}+\\int_0^{2\\pi}\\frac{\\sin x}{(x+n)^2}dx=\\int_0^{2\\pi}\\frac{\\sin x}{(x+n)^2}dx$$\n\nHence $I=-\\ln\\left(1+\\dfrac{2\\pi}n\\right)+\\displaystyle\\int_0^{2\\pi}\\frac{\\sin x}{(x+n)^2}dx$."
+  },
+  {
+   "ref": "Q15(b)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.3.6"
+   ],
+   "question": "Prove that for $n>0$, $$\\left|\\int_0^{2\\pi}\\frac{\\sin x}{(x+n)^2}\\,dx\\right|<\\frac{2\\pi}{n^2}.$$",
+   "answer": "$$\\left|\\int_0^{2\\pi}\\frac{\\sin x}{(x+n)^2}dx\\right|\\le\\int_0^{2\\pi}\\frac{|\\sin x|}{(x+n)^2}dx$$\n\nFor $0\\le x\\le2\\pi$, $|\\sin x|\\le1$ and $\\dfrac1{(x+n)^2}\\le\\dfrac1{n^2}$, with strict inequality for $x>0$. Hence\n\n$$\\int_0^{2\\pi}\\frac{|\\sin x|}{(x+n)^2}dx<\\int_0^{2\\pi}\\frac1{n^2}dx=\\frac{2\\pi}{n^2}.$$"
+  },
+  {
+   "ref": "Q15(b)(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.1.3.8",
+    "12.4.1.15"
+   ],
+   "question": "It is given that, for $n>0$,\n$$\\int_0^{2\\pi}\\sin x\\ln(x+n)\\,dx=-\\ln\\left(1+\\frac{2\\pi}n\\right)+\\int_0^{2\\pi}\\frac{\\sin x}{(x+n)^2}\\,dx\\quad\\text{and}\\quad\\left|\\int_0^{2\\pi}\\frac{\\sin x}{(x+n)^2}\\,dx\\right|<\\frac{2\\pi}{n^2}.$$\n\nDeduce that as $n\\to\\infty$, $\\dfrac{\\displaystyle\\int_0^{2\\pi}\\sin x\\ln(x+n)\\,dx}{-\\dfrac{2\\pi}n}\\to1$.",
+   "answer": "Dividing the identity by $-\\dfrac{2\\pi}n$:\n\n$$\\frac{I}{-2\\pi/n}=\\frac{\\ln\\left(1+\\frac{2\\pi}n\\right)}{2\\pi/n}-\\frac{n}{2\\pi}\\int_0^{2\\pi}\\frac{\\sin x}{(x+n)^2}dx.$$\n\nThe last term has size less than $\\dfrac n{2\\pi}\\cdot\\dfrac{2\\pi}{n^2}=\\dfrac1n\\to0$.\n\nFor the first term let $h=\\dfrac{2\\pi}n\\to0^+$; then $\\dfrac{\\ln(1+h)}h\\to1$ (the derivative of $\\ln(1+x)$ at $x=0$).\n\nHence the ratio tends to $1$.\n\n*The paper prints $\\ln(1+x)$ in the integrand of this part; that integral does not depend on $n$, so it should be $\\ln(x+n)$ as above.*"
+  },
+  {
+   "ref": "Q16(a)",
+   "kind": "written",
+   "marks": 5,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.1.5",
+    "12.5.3.2"
+   ],
+   "question": "A model car $A$ of mass $2m$ kg is held on a ramp $LM$ by a hanging body $B$ of mass $m$ kg. The two are attached to the ends of a light inextensible string which passes over a smooth pulley $P$, and $B$ hangs vertically below $P$. The system is in equilibrium. The ramp makes an angle $\\alpha$ with the horizontal, and the string attached to the car makes an equal angle $\\alpha$ with the ramp.\n\nFind the range of values of $\\alpha$ for which the car will not slip down the ramp, without needing any friction acting up the ramp, and will not lose contact with the ramp.",
+   "answer": "For $B$: the tension is $T=mg$.\n\nFor the car, let $N$ be the normal reaction and $F$ the friction, measured positive **down** the ramp.\n\nAlong the ramp (up positive): $T\\cos\\alpha-2mg\\sin\\alpha-F=0$, so $F=mg(\\cos\\alpha-2\\sin\\alpha)$.\n\nPerpendicular to the ramp: $N+T\\sin\\alpha=2mg\\cos\\alpha$, so $N=mg(2\\cos\\alpha-\\sin\\alpha)$.\n\nNo friction is needed up the ramp when $F\\ge0$: $\\cos\\alpha\\ge2\\sin\\alpha$, so $\\tan\\alpha\\le\\dfrac12$.\n\nThe car stays in contact when $N\\ge0$: $\\tan\\alpha\\le2$.\n\nBoth hold when $0<\\alpha\\le\\tan^{-1}\\dfrac12\\approx26.6^\\circ$.\n\n*The original paper calls the ramp rough but gives no coefficient of friction; the condition on friction has been stated explicitly, matching the intended answer. The school's force equations also have sign errors.*",
+   "images": [
+    "assets/img/ext2-2023-killara/q16a.png"
+   ]
+  },
+  {
+   "ref": "Q16(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.3.1"
+   ],
+   "question": "A smooth platform inclined at $50^\\circ$ to the horizontal is partially immersed in a medium. A smooth ball falls freely from $O$ and strikes the platform at $P$, $20$ m vertically below $O$ (air resistance is negligible). The ball then bounces off the platform into the medium with velocity $V\\ \\text{m s}^{-1}$ and strikes the platform again at $Q$. In the medium it experiences gravity and a resistance of $0.4$ times its velocity per unit mass (in both the horizontal and vertical directions). Take $g=9.8\\ \\text{m s}^{-2}$.\n\nShow that the ball has a speed of $2\\sqrt{10g}$ as it strikes the platform at $P$, just above the medium.",
+   "answer": "Measuring downwards from $O$, $\\ddot y=g$ with $\\dot y=0$ at $y=0$, so $v^2=2gy$.\n\nAt $y=20$: $v=\\sqrt{40g}=2\\sqrt{10g}$.",
+   "images": [
+    "assets/img/ext2-2023-killara/q16b.png"
+   ]
+  },
+  {
+   "ref": "Q16(b)(ii)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.6.2",
+    "12.5.5.2"
+   ],
+   "question": "A smooth platform inclined at $50^\\circ$ to the horizontal is partially immersed in a medium. A smooth ball falls freely from $O$ and strikes the platform at $P$, $20$ m vertically below $O$ (air resistance is negligible). The ball then bounces off the platform into the medium with velocity $V\\ \\text{m s}^{-1}$ and strikes the platform again at $Q$. In the medium it experiences gravity and a resistance of $0.4$ times its velocity per unit mass (in both the horizontal and vertical directions). Take $g=9.8\\ \\text{m s}^{-2}$.\n\nThe ball strikes $P$ with speed $2\\sqrt{10g}$ and rebounds with the same speed, with the angle of reflection equal to the angle of incidence (marked on the diagram). Verify that the ball strikes the platform again at $Q$ after $3.32$ seconds.",
+   "answer": "The normal to the platform is at $50^\\circ$ to the vertical, so the ball arrives at $50^\\circ$ to the normal and leaves at $50^\\circ$ on the other side: $V=2\\sqrt{98}\\approx19.80$ at $10^\\circ$ **below** the horizontal.\n\nTake the origin at $P$, $x$ horizontal and $y$ downwards.\n\nHorizontal: $\\ddot x=-0.4\\dot x$, so $\\dot x=V\\cos10^\\circ\\,e^{-0.4t}$ and $x=\\dfrac{V\\cos10^\\circ}{0.4}(1-e^{-0.4t})$.\n\nVertical: $\\ddot y=9.8-0.4\\dot y$, so $\\dot y=24.5-(24.5-V\\sin10^\\circ)e^{-0.4t}$ and $y=24.5t-\\dfrac{24.5-V\\sin10^\\circ}{0.4}(1-e^{-0.4t})$.\n\nAt $t=3.32$: $x\\approx35.83$ m and $y\\approx42.64$ m.\n\nThe platform below $P$ is the line $y=x\\tan50^\\circ$, which gives $y\\approx42.70$ at $x=35.83$. The two agree (to the accuracy of $t$), so the ball strikes the platform at $Q$ after $3.32$ s.",
+   "images": [
+    "assets/img/ext2-2023-killara/q16b.png"
+   ]
+  },
+  {
+   "ref": "Q16(b)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.6.2"
+   ],
+   "question": "A smooth platform inclined at $50^\\circ$ to the horizontal is partially immersed in a medium. A smooth ball falls freely from $O$ and strikes the platform at $P$, $20$ m vertically below $O$ (air resistance is negligible). The ball then bounces off the platform into the medium with velocity $V\\ \\text{m s}^{-1}$ and strikes the platform again at $Q$. In the medium it experiences gravity and a resistance of $0.4$ times its velocity per unit mass (in both the horizontal and vertical directions). Take $g=9.8\\ \\text{m s}^{-2}$.\n\nThe ball rebounds from $P$ with speed $2\\sqrt{10g}$ at $10^\\circ$ below the horizontal and strikes the platform again at $Q$ after $3.32$ seconds. Calculate the velocity (speed and direction) and the angle of impact with the platform at $Q$.",
+   "answer": "With $V=\\sqrt{392}$ and $t=3.32$ ($e^{-1.328}\\approx0.2650$):\n\n$\\dot x=V\\cos10^\\circ\\,e^{-0.4t}\\approx5.17\\ \\text{m s}^{-1}$\n\n$\\dot y=24.5-(24.5-V\\sin10^\\circ)e^{-0.4t}\\approx18.92\\ \\text{m s}^{-1}$ (downwards)\n\nSpeed $=\\sqrt{5.17^2+18.92^2}\\approx19.6\\ \\text{m s}^{-1}$, directed $\\tan^{-1}\\dfrac{18.92}{5.17}\\approx74.7^\\circ$ below the horizontal.\n\nAngle with the platform $=74.7^\\circ-50^\\circ\\approx24.7^\\circ$.\n\n*The school's solution quotes an angle of about $152^\\circ$, from an arithmetic slip; its own velocity components give $24.7^\\circ$ to the platform.*",
+   "images": [
+    "assets/img/ext2-2023-killara/q16b.png"
+   ]
+  }
+ ]
+}
