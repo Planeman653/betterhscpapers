@@ -1,0 +1,597 @@
+{
+ "id": "ext2-2023-knox",
+ "course": "extension2",
+ "school": "Knox",
+ "year": 2023,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5348",
+  "title": "Knox 2023 w. sol"
+ },
+ "indexed": "2026-12-09",
+ "answers": "worked",
+ "dropped": [],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.5.1"
+   ],
+   "question": "A ball of mass $m$ kg is projected vertically up from ground level. The forces acting on the ball as it moves up are its weight $mg$ and the air resistance $mkv^2$, where $v\\ \\text{m s}^{-1}$ is its speed and $k$ is a positive constant. The distance of the ball from the ground at time $t$ seconds is $x$ metres, with upwards taken as positive. What is the equation of motion?",
+   "options": [
+    "$\\dfrac{dv}{dt}=g-kv^2$",
+    "$\\dfrac{dv}{dt}=-mg-mkv^2$",
+    "$\\dfrac{dv}{dt}=-g+kv^2$",
+    "$\\dfrac{dv}{dt}=-g-kv^2$"
+   ],
+   "correct": "D",
+   "answer": "Both weight and resistance act downwards: $m\\dfrac{dv}{dt}=-mg-mkv^2$."
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.10",
+    "12.5.2.4"
+   ],
+   "question": "A particle is moving in simple harmonic motion with velocity $v=1+3\\cos\\left(2t-\\dfrac\\pi4\\right)$. Which of the following is the first time ($t>0$) at which the acceleration is a maximum?",
+   "options": [
+    "$\\dfrac{7\\pi}8$",
+    "$\\dfrac{3\\pi}8$",
+    "$\\dfrac\\pi8$",
+    "$\\dfrac\\pi4$"
+   ],
+   "correct": "A",
+   "answer": "$a=-6\\sin\\left(2t-\\frac\\pi4\\right)$ is a maximum when $2t-\\frac\\pi4=\\frac{3\\pi}2$, i.e. $t=\\dfrac{7\\pi}8$."
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.2.5"
+   ],
+   "question": "Consider the vector $\\mathbf u=2p\\,\\mathbf i-p\\,\\mathbf j+2p\\,\\mathbf k$, where $p$ is a positive constant. Which of the following vectors has the same direction as $\\mathbf u$ and magnitude $3$?",
+   "options": [
+    "$3p\\begin{pmatrix}2p\\\\-p\\\\2p\\end{pmatrix}$",
+    "$p\\begin{pmatrix}2p\\\\-p\\\\2p\\end{pmatrix}$",
+    "$\\dfrac1p\\begin{pmatrix}2p\\\\-p\\\\2p\\end{pmatrix}$",
+    "$\\dfrac3p\\begin{pmatrix}2p\\\\-p\\\\2p\\end{pmatrix}$"
+   ],
+   "correct": "C",
+   "answer": "$|\\mathbf u|=\\sqrt{9p^2}=3p$, so the required vector is $\\dfrac{3}{3p}\\mathbf u=\\dfrac1p\\mathbf u$."
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.10",
+    "12.3.2.5"
+   ],
+   "question": "In the Argand diagram the point $P$ represents a complex number. When this number is multiplied by $\\left(\\dfrac{1+i}{2\\sqrt2}\\right)^4(2i)^5$ it gives a new complex number. Which point represents the new complex number?",
+   "options": [
+    "$Q$",
+    "$R$",
+    "$T$",
+    "$S$"
+   ],
+   "correct": "D",
+   "answer": "$\\left(\\dfrac{1+i}{2\\sqrt2}\\right)^4(2i)^5=-\\dfrac1{16}\\times32i=-2i$: the modulus doubles and the point rotates $90^\\circ$ clockwise, giving $S$.",
+   "images": [
+    "assets/img/ext2-2023-knox/q4.png"
+   ]
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.11"
+   ],
+   "question": "Consider the statement: “For all quadrilaterals, if the four angles are right angles, then the quadrilateral is a rectangle.” Which of the following is the contrapositive of the statement?",
+   "options": [
+    "There exists a quadrilateral such that the four angles are not right angles and the quadrilateral is not a rectangle.",
+    "There exists a quadrilateral such that the quadrilateral is not a rectangle and the four angles are not right angles.",
+    "For all quadrilaterals, if the quadrilateral is not a rectangle, then the four angles are not right angles.",
+    "For all quadrilaterals, if the four angles are right angles, then the quadrilateral is not a rectangle."
+   ],
+   "correct": "C",
+   "answer": "The contrapositive of $P\\Rightarrow Q$ is $\\neg Q\\Rightarrow\\neg P$; the quantifier “for all” is unchanged."
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.7",
+    "12.1.1.6"
+   ],
+   "question": "Consider the statement: “$\\forall x\\in\\mathbb N$, $x$ is even $\\Rightarrow x^2(x^2+4)$ is divisible by $16$”. Which of the following is the negation of the statement?",
+   "options": [
+    "$\\exists x\\in\\mathbb N$, $x$ is not even and $x^2(x^2+4)$ is not divisible by $16$.",
+    "$\\exists x\\in\\mathbb N$, $x$ is even and $x^2(x^2+4)$ is not divisible by $16$.",
+    "$\\forall x\\in\\mathbb N$, $x$ is even and $x^2(x^2+4)$ is not divisible by $16$.",
+    "$\\forall x\\in\\mathbb N$, $x$ is even or $x^2(x^2+4)$ is not divisible by $16$."
+   ],
+   "correct": "B",
+   "answer": "$\\neg(\\forall x,\\,P\\Rightarrow Q)$ is $\\exists x$ such that $P\\land\\neg Q$."
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.7",
+    "12.3.4.3"
+   ],
+   "question": "Given that $\\alpha$ is a complex root of the equation $z^3=-i$ with $\\text{Re}(\\alpha)>0$, simplify $\\dfrac{\\alpha^2-i\\overline\\alpha}{\\alpha^5+2\\overline\\alpha}$.",
+   "options": [
+    "$-2i$",
+    "$2i$",
+    "$-i$",
+    "$i$"
+   ],
+   "correct": "A",
+   "answer": "$\\alpha=\\text{cis}\\left(-\\frac\\pi6\\right)$. Numerator $=\\text{cis}\\left(-\\frac\\pi3\\right)-\\text{cis}\\frac{2\\pi}3=2\\,\\text{cis}\\left(-\\frac\\pi3\\right)$; denominator $=\\text{cis}\\left(-\\frac{5\\pi}6\\right)+2\\,\\text{cis}\\frac\\pi6=\\text{cis}\\frac\\pi6$. Quotient $=2\\,\\text{cis}\\left(-\\frac\\pi2\\right)=-2i$."
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.5.5",
+    "12.3.5.4"
+   ],
+   "question": "The diagram shows the solution of an equation as traced out by the point $P$ representing the complex number $z$. The path is a three-quarter circle. Which of the following could be the equation?",
+   "options": [
+    "$\\text{Arg}(z-\\alpha)-\\text{Arg}(z-\\beta)=0$",
+    "$\\text{Arg}(z-\\alpha)-\\text{Arg}(z-\\beta)=\\dfrac\\pi4$",
+    "$\\text{Arg}(z-\\alpha)-\\text{Arg}(z-\\beta)=\\dfrac\\pi2$",
+    "$\\text{Arg}(z-\\beta)-\\text{Arg}(z-\\alpha)=\\dfrac\\pi4$"
+   ],
+   "correct": "B",
+   "answer": "The chord $\\alpha\\beta$ subtends $90^\\circ$ at the centre, so it subtends $45^\\circ$ at $P$ on the major arc, with $\\text{Arg}(z-\\alpha)>\\text{Arg}(z-\\beta)$ at the position shown.",
+   "images": [
+    "assets/img/ext2-2023-knox/q8.png"
+   ]
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.1",
+    "12.2.2.5"
+   ],
+   "question": "Consider the vectors $\\overrightarrow{OA}=\\begin{pmatrix}2\\\\-1\\\\3\\end{pmatrix}$ and $\\overrightarrow{OB}$ with $|\\overrightarrow{OB}|=3$. Given that $\\overrightarrow{OA}\\cdot\\overrightarrow{OB}=6$, what is the area, in square units, of triangle $OAB$?",
+   "options": [
+    "$3\\sqrt{10}$",
+    "$\\dfrac{3\\sqrt{14}}2$",
+    "$\\dfrac{3\\sqrt{10}}4$",
+    "$\\dfrac{3\\sqrt{10}}2$"
+   ],
+   "correct": "D",
+   "answer": "$\\cos\\theta=\\dfrac6{3\\sqrt{14}}=\\dfrac2{\\sqrt{14}}$, so $\\sin\\theta=\\dfrac{\\sqrt{10}}{\\sqrt{14}}$ and area $=\\tfrac12\\cdot\\sqrt{14}\\cdot3\\sin\\theta=\\dfrac{3\\sqrt{10}}2$."
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.3",
+    "12.3.2.8"
+   ],
+   "question": "Consider $\\alpha=(1+i\\sqrt3)(\\sqrt3+i)^p$, where $p$ is an integer. What are the values of $p$ for which $\\alpha$ is purely real?",
+   "options": [
+    "$p=-2+6n$, where $n$ is an integer",
+    "$p=2+6n$, where $n$ is an integer",
+    "$p=-2+3n$, where $n$ is an integer",
+    "$p=-2+12n$, where $n$ is an integer"
+   ],
+   "correct": "A",
+   "answer": "$\\arg\\alpha=\\dfrac\\pi3+\\dfrac{p\\pi}6=n\\pi$ gives $p=6n-2$."
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.3.2.5",
+    "12.3.4.3"
+   ],
+   "question": "Let $\\alpha=2\\left(\\cos\\dfrac\\pi6+i\\sin\\dfrac\\pi6\\right)$ and $\\beta=2\\left(\\cos\\dfrac\\pi3+i\\sin\\dfrac\\pi3\\right)$. Find the value of $\\alpha^3+\\beta^3$ in the form $a+ib$.",
+   "answer": "By de Moivre, $\\alpha^3=8\\,\\text{cis}\\dfrac\\pi2=8i$ and $\\beta^3=8\\,\\text{cis}\\,\\pi=-8$.\n\nSo $\\alpha^3+\\beta^3=-8+8i$."
+  },
+  {
+   "ref": "Q11(b)(i)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.4.1",
+    "12.1.2.3"
+   ],
+   "question": "Prove by mathematical induction that $n^3+5n$ is divisible by $6$ for all integers $n\\ge1$.",
+   "answer": "**$n=1$:** $1+5=6$, divisible by $6$.\n\n**Assume** true for $n=k$: $k^3+5k=6M$ for an integer $M$.\n\n**$n=k+1$:** $(k+1)^3+5(k+1)=(k^3+5k)+3k^2+3k+6=6M+3k(k+1)+6$.\n\n$k(k+1)$ is a product of consecutive integers, so it is even: $k(k+1)=2r$. Then the expression is $6(M+r+1)$, divisible by $6$.\n\nHence by mathematical induction the statement holds for all integers $n\\ge1$."
+  },
+  {
+   "ref": "Q11(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.8",
+    "12.1.2.3"
+   ],
+   "question": "Consider the statement $P(n)$, for integers $n$: “If $2n^3+40n$ is a multiple of $96$, then $n$ is even.” Prove that the converse of $P(n)$ is true. (You may use the fact that $m^3+5m$ is divisible by $6$ for all positive integers $m$.)",
+   "answer": "The converse is: “If $n$ is even, then $2n^3+40n$ is a multiple of $96$.”\n\nLet $n=2m$. Then $2n^3+40n=16m^3+80m=16(m^3+5m)$.\n\n$m^3+5m$ is divisible by $6$ for $m\\ge1$; it is $0$ for $m=0$, and since it is an odd function of $m$ it is also divisible by $6$ for negative $m$.\n\nSo $2n^3+40n=16\\times6M=96M$, a multiple of $96$."
+  },
+  {
+   "ref": "Q11(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.4.1.11"
+   ],
+   "question": "Find $\\displaystyle\\int\\frac{\\sin2x+\\sin x}{2\\cos x+1}\\,dx$.",
+   "answer": "$\\sin2x+\\sin x=\\sin x(2\\cos x+1)$, so the integral is $\\displaystyle\\int\\sin x\\,dx=-\\cos x+c$."
+  },
+  {
+   "ref": "Q11(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.5.5",
+    "12.3.5.3"
+   ],
+   "question": "On an Argand diagram, shade the region where both $|z-2+i|\\le2$ and $\\text{Im}\\,z\\le0$ hold.",
+   "answer": "$|z-(2-i)|\\le2$ is the disc with centre $(2,-1)$ and radius $2$. $\\text{Im}\\,z\\le0$ keeps the part on or below the real axis.\n\nThe circle meets the real axis at $x=2\\pm\\sqrt3$. The required region is the part of the disc on and below the real axis (boundary included).",
+   "answer_images": [
+    "assets/img/ext2-2023-knox/ans-q11d.png"
+   ]
+  },
+  {
+   "ref": "Q11(e)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.1"
+   ],
+   "question": "Consider the vectors $\\mathbf a=2\\mathbf i-2\\mathbf j+\\mathbf k$ and $\\mathbf b=\\alpha\\mathbf i+\\beta\\mathbf k$. If the angle between $\\mathbf a$ and $\\mathbf b$ is $\\dfrac\\pi4$ and $|\\mathbf b|=\\sqrt2$, find the possible values of $\\alpha$ and $\\beta$.",
+   "answer": "$|\\mathbf a|=3$, so $\\mathbf a\\cdot\\mathbf b=3\\sqrt2\\cos\\dfrac\\pi4=3$, giving $2\\alpha+\\beta=3$. Also $\\alpha^2+\\beta^2=2$.\n\nSubstituting $\\beta=3-2\\alpha$: $5\\alpha^2-12\\alpha+7=0$, so $(5\\alpha-7)(\\alpha-1)=0$.\n\n$(\\alpha,\\beta)=(1,1)$ or $\\left(\\dfrac75,\\dfrac15\\right)$."
+  },
+  {
+   "ref": "Q12(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.2"
+   ],
+   "question": "A particle starts at the origin with velocity $v=3$ and has acceleration $a=v\\sqrt{36-v^2}$, where $v$ is its velocity. Find an expression for $v$ in terms of the displacement $x$.",
+   "answer": "$v\\dfrac{dv}{dx}=v\\sqrt{36-v^2}$, and $v\\ne0$, so $\\dfrac{dx}{dv}=\\dfrac1{\\sqrt{36-v^2}}$.\n\n$x=\\sin^{-1}\\dfrac v6+c$. At $x=0$, $v=3$: $c=-\\dfrac\\pi6$.\n\nHence $v=6\\sin\\left(x+\\dfrac\\pi6\\right)$ (for $0\\le x\\le\\dfrac\\pi3$, where $v$ reaches $6$)."
+  },
+  {
+   "ref": "Q12(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.7",
+    "12.2.1.10"
+   ],
+   "question": "Two lines are given by $\\mathbf r_1=\\begin{pmatrix}p\\\\-2\\\\q\\end{pmatrix}+\\lambda_1\\begin{pmatrix}-6\\\\2\\\\-5\\end{pmatrix}$ and $\\mathbf r_2=\\begin{pmatrix}-2\\\\-8\\\\-4\\end{pmatrix}+\\lambda_2\\begin{pmatrix}-1\\\\2\\\\-2\\end{pmatrix}$, where $\\lambda_1,\\lambda_2\\in\\mathbb R$. The lines intersect at the point $A(-2r,\\,r,\\,-4r)$.\n\nFind the value of $r$ and hence write down the coordinates of $A$.",
+   "answer": "$A$ lies on $\\mathbf r_2$: $-2-\\lambda_2=-2r$, $-8+2\\lambda_2=r$, $-4-2\\lambda_2=-4r$.\n\nFrom the first, $\\lambda_2=2r-2$; substituting into the second, $-12+4r=r$, so $r=4$ and $\\lambda_2=6$ (which satisfies the third).\n\n$A=(-8,\\,4,\\,-16)$."
+  },
+  {
+   "ref": "Q12(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.10",
+    "12.2.1.7"
+   ],
+   "question": "Two lines are given by $\\mathbf r_1=\\begin{pmatrix}p\\\\-2\\\\q\\end{pmatrix}+\\lambda_1\\begin{pmatrix}-6\\\\2\\\\-5\\end{pmatrix}$ and $\\mathbf r_2=\\begin{pmatrix}-2\\\\-8\\\\-4\\end{pmatrix}+\\lambda_2\\begin{pmatrix}-1\\\\2\\\\-2\\end{pmatrix}$, where $\\lambda_1,\\lambda_2\\in\\mathbb R$. The lines intersect at the point $A(-2r,\\,r,\\,-4r)$.\n\nGiven that $A$ is $(-8,4,-16)$, find $p$ and $q$.",
+   "answer": "$A$ lies on $\\mathbf r_1$: $-2+2\\lambda_1=4$, so $\\lambda_1=3$.\n\n$p-18=-8\\Rightarrow p=10$, and $q-15=-16\\Rightarrow q=-1$."
+  },
+  {
+   "ref": "Q12(c)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.3.1",
+    "12.3.1.14"
+   ],
+   "question": "Solve $iz^2-(i-2)z+1+3i=0$, giving your answers in the form $a+bi$ where $a$ and $b$ are real.",
+   "answer": "$$z=\\frac{(i-2)\\pm\\sqrt{(i-2)^2-4i(1+3i)}}{2i}=\\frac{(i-2)\\pm\\sqrt{15-8i}}{2i}$$\n\nLet $(a+bi)^2=15-8i$: $a^2-b^2=15$, $ab=-4$, $a^2+b^2=17$. So $a+bi=\\pm(4-i)$.\n\n$z=\\dfrac{(i-2)+(4-i)}{2i}=\\dfrac1i=-i$, or $z=\\dfrac{(i-2)-(4-i)}{2i}=\\dfrac{-6+2i}{2i}=1+3i$."
+  },
+  {
+   "ref": "Q12(d)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.5",
+    "12.4.1.6"
+   ],
+   "question": "Evaluate $\\displaystyle\\int_0^{\\pi/2}\\frac{3}{8\\cos x+10}\\,dx$.",
+   "answer": "Let $t=\\tan\\dfrac x2$: $dx=\\dfrac{2\\,dt}{1+t^2}$, $\\cos x=\\dfrac{1-t^2}{1+t^2}$, with limits $t=0$ to $1$.\n\n$8\\cos x+10=\\dfrac{18+2t^2}{1+t^2}$, so\n\n$$\\int_0^1\\frac{3(1+t^2)}{2(9+t^2)}\\cdot\\frac{2}{1+t^2}\\,dt=\\int_0^1\\frac{3}{9+t^2}\\,dt=\\left[\\tan^{-1}\\frac t3\\right]_0^1=\\tan^{-1}\\frac13.$$"
+  },
+  {
+   "ref": "Q13(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.3.4"
+   ],
+   "question": "The complex number $z=-2+i$ is a root of $z^3+2z^2+pz+q=0$, where $p$ and $q$ are real. Find $p$ and $q$.",
+   "answer": "The coefficients are real, so $-2-i$ is also a root. Let the third root be $\\alpha$.\n\nSum of roots: $-4+\\alpha=-2$, so $\\alpha=2$.\n\nProduct: $(-2+i)(-2-i)(2)=10=-q$, so $q=-10$.\n\nSum in pairs: $5+2(-2+i)+2(-2-i)=-3=p$."
+  },
+  {
+   "ref": "Q13(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.1.17"
+   ],
+   "question": "The sphere $H$ has centre $A(-2,-1,1)$ and passes through $B(1,5,3)$. Find the Cartesian equation of $H$.",
+   "answer": "$r^2=3^2+6^2+2^2=49$, so $H$ is $(x+2)^2+(y+1)^2+(z-1)^2=49$."
+  },
+  {
+   "ref": "Q13(b)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.1.18"
+   ],
+   "question": "The sphere $H$ with equation $(x+2)^2+(y+1)^2+(z-1)^2=49$ and the sphere $K$ with equation $(x+2)^2+(y-3)^2+(z-1)^2=25$ intersect in a circle. Find the equation of the circle.",
+   "answer": "Subtracting: $(y+1)^2-(y-3)^2=24$, so $8y-8=24$ and $y=4$.\n\nSubstituting into $K$: $(x+2)^2+(z-1)^2=24$.\n\nThe circle is $(x+2)^2+(z-1)^2=24$ in the plane $y=4$."
+  },
+  {
+   "ref": "Q13(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.4.1.1"
+   ],
+   "question": "Show that $\\cos(\\alpha+\\beta)+\\cos(\\alpha-\\beta)=2\\cos\\alpha\\cos\\beta$.",
+   "answer": "$\\cos(\\alpha+\\beta)+\\cos(\\alpha-\\beta)=(\\cos\\alpha\\cos\\beta-\\sin\\alpha\\sin\\beta)+(\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta)=2\\cos\\alpha\\cos\\beta$."
+  },
+  {
+   "ref": "Q13(c)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.3"
+   ],
+   "question": "Using $\\cos(\\alpha+\\beta)+\\cos(\\alpha-\\beta)=2\\cos\\alpha\\cos\\beta$, or otherwise, find all solutions of $\\cos\\dfrac{3x}4+2\\cos\\dfrac x4\\sin x+\\cos\\dfrac x4=0$ for $0\\le x\\le2\\pi$.",
+   "answer": "With $\\alpha=\\frac x2$, $\\beta=\\frac x4$: $\\cos\\frac{3x}4+\\cos\\frac x4=2\\cos\\frac x2\\cos\\frac x4$. So\n\n$$2\\cos\\tfrac x4\\left(\\cos\\tfrac x2+\\sin x\\right)=0\\;\\Rightarrow\\;2\\cos\\tfrac x4\\cos\\tfrac x2\\left(1+2\\sin\\tfrac x2\\right)=0.$$\n\nFor $0\\le x\\le2\\pi$: $\\cos\\frac x4=0$ gives $x=2\\pi$; $\\cos\\frac x2=0$ gives $x=\\pi$; $\\sin\\frac x2=-\\frac12$ has no solution.\n\n$x=\\pi,\\ 2\\pi$."
+  },
+  {
+   "ref": "Q13(d)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.5"
+   ],
+   "question": "The diagram shows a small cone on top of a larger cone. The cones have a common apex $P$ and a common axis of symmetry through the centres $R$ and $S$ of their circular bases. The top cone has radius $r$ and height $h$; the bottom cone has radius $2r$ and height $2h$. $AC$ and $BD$ are diameters of the lower base, and $EG$ and $FH$ are diameters of the upper base.\n\nShow that $\\overrightarrow{PA}+\\overrightarrow{PB}+\\overrightarrow{PC}+\\overrightarrow{PD}+\\overrightarrow{PE}+\\overrightarrow{PF}+\\overrightarrow{PG}+\\overrightarrow{PH}=2\\,\\overrightarrow{PS}$.",
+   "answer": "Since $S$ is the midpoint of diameter $AC$, $\\overrightarrow{SC}=-\\overrightarrow{SA}$, so $\\overrightarrow{PA}+\\overrightarrow{PC}=2\\overrightarrow{PS}$. Similarly $\\overrightarrow{PB}+\\overrightarrow{PD}=2\\overrightarrow{PS}$, $\\overrightarrow{PE}+\\overrightarrow{PG}=2\\overrightarrow{PR}$ and $\\overrightarrow{PF}+\\overrightarrow{PH}=2\\overrightarrow{PR}$.\n\nThe sum is $4\\overrightarrow{PS}+4\\overrightarrow{PR}$.\n\n$R,P,S$ are collinear with $PR=h$ and $PS=2h$ on opposite sides of $P$, so $\\overrightarrow{PR}=-\\tfrac12\\overrightarrow{PS}$.\n\nHence the sum is $4\\overrightarrow{PS}-2\\overrightarrow{PS}=2\\overrightarrow{PS}$.",
+   "images": [
+    "assets/img/ext2-2023-knox/q13d.png"
+   ]
+  },
+  {
+   "ref": "Q14(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.8",
+    "12.5.2.5"
+   ],
+   "question": "A particle moves along the $x$-axis in simple harmonic motion centred at $x=2$ with amplitude $5$. Its velocity is given by $v^2=p+8x-qx^2$, where $p$ and $q$ are constants. Find the exact period of the motion.",
+   "answer": "$v=0$ at the extremities $x=7$ and $x=-3$:\n\n$p+56-49q=0$ and $p-24-9q=0$, giving $q=2$, $p=42$.\n\n$\\ddot x=\\dfrac{d}{dx}\\left(\\tfrac12v^2\\right)=4-2x=-2(x-2)$, so $n=\\sqrt2$ and the period is $\\dfrac{2\\pi}{\\sqrt2}=\\pi\\sqrt2$."
+  },
+  {
+   "ref": "Q14(b)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.4"
+   ],
+   "question": "The shaded region is enclosed by the curves $y=2\\sin^{-1}x$, $y=2\\sin^{-1}\\dfrac x2$ and the line $y=\\pi$ in the first quadrant. It is divided into two parts $A_1$ and $A_2$ by the line $y=p$, where $\\dfrac\\pi2<p<\\pi$. The volumes of the solids formed when $A_1$ and $A_2$ are rotated about the $y$-axis are $V_1$ and $V_2$, and $V_1=2V_2$.\n\nGiven that $\\sin p\\approx p^2-2p-1.06612$, find $p$ correct to 5 decimal places.",
+   "answer": "The curves are $x=\\sin\\dfrac y2$ and $x=2\\sin\\dfrac y2$, so\n\n$$V_1=\\pi\\int_0^p\\left(4\\sin^2\\tfrac y2-\\sin^2\\tfrac y2\\right)dy=\\frac{3\\pi}2\\int_0^p(1-\\cos y)\\,dy=\\frac{3\\pi}2(p-\\sin p)$$\n\n$$V_2=\\frac{3\\pi}2\\big[y-\\sin y\\big]_p^\\pi=\\frac{3\\pi}2(\\pi-p+\\sin p)$$\n\n$V_1=2V_2$ gives $p-\\sin p=2\\pi-2p+2\\sin p$, so $\\sin p=p-\\dfrac{2\\pi}3$.\n\nThen $p^2-2p-1.06612=p-\\dfrac{2\\pi}3$, i.e. $p^2-3p+\\dfrac{2\\pi}3-1.06612=0$, giving $p\\approx2.60532$ or $0.39468$.\n\nSince $\\dfrac\\pi2<p<\\pi$, $p\\approx2.60532$.",
+   "images": [
+    "assets/img/ext2-2023-knox/q14b.png"
+   ],
+   "course": "extension1"
+  },
+  {
+   "ref": "Q14(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.2.1"
+   ],
+   "question": "Prove by contradiction that $\\sqrt[3]{3}$ is irrational.",
+   "answer": "Suppose $\\sqrt[3]3=\\dfrac pq$ where $p,q$ are positive integers with no common factor. Then $p^3=3q^3$.\n\nSo $3\\mid p^3$, and since $3$ is prime, $3\\mid p$. Let $p=3r$: $27r^3=3q^3$, so $q^3=9r^3$.\n\nThen $3\\mid q^3$, so $3\\mid q$. Hence $p$ and $q$ share the factor $3$, a contradiction. Therefore $\\sqrt[3]3$ is irrational."
+  },
+  {
+   "ref": "Q14(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.3.6"
+   ],
+   "question": "Give a **non-inductive** proof that $12^n>5^n+7^n$ for all integers $n\\ge2$.",
+   "answer": "By the binomial theorem,\n\n$$12^n=(5+7)^n=5^n+\\sum_{k=1}^{n-1}\\binom nk5^{n-k}7^k+7^n.$$\n\nFor $n\\ge2$ the sum contains at least one term and every term is positive. Hence $12^n>5^n+7^n$."
+  },
+  {
+   "ref": "Q14(e)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.10",
+    "12.1.2.3"
+   ],
+   "question": "Prove, for $n$ a natural number: “$n+6$ is a positive odd integer if and only if $n+21$ is a positive even integer.” Explain your reasoning carefully.",
+   "answer": "Since $n$ is a natural number, both $n+6$ and $n+21$ are positive integers, so only parity matters.\n\n$(\\Rightarrow)$ Suppose $n+6=2k+1$ for an integer $k$. Then $n+21=2k+16=2(k+8)$, which is even.\n\n$(\\Leftarrow)$ Suppose $n+21=2m$ for an integer $m$. Then $n+6=2m-15=2(m-8)+1$, which is odd.\n\nBoth implications hold, so the statements are equivalent."
+  },
+  {
+   "ref": "Q15(a)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.1.3.6"
+   ],
+   "question": "It is given that $3^x>x+\\ln x$ for $x>0$. By forming a series of $n$ inequalities, show that $3^{n+1}>n^2+n+3+2\\ln(n!)$, where $n$ is a positive integer. Do **not** use induction.",
+   "answer": "Substituting $x=1,2,\\dots,n$: $3^1>1+\\ln1$, $3^2>2+\\ln2$, …, $3^n>n+\\ln n$.\n\nAdding:\n\n$$3+3^2+\\dots+3^n>(1+2+\\dots+n)+(\\ln1+\\ln2+\\dots+\\ln n)$$\n\n$$\\frac{3^{n+1}-3}{2}>\\frac{n(n+1)}2+\\ln(n!)$$\n\nHence $3^{n+1}>n^2+n+3+2\\ln(n!)$."
+  },
+  {
+   "ref": "Q15(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.12",
+    "12.2.2.5"
+   ],
+   "question": "Two particles $P_1$ and $P_2$ start moving from a point $A$ at the same time along different straight lines. Their positions at time $t$ seconds are $\\mathbf r_1=\\begin{pmatrix}-2\\\\-1\\\\3\\end{pmatrix}+t\\begin{pmatrix}\\ln a\\\\\\ln a\\\\2\\end{pmatrix}$ and $\\mathbf r_2=\\begin{pmatrix}-2\\\\-1\\\\3\\end{pmatrix}+t\\begin{pmatrix}2+\\ln a\\\\2+2\\ln a\\\\3\\ln a\\end{pmatrix}$, where $a>1$ (distances in metres). After one second the distance between the particles is $6$ m.\n\nShow that $\\ln a=2$.",
+   "answer": "Let $L=\\ln a$. At $t=1$, $\\mathbf r_2-\\mathbf r_1=(2,\\;L+2,\\;3L-2)$, so\n\n$$4+(L+2)^2+(3L-2)^2=36\\;\\Rightarrow\\;5L^2-4L-12=0\\;\\Rightarrow\\;(5L+6)(L-2)=0.$$\n\nSince $a>1$, $L>0$, so $\\ln a=2$."
+  },
+  {
+   "ref": "Q15(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.1.12"
+   ],
+   "question": "Two particles $P_1$ and $P_2$ start moving from a point $A$ at the same time along different straight lines. Their positions at time $t$ seconds are $\\mathbf r_1=\\begin{pmatrix}-2\\\\-1\\\\3\\end{pmatrix}+t\\begin{pmatrix}\\ln a\\\\\\ln a\\\\2\\end{pmatrix}$ and $\\mathbf r_2=\\begin{pmatrix}-2\\\\-1\\\\3\\end{pmatrix}+t\\begin{pmatrix}2+\\ln a\\\\2+2\\ln a\\\\3\\ln a\\end{pmatrix}$, where $a>1$ (distances in metres). After one second the distance between the particles is $6$ m.\n\nGiven that $\\ln a=2$, what is the distance between the particles after $2$ seconds?",
+   "answer": "At $t=2$: $\\mathbf r_1=(2,3,7)$ and $\\mathbf r_2=(6,11,15)$.\n\nDistance $=\\sqrt{4^2+8^2+8^2}=12$ m."
+  },
+  {
+   "ref": "Q15(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.5.2"
+   ],
+   "question": "A particle of mass $m$ kg is projected vertically upwards with initial velocity $v_0\\ \\text{m s}^{-1}$ in a medium. It is subject to gravity $mg$ and a resistive force $m\\sqrt{\\dfrac vg}$, where $v$ is its velocity at time $t$, so that $m\\dfrac{dv}{dt}=-mg-m\\sqrt{\\dfrac vg}$.\n\nShow that $\\displaystyle t=-\\int\\frac{g}{g^2+\\sqrt{gv}}\\,dv$.",
+   "answer": "Since $\\sqrt{\\dfrac vg}=\\dfrac{\\sqrt{gv}}g$, $\\dfrac{dv}{dt}=-\\dfrac{g^2+\\sqrt{gv}}{g}$.\n\nSo $\\dfrac{dt}{dv}=-\\dfrac{g}{g^2+\\sqrt{gv}}$, and integrating gives the result."
+  },
+  {
+   "ref": "Q15(c)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.5.2",
+    "12.4.1.6"
+   ],
+   "question": "A particle of mass $m$ kg is projected vertically upwards with initial velocity $v_0\\ \\text{m s}^{-1}$ in a medium. It is subject to gravity $mg$ and a resistive force $m\\sqrt{\\dfrac vg}$, where $v$ is its velocity at time $t$, so that $m\\dfrac{dv}{dt}=-mg-m\\sqrt{\\dfrac vg}$.\n\nUsing $t=-\\displaystyle\\int\\frac{g}{g^2+\\sqrt{gv}}\\,dv$ and the substitution $u=\\sqrt{gv}$, show that $$t=2(\\sqrt{gv_0}-\\sqrt{gv})+2g^2\\ln\\left(\\frac{g^2+\\sqrt{gv}}{g^2+\\sqrt{gv_0}}\\right).$$",
+   "answer": "$u^2=gv$, so $2u\\,du=g\\,dv$.\n\n$$t=-\\int\\frac{g}{g^2+u}\\cdot\\frac{2u}{g}\\,du=-2\\int\\left(1-\\frac{g^2}{g^2+u}\\right)du=-2u+2g^2\\ln(g^2+u)+c$$\n\nAt $t=0$, $u=\\sqrt{gv_0}$: $c=2\\sqrt{gv_0}-2g^2\\ln(g^2+\\sqrt{gv_0})$.\n\nSubstituting $c$ gives the result."
+  },
+  {
+   "ref": "Q15(c)(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.5.6"
+   ],
+   "question": "A particle of mass $m$ kg is projected vertically upwards with initial velocity $v_0\\ \\text{m s}^{-1}$ in a medium. It is subject to gravity $mg$ and a resistive force $m\\sqrt{\\dfrac vg}$, where $v$ is its velocity at time $t$, so that $m\\dfrac{dv}{dt}=-mg-m\\sqrt{\\dfrac vg}$.\n\nIt is known that $$t=2(\\sqrt{gv_0}-\\sqrt{gv})+2g^2\\ln\\left(\\frac{g^2+\\sqrt{gv}}{g^2+\\sqrt{gv_0}}\\right).$$ Find a completely simplified expression for the time taken for the velocity to drop from $\\dfrac{v_0}9$ to $\\dfrac{v_0}{81}$.",
+   "answer": "Let $s=\\sqrt{gv_0}$. Then $\\sqrt{gv}=\\dfrac s3$ at $v=\\dfrac{v_0}9$ and $\\dfrac s9$ at $v=\\dfrac{v_0}{81}$.\n\n$$\\Delta t=2\\left(\\frac s3-\\frac s9\\right)+2g^2\\ln\\left(\\frac{g^2+s/9}{g^2+s/3}\\right)$$\n\n$$\\Delta t=\\frac49\\sqrt{gv_0}+2g^2\\ln\\left(\\frac{9g^2+\\sqrt{gv_0}}{9g^2+3\\sqrt{gv_0}}\\right)$$"
+  },
+  {
+   "ref": "Q16(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.2.3"
+   ],
+   "question": "Prove that the sum of the squares of three consecutive positive even integers always leaves a remainder of $8$ when divided by $12$.",
+   "answer": "Let the integers be $2n,\\,2n+2,\\,2n+4$ for a positive integer $n$.\n\n$$(2n)^2+(2n+2)^2+(2n+4)^2=12n^2+24n+20=12(n+1)^2+8.$$\n\nSince $(n+1)^2$ is an integer, the remainder on division by $12$ is $8$."
+  },
+  {
+   "ref": "Q16(b)(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.2",
+    "12.5.1.1"
+   ],
+   "question": "A particle is initially at $x=\\dfrac12$ with velocity $1\\ \\text{m s}^{-1}$. Its acceleration is $a=\\dfrac{-1}{2x^2}$, where $x$ metres is its displacement from the origin.\n\nProve that $\\dfrac{dx}{dt}=\\sqrt{\\dfrac{1-x}x}$.",
+   "answer": "$\\dfrac{d}{dx}\\left(\\tfrac12v^2\\right)=-\\dfrac1{2x^2}$, so $\\tfrac12v^2=\\dfrac1{2x}+c$.\n\nAt $x=\\tfrac12$, $v=1$: $c=-\\tfrac12$. Hence $v^2=\\dfrac{1-x}x$.\n\nThe particle starts with $v>0$ and $v$ cannot change sign before reaching $x=1$ (where $v=0$), so $\\dfrac{dx}{dt}=\\sqrt{\\dfrac{1-x}x}$."
+  },
+  {
+   "ref": "Q16(b)(ii)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.6",
+    "12.5.1.2"
+   ],
+   "question": "A particle is initially at $x=\\dfrac12$ with velocity $1\\ \\text{m s}^{-1}$. Its acceleration is $a=\\dfrac{-1}{2x^2}$, where $x$ metres is its displacement from the origin.\n\nGiven that $\\dfrac{dx}{dt}=\\sqrt{\\dfrac{1-x}x}$, use the substitution $x=\\sin^2\\theta$ to show that the time $T$ taken to reach $x=1$ is $T=\\left(\\dfrac\\pi4+\\dfrac12\\right)$ seconds.",
+   "answer": "$$T=\\int_{1/2}^1\\sqrt{\\frac{x}{1-x}}\\,dx$$\n\nWith $x=\\sin^2\\theta$, $dx=2\\sin\\theta\\cos\\theta\\,d\\theta$, limits $\\theta=\\frac\\pi4$ to $\\frac\\pi2$:\n\n$$T=\\int_{\\pi/4}^{\\pi/2}\\frac{\\sin\\theta}{\\cos\\theta}\\cdot2\\sin\\theta\\cos\\theta\\,d\\theta=\\int_{\\pi/4}^{\\pi/2}(1-\\cos2\\theta)\\,d\\theta$$\n\n$$=\\left[\\theta-\\tfrac12\\sin2\\theta\\right]_{\\pi/4}^{\\pi/2}=\\frac\\pi4+\\frac12.$$"
+  },
+  {
+   "ref": "Q16(c)(i)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.14"
+   ],
+   "question": "Let $\\displaystyle I_n=\\int_0^1\\frac{x^3}{(2-x^2)^n}\\,dx$ for $n\\ge1$. Show that $I_{n+1}=\\dfrac1{4n}+\\dfrac{n-2}{2n}I_n$.\n\nYou may use $\\dfrac{x^5}{(2-x^2)^{n+1}}=\\dfrac{Ax^3}{(2-x^2)^n}+\\dfrac{Bx^3}{(2-x^2)^{n+1}}$, where $A$ and $B$ are constants to be determined.",
+   "answer": "By parts with $u=(2-x^2)^{-n}$ and $v'=x^3$:\n\n$$I_n=\\left[\\frac{x^4}{4(2-x^2)^n}\\right]_0^1-\\frac n2\\int_0^1\\frac{x^5}{(2-x^2)^{n+1}}\\,dx$$\n\nFrom $x^5=Ax^3(2-x^2)+Bx^3$: $A=-1$, $B=2$. So\n\n$$I_n=\\frac14-\\frac n2\\left(-I_n+2I_{n+1}\\right)=\\frac14+\\frac n2I_n-nI_{n+1}.$$\n\nHence $nI_{n+1}=\\dfrac14+\\dfrac{n-2}2I_n$, giving the result."
+  },
+  {
+   "ref": "Q16(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.14",
+    "12.4.1.10"
+   ],
+   "question": "Let $\\displaystyle I_n=\\int_0^1\\frac{x^3}{(2-x^2)^n}\\,dx$, which satisfies $I_{n+1}=\\dfrac1{4n}+\\dfrac{n-2}{2n}I_n$. Hence, or otherwise, find the exact value of $\\displaystyle\\int_0^1\\frac{x^3}{(2-x^2)^2}\\,dx$.",
+   "answer": "$I_1=\\displaystyle\\int_0^1\\left(-x+\\frac{2x}{2-x^2}\\right)dx=\\left[-\\frac{x^2}2-\\ln(2-x^2)\\right]_0^1=\\ln2-\\frac12$.\n\n$I_2=\\dfrac14-\\dfrac12I_1=\\dfrac12-\\dfrac12\\ln2$."
+  }
+ ]
+}
