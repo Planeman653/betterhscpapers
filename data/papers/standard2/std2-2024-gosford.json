@@ -1,0 +1,828 @@
+{
+ "id": "std2-2024-gosford",
+ "course": "standard2",
+ "school": "Gosford",
+ "year": 2024,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5318",
+  "title": "Gosford 2024 w. sol"
+ },
+ "indexed": "2026-12-10",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q5",
+   "reason": "Not in 2024 syllabus: percentage error of a measurement"
+  },
+  {
+   "ref": "Q17(a)",
+   "reason": "Not in 2024 syllabus: Pareto charts"
+  },
+  {
+   "ref": "Q17(b)",
+   "reason": "Not in 2024 syllabus: Pareto charts"
+  },
+  {
+   "ref": "Q17(c)",
+   "reason": "Not in 2024 syllabus: Pareto charts"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.8.2.4",
+    "12.8.2.6"
+   ],
+   "question": "Which of the following data sets would have a correlation coefficient closest to $1$?",
+   "answer": "A correlation coefficient close to $1$ needs a strong positive linear association: the points should be tightly clustered along a line with positive gradient. Graph B is positive and tightly clustered (A is flat, C is negative, D is positive but widely scattered).",
+   "options": [
+    "![Graph A](assets/img/std2-2024-gosford/q1a.png)",
+    "![Graph B](assets/img/std2-2024-gosford/q1b.png)",
+    "![Graph C](assets/img/std2-2024-gosford/q1c.png)",
+    "![Graph D](assets/img/std2-2024-gosford/q1d.png)"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.8.3.2"
+   ],
+   "question": "Joseph is a personal trainer. He records his client's weight as part of his training regime. How can this data be classified?",
+   "answer": "Weight is a number that is measured and can take any value in a range, so it is continuous numerical data.",
+   "options": [
+    "Continuous numerical",
+    "Discrete numerical",
+    "Nominal categorical",
+    "Ordinal categorical"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.9"
+   ],
+   "question": "Which equation correctly shows $S$ as the subject of $25P = 50\\pi\\left(R - \\dfrac{S}{2}\\right)$?",
+   "answer": "Divide both sides by $50\\pi$: $\\dfrac{P}{2\\pi} = R - \\dfrac{S}{2}$.\nSo $\\dfrac{S}{2} = R - \\dfrac{P}{2\\pi}$, and multiplying by $2$ gives $S = 2R - \\dfrac{P}{\\pi}$.",
+   "options": [
+    "$S = \\dfrac{P}{\\pi} - 2R$",
+    "$S = \\dfrac{P}{\\pi} - R$",
+    "$S = 2R - \\dfrac{P}{\\pi}$",
+    "$S = \\dfrac{P}{4\\pi} - \\dfrac{R}{2}$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.8.7.4",
+    "11.8.7.2"
+   ],
+   "question": "The following boxplots show the distribution of the height of babies born in two different countries, country A and country B.\n\nBased on the boxplots shown, it can be said that",
+   "answer": "The median of country B is greater than the maximum height in country A, so the top 50% of country B babies are taller than every baby in country A. (The lower quartile of B only equals the upper quartile of A, and B's minimum is below A's upper whisker, so C and D are false; B is false.)",
+   "options": [
+    "50% of the babies born in country B are taller than all of the babies born in country A.",
+    "50% of the babies born in country B are shorter than all of the babies born in country A.",
+    "75% of the babies born in country A are shorter than all of the babies born in country B.",
+    "75% of the babies born in country B are taller than all of the babies born in country A."
+   ],
+   "correct": "A",
+   "images": [
+    "assets/img/std2-2024-gosford/q4.png"
+   ]
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.4"
+   ],
+   "question": "In a raffle, the total prize money is shared among the first three tickets drawn in the ratio $4 : 3 : 2$. The prize for the second ticket drawn is \\$750. What is the total prize money?",
+   "answer": "$3$ parts $= \\$750$, so $1$ part $= \\$250$. Total parts $= 4+3+2 = 9$, so total $= 9\\times\\$250 = \\$2250$.",
+   "options": [
+    "\\$150",
+    "\\$1 000",
+    "\\$2 250",
+    "\\$2 500"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.9.1.11",
+    "12.9.1.4"
+   ],
+   "question": "A survey of 120 students was conducted. They were asked their gender and if they played a sport. The results are summarised in the table below.\n\n| | Male | Female | Total |\n|---|---|---|---|\n| Sport | 50 | 30 | 80 |\n| No Sport | 15 | 25 | 40 |\n| Total | 65 | 55 | 120 |\n\nA student is selected at random from the males. What is the probability that the student selected plays a sport?",
+   "answer": "Of the $65$ males, $50$ play a sport, so $P = \\dfrac{50}{65} = \\dfrac{10}{13}$.",
+   "options": [
+    "$\\dfrac{5}{12}$",
+    "$\\dfrac{5}{8}$",
+    "$\\dfrac{13}{24}$",
+    "$\\dfrac{10}{13}$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.7.2.1"
+   ],
+   "question": "A network contains 30 vertices. How many edges are required to form a spanning tree?",
+   "answer": "A spanning tree on $V$ vertices has $V-1$ edges: $30-1 = 29$.",
+   "options": [
+    "14",
+    "15",
+    "29",
+    "30"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.4",
+    "12.4.1.3"
+   ],
+   "question": "The diagram shows a triangle $ABC$ where $AB = 27$ cm, $AC = 44$ cm, $\\angle BCA = 32^\\circ$ and angle $ABC$ is obtuse.\n\nWhat is the size of the obtuse angle $ABC$ to the nearest degree?",
+   "answer": "(The paper's stem misprints $AB$ as $AC$; the diagram shows $AB = 27$.)\n\nSine rule: $\\dfrac{\\sin \\theta}{44} = \\dfrac{\\sin 32^\\circ}{27}$, so $\\sin\\theta = \\dfrac{44\\sin 32^\\circ}{27} = 0.8636\\ldots$ and $\\theta = 59.7^\\circ$ or $180^\\circ - 59.7^\\circ = 120.3^\\circ$.\nSince $\\angle ABC$ is obtuse, it is $120^\\circ$ to the nearest degree.",
+   "options": [
+    "$51^\\circ$",
+    "$60^\\circ$",
+    "$120^\\circ$",
+    "$129^\\circ$"
+   ],
+   "correct": "C",
+   "images": [
+    "assets/img/std2-2024-gosford/q9.png"
+   ]
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.4.5"
+   ],
+   "question": "The length of a string on a musical instrument varies inversely to its frequency vibration. A 32.5 cm string on a violin has a frequency vibration of 400 cycles per second. What would be the frequency vibration of a 25 cm string?",
+   "answer": "$L = \\dfrac{k}{f}$, so $k = 32.5\\times 400 = 13\\,000$. Then $25 = \\dfrac{13000}{f}$, so $f = \\dfrac{13000}{25} = 520$ cycles per second.",
+   "options": [
+    "16",
+    "308",
+    "520",
+    "13000"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q11",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.2.2",
+    "12.1.2.4"
+   ],
+   "question": "Which of the following graphs represent the graph $y = 5(0.9)^x$?",
+   "answer": "When $x=0$, $y = 5(0.9)^0 = 5$, so the $y$-intercept is $5$ (not $9$). Since the base $0.9<1$ it is exponential decay, so the graph is decreasing. That is graph B.",
+   "options": [
+    "![Graph A](assets/img/std2-2024-gosford/q11a.png)",
+    "![Graph B](assets/img/std2-2024-gosford/q11b.png)",
+    "![Graph C](assets/img/std2-2024-gosford/q11c.png)",
+    "![Graph D](assets/img/std2-2024-gosford/q11d.png)"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q12",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.6.2.6",
+    "11.6.2.5"
+   ],
+   "question": "Linley flew from Sydney (UTC$+10$) to Rio de Janeiro (UTC$-3$). Her plane left Sydney at 8:30 a.m. Thursday (Sydney time) and arrived in Rio de Janeiro at 2:00 p.m. Thursday (Rio de Janeiro time).\n\nWhat was the total flying time?",
+   "answer": "Time difference $= 10-(-3) = 13$ hours (Sydney is ahead).\nDeparture in Rio time: 8:30 a.m. Thursday $-13$ h $=$ 7:30 p.m. Wednesday.\nFlying time $=$ 7:30 p.m. Wednesday to 2:00 p.m. Thursday $= 18$ h $30$ min.",
+   "options": [
+    "5 hours 30 minutes",
+    "12 hours 30 minutes",
+    "14 hours 30 minutes",
+    "18 hours 30 minutes"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q13",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.5",
+    "12.5.1.2"
+   ],
+   "question": "There were a total of 22 400 people who flew on the USS Enterprise D. The ratio of passengers to crew was $6:29$. When the starship was crashing on Veridian III, all of the passengers were able to evacuate while 3 200 of the crew did not evacuate.\n\nFor those who evacuated, what is the ratio, in its simplest form, of passengers to crew?",
+   "answer": "Total parts $= 35$. Passengers $= \\dfrac{6}{35}\\times 22400 = 3840$; crew $= \\dfrac{29}{35}\\times 22400 = 18560$.\nCrew who evacuated $= 18560-3200 = 15360$.\nPassengers : crew $= 3840 : 15360 = 1:4$.",
+   "options": [
+    "$1:4$",
+    "$1:35$",
+    "$5:6$",
+    "$6:5$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q14",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.10.3.3",
+    "12.10.2.5"
+   ],
+   "question": "The IQs of 80 Gosford High School teachers are normally distributed with a mean of 108 and a standard deviation of 6.3.\n\nHow many teachers are expected to have an IQ of more than 120.6?",
+   "answer": "$z = \\dfrac{120.6-108}{6.3} = 2$. By the empirical rule about $95\\%$ of scores lie within $2$ standard deviations, so about $2.5\\%$ lie above $z=2$.\n$2.5\\%\\times 80 = 2$ teachers.",
+   "options": [
+    "2",
+    "13",
+    "67",
+    "78"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q15",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.1.3",
+    "12.6.1.1"
+   ],
+   "question": "What is the capacity of the cut shown in the directed graph below?",
+   "answer": "The cut separates $\\{S, M\\}$ (source side) from $\\{P, N, T, W\\}$ (sink side). Add only the edges directed from the source side to the sink side: $M\\to P = 29$, $M\\to W = 10$, $S\\to W = 13$.\nThe edge $N\\to M$ (16) goes from the sink side back to the source side, so it is not counted.\nCapacity $= 29+10+13 = 52$.",
+   "options": [
+    "36",
+    "42",
+    "52",
+    "68"
+   ],
+   "correct": "C",
+   "images": [
+    "assets/img/std2-2024-gosford/q15.png"
+   ]
+  },
+  {
+   "ref": "Q16(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.2.1"
+   ],
+   "question": "Sol purchased a new car for \\$52 000. It depreciated initially by using straight-line depreciation for the first 4 years at a rate of \\$2 000 per year.\n\nCalculate the value of the car at the end of the fourth year.",
+   "answer": "$S = 52\\,000 - 4\\times 2000 = \\$44\\,000$."
+  },
+  {
+   "ref": "Q16(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.2"
+   ],
+   "question": "Sol purchased a new car for \\$52 000. It depreciated by straight-line depreciation for the first 4 years at \\$2 000 per year, so its value was \\$44 000 after 4 years. After the fourth year, Sol changed the method of depreciation to the declining balance method at the rate of $18\\%$ per annum.\n\nCalculate the value of the car ten years after it was purchased.",
+   "answer": "The declining balance method applies for $10-4 = 6$ years.\n$S = 44\\,000(1-0.18)^6 = 44\\,000(0.82)^6 = \\$13\\,376.29$."
+  },
+  {
+   "ref": "Q16(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.2.3"
+   ],
+   "question": "Sol purchased a new car for \\$52 000. It depreciated by straight-line depreciation at \\$2 000 per year for the first 4 years (value \\$44 000 after 4 years). For the next 6 years it depreciated by the declining balance method at $18\\%$ per annum (value about \\$13 376 after 10 years).\n\nWithout further calculations, sketch a graph of the value of the car (in thousands of dollars) against time $t$ (in years) for the 10 years.",
+   "answer": "From $t=0$ to $t=4$ the graph is a straight line from $(0, 52)$ to $(4, 44)$.\nFrom $t=4$ to $t=10$ it is a curve from $(4, 44)$ down to about $(10, 13.4)$. It is decreasing and concave up (the drop each year gets smaller), so it is not a straight line.",
+   "answer_images": [
+    "assets/img/std2-2024-gosford/q16c-ans.png"
+   ]
+  },
+  {
+   "ref": "Q18(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.10.2.4",
+    "12.10.2.3"
+   ],
+   "question": "Joel sits a Mathematics test and a Business Studies test. Joel's mark in the Mathematics test is 76. The mean mark for this test is 82 and the standard deviation is 6.\n\nJoel's $z$-score is the same in both tests. In the Business Studies test, Joel's mark was 81 and the standard deviation is 3.\n\nWhat is the mean in the Business Studies test?",
+   "answer": "Mathematics: $z = \\dfrac{76-82}{6} = -1$.\nBusiness Studies: $-1 = \\dfrac{81-\\mu}{3}$, so $81-\\mu = -3$ and $\\mu = 84$."
+  },
+  {
+   "ref": "Q18(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.8.5.1"
+   ],
+   "question": "Joel's Business Studies teacher realised he left out Jinhyun's mark when calculating the mean of the test. The mean of the other 14 students was 84. When Jinhyun's mark is included, the new mean is 85. There are 15 students in the class in total.\n\nWhat is Jinhyun's mark on the test?",
+   "answer": "Total of the 14 students $= 14\\times 84 = 1176$.\nTotal of all 15 students $= 15\\times 85 = 1275$.\nJinhyun's mark $= 1275-1176 = 99$."
+  },
+  {
+   "ref": "Q19(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.1.12"
+   ],
+   "question": "Yunbin owns a share portfolio. Details of her share portfolio at 30 June 2024 are given in the table.\n\n| Company Name | Number of shares in Yunbin's portfolio | Dividend yield (per annum) | Market price per share |\n|---|---|---|---|\n| ACE | 350 | 4.5% | \\$6.32 |\n| ZAP | 50 | ? | \\$24.80 |\n\nYunbin received a total annual dividend of \\$188.82 from her share portfolio.\n\nCalculate the total dividend that Yunbin received from ACE on 30 June 2024.",
+   "answer": "Dividend $= 350\\times\\$6.32\\times 4.5\\% = \\$99.54$."
+  },
+  {
+   "ref": "Q19(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.12"
+   ],
+   "question": "Yunbin owns 350 shares in ACE (dividend yield $4.5\\%$ p.a., market price \\$6.32) and 50 shares in ZAP (market price \\$24.80). She received a total annual dividend of \\$188.82 from the two companies, of which \\$99.54 was from ACE.\n\nCalculate the dividend yield of company ZAP on 30 June 2024.",
+   "answer": "ZAP dividend $= 188.82-99.54 = \\$89.28$.\nValue of ZAP shares $= 50\\times 24.80 = \\$1240$.\nDividend yield $= \\dfrac{89.28}{1240} = 0.072 = 7.2\\%$."
+  },
+  {
+   "ref": "Q20",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.9",
+    "12.4.1.7"
+   ],
+   "question": "A compass radial survey of the field $ABC$ has been conducted from $O$. The bearings from $O$ are $A$ at $057^\\circ$, $B$ at $211^\\circ$ and $C$ at $321^\\circ$. The distances are $OA = 54$ m, $OB = 65$ m and $OC = 72$ m.\n\nFind the area of the section $AOC$ to the nearest square metre.",
+   "answer": "$\\angle AOC = (360^\\circ - 321^\\circ) + 57^\\circ = 39^\\circ + 57^\\circ = 96^\\circ$.\n$A = \\dfrac12 \\times 54\\times 72\\times \\sin 96^\\circ = 1933.35\\ldots \\approx 1933\\ \\text{m}^2$.",
+   "images": [
+    "assets/img/std2-2024-gosford/q20.png"
+   ]
+  },
+  {
+   "ref": "Q21",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.9.1.6",
+    "12.9.1.7"
+   ],
+   "question": "A bag contains 8 green balls and 6 white balls. Two balls are selected at random without replacement.\n\nDraw a probability tree diagram showing the probabilities for both draws, and use it to calculate the probability of selecting two balls of the same colour.",
+   "answer": "Tree: First draw White $\\tfrac{6}{14}$, Green $\\tfrac{8}{14}$.\nAfter a white first: White $\\tfrac{5}{13}$, Green $\\tfrac{8}{13}$. After a green first: White $\\tfrac{6}{13}$, Green $\\tfrac{7}{13}$.\n\n$P(WW) = \\dfrac{6}{14}\\times\\dfrac{5}{13} = \\dfrac{30}{182}$, $P(GG) = \\dfrac{8}{14}\\times\\dfrac{7}{13} = \\dfrac{56}{182}$.\n$P(\\text{same colour}) = \\dfrac{30}{182}+\\dfrac{56}{182} = \\dfrac{86}{182} = \\dfrac{43}{91}$."
+  },
+  {
+   "ref": "Q22(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.5",
+    "11.2.1.2"
+   ],
+   "question": "The scatterplot shows the average attendance figures at home games, plotted against the number of games won in the 2023 NRL season, where teams played 24 games. The line of best fit is also shown.\n\nDetermine the equation of the line of best fit using the coordinates at 10 games won and 20 games won.",
+   "answer": "From the graph, the line passes through $(10, 18000)$ and $(20, 24000)$.\nGradient $= \\dfrac{24000-18000}{20-10} = 600$.\n$y$-intercept: $18000 - 10\\times 600 = 12000$.\nEquation: $y = 600x + 12\\,000$.",
+   "images": [
+    "assets/img/std2-2024-gosford/q22.png"
+   ]
+  },
+  {
+   "ref": "Q22(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.5"
+   ],
+   "question": "The scatterplot shows the average attendance figures at home games, plotted against the number of games won in the 2023 NRL season, where teams played 24 games. The line of best fit is also shown.\n\nThe line of best fit has equation $y = 600x+12\\,000$, where $x$ is the number of games won and $y$ is the average attendance.\n\nInterpret the slope of the line of best fit.",
+   "answer": "For every additional game won in a season, the average attendance at home games increases by about $600$ people.",
+   "images": [
+    "assets/img/std2-2024-gosford/q22.png"
+   ]
+  },
+  {
+   "ref": "Q22(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.9"
+   ],
+   "question": "The scatterplot shows the average attendance figures at home games, plotted against the number of games won in the 2023 NRL season, where teams played 24 games. The line of best fit is also shown.\n\nThe line of best fit has equation $y = 600x+12\\,000$, where $x$ is the number of games won and $y$ is the average attendance.\n\nA new team, the Perth Bears, is expected to have an average attendance of 27 000. Using the graph, or otherwise, estimate the number of games they are expected to win.",
+   "answer": "$27000 = 600x + 12000 \\Rightarrow 15000 = 600x \\Rightarrow x = 25$ games.",
+   "images": [
+    "assets/img/std2-2024-gosford/q22.png"
+   ]
+  },
+  {
+   "ref": "Q22(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.9"
+   ],
+   "question": "The scatterplot shows the average attendance figures at home games, plotted against the number of games won in the 2023 NRL season, where teams played 24 games. The line of best fit is also shown.\n\nThe line of best fit has equation $y = 600x+12\\,000$. Using it, the Perth Bears (expected average attendance 27 000) are predicted to win 25 games.\n\nExplain why the extrapolation of the Perth Bears' average attendance is unreliable.",
+   "answer": "The data only cover teams that won between about 4 and 18 games, and 27 000 is outside the range of the data, so the prediction is an extrapolation. The prediction of 25 wins is also impossible, since teams only play 24 games in a season.",
+   "images": [
+    "assets/img/std2-2024-gosford/q22.png"
+   ]
+  },
+  {
+   "ref": "Q23",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.1.4"
+   ],
+   "question": "Ebony invested \\$15 500 in an account that earned \\$2 255 interest after 6 years. The interest was compounded monthly.\n\nFind the annual interest rate as a percentage, correct to 1 decimal place.",
+   "answer": "Future value $= 15500+2255 = \\$17\\,755$. Number of compounding periods $= 6\\times 12 = 72$.\n$17755 = 15500(1+r)^{72}$, where $r$ is the monthly rate.\n$(1+r)^{72} = \\dfrac{17755}{15500} = 1.1454\\ldots$, so $1+r = 1.1454\\ldots^{1/72} = 1.001888\\ldots$ and $r = 0.001888\\ldots$ per month.\nAnnual rate $= 12\\times 0.001888\\ldots = 0.02266 \\approx 2.3\\%$ p.a.\n\n(The school's working prints $0.22659$ at one step; it should be $0.022659$. The final answer $2.3\\%$ is correct.)"
+  },
+  {
+   "ref": "Q24",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.1.4"
+   ],
+   "question": "The following formula can be used to calculate an estimate for blood alcohol content (BAC) for males.\n\n$$\\text{BAC}_{\\text{male}} = \\frac{10N-7.5H}{6.8M}$$\n\n$N$ is the number of standard drinks consumed, $M$ is the person's weight in kilograms and $H$ is the number of hours drinking.\n\nMr Kellerman weighs 79 kg. His BAC was zero when he began drinking alcohol. At 11:00 pm, after consuming 2 bottles of wine, his BAC was 0.07. Each bottle of wine has 6.3 standard drinks.\n\nUsing the formula, estimate at what time Mr Kellerman began drinking alcohol, to the nearest minute.",
+   "answer": "$N = 2\\times 6.3 = 12.6$, $M=79$.\n$0.07 = \\dfrac{10(12.6)-7.5H}{6.8\\times 79} = \\dfrac{126-7.5H}{537.2}$\n$0.07\\times 537.2 = 37.604 = 126-7.5H$, so $7.5H = 88.396$ and $H = 11.786\\ldots$ hours $= 11$ h $47$ min.\nHe began drinking $11$ h $47$ min before 11:00 pm, i.e. at **11:13 a.m.**"
+  },
+  {
+   "ref": "Q25(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.6"
+   ],
+   "question": "A surveyor provided the following diagram with measurements for the roof of a property in Gosford. The roof is divided into two areas of equal width ($11$ m each, $22$ m in total) with parallel measurements of $12$ m, $19$ m and $25$ m.\n\nFind the approximate total area of the roof of the property by using two applications of the trapezoidal rule.",
+   "answer": "$A \\approx \\dfrac{11}{2}(12+19) + \\dfrac{11}{2}(19+25) = 170.5+242 = 412.5\\ \\text{m}^2$.",
+   "images": [
+    "assets/img/std2-2024-gosford/q25.png"
+   ]
+  },
+  {
+   "ref": "Q25(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.11",
+    "11.5.1.1"
+   ],
+   "question": "The roof of a property has an area of $412.5\\ \\text{m}^2$. According to a meteorological report, April sees $75$ mm of rainfall on average in the Gosford region.\n\nWhat volume of rainfall can the surveyor expect to fall over the property next April?",
+   "answer": "$75\\ \\text{mm} = 0.075$ m.\n$V = Ah = 412.5\\times 0.075 = 30.9375\\approx 31\\ \\text{m}^3$."
+  },
+  {
+   "ref": "Q25(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.5",
+    "11.5.1.1"
+   ],
+   "question": "Rainfall falling on a roof totals $30.9375\\ \\text{m}^3$ (about $31\\ \\text{m}^3$). It is collected in a cylindrical tank with a diameter of 360 cm. Assume the tank was empty before the rainfall and that all of the rainfall is directed into the tank.\n\nWhat is the height of the water in the tank after the rainfall? Answer correct to the nearest centimetre.",
+   "answer": "Radius $= 180$ cm $= 1.8$ m.\n$V = \\pi r^2 h \\Rightarrow 30.9375 = \\pi(1.8)^2 h \\Rightarrow h = \\dfrac{30.9375}{\\pi\\times 3.24} = 3.039\\ldots$ m $\\approx 304$ cm.\n\n(The school's answer of $305$ cm comes from using the rounded volume $31\\ \\text{m}^3$, which gives $3.0455$ m. Using the unrounded volume gives $304$ cm.)"
+  },
+  {
+   "ref": "Q26(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.1.1",
+    "11.2.1.2"
+   ],
+   "question": "Khoi's Kite Kiosk sells kites as a part of his business. He can make a maximum of 30 kites per week. The fixed weekly cost of production is \\$$a$ and the variable cost of production is \\$$b$ per kite. The graph shows Khoi's weekly production costs; its equation is $C = bx + a$.\n\nDetermine the values of $a$ and $b$.",
+   "answer": "The $y$-intercept is $50$, so $a = 50$.\nThe line passes through $(30, 200)$, so $b = \\text{gradient} = \\dfrac{200-50}{30} = 5$.\nSo $C = 5x+50$.",
+   "images": [
+    "assets/img/std2-2024-gosford/q26.png"
+   ]
+  },
+  {
+   "ref": "Q26(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.1.3"
+   ],
+   "question": "Khoi sells kites for \\$9 each.\n\nWrite an equation representing the income \\$$I$ made from selling $n$ kites.",
+   "answer": "$I = 9n$."
+  },
+  {
+   "ref": "Q26(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.2.1.4",
+    "12.1.1.1"
+   ],
+   "question": "Khoi's Kite Kiosk sells kites as a part of his business. He can make a maximum of 30 kites per week. The fixed weekly cost of production is \\$$a$ and the variable cost of production is \\$$b$ per kite. The graph shows Khoi's weekly production costs; its equation is $C = bx + a$.\n\nKhoi's costs are $C = 5x+50$ and he sells kites for \\$9 each, so his income is $I = 9n$.\n\nOn the diagram, draw the straight line representing the income equation $I=9n$.",
+   "answer": "The income line passes through the origin $(0,0)$ and, for example, $(30, 270)$ (the cost line is $C=5x+50$ from $(0,50)$ to $(30,200)$). It is shown in the graph.",
+   "images": [
+    "assets/img/std2-2024-gosford/q26.png"
+   ],
+   "answer_images": [
+    "assets/img/std2-2024-gosford/q26c-ans.png"
+   ]
+  },
+  {
+   "ref": "Q26(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.5",
+    "12.1.1.2"
+   ],
+   "question": "Khoi's Kite Kiosk sells kites as a part of his business. He can make a maximum of 30 kites per week. The fixed weekly cost of production is \\$$a$ and the variable cost of production is \\$$b$ per kite. The graph shows Khoi's weekly production costs; its equation is $C = bx + a$.\n\nKhoi's costs are $C = 5x+50$ and his income from selling $x$ kites at \\$9 each is $I = 9x$.\n\nUse the graph to solve the two equations simultaneously for $x$ and explain the significance of this solution for Khoi's business.",
+   "answer": "The lines cross where $5x+50 = 9x$, so $4x = 50$ and $x = 12.5$ kites (income = cost = \\$112.50).\nThis is Khoi's break-even point: his costs equal his income, so he makes neither a profit nor a loss. If he sells more than $12.5$ kites (that is, at least $13$) he makes a profit.",
+   "images": [
+    "assets/img/std2-2024-gosford/q26.png"
+   ],
+   "answer_images": [
+    "assets/img/std2-2024-gosford/q26c-ans.png"
+   ]
+  },
+  {
+   "ref": "Q26(e)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.5"
+   ],
+   "question": "Khoi's weekly costs are $C = 5x+50$ and his income from selling $x$ kites is $I = 9x$ (in dollars).\n\nCalculate how many kites would need to be sold to make a profit of \\$50.",
+   "answer": "Profit $= I - C = 9x-(5x+50) = 4x-50$.\n$4x-50 = 50 \\Rightarrow x = 25$ kites."
+  },
+  {
+   "ref": "Q27",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.2",
+    "12.4.1.1",
+    "12.4.1.10"
+   ],
+   "question": "Two observers at $A$ and $B$ on horizontal ground are $300$ m apart. From $A$, the angle of elevation of the top $C$ of a tall building $DC$ is $32^\\circ$. It is also known that $\\angle DAB = 59^\\circ$ and $\\angle ADB = 78^\\circ$ (where $D$ is the base of the building, on the ground).\n\nFind the height of the building, correct to the nearest metre.",
+   "answer": "In triangle $ABD$ (horizontal): $\\angle DBA = 180^\\circ-59^\\circ-78^\\circ = 43^\\circ$.\nSine rule: $\\dfrac{AD}{\\sin 43^\\circ} = \\dfrac{300}{\\sin 78^\\circ}$, so $AD = \\dfrac{300\\sin 43^\\circ}{\\sin 78^\\circ} = 209.17\\ldots$ m.\nIn right-angled triangle $ADC$: $\\tan 32^\\circ = \\dfrac{h}{AD}$, so $h = 209.17\\ldots\\times\\tan 32^\\circ = 130.7\\ldots \\approx 131$ m.",
+   "images": [
+    "assets/img/std2-2024-gosford/q27.png"
+   ]
+  },
+  {
+   "ref": "Q28(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.2",
+    "12.2.3.3"
+   ],
+   "question": "Jessie borrowed \\$439 000 to buy a house. The loan is to be repaid over 25 years at a rate of $6.2\\%$ per annum, compounded monthly. The repayments have been set at \\$2 882 per month.\n\nThe interest charged and the balance owing for the first four months of the loan are shown in the spreadsheet below.\n\n| Month | Principal (at start of month) | Interest charged | Monthly repayment | Balance (at end of month) |\n|---|---|---|---|---|\n| 1 | \\$439 000 | \\$2 268.17 | \\$2 882 | \\$438 386.17 |\n| 2 | \\$438 386.17 | $A$ | \\$2 882 | \\$437 769.17 |\n| 3 | \\$437 769.17 | \\$2 261.81 | \\$2 882 | \\$437 148.98 |\n| 4 | \\$437 148.98 | \\$2 258.60 | \\$2 882 | $B$ |\n\nSome values in the table are missing. Write down the values for $A$ and $B$.",
+   "answer": "$A = \\dfrac{6.2\\%}{12}\\times 438\\,386.17 = \\$2265$ (check: $438386.17+2265-2882 = 437\\,769.17$ ✓).\n$B = 437\\,148.98 + 2258.60 - 2882 = \\$436\\,525.58$."
+  },
+  {
+   "ref": "Q28(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.3.5"
+   ],
+   "question": "Jessie borrowed \\$439 000 to buy a house. The loan is to be repaid over 25 years at a rate of $6.2\\%$ per annum, compounded monthly. The repayments have been set at \\$2 882 per month.\n\nWhat is the total to be repaid over the 25 years?",
+   "answer": "Total $= 25\\times 12\\times 2882 = \\$864\\,600$."
+  },
+  {
+   "ref": "Q28(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.3.4",
+    "12.2.3.5"
+   ],
+   "question": "Jessie borrowed \\$439 000 to buy a house. The loan is to be repaid over 25 years at a rate of $6.2\\%$ per annum, compounded monthly. The repayments have been set at \\$2 882 per month.\n\nThe total to be repaid over the 25 years is \\$864 600.\n\nAfter 10 years of repaying the loan, Jessie decides to make a lump sum payment of \\$100 000 and to continue making monthly repayments of \\$2 882. The loan will then be fully repaid after a further 128 monthly repayments.\n\nCalculate how much less Jessie will pay overall by making the lump sum payment.",
+   "answer": "Repayments in the first 10 years: $120$. Total paid $= 100\\,000 + (120+128)\\times 2882 = 100\\,000+714\\,736 = \\$814\\,736$.\nSaving $= 864\\,600-814\\,736 = \\$49\\,864$."
+  },
+  {
+   "ref": "Q29",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.10.3.3",
+    "12.10.2.3"
+   ],
+   "question": "A random variable is normally distributed with a mean of 0 and a standard deviation of 1. The table gives the probability that this random variable lies below $z$ for some positive values of $z$.\n\n| $z$ | 1.30 | 1.31 | 1.32 | 1.33 | 1.34 | 1.35 | 1.36 | 1.37 | 1.38 | 1.39 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Probability | 0.9032 | 0.9049 | 0.9066 | 0.9082 | 0.9099 | 0.9115 | 0.9131 | 0.9147 | 0.9162 | 0.9177 |\n\nThe HSC results for Mathematics Standard students at Gosford High School form a normal distribution with mean $\\mu = 87.2$ and standard deviation $\\sigma = 8.905$.\n\nIn a group of 40 students, how many would be expected to score more than 75?",
+   "answer": "$z = \\dfrac{75-87.2}{8.905} = -1.37$.\nBy symmetry, $P(z>-1.37) = P(z<1.37) = 0.9147$.\nExpected number $= 40\\times 0.9147 = 36.6\\approx 37$ students."
+  },
+  {
+   "ref": "Q30(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.3.5",
+    "12.1.3.6"
+   ],
+   "question": "Hannah's Hat Haberdashery makes and sells hats. She can make and sell 80 hats per week. Each hat currently costs \\$10. It is assumed that for each one dollar increase in hat price, there will be 2 fewer hats sold. If Hannah charges $(10+x)$ dollars for each hat, a quadratic model for the income raised, $I$, from selling hats is $I = -2x^2+60x+800$. The $x$-intercepts of this parabola are $x=-10$ and $x=40$.\n\nBy first finding a suitable value of $x$, find the price Hannah should charge for each hat to maximise the income raised from the sales of the hats.",
+   "answer": "The maximum is halfway between the $x$-intercepts: $x = \\dfrac{-10+40}{2} = 15$ (check: $x=-\\dfrac{b}{2a} = \\dfrac{-60}{-4} = 15$).\nPrice $= 10+15 = \\$25$ per hat (maximum income $I = -2(15)^2+60(15)+800 = \\$1250$).\n\n(The school's printed graph labels the left intercept as $-20$, but $-2x^2+60x+800 = -2(x-40)(x+10)$ has intercepts $-10$ and $40$. The school accepted two answers; the correct values are given here.)"
+  },
+  {
+   "ref": "Q30(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.3.6"
+   ],
+   "question": "Hannah's Hat Haberdashery makes and sells hats. She can make and sell 80 hats per week. Each hat currently costs \\$10. It is assumed that for each one dollar increase in hat price, there will be 2 fewer hats sold. If Hannah charges $(10+x)$ dollars for each hat, a quadratic model for the income raised, $I$, from selling hats is $I = -2x^2+60x+800$. The $x$-intercepts of this parabola are $x=-10$ and $x=40$.\n\nWhat is the number of hats sold when the income is maximised?",
+   "answer": "Income is maximised when $x=15$, a \\$15 increase, so $15\\times 2 = 30$ fewer hats are sold: $80-30 = 50$ hats. (Check: $\\$1250\\div\\$25 = 50$.)\n\n(The school's printed graph labels the left intercept as $-20$, but $-2x^2+60x+800 = -2(x-40)(x+10)$ has intercepts $-10$ and $40$. The school accepted two answers; the correct values are given here.)"
+  },
+  {
+   "ref": "Q30(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.3.6"
+   ],
+   "question": "Hannah's Hat Haberdashery makes and sells hats. She can make and sell 80 hats per week. Each hat currently costs \\$10. It is assumed that for each one dollar increase in hat price, there will be 2 fewer hats sold. If Hannah charges $(10+x)$ dollars for each hat, a quadratic model for the income raised, $I$, from selling hats is $I = -2x^2+60x+800$. The $x$-intercepts of this parabola are $x=-10$ and $x=40$.\n\nThe cost to Hannah of making the hats is \\$500 plus \\$5 per hat. Calculate the profit earned by Hannah when the income earned from the hats is maximised.",
+   "answer": "At maximum income: $x=15$, price \\$25, $50$ hats sold, income $\\$1250$.\nCost $= 500+5\\times 50 = \\$750$.\nProfit $= 1250-750 = \\$500$.\n\n(The school's printed graph labels the left intercept as $-20$, but $-2x^2+60x+800 = -2(x-40)(x+10)$ has intercepts $-10$ and $40$. The school accepted two answers; the correct values are given here.)"
+  },
+  {
+   "ref": "Q30(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.3.4",
+    "12.1.3.7"
+   ],
+   "question": "Hannah's Hat Haberdashery makes and sells hats. She can make and sell 80 hats per week. Each hat currently costs \\$10. It is assumed that for each one dollar increase in hat price, there will be 2 fewer hats sold. If Hannah charges $(10+x)$ dollars for each hat, a quadratic model for the income raised, $I$, from selling hats is $I = -2x^2+60x+800$. The $x$-intercepts of this parabola are $x=-10$ and $x=40$.\n\nFind the value of the intercept of the parabola with the vertical axis.",
+   "answer": "The vertical intercept occurs when $x=0$: $I = -2(0)^2+60(0)+800 = 800$. The intercept is $I=\\$800$ (the income at the current price of \\$10)."
+  },
+  {
+   "ref": "Q31",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.6"
+   ],
+   "question": "The capture-recapture technique was used to estimate a population of duckbill platypus. In 2020, 36 platypuses were caught, tagged and released. Two years later, in 2022, some platypuses were captured in the same area. Eight of these were found to be tagged, which was 40% of the total captured during 2022.\n\nCalculate the estimate for the total population of platypus in this area.",
+   "answer": "Total captured in 2022: $8 = 40\\%\\times n \\Rightarrow n = 20$.\nLet $N$ be the population: $\\dfrac{36}{N} = \\dfrac{8}{20}$, so $N = \\dfrac{36\\times 20}{8} = 90$.\nThe estimated population is $90$ platypuses."
+  },
+  {
+   "ref": "Q32",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.2.4",
+    "11.3.2.2"
+   ],
+   "question": "The table shows the income tax rates for the 2023–2024 financial year.\n\n| Taxable Income | Tax on this income |\n|---|---|\n| 0 – \\$18 200 | Nil |\n| \\$18 201 – \\$45 000 | 19c for each \\$1 over \\$18 200 |\n| \\$45 001 – \\$120 000 | \\$5 092 plus 32.5c for each \\$1 over \\$45 000 |\n| \\$120 001 – \\$180 000 | \\$29 467 plus 37c for each \\$1 over \\$120 000 |\n| \\$180 001 and over | \\$51 667 plus 45c for each \\$1 over \\$180 000 |\n\nThe Medicare levy is calculated as 2% of taxable income. Lachlan pays a Medicare levy of \\$3 193.10.\n\nCalculate the tax payable on Lachlan's taxable income.",
+   "answer": "Taxable income $= \\dfrac{3193.10}{0.02} = \\$159\\,655$.\nThis is in the \\$120 001 – \\$180 000 bracket.\nTax $= 29\\,467 + 0.37\\times(159\\,655-120\\,000) = 29\\,467+14\\,672.35 = \\$44\\,139.35$."
+  },
+  {
+   "ref": "Q33(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.3",
+    "12.7.1.6"
+   ],
+   "question": "Consider the activity network below. Forward and backward scanning has been partially completed (each node shows the earliest start time on the left and latest start time on the right). Activity durations in weeks: $A=1$, $B=3$, $C=5$, $D=3$, $E=4$, $F=5$, $G=3$, $H=4$, $I=4$, $J=3$. The dashed arrows are dummy activities (duration $0$).\n\nBy completing the scanning on the network above, state the minimum completion time for the project.",
+   "answer": "Forward scan (EST): $A$ ends at $1$; $B$ ends at $4$; $C$ ends at $6$; the node after both dummies is $\\max(4,6)=6$; $D$ gives $7$; $E$ gives $6+4=10$, so the node before $G$ is $\\max(7,10)=10$; $F$ ends at $11$; $G$ ends at $13$; $H$ ends at $15$, so the node before $I$ is $\\max(13,15)=15$; $I$ ends at $19$; $J$ ends at $14$.\nMinimum completion time $= 19$ weeks.",
+   "images": [
+    "assets/img/std2-2024-gosford/q33.png"
+   ]
+  },
+  {
+   "ref": "Q33(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.5",
+    "12.7.1.4"
+   ],
+   "question": "Consider the activity network below. Forward and backward scanning has been partially completed (each node shows the earliest start time on the left and latest start time on the right). Activity durations in weeks: $A=1$, $B=3$, $C=5$, $D=3$, $E=4$, $F=5$, $G=3$, $H=4$, $I=4$, $J=3$. The dashed arrows are dummy activities (duration $0$).\n\nState the critical path.",
+   "answer": "Critical activities have EST = LST. Working back from $19$ weeks: $I$ starts at $15$, $H$ at $11$, $F$ at $6$, $C$ at $1$, $A$ at $0$ (all with zero float).\nCritical path: $A - C - F - H - I$ ($1+5+5+4+4 = 19$ weeks).",
+   "images": [
+    "assets/img/std2-2024-gosford/q33.png"
+   ]
+  },
+  {
+   "ref": "Q33(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.7.1.8"
+   ],
+   "question": "Consider the activity network below. Forward and backward scanning has been partially completed (each node shows the earliest start time on the left and latest start time on the right). Activity durations in weeks: $A=1$, $B=3$, $C=5$, $D=3$, $E=4$, $F=5$, $G=3$, $H=4$, $I=4$, $J=3$. The dashed arrows are dummy activities (duration $0$).\n\nBy employing more workers, it is possible to reduce the time of some activities. However, this will incur extra costs. The activities which can be reduced in time, the associated costs (for each week of reduction) and maximum reduction in time are shown in the table below.\n\n| Activity | Cost (dollars per week) | Maximum reduction (weeks) |\n|---|---|---|\n| $E$ | 1000 | 2 |\n| $F$ | 1500 | 3 |\n| $H$ | 2000 | 3 |\n| $J$ | 200 | 2 |\n\nThe minimum completion time is currently $19$ weeks with critical path $A-C-F-H-I$.\n\nWhat is the new minimum completion time now possible for the project?",
+   "answer": "Other long paths: $A-C-E-G-I$ (via the dummy) $=1+5+4+3+4 = 17$ weeks; $J$ is not on any path within $2$ weeks of critical, so do not reduce it.\n- Reduce $F$ by $3$: $A-C-F-H-I = 16$ but $A-C-E-G-I = 17$ is now critical (project $17$ weeks).\n- Reduce $E$ by $2$: $A-C-E-G-I = 15$, and $A-C-F-H-I = 16$ is critical again (project $16$ weeks).\n- Reduce $H$ by $1$: both $A-C-F-H-I$ and $A-C-E-G-I$ equal $15$ weeks.\nNo further reduction is possible ($E$ and $F$ are at their limits and $E$ is the only reducible activity on $A-C-E-G-I$).\nMinimum completion time $= 15$ weeks.",
+   "images": [
+    "assets/img/std2-2024-gosford/q33.png"
+   ]
+  },
+  {
+   "ref": "Q33(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.1.8"
+   ],
+   "question": "Consider the activity network below. Forward and backward scanning has been partially completed (each node shows the earliest start time on the left and latest start time on the right). Activity durations in weeks: $A=1$, $B=3$, $C=5$, $D=3$, $E=4$, $F=5$, $G=3$, $H=4$, $I=4$, $J=3$. The dashed arrows are dummy activities (duration $0$).\n\nBy employing more workers, it is possible to reduce the time of some activities. However, this will incur extra costs. The activities which can be reduced in time, the associated costs (for each week of reduction) and maximum reduction in time are shown in the table below.\n\n| Activity | Cost (dollars per week) | Maximum reduction (weeks) |\n|---|---|---|\n| $E$ | 1000 | 2 |\n| $F$ | 1500 | 3 |\n| $H$ | 2000 | 3 |\n| $J$ | 200 | 2 |\n\nThe minimum completion time possible is $15$ weeks (obtained by reducing $F$ by $3$ weeks, $E$ by $2$ weeks and $H$ by $1$ week).\n\nWhat is the minimum cost of completing the project in this time?",
+   "answer": "Cost $= 3\\times 1500 + 2\\times 1000 + 1\\times 2000 = 4500+2000+2000 = \\$8500$.",
+   "images": [
+    "assets/img/std2-2024-gosford/q33.png"
+   ]
+  },
+  {
+   "ref": "Q34(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.2.4"
+   ],
+   "question": "Shanon is a truck driver who frequently travels between Melbourne and Sydney. She has drawn a network diagram, as shown, with all of the major towns as vertices and the major roads between those towns as edges. The weights on the edges represent the distance along the roads between the towns, in kilometres.\n\nShanon wants to travel from Melbourne to Sydney in the shortest distance possible to save on fuel costs.\n\nDescribe the possible path she can take and the total distance she must travel.",
+   "answer": "Shortest path: Melbourne – Rochester – Holbrook – Sydney.\nDistance $= 196+300+489 = 985$ km.\n(Other routes are longer, e.g. Melbourne – Traralgon – Bairnsdale – Wollongong – Sydney $= 165+114+694+92 = 1065$ km.)",
+   "images": [
+    "assets/img/std2-2024-gosford/q34.png"
+   ]
+  },
+  {
+   "ref": "Q34(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.8"
+   ],
+   "question": "Shanon's truck uses fuel at the rate of $8.8$ L/100 km on average for a 985 km trip from Melbourne to Sydney. The cost of fuel is \\$1.87/L.\n\nHow much does the shortest path cost her in fuel?",
+   "answer": "Fuel used $= \\dfrac{985}{100}\\times 8.8 = 86.68$ L.\nCost $= 86.68\\times 1.87 = \\$162.09$."
+  },
+  {
+   "ref": "Q34(c)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.2.10",
+    "11.4.2.3"
+   ],
+   "question": "Shanon makes a 985 km trip from Melbourne to Sydney in her current truck, which costs \\$162.09 in fuel. She wants to upgrade to an electric truck to take advantage of the solar panels that she has on her home.\n\nShanon's current daily electricity usage is 18.5 kWh. Charging the truck would take an extra 22.6 kWh. She has a solar panel system which generates 55 kWh of energy per day, exporting any unused energy to the grid. Shanon's energy retailer charges \\$0.235 per kWh and pays \\$0.10 per kWh for energy exported to the grid.\n\nWhat is Shanon's total daily financial benefit of having the solar panel system, correct to the nearest cent?",
+   "answer": "Compare her current situation (diesel truck, no solar) with an electric truck and solar.\nCosts avoided: fuel $= \\$162.09$; electricity from the grid for the home $= 18.5\\times 0.235 = \\$4.35$ (\\$4.3475). Total $= 162.09+4.3475 = \\$166.44$.\nSolar powers the home (18.5 kWh) and the truck (22.6 kWh), leaving $55-18.5-22.6 = 13.9$ kWh exported: $13.9\\times 0.10 = \\$1.39$.\nTotal daily benefit $= 166.44+1.39 = \\$167.83$."
+  }
+ ]
+}
