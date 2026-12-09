@@ -1,0 +1,813 @@
+{
+ "id": "std2-2024-hornsby-girls",
+ "course": "standard2",
+ "school": "Hornsby Girls",
+ "year": 2024,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5318",
+  "title": "Hornsby Girls 2024 w. sol"
+ },
+ "indexed": "2026-12-10",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q14",
+   "reason": "Not in 2024 syllabus: Pareto charts"
+  },
+  {
+   "ref": "Q17(b)",
+   "reason": "Not in 2024 syllabus: Euler paths (travelling every road once)"
+  },
+  {
+   "ref": "Q30(a)",
+   "reason": "Not in 2024 syllabus: limits of accuracy (lower bound of a measurement)"
+  },
+  {
+   "ref": "Q30(b)",
+   "reason": "Not in 2024 syllabus: limits of accuracy (upper and lower bounds of measurements)"
+  },
+  {
+   "ref": "Q31(a)",
+   "reason": "Only asks to complete a printed probability tree diagram"
+  },
+  {
+   "ref": "Q32(a)",
+   "reason": "Only asks to draw a line on a printed scatterplot"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.1",
+    "12.2.1.2"
+   ],
+   "question": "A bank charges $0.05753\\%$ simple interest per day on the amount owing on a credit card. The interest charged in four weeks on a balance of \\$1200 is:",
+   "answer": "Four weeks $= 28$ days. $I = Prn = 1200\\times 0.0005753\\times 28 = \\$19.33$.",
+   "options": [
+    "\\$19.33",
+    "\\$27.61",
+    "\\$69.04",
+    "\\$276.14"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.8.3.3"
+   ],
+   "question": "A survey question asked respondents for their postcode. Which of the following best describes the type of data obtained in answering this question?",
+   "answer": "A postcode is a label for a category (the numbers have no order or size meaning), so it is nominal categorical data.",
+   "options": [
+    "Nominal categorical",
+    "Ordinal categorical",
+    "Continuous numerical",
+    "Discrete numerical"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.1.10"
+   ],
+   "question": "A number $x$ is increased by 5. Then this amount is halved to give a result of 29. The equation that correctly represents this is:",
+   "answer": "Increase by $5$: $x+5$. Halve the whole amount: $\\dfrac{x+5}{2} = 29$.",
+   "options": [
+    "$\\dfrac{x}{2}+5=29$",
+    "$2x+5=29$",
+    "$x+\\dfrac{5}{2}=29$",
+    "$\\dfrac{x+5}{2}=29$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.9.1.7"
+   ],
+   "question": "The probability that it rains in Sydney on any particular day is $20\\%$. If three consecutive days of the year are chosen, what is the probability that it rains on all three of those days?",
+   "answer": "Assuming the days are independent, $P = 0.2\\times0.2\\times0.2 = 0.008 = 0.8\\%$.",
+   "options": [
+    "$0.6\\%$",
+    "$0.8\\%$",
+    "$8\\%$",
+    "$60\\%$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.10.2.5"
+   ],
+   "question": "In a normally distributed set of scores, the mean is 72 and the standard deviation is 6. Approximately what percentage of the scores will lie between 60 and 84?",
+   "answer": "$z = \\dfrac{60-72}{6} = -2$ and $z=\\dfrac{84-72}{6} = 2$. By the empirical rule about $95\\%$ of scores lie within $2$ standard deviations of the mean.",
+   "options": [
+    "$34\\%$",
+    "$68\\%$",
+    "$95\\%$",
+    "$99.7\\%$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.2"
+   ],
+   "question": "\\$5000 is invested at a simple interest rate of $9\\%$ per annum. \\$300 interest is earned. For how long was the amount invested?",
+   "answer": "$I=Prn$: $300 = 5000\\times0.09\\times n$, so $n = \\dfrac{300}{450} = \\dfrac23$ year $= 8$ months.",
+   "options": [
+    "6.7 months",
+    "8 months",
+    "1.5 years",
+    "8 years"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.9.1.10"
+   ],
+   "question": "Two standard dice are thrown together 100 times. After each throw the sum of the numbers showing on the upper face of each die is recorded. Which calculation below illustrates the expected number of times you would expect to get a total of 12?",
+   "answer": "A total of $12$ needs a $6$ on both dice: $P = \\dfrac16\\times\\dfrac16 = \\dfrac1{36}$. Expected number $= np = \\dfrac16\\times\\dfrac16\\times100$.",
+   "options": [
+    "$\\dfrac{1}{6}\\times100$",
+    "$\\left(\\dfrac16+\\dfrac16\\right)\\times100$",
+    "$\\left(\\dfrac16\\times\\dfrac16\\right)\\times100$",
+    "$\\dfrac{12}{36}\\times100$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.7",
+    "11.5.1.1"
+   ],
+   "question": "A map has a scale of $1:5000$. If Oak Street is 800 m, what is the map distance of Oak Street?",
+   "answer": "$800\\ \\text{m}\\div5000 = 0.16\\ \\text{m} = 160$ mm.",
+   "options": [
+    "0.16 mm",
+    "16 mm",
+    "160 mm",
+    "1600 mm"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.5",
+    "12.5.1.2"
+   ],
+   "question": "A small business invests a total of \\$10 000 towards advertising and new technology in the ratio $3:5$. The owner of the business adds \\$1000 to the advertising budget. What is the new ratio of advertising budget to new technology?",
+   "answer": "Advertising $= \\dfrac38\\times10\\,000 = \\$3750$; technology $= \\$6250$. New advertising $= 3750+1000 = \\$4750$.\nRatio $4750:6250 = 19:25$.",
+   "options": [
+    "$2:3$",
+    "$4:5$",
+    "$19:21$",
+    "$19:25$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.9.1.7"
+   ],
+   "question": "Sixty tickets are sold in a raffle. There are two prizes. Harry buys 5 tickets. Which expression gives the probability that Harry wins both prizes?",
+   "answer": "The first prize goes to one of Harry's $5$ tickets with probability $\\dfrac5{60}$. The second prize is drawn without replacement from the other $59$ tickets, of which $4$ are Harry's: $\\dfrac{4}{59}$. Multiply: $\\dfrac{5}{60}\\times\\dfrac{4}{59}$.",
+   "options": [
+    "$\\dfrac{5}{60}+\\dfrac{4}{60}$",
+    "$\\dfrac{5}{60}+\\dfrac{4}{59}$",
+    "$\\dfrac{5}{60}\\times\\dfrac{4}{60}$",
+    "$\\dfrac{5}{60}\\times\\dfrac{4}{59}$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q11",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.1",
+    "11.5.2.1"
+   ],
+   "question": "A right-angled triangle $ABC$ has a perpendicular height $BC$ of 10 cm. The area of triangle $ABC$ is $90\\ \\text{cm}^2$.\n\nWhat is the size of the angle marked $\\theta$, to the nearest degree?",
+   "answer": "$90 = \\dfrac12\\times AC\\times10$, so $AC = 18$ cm.\n$\\tan\\theta = \\dfrac{BC}{AC} = \\dfrac{10}{18}$, so $\\theta = \\tan^{-1}\\left(\\dfrac{10}{18}\\right) = 29.05^\\circ\\approx 29^\\circ$.",
+   "options": [
+    "$15^\\circ$",
+    "$29^\\circ$",
+    "$45^\\circ$",
+    "$61^\\circ$"
+   ],
+   "correct": "B",
+   "images": [
+    "assets/img/std2-2024-hornsby-girls/q11.png"
+   ]
+  },
+  {
+   "ref": "Q12",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.1.3"
+   ],
+   "question": "Max is driving on a racetrack at a speed of 210 kilometres per hour and has to brake suddenly. He has a reaction time of 0.82 seconds and a braking distance of 79.2 metres. Stopping distance can be calculated using the following formula:\n\n$$\\text{Stopping distance} = \\text{Reaction distance} + \\text{Braking distance}$$\n\nWhat is Max's stopping distance, correct to the nearest metre?",
+   "answer": "Speed $= 210\\div3.6 = 58.\\dot3$ m/s.\nReaction distance $= 0.82\\times58.\\dot3 = 47.83$ m.\nStopping distance $= 47.83+79.2 = 127.03\\approx127$ m.",
+   "options": [
+    "31 metres",
+    "93 metres",
+    "127 metres",
+    "251 metres"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q13",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.10.3.3",
+    "12.10.2.3"
+   ],
+   "question": "The weights of 348 male players in a football competition are normally distributed with a mean of 76.6 kg and a standard deviation of 5.4 kg. How many players are expected to weigh more than 65.8 kg?",
+   "answer": "$z = \\dfrac{65.8-76.6}{5.4} = -2$. About $95\\%$ of scores lie within $2$ standard deviations, so $2.5\\%$ are below $z=-2$ and $97.5\\%$ are above.\n$0.975\\times348 = 339.3\\approx 340$ players.",
+   "options": [
+    "8",
+    "16",
+    "332",
+    "340"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q15",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.6"
+   ],
+   "question": "Henry is concerned about the lizard population in the local community. He collects 170 lizards and tags them. A couple of months later he collects 32 lizards and finds that 10 of them were tagged.\n\nWhat is his estimate of the lizard population using the capture-recapture method, before tagging?",
+   "answer": "$\\dfrac{170}{P} = \\dfrac{10}{32}$, so $P = \\dfrac{170\\times32}{10} = 544$.",
+   "options": [
+    "53",
+    "524",
+    "536",
+    "544"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q16(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.8.5.4"
+   ],
+   "question": "Kai measures his heart rate at the end of ten sets of push-ups. The results listed are measured in beats per minute (bpm).\n\n108, 104, 112, 99, 102, 110, 108, 102, 102, 109\n\nFind the mean and standard deviation in Kai's heart rate, correct to two decimal places.",
+   "answer": "Using the calculator (population standard deviation): mean $\\bar x = 105.60$ bpm, standard deviation $\\sigma = 4.10$ bpm."
+  },
+  {
+   "ref": "Q16(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.8.5.5",
+    "11.8.5.3"
+   ],
+   "question": "Kai measures his heart rate at the end of ten sets of push-ups: 108, 104, 112, 99, 102, 110, 108, 102, 102, 109 bpm. The mean is $105.60$ and the standard deviation is $4.10$.\n\nKai performs another set of push-ups and measures his heart rate at 108 bpm. Describe the effect of this score on the mean and standard deviation, justifying your answer with an appropriate explanation.",
+   "answer": "The new score ($108$) is above the old mean ($105.60$), so the mean increases slightly: new mean $= 105.82$.\nThe new score is only $2.4$ bpm from the old mean, closer than the typical deviation of $4.10$, so the data become slightly less spread out and the standard deviation decreases: new $\\sigma = 3.97$."
+  },
+  {
+   "ref": "Q17(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.4"
+   ],
+   "question": "There are six towns labelled $A$, $B$, $C$, $D$, $E$ and $F$. The network shows the road connections and distances between these towns in kilometres.\n\nFind the shortest distance between town $F$ and town $B$.",
+   "answer": "Compare the routes from $F$ to $B$: $F\\to E\\to B = 80+140 = 220$; $F\\to D\\to C\\to B = 50+130+120 = 300$; $F\\to E\\to A\\to B = 80+120+100 = 300$.\nShortest distance $= 220$ km (via $E$).",
+   "images": [
+    "assets/img/std2-2024-hornsby-girls/q17.png"
+   ]
+  },
+  {
+   "ref": "Q18",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.8.2.5",
+    "11.2.1.2"
+   ],
+   "question": "A salesperson is interested in the relationship between the litres ($L$) of sunscreen bought per day and the number of hours ($h$) of sunshine on the day. The diagram shows the dataset used in the investigation and the least-squares regression line.\n\nFind the equation of the least-squares regression line relating to the dataset.",
+   "answer": "Read two points on the line: $(0, 2)$ and $(5, 18)$.\nGradient $m = \\dfrac{18-2}{5-0} = \\dfrac{16}{5} = 3.2$; $y$-intercept $c = 2$.\n$L = \\dfrac{16}{5}h + 2$ (that is, $L = 3.2h+2$).",
+   "images": [
+    "assets/img/std2-2024-hornsby-girls/q18.png"
+   ]
+  },
+  {
+   "ref": "Q19",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.5"
+   ],
+   "question": "A painting was purchased at the start of 2006 for \\$15 000. Assume that the value of the painting increases by $5\\%$ every year since 2006.\n\nWhat is the value of the painting at the end of 2024, to the nearest \\$1000?",
+   "answer": "From the start of 2006 to the end of 2024 is $19$ years.\n$FV = 15\\,000(1.05)^{19} = \\$37\\,904.25\\approx\\$38\\,000$."
+  },
+  {
+   "ref": "Q20(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.6.1.1"
+   ],
+   "question": "Sally lives in Helsinki, which is at latitude $60^\\circ$ N and longitude $25^\\circ$ E. She plans to travel to Bangkok, which is $44^\\circ$ south of Helsinki and $75^\\circ$ east of Helsinki.\n\nWhat is the latitude and longitude of Bangkok?",
+   "answer": "Latitude $= 60^\\circ - 44^\\circ = 16^\\circ$ N. Longitude $= 25^\\circ+75^\\circ = 100^\\circ$ E. Bangkok is at $(16^\\circ\\text{N}, 100^\\circ\\text{E})$."
+  },
+  {
+   "ref": "Q20(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.6.1.2",
+    "11.6.2.3"
+   ],
+   "question": "Sally travels non-stop from Helsinki to Bangkok. Bangkok is $75^\\circ$ east of Helsinki. Her plane leaves Helsinki at 5.20 pm on Thursday local time. The flight takes 11 hours and 50 minutes.\n\nWhat time and day is it in Bangkok when the plane lands? It is given that $15^\\circ = 1$ hour time difference. Ignore daylight saving.",
+   "answer": "Time difference $= \\dfrac{75}{15} = 5$ hours (Bangkok is ahead).\nArrival in Helsinki time: $5{:}20$ pm Thursday $+ 11$ h $50$ min $= 5{:}10$ am Friday.\nBangkok time $= 5{:}10$ am $+5$ h $= 10{:}10$ am **Friday**."
+  },
+  {
+   "ref": "Q21(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.1.4"
+   ],
+   "question": "The table shows the distance, in kilometres, between a number of towns (a blank means there is no direct road).\n\n| Towns | A | B | C | D | E | F |\n|---|---|---|---|---|---|---|\n| A | | 15 | | 8 | | |\n| B | 15 | | 5 | | 6 | |\n| C | | 5 | | 5 | | 15 |\n| D | 8 | | 5 | | | 16 |\n| E | | 6 | | | | 7 |\n| F | | | 15 | 16 | 7 | |\n\nUsing the vertices $A$ to $F$, draw a weighted network diagram to represent the information shown in the table.",
+   "answer": "Draw one vertex for each town and an edge for each distance in the table (each edge appears twice in the table, but once in the network):\n$AB=15$, $AD=8$, $BC=5$, $BE=6$, $CD=5$, $CF=15$, $DF=16$, $EF=7$ (8 edges). One possible diagram is shown.",
+   "answer_images": [
+    "assets/img/std2-2024-hornsby-girls/q21-ans.png"
+   ]
+  },
+  {
+   "ref": "Q21(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.2.2",
+    "11.7.2.3"
+   ],
+   "question": "Towns $A$ to $F$ are joined by roads with these distances (km): $AB=15$, $AD=8$, $BC=5$, $BE=6$, $CD=5$, $CF=15$, $DF=16$, $EF=7$.\n\nPatrick wishes to visit each town. Find the minimum spanning tree which will allow for this and determine its length.",
+   "answer": "Use Kruskal's method: add the shortest edges that do not form a cycle.\n$BC=5$ ✓, $CD=5$ ✓, $BE=6$ ✓, $EF=7$ ✓, $AD=8$ ✓ (now all 6 towns are connected using $5$ edges). \nThe minimum spanning tree is $A-D-C-B-E-F$ (edges $AD, DC, CB, BE, EF$, highlighted in the diagram).\nLength $= 8+5+5+6+7 = 31$ km.",
+   "answer_images": [
+    "assets/img/std2-2024-hornsby-girls/q21-ans.png"
+   ]
+  },
+  {
+   "ref": "Q22(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.4.4",
+    "12.1.4.5"
+   ],
+   "question": "The number of people $N$ who attend a show varies inversely with the amount of floor space (in $\\text{cm}^2$) allowed per person, $A$. A venue can hold 3200 people if each person is allowed $300\\ \\text{cm}^2$.\n\nHow many people can a venue hold if a person is allowed $250\\ \\text{cm}^2$?",
+   "answer": "$N = \\dfrac{k}{A}$ with $3200 = \\dfrac{k}{300}$, so $k = 960\\,000$.\nWhen $A=250$: $N = \\dfrac{960000}{250} = 3840$ people."
+  },
+  {
+   "ref": "Q22(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.4.5"
+   ],
+   "question": "The number of people $N$ who attend a show varies inversely with the amount of floor space (in $\\text{cm}^2$) allowed per person, $A$, so that $N = \\dfrac{960\\,000}{A}$.\n\nWhat is the space allowed per person if 4000 people attend the show?",
+   "answer": "$4000 = \\dfrac{960000}{A}$, so $A = \\dfrac{960000}{4000} = 240\\ \\text{cm}^2$."
+  },
+  {
+   "ref": "Q23(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.1.12"
+   ],
+   "question": "The share price of a company is \\$16.25. The predicted dividend yield is $2.2\\%$. What would be the dividend? Answer correct to the nearest cent.",
+   "answer": "Dividend $= 2.2\\%\\times16.25 = 0.3575\\approx\\$0.36$."
+  },
+  {
+   "ref": "Q23(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.12"
+   ],
+   "question": "The share price of a company is \\$16.25. The company decides to pay a dividend of \\$0.52.\n\nWhat is the dividend yield?",
+   "answer": "Dividend yield $= \\dfrac{0.52}{16.25}\\times100\\% = 3.2\\%$."
+  },
+  {
+   "ref": "Q24",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.10",
+    "11.1.1.3"
+   ],
+   "question": "A professional cyclist wishes to continue his training with producing electricity for his home. He calculates that he can burn 600 kilocalories per hour while training for an upcoming competition. He connects his stationary bike to a generator that stores electricity for use in his home.\n\nUse these conversions: 1 kilocalorie $=4.184$ kilojoules; 3600 kilojoules $=1$ kilowatt-hour (kWh).\n\nThe cyclist finds that his daily electricity usage is 5.5 kWh per day. How long does the cyclist need to train per day on his stationary bike in order to generate enough electricity for his home? Give your answer in hours and minutes, to the nearest minute.",
+   "answer": "Energy per hour $= 600\\times4.184 = 2510.4$ kJ $= \\dfrac{2510.4}{3600} = 0.6973$ kWh.\nTime $= \\dfrac{5.5}{0.6973} = 7.887$ h $= 7$ h $53$ min."
+  },
+  {
+   "ref": "Q25(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.10",
+    "11.5.2.2"
+   ],
+   "question": "The flag has three sections. $\\triangle ABC$ is right-angled at $C$ where $AC=120$ cm and $BC=45$ cm. The distances $BD$, $DE$ and $EC$ are equal.\n\nFind the distance $AE$. Answer to the nearest centimetre.",
+   "answer": "$BD=DE=EC = 45\\div3 = 15$ cm. In right-angled $\\triangle AEC$: $AE^2 = 15^2+120^2$, so $AE = \\sqrt{14625} = 120.93\\ldots\\approx121$ cm.",
+   "images": [
+    "assets/img/std2-2024-hornsby-girls/q25.png"
+   ]
+  },
+  {
+   "ref": "Q25(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.1",
+    "12.4.1.7"
+   ],
+   "question": "The flag has three sections. $\\triangle ABC$ is right-angled at $C$ where $AC=120$ cm and $BC=45$ cm. The distances $BD$, $DE$ and $EC$ are equal.\n\nFind the area of $\\triangle DEA$. Answer correct to the nearest square centimetre.",
+   "answer": "$\\triangle DEA$ has base $DE=15$ cm along $BC$ and perpendicular height $AC=120$ cm.\nArea $= \\dfrac12\\times15\\times120 = 900\\ \\text{cm}^2$.\n\n(The school's paper also gives $\\angle DEA=105^\\circ$ and uses $\\tfrac12\\times15\\times120.93\\times\\sin105^\\circ = 876\\ \\text{cm}^2$. That angle is inconsistent with the right angle at $C$: in fact $\\angle DEA = 180^\\circ-\\tan^{-1}\\!\\left(\\tfrac{120}{15}\\right) = 97.1^\\circ$. The $105^\\circ$ has been left out here and the area corrected to $900\\ \\text{cm}^2$.)",
+   "images": [
+    "assets/img/std2-2024-hornsby-girls/q25.png"
+   ]
+  },
+  {
+   "ref": "Q25(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.1"
+   ],
+   "question": "The flag has three sections. $\\triangle ABC$ is right-angled at $C$ where $AC=120$ cm and $BC=45$ cm. The distances $BD$, $DE$ and $EC$ are equal.\n\nThe area of $\\triangle DEA$ is $900\\ \\text{cm}^2$. What percentage of the area of the banner ($\\triangle ABC$) is $\\triangle DEA$? Answer correct to one decimal place.",
+   "answer": "Area of $\\triangle ABC = \\dfrac12\\times120\\times45 = 2700\\ \\text{cm}^2$.\nPercentage $= \\dfrac{900}{2700}\\times100 = 33.3\\%$.\n\n(The school's answer of $32.4\\%$ comes from its $876\\ \\text{cm}^2$ using the inconsistent angle $105^\\circ$.)",
+   "images": [
+    "assets/img/std2-2024-hornsby-girls/q25.png"
+   ]
+  },
+  {
+   "ref": "Q26(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.2.1.5",
+    "11.2.1.2"
+   ],
+   "question": "The cost, \\$$C$, of land in the suburb Cartesia is \\$455 for every square metre. The local council also charges a fee of \\$12 500 for every purchase.\n\nExpress the cost of purchasing land, \\$$C$, in terms of the area, $A$ square metres, in Cartesia.",
+   "answer": "$C = 455A + 12\\,500$."
+  },
+  {
+   "ref": "Q26(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.6",
+    "12.5.1.10"
+   ],
+   "question": "The cost of land in the suburb Cartesia is \\$455 per square metre, plus a council fee of \\$12 500 for every purchase ($C = 455A+12\\,500$). John wishes to purchase a piece of land in Cartesia with the irregular shape shown. The shape is 16 m wide; the vertical measurements across the width are 11 m, 5 m and 8 m, equally spaced.\n\nUsing two applications of the trapezoidal rule, estimate the cost of purchasing this piece of land.",
+   "answer": "Each strip is $h = 8$ m wide.\n$A\\approx\\dfrac82(11+5)+\\dfrac82(5+8) = 64+52 = 116\\ \\text{m}^2$.\nCost $\\approx 455\\times116+12\\,500 = 52\\,780+12\\,500 = \\$65\\,280$.",
+   "images": [
+    "assets/img/std2-2024-hornsby-girls/q26.png"
+   ]
+  },
+  {
+   "ref": "Q26(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.6",
+    "12.5.1.10"
+   ],
+   "question": "The cost of land in the suburb Cartesia is \\$455 per square metre, plus a council fee of \\$12 500 for every purchase ($C = 455A+12\\,500$). John wishes to purchase a piece of land in Cartesia with the irregular shape shown. The shape is 16 m wide; the vertical measurements across the width are 11 m, 5 m and 8 m, equally spaced.\n\nJohn decides to go ahead with the purchase. The price will be based on the exact area of the land.\n\nWill he pay more or less than his estimate? Briefly explain your answer.",
+   "answer": "He will pay **more**. The boundary of the land curves outwards (concave down) above the straight chords used by the trapezoids, so the trapezoidal rule underestimates the area and the exact area, and therefore the price, is greater.",
+   "images": [
+    "assets/img/std2-2024-hornsby-girls/q26.png"
+   ]
+  },
+  {
+   "ref": "Q27(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.8"
+   ],
+   "question": "Two friends, Ali and Brian, are calculating the distance between their houses. Ali's house is $A$, Brian's house is $B$ and they both travel to the same school $S$. Ali travels to school for 10 km at a bearing of $150^\\circ$ while Brian travels to the same school for 7 km at a bearing of $240^\\circ$.\n\nExplain why $\\angle ASB = 90^\\circ$.",
+   "answer": "The bearing of $S$ from $A$ is $150^\\circ$, so the bearing of $A$ from $S$ is $150^\\circ+180^\\circ = 330^\\circ$.\nThe bearing of $S$ from $B$ is $240^\\circ$, so the bearing of $B$ from $S$ is $240^\\circ-180^\\circ = 60^\\circ$.\nThe angle between the directions $SA$ ($330^\\circ$) and $SB$ ($60^\\circ$) is $(360^\\circ-330^\\circ)+60^\\circ = 30^\\circ+60^\\circ = 90^\\circ$.\n\n(The school's paper also states that Brian's house is due east of Ali's; with these lengths that cannot hold exactly, but nothing below depends on it, so it has been left out.)"
+  },
+  {
+   "ref": "Q27(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.10",
+    "11.5.2.2"
+   ],
+   "question": "Two friends, Ali and Brian, live at $A$ and $B$ and both travel to the same school $S$. Ali travels 10 km to school and Brian travels 7 km, and $\\angle ASB = 90^\\circ$.\n\nFind the distance between Ali and Brian's houses, correct to one decimal place.",
+   "answer": "By Pythagoras in $\\triangle ASB$: $AB^2 = 7^2+10^2 = 149$, so $AB = \\sqrt{149} = 12.2$ km."
+  },
+  {
+   "ref": "Q27(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.8"
+   ],
+   "question": "Ali travels from his house $A$ to school $S$ for 10 km at a bearing of $150^\\circ$.\n\nWhat is the bearing of Ali's house from the school?",
+   "answer": "Reverse bearing: $150^\\circ+180^\\circ = 330^\\circ$."
+  },
+  {
+   "ref": "Q28",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.6",
+    "11.5.2.1"
+   ],
+   "question": "A sector $AOB$ has radius 7 mm and a central angle $\\theta$ as shown. The length of the chord $AB$ is 10 mm.\n\nFind the area of the flat surface of the sector, correct to the nearest square millimetre.",
+   "answer": "Cosine rule in $\\triangle AOB$: $\\cos\\theta = \\dfrac{7^2+7^2-10^2}{2\\times7\\times7} = \\dfrac{-2}{98}$, so $\\theta = 91.17^\\circ$.\nArea of sector $= \\dfrac{91.17}{360}\\times\\pi\\times7^2 = 38.98\\approx 39\\ \\text{mm}^2$.",
+   "images": [
+    "assets/img/std2-2024-hornsby-girls/q28.png"
+   ]
+  },
+  {
+   "ref": "Q29",
+   "kind": "written",
+   "marks": 5,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.2.1",
+    "12.2.2.2",
+    "11.3.2.2",
+    "11.3.2.4"
+   ],
+   "question": "Elliot is an engineer who earns \\$130 000 per year through his business. He purchases a \\$55 000 Ute and uses it for work purposes.\n\nHe has two options for calculating the depreciation on the Ute, which will be used as a work-related tax deduction.\n\n| Method of depreciation | Rate of depreciation |\n|---|---|\n| Straight-line method | \\$5000 per annum |\n| Declining-balance method | $10\\%$ per annum |\n\nElliot's accountant recommends that Elliot claim 5 years' worth of depreciation when he calculates his tax, using the method that will produce the greater amount of depreciation.\n\nThe table shows the income tax rates for the 2023–24 financial year. The Medicare levy is calculated at $2\\%$ of a person's taxable income.\n\n| Taxable income | Tax on this income |\n|---|---|\n| 0 – \\$18 200 | Nil |\n| \\$18 201 – \\$45 000 | 19c for each \\$1 over \\$18 200 |\n| \\$45 001 – \\$120 000 | \\$5092 plus 32.5c for each \\$1 over \\$45 000 |\n| \\$120 001 – \\$180 000 | \\$29 467 plus 37c for each \\$1 over \\$120 000 |\n| \\$180 001 and over | \\$51 667 plus 45c for each \\$1 over \\$180 000 |\n\nBy using the higher depreciation amount as a tax deduction, calculate Elliot's total tax, including the Medicare levy.",
+   "answer": "Straight-line: $S = 55\\,000-5000\\times5 = \\$30\\,000$, so depreciation $= \\$25\\,000$.\nDeclining balance: $S = 55\\,000(1-0.1)^5 = \\$32\\,476.95$, so depreciation $= \\$22\\,523.05$.\nThe straight-line method gives the greater depreciation, \\$25 000.\nTaxable income $= 130\\,000-25\\,000 = \\$105\\,000$.\nTax $= 5092+0.325\\times(105\\,000-45\\,000) = 5092+19\\,500 = \\$24\\,592$.\nMedicare levy $= 0.02\\times105\\,000 = \\$2100$.\nTotal tax $= 24\\,592+2100 = \\$26\\,692$."
+  },
+  {
+   "ref": "Q31(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.9.1.7"
+   ],
+   "question": "In a population of 200 people, $\\dfrac25$ are from blood group A and the rest are from blood group O. Two different people are chosen at random from this population.\n\nFind the probability that both people are of blood group A.",
+   "answer": "$80$ people are group A ($\\tfrac25\\times200$) and $120$ are group O.\n$P(AA) = \\dfrac{80}{200}\\times\\dfrac{79}{199} = \\dfrac{158}{995}$."
+  },
+  {
+   "ref": "Q31(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.9.1.5",
+    "12.9.1.7"
+   ],
+   "question": "In a population of 200 people, $\\dfrac25$ are from blood group A and the rest are from blood group O. Two different people are chosen at random from this population. The probability that both are of blood group A is $\\dfrac{158}{995}$.\n\nFind the probability that at least one person is of blood group O.",
+   "answer": "$P(\\text{at least one O}) = 1-P(AA) = 1-\\dfrac{158}{995} = \\dfrac{837}{995}$."
+  },
+  {
+   "ref": "Q32(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.3",
+    "12.8.2.4"
+   ],
+   "question": "A researcher assumes that there is a linear relationship between the temperature and hot chocolate consumption. Data was collected randomly in cities across Europe and the results were recorded in the scatterplot (average monthly hot chocolate consumption, in litres/person, against average monthly temperature, in $^\\circ$C).\n\nThe correlation is $r=-0.8492$. When a least squares regression line is fitted, its equation is:\n\n$$\\text{Consumption} = 1.3599 - 0.0241\\times\\text{temperature}$$\n\nDescribe the association between average hot chocolate consumption and average monthly temperature in terms of strength, direction and form.",
+   "answer": "The association is **strong** ($|r| = 0.8492$ is close to $1$), **negative** (consumption decreases as temperature increases) and **linear** (the points follow a straight-line pattern).",
+   "images": [
+    "assets/img/std2-2024-hornsby-girls/q32.png"
+   ]
+  },
+  {
+   "ref": "Q32(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.5"
+   ],
+   "question": "A researcher assumes that there is a linear relationship between the temperature and hot chocolate consumption. Data was collected randomly in cities across Europe and the results were recorded in the scatterplot (average monthly hot chocolate consumption, in litres/person, against average monthly temperature, in $^\\circ$C).\n\nThe correlation is $r=-0.8492$. When a least squares regression line is fitted, its equation is:\n\n$$\\text{Consumption} = 1.3599 - 0.0241\\times\\text{temperature}$$\n\nInterpret the slope of the least squares regression line in terms of the variables hot chocolate consumption and temperature.",
+   "answer": "For every $1^\\circ$C increase in average monthly temperature, the average hot chocolate consumption decreases by $0.0241$ litres per person.",
+   "images": [
+    "assets/img/std2-2024-hornsby-girls/q32.png"
+   ]
+  },
+  {
+   "ref": "Q32(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.9"
+   ],
+   "question": "A researcher assumes that there is a linear relationship between the temperature and hot chocolate consumption. Data was collected randomly in cities across Europe and the results were recorded in the scatterplot (average monthly hot chocolate consumption, in litres/person, against average monthly temperature, in $^\\circ$C).\n\nThe correlation is $r=-0.8492$. When a least squares regression line is fitted, its equation is:\n\n$$\\text{Consumption} = 1.3599 - 0.0241\\times\\text{temperature}$$\n\nUse the equation of the least squares regression line to predict the average monthly hot chocolate consumption, in litres per person, when the average monthly temperature is $-6^\\circ$C.",
+   "answer": "Consumption $= 1.3599-0.0241\\times(-6) = 1.3599+0.1446 = 1.5045$ litres per person.",
+   "images": [
+    "assets/img/std2-2024-hornsby-girls/q32.png"
+   ]
+  },
+  {
+   "ref": "Q32(e)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.9"
+   ],
+   "question": "A researcher assumes that there is a linear relationship between the temperature and hot chocolate consumption. Data was collected randomly in cities across Europe and the results were recorded in the scatterplot (average monthly hot chocolate consumption, in litres/person, against average monthly temperature, in $^\\circ$C).\n\nThe correlation is $r=-0.8492$. When a least squares regression line is fitted, its equation is:\n\n$$\\text{Consumption} = 1.3599 - 0.0241\\times\\text{temperature}$$\n\nThe regression line predicts a consumption of $1.5045$ litres per person when the temperature is $-6^\\circ$C. State whether this prediction is interpolation or extrapolation.",
+   "answer": "Extrapolation: the data in the scatterplot only cover temperatures from about $-5^\\circ$C to $23^\\circ$C, so $-6^\\circ$C is outside the range of the data.",
+   "images": [
+    "assets/img/std2-2024-hornsby-girls/q32.png"
+   ]
+  },
+  {
+   "ref": "Q33(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.5",
+    "12.3.1.4"
+   ],
+   "question": "Noah purchases a home and takes out a reducing-balance loan of \\$350 000 to be repaid over 25 years. The interest rate charged is $6\\%$ per annum, compounding monthly.\n\nThe table shows the present value interest factors for a loan of \\$1 for various interest rates ($r$ per period, as a decimal) and numbers of periods ($N$).\n\n| $N$ \\ $r$ | 0.002 | 0.003 | 0.004 | 0.005 | 0.006 |\n|---|---|---|---|---|---|\n| 100 | 90.5529 | 86.2830 | 82.2862 | 78.5426 | 75.0339 |\n| 150 | 129.4799 | 120.6474 | 112.6328 | 105.3500 | 98.7226 |\n| 200 | 164.7061 | 150.2317 | 137.4884 | 126.2406 | 116.2873 |\n| 250 | 196.5832 | 175.7009 | 157.8465 | 142.5203 | 129.3113 |\n| 300 | 225.4297 | 197.6274 | 174.5210 | 155.2069 | 138.9683 |\n| 350 | 251.5337 | 216.5039 | 188.1784 | 165.0933 | 146.1288 |\n\nHow much should the monthly payment be in order to repay the loan in equal monthly repayments? Give your answer to the nearest cent.",
+   "answer": "Monthly rate $= \\dfrac{6\\%}{12} = 0.005$; number of periods $N = 25\\times12 = 300$. The table factor is $155.2069$.\nRepayment $= \\dfrac{350\\,000}{155.2069} = \\$2255.05$."
+  },
+  {
+   "ref": "Q33(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.3.2"
+   ],
+   "question": "Noah purchases a home and takes out a reducing-balance loan of \\$350 000 to be repaid over 25 years. The interest rate charged is $6\\%$ per annum, compounding monthly.\n\nThe monthly repayment is \\$2255.05. The first month's interest charged is $A$ (opening balance \\$350 000, end balance \\$349 494.95).\n\nWhat is the value of $A$?",
+   "answer": "$A = 350\\,000\\times\\dfrac{0.06}{12} = \\$1750$ (check: $350\\,000+1750-2255.05 = 349\\,494.95$ ✓)."
+  },
+  {
+   "ref": "Q33(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.5"
+   ],
+   "question": "Noah purchases a home and takes out a reducing-balance loan of \\$350 000 to be repaid over 25 years. The interest rate charged is $6\\%$ per annum, compounding monthly.\n\nThe monthly repayment is \\$2255.05.\n\nHow much interest did Noah pay over the course of the 25 years?",
+   "answer": "Total repaid $= 2255.05\\times(25\\times12) = 2255.05\\times300 = \\$676\\,515$.\nInterest $= 676\\,515-350\\,000 = \\$326\\,515$."
+  },
+  {
+   "ref": "Q33(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.3.4",
+    "12.2.3.5"
+   ],
+   "question": "Noah purchases a home and takes out a reducing-balance loan of \\$350 000 to be repaid over 25 years. The interest rate charged is $6\\%$ per annum, compounding monthly.\n\nThe monthly repayment is \\$2255.05, and over the 25 years Noah would pay \\$676 515 in total.\n\nAfter 15 years, Noah decides to make a lump sum payment of \\$50 000 and continues to make the same monthly repayments. The rest of the loan was then repaid over a further 86 months.\n\nHow much interest did Noah save by making the lump sum payment?",
+   "answer": "Regular repayments $= (180+86)\\times2255.05 = 266\\times2255.05 = \\$599\\,843.30$.\nTotal paid $= 599\\,843.30+50\\,000 = \\$649\\,843.30$.\nInterest saved $= 676\\,515-649\\,843.30 = \\$26\\,671.70$."
+  },
+  {
+   "ref": "Q34(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.1",
+    "12.1.1.3"
+   ],
+   "question": "The income of a travel kit manufacturer is given by $I=7x$ (dollars) and their costs by $C=5x+1000$ (dollars), where $x$ represents the number of travel kits.\n\nDraw a sketch to represent the costs and income for producing travel kits.",
+   "answer": "Make a table of values, e.g. $x=0, 400, 800, 1200$: $I = 0, 2800, 5600, 8400$ and $C = 1000, 3000, 5000, 7000$.\nBoth are straight lines: income through the origin $(0,0)$ with gradient $7$; cost with $y$-intercept $1000$ and gradient $5$. They cross at $(500, 3500)$.",
+   "answer_images": [
+    "assets/img/std2-2024-hornsby-girls/q34-ans.png"
+   ]
+  },
+  {
+   "ref": "Q34(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.5"
+   ],
+   "question": "The income of a travel kit manufacturer is given by $I=7x$ (dollars) and their costs by $C=5x+1000$ (dollars), where $x$ represents the number of travel kits.\n\nUsing a graph, or otherwise, estimate how many travel kits are needed to break even.",
+   "answer": "The lines cross where $7x = 5x+1000$, so $x = 500$. About $500$ travel kits are needed to break even."
+  },
+  {
+   "ref": "Q34(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.5",
+    "11.4.1.1"
+   ],
+   "question": "The income of a travel kit manufacturer is $I=7x$ (dollars) and their cost is $C=5x+1000$ (dollars), where $x$ is the number of travel kits.\n\nDetermine the number of travel kits that need to be sold to break even if the total cost increases by $5\\%$.",
+   "answer": "New cost: $C = 1.05(5x+1000) = 5.25x+1050$.\nBreak-even when $I=C$: $7x = 5.25x+1050$, so $1.75x = 1050$ and $x = 600$ travel kits."
+  },
+  {
+   "ref": "Q35",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.10.3.4",
+    "12.10.3.3"
+   ],
+   "question": "The table gives the probability that a normally distributed random variable lies below some $z$-score.\n\n| $z$ | 0.00 | 0.01 | 0.02 | 0.03 | 0.04 | 0.05 | 0.06 | 0.07 | 0.08 | 0.09 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| 0.3 | 0.6179 | 0.6217 | 0.6255 | 0.6293 | 0.6331 | 0.6368 | 0.6406 | 0.6443 | 0.6480 | 0.6517 |\n| 0.4 | 0.6554 | 0.6591 | 0.6628 | 0.6664 | 0.6700 | 0.6736 | 0.6772 | 0.6808 | 0.6844 | 0.6879 |\n| 0.5 | 0.6915 | 0.6950 | 0.6985 | 0.7019 | 0.7054 | 0.7088 | 0.7123 | 0.7157 | 0.7190 | 0.7224 |\n| 0.6 | 0.7257 | 0.7291 | 0.7324 | 0.7357 | 0.7389 | 0.7422 | 0.7454 | 0.7486 | 0.7517 | 0.7549 |\n\nThe results of a university entrance test sat by Year 12 students are normally distributed with a mean of 35 and a standard deviation of 5. Students who score in the 67th percentile and above are offered a place at the university.\n\nWhat is the minimum mark students need to achieve in the entrance test in order to be offered a place at the university?",
+   "answer": "The 67th percentile means $P(Z<z) = 0.67$. From the table, $0.6700$ occurs at $z = 0.44$.\n$z=\\dfrac{x-\\mu}{\\sigma}$: $0.44 = \\dfrac{x-35}{5}$, so $x = 35+0.44\\times5 = 37.2$.\nThe minimum mark is $37.2$."
+  },
+  {
+   "ref": "Q36",
+   "kind": "written",
+   "marks": 5,
+   "difficulty": 5,
+   "dotpoints": [
+    "11.5.2.4",
+    "11.5.1.2"
+   ],
+   "question": "A magazine holder has only one slot to insert magazines, as shown. The width of the holder is 13 cm. Its two parallel vertical sides are 18 cm and 36 cm high, 0.5 m apart. The slanted top is the open part of the magazine holder.\n\nThe cost of making such a holder is based on the external surface area of the holder. If the cost of heavy duty coloured cardboard is \\$6.75 per square metre, calculate the cost of making 2550 of these magazine holders, correct to the nearest dollar.",
+   "answer": "Work in cm ($0.5$ m $=50$ cm). The external surface (open slanted top excluded) is made of:\n- two trapezoidal sides: $2\\times\\dfrac{50}{2}(36+18) = 2700\\ \\text{cm}^2$\n- tall back face: $36\\times13 = 468\\ \\text{cm}^2$\n- base: $50\\times13 = 650\\ \\text{cm}^2$\n- short front face: $18\\times13 = 234\\ \\text{cm}^2$\nTotal $= 4052\\ \\text{cm}^2 = 0.4052\\ \\text{m}^2$.\nCost of one $= 0.4052\\times6.75 = \\$2.74$ (\\$2.7351).\nCost of $2550 = 2550\\times2.7351 = \\$6974.5\\approx\\$6975$.",
+   "images": [
+    "assets/img/std2-2024-hornsby-girls/q36.png"
+   ]
+  }
+ ]
+}
