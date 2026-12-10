@@ -1,0 +1,834 @@
+{
+ "id": "std2-2024-merewether",
+ "course": "standard2",
+ "school": "Merewether",
+ "year": 2024,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5318",
+  "title": "Merewether 2024 w. sol"
+ },
+ "indexed": "2026-12-11",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q7",
+   "reason": "Not in 2024 syllabus: percentage error of a measurement."
+  },
+  {
+   "ref": "Q15",
+   "reason": "Not in 2024 syllabus: Pareto charts"
+  },
+  {
+   "ref": "Q35(c)",
+   "reason": "The printed area of triangle AOD (4.4 km²) contradicts the survey measurements (true area ≈ 0.91 km²), so the intended answer (8.5 km²) is unreliable."
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.8.3.3"
+   ],
+   "question": "A household appliance is given an efficiency star rating shown on the label.\n\nWhen star ratings of other brands are compared, what classification of data is being used?",
+   "options": [
+    "Continuous",
+    "Discrete",
+    "Ordinal",
+    "Nominal"
+   ],
+   "correct": "C",
+   "answer": "Star ratings are categories with a natural order (more stars = more efficient), so the data is categorical ordinal.",
+   "images": [
+    "assets/img/std2-2024-merewether/q1.png"
+   ]
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.8.4.6",
+    "11.8.5.3"
+   ],
+   "question": "Which of these graphs best represents positively skewed data with the smaller standard deviation?",
+   "options": [
+    "![Graph A](assets/img/std2-2024-merewether/q2a.png)",
+    "![Graph B](assets/img/std2-2024-merewether/q2b.png)",
+    "![Graph C](assets/img/std2-2024-merewether/q2c.png)",
+    "![Graph D](assets/img/std2-2024-merewether/q2d.png)"
+   ],
+   "correct": "C",
+   "answer": "Positively skewed data has its peak on the left and a long tail to the right (A and C). Of these, C is concentrated in a narrow peak, so it has the smaller spread (standard deviation)."
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.6.2.6",
+    "11.6.2.4"
+   ],
+   "question": "Taylah is flying from Sydney (UTC+10) to Dubai (UTC+4), at a time when Sydney is on daylight saving time and Dubai is not.\n\nShe flies out at 4:30 pm on 31 December, and the flight time is 14 hours.\n\nWhat is the local time in Dubai when she arrives?",
+   "options": [
+    "10:30 pm on 31 December",
+    "11:30 pm on 31 December",
+    "12:30 am on 1 January",
+    "1:30 am on 1 January"
+   ],
+   "correct": "B",
+   "answer": "With daylight saving Sydney is UTC+11, so Dubai is $11-4=7$ hours behind. Departure in Dubai time: 4:30 pm $-$ 7 h $=$ 9:30 am on 31 December. Add the 14-hour flight: 11:30 pm on 31 December."
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.9"
+   ],
+   "question": "Which equation correctly gives $Q$ as the subject of the formula $p=\\sqrt[3]{\\dfrac{5Q}{2}}$?",
+   "options": [
+    "$Q=\\dfrac{2p^3}{5}$",
+    "$Q=\\dfrac{4p^3}{5}$",
+    "$Q=\\dfrac{5p^3}{4}$",
+    "$Q=\\dfrac{8p^3}{125}$"
+   ],
+   "correct": "A",
+   "answer": "Cube both sides: $p^3=\\dfrac{5Q}{2}$, so $Q=\\dfrac{2p^3}{5}$."
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.10.2.5"
+   ],
+   "question": "In a normally distributed set of scores, the mean is 72 and the standard deviation is 6. Approximately what percentage of the scores will lie between 60 and 84?",
+   "options": [
+    "$34\\%$",
+    "$68\\%$",
+    "$95\\%$",
+    "$99.7\\%$"
+   ],
+   "correct": "C",
+   "answer": "$60=72-2\\times6$ and $84=72+2\\times6$, so the range is $z=-2$ to $z=2$, which contains about $95\\%$ of scores."
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.9.1.6",
+    "12.9.1.7"
+   ],
+   "question": "The partially completed probability tree shows the voting intentions of shareholders in an election for President and Vice-President of a large corporation.\n\nBased on this survey, what is the probability that Ali is elected President, with either Britt or Connor as Vice-President?",
+   "options": [
+    "0.21",
+    "0.24",
+    "0.45",
+    "0.55"
+   ],
+   "correct": "C",
+   "answer": "$P(\\text{Ali})=1-0.4=0.6$. On Ali's branches, $P(\\text{Britt})=1-0.25-0.35=0.4$. So $P=0.6\\times0.35+0.6\\times0.4=0.21+0.24=0.45$.",
+   "images": [
+    "assets/img/std2-2024-merewether/q6.png"
+   ]
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.1.3"
+   ],
+   "question": "Water is being emptied from a reservoir and pumped through a series of 7 pipes to an empty tank, shown in the network below. The capacities (L/min) are shown for each pipe.\n\nBased on the flow rates through the pipes, what volume of water (litres) would be in the tank 2 minutes after the water began flowing?",
+   "options": [
+    "200 litres",
+    "220 litres",
+    "300 litres",
+    "700 litres"
+   ],
+   "correct": "B",
+   "answer": "All water must leave the reservoir through the three pipes of capacity $35$, $40$ and $35$, and each of these feeds pipes of larger capacity, so the maximum flow is $35+40+35=110$ L/min. In 2 minutes: $2\\times110=220$ L.",
+   "images": [
+    "assets/img/std2-2024-merewether/q8.png"
+   ]
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.8.2.4",
+    "12.8.2.6"
+   ],
+   "question": "Jackson collected data on the ages of participants at a trivia night and their scores. The results are shown in the scatterplot below, along with a line of best fit.\n\nWhich could be the value of Pearson's correlation coefficient for this data?",
+   "options": [
+    "$-0.9$",
+    "$-0.1$",
+    "$0.1$",
+    "$0.9$"
+   ],
+   "correct": "D",
+   "answer": "The points lie close to an increasing line, so there is a strong positive linear association: $r\\approx0.9$.",
+   "images": [
+    "assets/img/std2-2024-merewether/q9.png"
+   ]
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.4.2",
+    "12.1.4.1"
+   ],
+   "question": "It is known that a quantity $m$ varies inversely with the square of a second quantity $v$. Which of these graphs could represent the relation between $m$ and $v$?",
+   "options": [
+    "![Graph A](assets/img/std2-2024-merewether/q10a.png)",
+    "![Graph B](assets/img/std2-2024-merewether/q10b.png)",
+    "![Graph C](assets/img/std2-2024-merewether/q10c.png)",
+    "![Graph D](assets/img/std2-2024-merewether/q10d.png)"
+   ],
+   "correct": "A",
+   "answer": "$m=\\dfrac{k}{v^2}$: as $v$ increases, $m$ decreases towards $0$ without reaching it, and as $v\\to0$, $m$ becomes very large. Only graph A has this shape."
+  },
+  {
+   "ref": "Q11",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.6",
+    "11.5.2.5"
+   ],
+   "question": "An Olympic swimming pool is 50 m long and 25 m wide and gradually increases in depth as shown in the cross-section below (depths 0.9 m, 1.5 m and 2.5 m, taken 25 m apart).\n\nBy first using two applications of the trapezoidal rule to find the area of the cross-section, find the volume of the pool in cubic metres.",
+   "options": [
+    "$2000\\text{ m}^3$",
+    "$2125\\text{ m}^3$",
+    "$4000\\text{ m}^3$",
+    "$4250\\text{ m}^3$"
+   ],
+   "correct": "A",
+   "answer": "$A\\approx\\dfrac{25}{2}(0.9+1.5)+\\dfrac{25}{2}(1.5+2.5)=30+50=80\\text{ m}^2$. $V=80\\times25=2000\\text{ m}^3$.",
+   "images": [
+    "assets/img/std2-2024-merewether/q11.png"
+   ]
+  },
+  {
+   "ref": "Q12",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.8.8.2"
+   ],
+   "question": "A test had the following five-number summary: $\\{20, 55, 61, 65, 73\\}$.\n\nDeclan, Mia and Ross scored the results below on the test.\n\n| Student | Mark |\n|---|---|\n| Declan | 69 |\n| Mia | 73 |\n| Ross | 30 |\n\nWhich of these results would be considered outliers on the test?",
+   "options": [
+    "Only Mia's result is an outlier.",
+    "Only Ross's result is an outlier.",
+    "Mia's and Ross's results are both outliers.",
+    "All three results are outliers."
+   ],
+   "correct": "B",
+   "answer": "$IQR=65-55=10$. Lower fence $=55-1.5\\times10=40$; upper fence $=65+15=80$. Only Ross's $30<40$ is an outlier."
+  },
+  {
+   "ref": "Q13",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.5"
+   ],
+   "question": "The number of beads in two jars $A$ and $B$ are in the ratio $5:8$. When 5 beads are added to jar $A$, the new ratio of beads in the jars is $5:6$. How many beads were initially in jar $A$?",
+   "options": [
+    "14",
+    "15",
+    "20",
+    "30"
+   ],
+   "correct": "B",
+   "answer": "Let the jars hold $5b$ and $8b$ beads. $\\dfrac{5b+5}{8b}=\\dfrac56 \\Rightarrow 30b+30=40b \\Rightarrow b=3$. Jar $A$ initially had $5\\times3=15$ beads. (Check: $20:24=5:6$.)"
+  },
+  {
+   "ref": "Q14",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.6"
+   ],
+   "question": "Lachlan is concerned about the lizard population in the local community. He collects 170 lizards and tags them. A couple of months later he collects 32 lizards and finds 10 of them are tagged. What is his estimate of the lizard population using the capture–recapture method?",
+   "options": [
+    "53",
+    "524",
+    "536",
+    "544"
+   ],
+   "correct": "D",
+   "answer": "$\\dfrac{170}{P}=\\dfrac{10}{32} \\Rightarrow P=\\dfrac{170\\times32}{10}=544$."
+  },
+  {
+   "ref": "Q16(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.1.10"
+   ],
+   "question": "Solve $\\sqrt{x-7}=9$.",
+   "answer": "Square both sides: $x-7=81$, so $x=88$."
+  },
+  {
+   "ref": "Q16(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.10"
+   ],
+   "question": "Solve $2y-5=\\dfrac{y}{2}$.",
+   "answer": "Multiply by 2: $4y-10=y \\Rightarrow 3y=10 \\Rightarrow y=\\dfrac{10}{3}$."
+  },
+  {
+   "ref": "Q17",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.12"
+   ],
+   "question": "The share price of a company is \\$16.25. The predicted dividend yield is $2.2\\%$. What would be the dividend (per share)?",
+   "answer": "Dividend yield $=\\dfrac{\\text{dividend}}{\\text{share price}}$, so dividend $=0.022\\times16.25=\\$0.3575\\approx\\$0.36$ per share."
+  },
+  {
+   "ref": "Q18(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.1.4",
+    "12.6.1.1"
+   ],
+   "question": "Consider the flow network shown below (capacities on each directed edge).\n\nIdentify the minimum cut of the network (state which edges it crosses).",
+   "answer": "Label the vertices: $P$ (top left, reached by the 18 from the source), $Q$ (top right), $R$ (bottom middle), $S$ (bottom right) and $T$ (bottom left). Edges: source$\\to P$ 18, source$\\to R$ 9, source$\\to T$ 7, $T\\to R$ 6, $P\\to R$ 7, $P\\to Q$ 5, $P\\to S$ 18, $R\\to S$ 15, $S\\to Q$ 15, $Q\\to$sink 22, $S\\to$sink 11.\n\nThe minimum cut separates $\\{Q,\\text{sink}\\}$ from the rest, cutting $P\\to Q$ (5), $S\\to Q$ (15) and $S\\to$sink (11).",
+   "images": [
+    "assets/img/std2-2024-merewether/q18.png"
+   ]
+  },
+  {
+   "ref": "Q18(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.1.4"
+   ],
+   "question": "Consider the flow network shown below (capacities on each directed edge).\n\nCalculate the capacity of the minimum cut.",
+   "answer": "Label the vertices: $P$ (top left, reached by the 18 from the source), $Q$ (top right), $R$ (bottom middle), $S$ (bottom right) and $T$ (bottom left). Edges: source$\\to P$ 18, source$\\to R$ 9, source$\\to T$ 7, $T\\to R$ 6, $P\\to R$ 7, $P\\to Q$ 5, $P\\to S$ 18, $R\\to S$ 15, $S\\to Q$ 15, $Q\\to$sink 22, $S\\to$sink 11.\n\nThe minimum cut separates $\\{Q,\\text{sink}\\}$ from the rest, cutting $P\\to Q$ (5), $S\\to Q$ (15) and $S\\to$sink (11).\n\nMinimum cut $=5+15+11=31$.\n\nCheck: the flow $P\\to Q$ 5, $P\\to S$ 13, $R\\to S$ 15 (fed by source$\\to R$ 9 and $T\\to R$ 6), $S\\to Q$ 15, $S\\to$sink 11, $Q\\to$sink 20 is a valid flow of 31, so the maximum flow equals the minimum cut, $31$.",
+   "images": [
+    "assets/img/std2-2024-merewether/q18.png"
+   ]
+  },
+  {
+   "ref": "Q19",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.5"
+   ],
+   "question": "Isla's phone has a camera which takes photographs with an aspect ratio of $9:16$ (the ratio of the width to the length). She prints one such photograph, keeping the same aspect ratio, so that the width is 7.2 cm.\n\nWhat is the area of the printed photograph?",
+   "answer": "$9$ parts $=7.2$ cm, so $1$ part $=0.8$ cm and the length $=16\\times0.8=12.8$ cm. Area $=7.2\\times12.8=92.16\\text{ cm}^2$."
+  },
+  {
+   "ref": "Q20",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.1"
+   ],
+   "question": "The circle centred at $O$ has radius 4 cm. The area of the sector $AOB$ is $10\\text{ cm}^2$.\n\nFind the length of the arc $AB$, correct to 1 decimal place.",
+   "answer": "$A=\\dfrac{\\theta}{360}\\pi r^2 \\Rightarrow 10=\\dfrac{\\theta}{360}\\times16\\pi \\Rightarrow \\theta=\\dfrac{3600}{16\\pi}=71.62\\ldots^\\circ$.\n\n$l=\\dfrac{\\theta}{360}\\times2\\pi r=\\dfrac{71.62\\ldots}{360}\\times8\\pi=5.0$ cm.",
+   "images": [
+    "assets/img/std2-2024-merewether/q20.png"
+   ]
+  },
+  {
+   "ref": "Q21",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.10",
+    "12.5.2.9"
+   ],
+   "question": "The energy consumption of a computer in standby mode is 19 watts. The cost of electricity is 28 cents per kWh. How much will the school save by switching off 80 computers during 2 weeks of school holidays? (Assume the computers would otherwise be on standby 24 hours a day.)",
+   "answer": "Energy $=80\\times19\\text{ W}\\times(24\\times14)\\text{ h}=510\\,720$ Wh $=510.72$ kWh.\n\nSaving $=510.72\\times\\$0.28=\\$143.00$."
+  },
+  {
+   "ref": "Q22",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.4",
+    "11.5.2.2"
+   ],
+   "question": "A cabin has a roof in the shape of a rectangular pyramid, as shown below. $AF=7.2$ m, $FG=3.2$ m, $DE=4.7$ m and the vertical height $DC=3.0$ m.\n\nFind the length of $DB$ and calculate the total surface area of the roof (the four sloping faces).",
+   "answer": "$CB$ is half of $FG$: $1.6$ m. $DB^2=1.6^2+3^2=11.56$, so $DB=3.4$ m.\n\nThe two large triangular faces have base $7.2$ and slant height $DB=3.4$; the two small faces have base $3.2$ and slant height $DE=4.7$.\n\n$SA=2\\left(\\tfrac12\\times7.2\\times3.4\\right)+2\\left(\\tfrac12\\times3.2\\times4.7\\right)=24.48+15.04=39.52\\text{ m}^2$.",
+   "images": [
+    "assets/img/std2-2024-merewether/q22.png"
+   ]
+  },
+  {
+   "ref": "Q23(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.1.4"
+   ],
+   "question": "There are six accommodation buildings on a university campus, which are connected by paths. The table shows the length of each path in metres (– means no direct path).\n\n| Building | Archer | Bowen | Clarke | Dyson | Everly | Field |\n|---|---|---|---|---|---|---|\n| Archer | | 350 | – | 400 | – | 380 |\n| Bowen | 350 | | 300 | – | – | 120 |\n| Clarke | – | 300 | | – | 200 | 220 |\n| Dyson | 400 | – | – | | 110 | – |\n| Everly | – | – | 200 | 110 | | 180 |\n| Field | 380 | 120 | 220 | – | 180 | |\n\nDraw a weighted network diagram to represent the information in the table (use vertices $A$, $B$, $C$, $D$, $E$, $F$).",
+   "answer": "Join each pair of buildings that has a path, labelling the edge with its length: $AB$ 350, $AD$ 400, $AF$ 380, $BC$ 300, $BF$ 120, $CE$ 200, $CF$ 220, $DE$ 110, $EF$ 180.",
+   "answer_images": [
+    "assets/img/std2-2024-merewether/q23a-ans.png"
+   ]
+  },
+  {
+   "ref": "Q23(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.2.2",
+    "11.7.2.3"
+   ],
+   "question": "There are six accommodation buildings on a university campus, which are connected by paths. The table shows the length of each path in metres (– means no direct path).\n\n| Building | Archer | Bowen | Clarke | Dyson | Everly | Field |\n|---|---|---|---|---|---|---|\n| Archer | | 350 | – | 400 | – | 380 |\n| Bowen | 350 | | 300 | – | – | 120 |\n| Clarke | – | 300 | | – | 200 | 220 |\n| Dyson | 400 | – | – | | 110 | – |\n| Everly | – | – | 200 | 110 | | 180 |\n| Field | 380 | 120 | 220 | – | 180 | |\n\nThe university wants to pave some of the paths so that it is possible to move between all the buildings on paved paths, at a minimum cost. Draw the minimum spanning tree that accomplishes this.",
+   "answer": "Kruskal's algorithm (shortest edges first, skipping any that form a circuit): $D$–$E$ 110, $B$–$F$ 120, $E$–$F$ 180, $C$–$E$ 200, ($C$–$F$ 220 forms a circuit – skip), ($B$–$C$ 300 – skip), $A$–$B$ 350. All six buildings are now connected.",
+   "answer_images": [
+    "assets/img/std2-2024-merewether/q23b-ans.png"
+   ]
+  },
+  {
+   "ref": "Q23(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.2.3"
+   ],
+   "question": "There are six accommodation buildings on a university campus, which are connected by paths. The table shows the length of each path in metres (– means no direct path).\n\n| Building | Archer | Bowen | Clarke | Dyson | Everly | Field |\n|---|---|---|---|---|---|---|\n| Archer | | 350 | – | 400 | – | 380 |\n| Bowen | 350 | | 300 | – | – | 120 |\n| Clarke | – | 300 | | – | 200 | 220 |\n| Dyson | 400 | – | – | | 110 | – |\n| Everly | – | – | 200 | 110 | | 180 |\n| Field | 380 | 120 | 220 | – | 180 | |\n\nThe university wants to pave some of the paths so that it is possible to move between all the buildings on paved paths, at a minimum cost. What length of paving is required?",
+   "answer": "Kruskal's algorithm (shortest edges first, skipping any that form a circuit): $D$–$E$ 110, $B$–$F$ 120, $E$–$F$ 180, $C$–$E$ 200, ($C$–$F$ 220 forms a circuit – skip), ($B$–$C$ 300 – skip), $A$–$B$ 350. All six buildings are now connected.\n\nLength of paving $=110+120+180+200+350=960$ m."
+  },
+  {
+   "ref": "Q24(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.4",
+    "12.4.1.10"
+   ],
+   "question": "A hiking group walks from point $A$ on a bearing of $058^\\circ$ for 21 km to point $B$. They then walk south until they reach a campsite, $C$, that is 18.5 km from $A$. $\\angle BCA$ is an obtuse angle with size $\\theta$.\n\nCalculate the size of angle $\\theta$.",
+   "answer": "Since $BC$ points due south, $\\angle ABC=58^\\circ$ (alternate angles with the north line at $A$).\n\nSine rule: $\\dfrac{\\sin\\theta}{21}=\\dfrac{\\sin58^\\circ}{18.5} \\Rightarrow \\sin\\theta=\\dfrac{21\\sin58^\\circ}{18.5}=0.9627\\ldots$\n\nThe acute solution is $74^\\circ17'$; since $\\theta$ is obtuse, $\\theta=180^\\circ-74^\\circ17'=105^\\circ43'$.",
+   "images": [
+    "assets/img/std2-2024-merewether/q24.png"
+   ]
+  },
+  {
+   "ref": "Q24(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.10",
+    "12.4.1.1"
+   ],
+   "question": "A hiking group walks from point $A$ on a bearing of $058^\\circ$ for 21 km to point $B$. They then walk south until they reach a campsite, $C$, that is 18.5 km from $A$. $\\angle BCA$ is an obtuse angle with size $\\theta$.\n\nThe obtuse angle $\\theta=\\angle BCA\\approx105^\\circ43'$. The hiking group continues to walk due south from $C$ in search of a waterfall, $W$. The waterfall is due east of point $A$. What is the distance, to the nearest metre, from the campsite, $C$, to the waterfall, $W$?",
+   "answer": "Triangle $ACW$ is right-angled at $W$, with $\\angle ACW=180^\\circ-\\theta=74^\\circ17'$ (angles on a straight line).\n\n$CW=18.5\\cos74^\\circ17'=5.0089\\ldots$ km $\\approx5009$ m.",
+   "images": [
+    "assets/img/std2-2024-merewether/q24.png"
+   ]
+  },
+  {
+   "ref": "Q25(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.4.5"
+   ],
+   "question": "Lara owns a credit card that has no annual fees and charges $18.4\\%$ p.a. interest on all purchases. The interest is charged from the day of purchase, including the day of purchase.\n\nShow that the daily interest rate is $0.0504\\%$.",
+   "answer": "Daily rate $=\\dfrac{18.4\\%}{365}=0.05041\\ldots\\%\\approx0.0504\\%$."
+  },
+  {
+   "ref": "Q25(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.4.5"
+   ],
+   "question": "Lara owns a credit card that has no annual fees and charges $18.4\\%$ p.a. interest on all purchases. The interest is charged from the day of purchase, including the day of purchase.\n\nThe daily interest rate is $0.0504\\%$. On 29 June, Lara bought a TV for \\$899 using her credit card. Lara paid her credit card account on 10 July. What was the total amount she paid for the TV, including interest? Answer correct to the nearest cent.",
+   "answer": "Days charged (including the day of purchase): 29 and 30 June ($2$ days) plus 1–10 July ($10$ days) $=12$ days.\n\nInterest compounding daily: $899\\times(1.000504)^{12}=\\$904.45$.\n\n**Note:** the school's answer, \\$904.44, uses simple interest ($899\\times0.000504\\times12=\\$5.44$). Credit card interest compounds daily, which gives \\$904.45; either method gives about \\$904.4."
+  },
+  {
+   "ref": "Q26(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.1.1",
+    "12.1.1.5"
+   ],
+   "question": "A wholesaler sells a device for \\$30 each, so the income is $I=30N$ for $N$ devices (graphed below). Each day their fixed costs (wages, rent etc.) are \\$300 and each device costs them \\$10, so the cost of selling $N$ devices in a day is $C=10N+300$.\n\nWhat is the cost when 20 devices are sold in a day?",
+   "answer": "$C=10\\times20+300=\\$500$."
+  },
+  {
+   "ref": "Q26(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.1",
+    "11.2.1.4"
+   ],
+   "question": "A wholesaler sells a device for \\$30 each, so the income is $I=30N$ for $N$ devices (graphed below). Each day their fixed costs (wages, rent etc.) are \\$300 and each device costs them \\$10, so the cost of selling $N$ devices in a day is $C=10N+300$.\n\nDraw the line representing the equation $C=10N+300$ on the same axes as $I=30N$.",
+   "answer": "The line starts at $(0,300)$ and passes through $(20,500)$ and $(40,700)$; it meets $I=30N$ at $(15,450)$.",
+   "images": [
+    "assets/img/std2-2024-merewether/q26.png"
+   ],
+   "answer_images": [
+    "assets/img/std2-2024-merewether/q26b-ans.png"
+   ]
+  },
+  {
+   "ref": "Q26(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.5"
+   ],
+   "question": "A wholesaler sells a device for \\$30 each, so the income is $I=30N$ for $N$ devices (graphed below). Each day their fixed costs (wages, rent etc.) are \\$300 and each device costs them \\$10, so the cost of selling $N$ devices in a day is $C=10N+300$.\n\nHow many devices would they need to sell in a day to break even?",
+   "answer": "Break even when $30N=10N+300 \\Rightarrow 20N=300 \\Rightarrow N=15$ devices (the intersection of the graphs)."
+  },
+  {
+   "ref": "Q26(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.5"
+   ],
+   "question": "A wholesaler sells a device for \\$30 each, so the income is $I=30N$ for $N$ devices (graphed below). Each day their fixed costs (wages, rent etc.) are \\$300 and each device costs them \\$10, so the cost of selling $N$ devices in a day is $C=10N+300$.\n\nIf the wholesaler sells 30 devices, determine whether a profit or loss will occur. Justify your answer with calculations.",
+   "answer": "$I=30\\times30=\\$900$, $C=10\\times30+300=\\$600$. Profit $=900-600=\\$300$, so a profit occurs."
+  },
+  {
+   "ref": "Q27(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.2.2",
+    "11.3.2.4",
+    "11.3.2.1"
+   ],
+   "question": "James is paid a yearly salary of \\$80 500 and has allowable deductions of \\$3025. The table below shows the rates of income tax.\n\n| Taxable income | Tax on this income |\n|---|---|\n| \\$0 – \\$18 200 | Nil |\n| \\$18 201 – \\$45 000 | 19 cents for each \\$1 over \\$18 200 |\n| \\$45 001 – \\$120 000 | \\$5092 plus 32.5 cents for each \\$1 over \\$45 000 |\n| \\$120 001 – \\$180 000 | \\$29 467 plus 37 cents for each \\$1 over \\$120 000 |\n| \\$180 001 and over | \\$51 667 plus 45 cents for each \\$1 over \\$180 000 |\n\nCalculate James' total tax payable for the financial year, including the $2\\%$ Medicare levy.",
+   "answer": "Taxable income $=80\\,500-3025=\\$77\\,475$.\n\nTax $=5092+0.325\\times(77\\,475-45\\,000)=5092+10\\,554.375=\\$15\\,646.38$.\n\nMedicare levy $=0.02\\times77\\,475=\\$1549.50$.\n\nTotal tax payable $=15\\,646.375+1549.50=\\$17\\,195.88$."
+  },
+  {
+   "ref": "Q27(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.2.6",
+    "11.3.2.3"
+   ],
+   "question": "James is paid a yearly salary of \\$80 500 and has allowable deductions of \\$3025. The table below shows the rates of income tax.\n\n| Taxable income | Tax on this income |\n|---|---|\n| \\$0 – \\$18 200 | Nil |\n| \\$18 201 – \\$45 000 | 19 cents for each \\$1 over \\$18 200 |\n| \\$45 001 – \\$120 000 | \\$5092 plus 32.5 cents for each \\$1 over \\$45 000 |\n| \\$120 001 – \\$180 000 | \\$29 467 plus 37 cents for each \\$1 over \\$120 000 |\n| \\$180 001 and over | \\$51 667 plus 45 cents for each \\$1 over \\$180 000 |\n\nJames' total tax payable for the year (including the Medicare levy) is \\$17 195.88. He received a tax refund of \\$780 at the end of the financial year. Calculate the amount of Pay As You Go (PAYG) tax that James paid each week.",
+   "answer": "A refund means he paid \\$780 more than he owed: PAYG paid $=17\\,195.88+780=\\$17\\,975.88$ for the year. Per week: $17\\,975.88\\div52=\\$345.69$."
+  },
+  {
+   "ref": "Q28",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.1.4"
+   ],
+   "question": "Mary arrives at a party at 8:00 pm and wants to ensure her Blood Alcohol Content ($BAC$) is lower than $0.05$ by 11:00 pm when it concludes.\n\nIf Mary weighs 52 kg, what is the maximum number of full standard alcoholic drinks ($N$) she can consume over the time $H$ (hours) she is at the party?\n\nUse the formula $BAC=\\dfrac{10N-7.5H}{5.5M}$, where $M$ is mass (kg).",
+   "answer": "$H=3$ hours. Need $\\dfrac{10N-7.5\\times3}{5.5\\times52}<0.05$.\n\n$10N-22.5<0.05\\times286=14.3 \\Rightarrow 10N<36.8 \\Rightarrow N<3.68$.\n\nSo she can have at most **3** full standard drinks."
+  },
+  {
+   "ref": "Q29",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.2.2"
+   ],
+   "question": "Tom and Mike both purchase vehicles on the same day. Tom buys an SUV for \\$30 500, and Mike buys a motorbike for \\$27 450. Both vehicles are depreciated using the declining-balance method. The SUV depreciates at $12.5\\%$ per annum and the motorbike depreciates at $0.8\\%$ per month.\n\nWhat is the difference in the value of the vehicles exactly three years after their purchase?",
+   "answer": "SUV: $S=30\\,500(1-0.125)^3=\\$20\\,432.62$.\n\nMotorbike ($36$ months): $S=27\\,450(1-0.008)^{36}=\\$20\\,557.13$.\n\nDifference $=20\\,557.13-20\\,432.62=\\$124.51$ (the motorbike is worth more)."
+  },
+  {
+   "ref": "Q30(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.5"
+   ],
+   "question": "An antique book was worth \\$2450 on 31 January 2016 and it appreciated in value at $6\\%$ per annum compounding annually. What is its value on 31 January 2024?",
+   "answer": "$8$ years: $FV=2450(1.06)^8=\\$3904.93$."
+  },
+  {
+   "ref": "Q30(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.1.5",
+    "12.2.1.4"
+   ],
+   "question": "A book was bought for \\$5650.00, and some years later had increased in value by \\$2140.46. Given that it appreciated at $5.5\\%$ per annum compounding annually, determine how many years it took to do this.",
+   "answer": "Final value $=5650+2140.46=\\$7790.46$, so $7790.46=5650(1.055)^n$.\n\nTrial: $5650(1.055)^5=\\$7384.32$, $5650(1.055)^6=\\$7790.46$. So it took **6 years**."
+  },
+  {
+   "ref": "Q31(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.1",
+    "12.8.2.2"
+   ],
+   "question": "The table shows a student's score ($x$) on a game console and their pulse rate ($y$).\n\n| Score ($x$) | 5 | 10 | 18 | 20 | 30 | 43 | 50 | 58 | 60 | 65 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Pulse rate ($y$) | 97 | 90 | 85 | 77 | 75 | 64 | 70 | 64 | 60 | 55 |\n\nDraw a scatterplot of the data and a line of best fit (by eye).",
+   "answer": "Plot the ten points with score on the horizontal axis and pulse rate on the vertical axis, then rule a line through the middle of the points with about equal numbers above and below it (a strong negative trend).",
+   "answer_images": [
+    "assets/img/std2-2024-merewether/q31a-ans.png"
+   ]
+  },
+  {
+   "ref": "Q31(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.8.2.5"
+   ],
+   "question": "The table shows a student's score ($x$) on a game console and their pulse rate ($y$).\n\n| Score ($x$) | 5 | 10 | 18 | 20 | 30 | 43 | 50 | 58 | 60 | 65 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Pulse rate ($y$) | 97 | 90 | 85 | 77 | 75 | 64 | 70 | 64 | 60 | 55 |\n\nA line of best fit drawn by eye passes through approximately $(10, 90)$ and $(60, 60)$. Write an equation for this line of best fit.",
+   "answer": "Gradient $m=\\dfrac{60-90}{60-10}=-\\dfrac{3}{5}$. Using $(10,90)$: $90=-\\dfrac35(10)+b \\Rightarrow b=96$. So $y=-\\dfrac35x+96$ (equations from other reasonable lines by eye are also acceptable)."
+  },
+  {
+   "ref": "Q31(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.6"
+   ],
+   "question": "The table shows a student's score ($x$) on a game console and their pulse rate ($y$).\n\n| Score ($x$) | 5 | 10 | 18 | 20 | 30 | 43 | 50 | 58 | 60 | 65 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Pulse rate ($y$) | 97 | 90 | 85 | 77 | 75 | 64 | 70 | 64 | 60 | 55 |\n\nCalculate Pearson's correlation coefficient. Answer correct to 2 decimal places.",
+   "answer": "Using the calculator in statistics (linear regression) mode: $r=-0.9593\\ldots\\approx-0.96$."
+  },
+  {
+   "ref": "Q31(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.7"
+   ],
+   "question": "The table shows a student's score ($x$) on a game console and their pulse rate ($y$).\n\n| Score ($x$) | 5 | 10 | 18 | 20 | 30 | 43 | 50 | 58 | 60 | 65 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Pulse rate ($y$) | 97 | 90 | 85 | 77 | 75 | 64 | 70 | 64 | 60 | 55 |\n\nWrite the equation of the least-squares regression line.",
+   "answer": "Calculator: $A=95.04$, $B=-0.5943$, so $y=95.04-0.594x$ (i.e. $y=-0.594x+95.04$)."
+  },
+  {
+   "ref": "Q32(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.1.4"
+   ],
+   "question": "Tables of future value and present value interest factors for an annuity of \\$1 are shown below.\n\n**Future value interest factors for an annuity of \\$1**\n\n| Periods | 1% | 2% | 3% | 4% | 5% | 6% | 7% | 8% |\n|---|---|---|---|---|---|---|---|---|\n| 5 | 5.101 | 5.204 | 5.309 | 5.416 | 5.526 | 5.637 | 5.751 | 5.867 |\n| 10 | 10.462 | 10.950 | 11.464 | 12.006 | 12.578 | 13.181 | 13.816 | 14.487 |\n| 20 | 22.019 | 24.297 | 26.870 | 29.778 | 33.066 | 36.786 | 40.995 | 45.762 |\n| 30 | 34.785 | 40.568 | 47.575 | 56.085 | 66.439 | 79.058 | 94.461 | 113.283 |\n| 40 | 48.886 | 60.402 | 75.401 | 95.026 | 120.800 | 154.762 | 199.635 | 259.057 |\n| 50 | 64.463 | 84.579 | 112.797 | 152.667 | 209.348 | 290.336 | 406.529 | 573.770 |\n\n**Present value interest factors for an annuity of \\$1**\n\n| Periods | 1% | 2% | 3% | 4% | 5% | 6% | 7% | 8% |\n|---|---|---|---|---|---|---|---|---|\n| 5 | 4.853 | 4.713 | 4.580 | 4.452 | 4.329 | 4.212 | 4.100 | 3.993 |\n| 10 | 9.471 | 8.983 | 8.530 | 8.111 | 7.722 | 7.360 | 7.024 | 6.710 |\n| 20 | 18.046 | 16.351 | 14.877 | 13.590 | 12.462 | 11.470 | 10.594 | 9.818 |\n| 30 | 25.808 | 22.396 | 19.600 | 17.292 | 15.372 | 13.765 | 12.409 | 11.258 |\n| 40 | 32.835 | 27.355 | 23.115 | 19.793 | 17.159 | 15.046 | 13.332 | 11.925 |\n| 50 | 39.196 | 31.424 | 25.730 | 21.482 | 18.256 | 15.762 | 13.801 | 12.233 |\n\nKara plans to deposit \\$5000 at the end of each year into an annuity paying $8.0\\%$ p.a. compounding annually. What is the value of her investment after 10 years?",
+   "answer": "FV factor (8%, 10 periods) $=14.487$. $FV=5000\\times14.487=\\$72\\,435$."
+  },
+  {
+   "ref": "Q32(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.1.5",
+    "12.2.1.4"
+   ],
+   "question": "Tables of future value and present value interest factors for an annuity of \\$1 are shown below.\n\n**Future value interest factors for an annuity of \\$1**\n\n| Periods | 1% | 2% | 3% | 4% | 5% | 6% | 7% | 8% |\n|---|---|---|---|---|---|---|---|---|\n| 5 | 5.101 | 5.204 | 5.309 | 5.416 | 5.526 | 5.637 | 5.751 | 5.867 |\n| 10 | 10.462 | 10.950 | 11.464 | 12.006 | 12.578 | 13.181 | 13.816 | 14.487 |\n| 20 | 22.019 | 24.297 | 26.870 | 29.778 | 33.066 | 36.786 | 40.995 | 45.762 |\n| 30 | 34.785 | 40.568 | 47.575 | 56.085 | 66.439 | 79.058 | 94.461 | 113.283 |\n| 40 | 48.886 | 60.402 | 75.401 | 95.026 | 120.800 | 154.762 | 199.635 | 259.057 |\n| 50 | 64.463 | 84.579 | 112.797 | 152.667 | 209.348 | 290.336 | 406.529 | 573.770 |\n\n**Present value interest factors for an annuity of \\$1**\n\n| Periods | 1% | 2% | 3% | 4% | 5% | 6% | 7% | 8% |\n|---|---|---|---|---|---|---|---|---|\n| 5 | 4.853 | 4.713 | 4.580 | 4.452 | 4.329 | 4.212 | 4.100 | 3.993 |\n| 10 | 9.471 | 8.983 | 8.530 | 8.111 | 7.722 | 7.360 | 7.024 | 6.710 |\n| 20 | 18.046 | 16.351 | 14.877 | 13.590 | 12.462 | 11.470 | 10.594 | 9.818 |\n| 30 | 25.808 | 22.396 | 19.600 | 17.292 | 15.372 | 13.765 | 12.409 | 11.258 |\n| 40 | 32.835 | 27.355 | 23.115 | 19.793 | 17.159 | 15.046 | 13.332 | 11.925 |\n| 50 | 39.196 | 31.424 | 25.730 | 21.482 | 18.256 | 15.762 | 13.801 | 12.233 |\n\nWhat single amount could Kara invest now at $8.0\\%$ p.a. compounding annually, to achieve an amount of \\$72 435 after 10 years?",
+   "answer": "$72\\,435=PV(1.08)^{10} \\Rightarrow PV=\\dfrac{72\\,435}{1.08^{10}}=\\$33\\,551$ (to the nearest dollar).\n\nEquivalently, using the present value table: $PV=5000\\times6.710=\\$33\\,550$ (the small difference is from rounding in the table)."
+  },
+  {
+   "ref": "Q33(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.4.4",
+    "12.1.4.5"
+   ],
+   "question": "The weights ($W$), in kilograms, needed to keep a beam horizontal are related to their distances ($d$) in metres from the centre pivot of the beam: $W$ varies inversely with $d$. The diagram shows a beam with weights attached at distances of 2.25 m and 1.5 m from the centre pivot. The weight at 1.5 m is 5 kg.\n\nBy writing an equation relating $W$ and $d$, find the size of the weight at 2.25 m from the pivot needed to balance the beam.",
+   "answer": "$W=\\dfrac{k}{d}$. With $W=5$, $d=1.5$: $k=5\\times1.5=7.5$, so $W=\\dfrac{7.5}{d}$.\n\nAt $d=2.25$: $W=\\dfrac{7.5}{2.25}=3.\\overline{3}\\approx3.3$ kg.",
+   "images": [
+    "assets/img/std2-2024-merewether/q33.png"
+   ]
+  },
+  {
+   "ref": "Q33(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.4.3"
+   ],
+   "question": "The weights ($W$), in kilograms, needed to keep a beam horizontal are related to their distances ($d$) in metres from the centre pivot of the beam: $W$ varies inversely with $d$. The diagram shows a beam with weights attached at distances of 2.25 m and 1.5 m from the centre pivot. The weight at 1.5 m is 5 kg.\n\nThe relationship is $W=\\dfrac{7.5}{d}$. Draw a graph showing the relationship between $W$ and $d$, showing the coordinates of two points on the graph.",
+   "answer": "A hyperbola (reciprocal curve) in the first quadrant, decreasing as $d$ increases and approaching both axes, through e.g. $(1.5,5)$ and $(2.25,3.33)$ (also $(1,7.5)$, $(3,2.5)$).",
+   "answer_images": [
+    "assets/img/std2-2024-merewether/q33b-ans.png"
+   ]
+  },
+  {
+   "ref": "Q34(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.3.6",
+    "12.1.3.5"
+   ],
+   "question": "The diagram shows the paths of two skyrockets, $R_1$ and $R_2$, after being fired into the air. The paths can be modelled by $R_1: h=16t-t^2$ and $R_2: h=20t-t^2$, where $h$ is height in metres and $t$ is time in seconds.\n\nFind the maximum heights reached and the times of travel, and hence determine how many seconds longer $R_2$ takes to reach its maximum height than $R_1$.",
+   "answer": "$R_1$: $h=t(16-t)=0$ at $t=0$ and $t=16$. The vertex is midway, at $t=8$: $h=16(8)-8^2=64$ m.\n\n$R_2$: $h=t(20-t)=0$ at $t=0$ and $t=20$. Vertex at $t=10$: $h=20(10)-10^2=100$ m.\n\n$R_2$ takes $10-8=2$ seconds longer to reach its maximum height.",
+   "images": [
+    "assets/img/std2-2024-merewether/q34.png"
+   ]
+  },
+  {
+   "ref": "Q34(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.3.7"
+   ],
+   "question": "The diagram shows the paths of two skyrockets, $R_1$ and $R_2$, after being fired into the air. The paths can be modelled by $R_1: h=16t-t^2$ and $R_2: h=20t-t^2$, where $h$ is height in metres and $t$ is time in seconds.\n\n$R_1$ reaches a maximum height of 64 m and $R_2$ a maximum height of 100 m, and each falls back to the ground. How much further does $R_2$ travel than $R_1$?",
+   "answer": "Each rocket travels up to its maximum height and back down.\n\n$R_1$: $2\\times64=128$ m. $R_2$: $2\\times100=200$ m.\n\n$R_2$ travels $200-128=72$ m further.",
+   "images": [
+    "assets/img/std2-2024-merewether/q34.png"
+   ]
+  },
+  {
+   "ref": "Q35(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.9",
+    "12.4.1.8"
+   ],
+   "question": "Chris completed a radial survey of one of his paddocks, $ABCD$, from a point $O$ inside the paddock. From $O$: $A$ is 1.4 km on a bearing of $300^\\circ$, $B$ is 2.2 km on $078^\\circ$, $C$ is 1.7 km on $155^\\circ$ and $D$ is 1.5 km on $240^\\circ$. The boundaries $AD=1.5$ km, $DC=2.2$ km and $CB=2.5$ km are shown on the diagram.\n\nShow that $\\angle AOB=138^\\circ$.",
+   "answer": "$\\angle AON=360^\\circ-300^\\circ=60^\\circ$ and $\\angle NOB=78^\\circ$, so $\\angle AOB=60^\\circ+78^\\circ=138^\\circ$.",
+   "images": [
+    "assets/img/std2-2024-merewether/q35.png"
+   ]
+  },
+  {
+   "ref": "Q35(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.5",
+    "12.4.1.9"
+   ],
+   "question": "Chris completed a radial survey of one of his paddocks, $ABCD$, from a point $O$ inside the paddock. From $O$: $A$ is 1.4 km on a bearing of $300^\\circ$, $B$ is 2.2 km on $078^\\circ$, $C$ is 1.7 km on $155^\\circ$ and $D$ is 1.5 km on $240^\\circ$. The boundaries $AD=1.5$ km, $DC=2.2$ km and $CB=2.5$ km are shown on the diagram.\n\nGiven $\\angle AOB=138^\\circ$, calculate the length of the boundary $AB$ and find the perimeter of the paddock.",
+   "answer": "$AB^2=1.4^2+2.2^2-2(1.4)(2.2)\\cos138^\\circ=6.8+4.5777\\ldots=11.3777\\ldots$, so $AB=3.373\\ldots\\approx3.4$ km.\n\nPerimeter $=3.4+2.5+2.2+1.5=9.6$ km.",
+   "images": [
+    "assets/img/std2-2024-merewether/q35.png"
+   ]
+  },
+  {
+   "ref": "Q36(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.1.5",
+    "12.7.1.6",
+    "12.7.1.3"
+   ],
+   "question": "A project has 10 activities ($A_1$–$A_{10}$) to be completed. The commencement date is Monday 12 May. The network diagram below shows the duration of each activity (days).\n\nBy listing the activities on the critical path of the project, determine on which day and month the project is expected to be finished.",
+   "answer": "Forward scan (EST): after $A_1$: 4; after $A_2$: 6; after $A_3$/$A_4$: $\\max(4+7,6+3)=11$; after $A_5$: 8; after $A_6$: 19; after $A_8$: 14; Finish: $\\max(19+4,\\ 11+9,\\ 14+3)=23$.\n\nBackward scan (LST): Finish 23; before $A_9$: 19; before $A_6$/$A_7$: $\\min(19-8,23-9)=11$; before $A_{10}$: 20; before $A_8$: 14; before $A_3$: 4; before $A_4$/$A_5$: $\\min(11-3,14-2)=8$; Start 0.\n\nCritical path: $A_1, A_3, A_6, A_9$ (EST = LST all along), minimum completion time $4+7+8+4=23$ days. 23 days after Monday 12 May is **4 June**.",
+   "images": [
+    "assets/img/std2-2024-merewether/q36.png"
+   ]
+  },
+  {
+   "ref": "Q36(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.1.8",
+    "12.7.1.4"
+   ],
+   "question": "A project has 10 activities ($A_1$–$A_{10}$) to be completed. The commencement date is Monday 12 May. The network diagram below shows the duration of each activity (days).\n\nIf activity $A_8$ is delayed by 3 days, would the expected finishing date for the project be delayed? Justify your answer with calculations.",
+   "answer": "Forward scan (EST): after $A_1$: 4; after $A_2$: 6; after $A_3$/$A_4$: $\\max(4+7,6+3)=11$; after $A_5$: 8; after $A_6$: 19; after $A_8$: 14; Finish: $\\max(19+4,\\ 11+9,\\ 14+3)=23$.\n\nBackward scan (LST): Finish 23; before $A_9$: 19; before $A_6$/$A_7$: $\\min(19-8,23-9)=11$; before $A_{10}$: 20; before $A_8$: 14; before $A_3$: 4; before $A_4$/$A_5$: $\\min(11-3,14-2)=8$; Start 0.\n\nFor $A_8$: EST $=8$, LST $=14$, so its float is $14-8=6$ days. A 3-day delay is less than the float, so the finishing date is **not** delayed.",
+   "images": [
+    "assets/img/std2-2024-merewether/q36.png"
+   ]
+  },
+  {
+   "ref": "Q37",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.10.3.3",
+    "12.10.2.3"
+   ],
+   "question": "A random variable is normally distributed with a mean of 0 and a standard deviation of 1. The table gives the probability that this random variable lies below $z$ for some positive values of $z$ (the shaded area in the diagram).\n\n| $z$ | 0.5 | 0.6 | 0.7 | 0.8 | 0.9 | 1.0 | 1.1 | 1.2 | 1.3 | 1.4 | 1.5 |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| Probability | 0.6915 | 0.7258 | 0.7580 | 0.7881 | 0.8159 | 0.8413 | 0.8643 | 0.8849 | 0.9032 | 0.9192 | 0.9332 |\n\nThe marks on the entrance test for a scholarship are normally distributed with mean $\\mu=125$ and standard deviation $\\sigma=15$. All students who scored above 143 marks received a full scholarship and those who scored between 137 and 143 received a partial scholarship.\n\nThere were 1250 students who sat the examination. How many students received a partial scholarship?",
+   "answer": "$z_{137}=\\dfrac{137-125}{15}=0.8$ and $z_{143}=\\dfrac{143-125}{15}=1.2$.\n\n$P(0.8<z<1.2)=0.8849-0.7881=0.0968$.\n\nNumber of students $=0.0968\\times1250=121$.",
+   "images": [
+    "assets/img/std2-2024-merewether/q37.png"
+   ]
+  },
+  {
+   "ref": "Q38",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.8.7.4",
+    "11.8.6.1",
+    "11.8.5.1"
+   ],
+   "question": "For research purposes, scientists capture and tag 7 crocodiles inhabiting a swamp. The lengths (in metres) of these crocodiles are recorded in the first box plot (min 1.7, $Q_1$ 2.0, median 2.4, $Q_3$ 3.2, max 3.7).\n\nAfter an eighth crocodile was captured and tagged from the same swamp, a new box plot for the lengths of the eight crocodiles was drawn (second box plot: min 1.7, $Q_1$ 2.0, median 2.4, $Q_3$ 3.3, max 3.7).\n\nWhat was the mean length of the eight captured crocodiles? Justify your answer with calculations.",
+   "answer": "**Seven crocodiles** (in order $C_1\\ldots C_7$): $Q_1=C_2$, median $=C_4$, $Q_3=C_6$. So $C_1=1.7$, $C_2=2.0$, $C_4=2.4$, $C_6=3.2$, $C_7=3.7$, with $C_3$ and $C_5$ unknown.\n\n**Eight crocodiles**: $Q_1$ is the average of the 2nd and 3rd, the median the average of the 4th and 5th, $Q_3$ the average of the 6th and 7th. Since $Q_3$ rose to 3.3, the new crocodile $x$ lies above 3.2, so the order is $1.7,\\ 2.0,\\ C_3,\\ 2.4,\\ C_5,\\ 3.2,\\ x,\\ 3.7$:\n\n- $Q_1$: $\\dfrac{2.0+C_3}{2}=2.0 \\Rightarrow C_3=2.0$\n- median: $\\dfrac{2.4+C_5}{2}=2.4 \\Rightarrow C_5=2.4$\n- $Q_3$: $\\dfrac{3.2+x}{2}=3.3 \\Rightarrow x=3.4$\n\nThe eighth crocodile is 3.4 m long. Mean $=\\dfrac{1.7+2.0+2.0+2.4+2.4+3.2+3.4+3.7}{8}=\\dfrac{20.8}{8}=2.6$ m.",
+   "images": [
+    "assets/img/std2-2024-merewether/q38a.png",
+    "assets/img/std2-2024-merewether/q38b.png"
+   ]
+  }
+ ]
+}
