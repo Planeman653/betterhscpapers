@@ -1,0 +1,895 @@
+{
+ "id": "std2-2024-shore",
+ "course": "standard2",
+ "school": "Shore",
+ "year": 2024,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5318",
+  "title": "Shore 2024 w. sol"
+ },
+ "indexed": "2026-12-11",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q16",
+   "reason": "Not in 2024 syllabus: Pareto charts"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.4.1.8"
+   ],
+   "question": "What compass bearing is equivalent to a true bearing of $215^\\circ$?",
+   "options": [
+    "S$35^\\circ$E",
+    "S$55^\\circ$E",
+    "S$35^\\circ$W",
+    "S$55^\\circ$W"
+   ],
+   "correct": "C",
+   "answer": "$215^\\circ$ is $215^\\circ-180^\\circ=35^\\circ$ past South, turning towards West: S$35^\\circ$W."
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.2.1"
+   ],
+   "question": "Oliver bought a car for \\$40 000. Following straight line depreciation for 3 years, the car was worth \\$11 200. What was the annual amount of depreciation for Oliver's car?",
+   "options": [
+    "\\$3733",
+    "\\$9600",
+    "\\$17 067",
+    "\\$28 800"
+   ],
+   "correct": "B",
+   "answer": "Total depreciation $=40\\,000-11\\,200=\\$28\\,800$ over 3 years, so $28\\,800\\div3=\\$9600$ per year."
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.1"
+   ],
+   "question": "A network diagram with 9 vertices has 14 edges. How many edges must be removed to leave a minimum spanning tree?",
+   "options": [
+    "5",
+    "6",
+    "8",
+    "9"
+   ],
+   "correct": "B",
+   "answer": "A spanning tree on 9 vertices has $9-1=8$ edges, so $14-8=6$ edges must be removed."
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.4"
+   ],
+   "question": "The network diagram below shows all of the activities involved in the completion of a project, along with the earliest start time and latest start time, in hours, for some of the activities involved.\n\nWhat is the float time for activity $D$?",
+   "options": [
+    "2 hours",
+    "4 hours",
+    "5 hours",
+    "6 hours"
+   ],
+   "correct": "D",
+   "answer": "$D$ can start at its EST of 5 and must finish by 14 (the finish LST). Float $=14-5-3=6$ hours.",
+   "images": [
+    "assets/img/std2-2024-shore/q4.png"
+   ]
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.5"
+   ],
+   "question": "In a class at Oldington Grammar the ratio of boys to girls is $5:4$. On Tuesday, 6 girls were absent from class and the ratio of boys to girls was $5:2$. How many boys are in the class?",
+   "options": [
+    "12",
+    "15",
+    "27",
+    "30"
+   ],
+   "correct": "B",
+   "answer": "The number of boys is unchanged, so write the ratios as $5:4$ and $5:2$. The girls drop by 2 parts, and this is 6 girls, so 1 part $=3$. Boys $=5\\times3=15$."
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.8.8.2"
+   ],
+   "question": "The score of 55 would be considered an outlier in the data set with which five-number summary?",
+   "options": [
+    "24, 25, 38, 43, 55",
+    "24, 36, 38, 47, 59",
+    "55, 60, 65, 83, 97",
+    "53, 62, 65, 66, 85"
+   ],
+   "correct": "D",
+   "answer": "For D: $IQR=66-62=4$, lower fence $=62-1.5\\times4=56$. Since $55<56$, it is an outlier. (In A and B, 55 is within the fences; in C it is the minimum and $Q_1-1.5\\times IQR=60-34.5<55$.)"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.9",
+    "12.5.2.10"
+   ],
+   "question": "Benjamin is charged 31.9 cents per kWh for energy usage. How much will Benjamin pay to use a 200 watt television for 2 hours every day for one year?",
+   "options": [
+    "\\$23.29",
+    "\\$46.57",
+    "\\$127.60",
+    "\\$146.00"
+   ],
+   "correct": "B",
+   "answer": "$200\\text{ W}=0.2\\text{ kW}$. Energy $=0.2\\times2\\times365=146$ kWh. Cost $=146\\times0.319=\\$46.57$."
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.6.1.2"
+   ],
+   "question": "Brodie is in Sydney ($39^\\circ$S, $151^\\circ$E) and his friend Aly is in Kaedi ($16^\\circ$N, $14^\\circ$W). Brodie calls Aly at 8 am Monday, Sydney time.\n\nUsing the difference in longitude, approximately what time did Aly receive the call?",
+   "options": [
+    "9 pm Sunday",
+    "11 pm Sunday",
+    "5 pm Monday",
+    "7 pm Monday"
+   ],
+   "correct": "A",
+   "answer": "Longitude difference $=151^\\circ+14^\\circ=165^\\circ$, so time difference $=165\\div15=11$ hours. Kaedi is west of Sydney, so it is behind: 8 am Monday $-11$ h $=9$ pm Sunday."
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.12"
+   ],
+   "question": "Byron owns 50 shares in Sure Education Inc. When they were each worth \\$4.20, Byron received a total dividend of \\$10.50. What was the dividend yield of Byron's shares?",
+   "options": [
+    "$5.0\\%$",
+    "$10.5\\%$",
+    "\\$0.21",
+    "\\$2.41"
+   ],
+   "correct": "A",
+   "answer": "Dividend per share $=10.50\\div50=\\$0.21$. Dividend yield $=\\dfrac{0.21}{4.20}\\times100\\%=5\\%$."
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.10.2.5"
+   ],
+   "question": "In a normally distributed set of data, what percentage of the scores are more than 3 standard deviations above the mean?",
+   "options": [
+    "$0.15\\%$",
+    "$0.30\\%$",
+    "$2.50\\%$",
+    "$5.00\\%$"
+   ],
+   "correct": "A",
+   "answer": "$99.7\\%$ of scores lie within 3 standard deviations, so $0.3\\%$ lie outside, half of them above: $0.15\\%$."
+  },
+  {
+   "ref": "Q11",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.1.4"
+   ],
+   "question": "Consider the network shown below.\n\nWhich of the cuts shown could be used to find the maximum flow from source to sink?",
+   "options": [
+    "Cut A",
+    "Cut B",
+    "Cut C",
+    "Cut D"
+   ],
+   "correct": "C",
+   "answer": "Capacities of the cuts (counting only edges flowing from the source side to the sink side): A $=8+6+2=16$, B $=7+6+3=16$, C $=5+6+2=13$, D $=5+6+3=14$. The minimum cut (Cut C, 13) equals the maximum flow.",
+   "images": [
+    "assets/img/std2-2024-shore/q11.png"
+   ]
+  },
+  {
+   "ref": "Q12",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.3.6",
+    "12.1.3.7"
+   ],
+   "question": "The height ($h$ metres) of a rugby ball $t$ seconds after Jake kicks it is given by $h=-5t(t-6)$. The graph of $y=-5x(x-6)$ is shown below.\n\nWhat is the maximum height of the ball Jake kicked and when does it occur?",
+   "options": [
+    "30 metres after 3 seconds",
+    "45 metres after 3 seconds",
+    "30 metres after 6 seconds",
+    "45 metres after 6 seconds"
+   ],
+   "correct": "B",
+   "answer": "The vertex is midway between the intercepts $t=0$ and $t=6$, at $t=3$. $h=-5(3)(3-6)=45$ m.",
+   "images": [
+    "assets/img/std2-2024-shore/q12.png"
+   ]
+  },
+  {
+   "ref": "Q13",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.1.3"
+   ],
+   "question": "The braking distance in metres of a car is given by $d=\\dfrac{s^2}{250f}$ where $s$ is the speed of the car in km/h when the brakes are applied, and $f$ is the coefficient of friction. The coefficient of friction is:\n\n- 0.1 on ice roads\n- 0.4 on wet roads\n- 0.7 on dry roads\n\nAyrton is driving at 60 km/h during rain when he sees an obstacle up ahead. He takes 0.8 seconds to react and then applies the brakes. Which of the following would be closest to the stopping distance of Ayrton's car?",
+   "options": [
+    "29 metres",
+    "36 metres",
+    "49 metres",
+    "53 metres"
+   ],
+   "correct": "C",
+   "answer": "Braking distance (wet, $f=0.4$): $d=\\dfrac{60^2}{250\\times0.4}=36$ m. Reaction distance $=\\dfrac{60\\times1000}{3600}\\times0.8=13.3$ m. Stopping distance $=36+13.3\\approx49$ m."
+  },
+  {
+   "ref": "Q14",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.1.2"
+   ],
+   "question": "Ed deposits contributions of \\$1000 at the end of each month into an account that initially had \\$2000 in it. The account pays interest of $12\\%$ per annum, compounded monthly. Which of the following recurrence relations could model the value of Ed's annuity after $n$ contributions?",
+   "options": [
+    "$A_0=1000,\\ A_n=1.12\\times A_{n-1}+2000$",
+    "$A_0=2000,\\ A_n=1.12\\times A_{n-1}+1000$",
+    "$A_0=1000,\\ A_n=1.01\\times A_{n-1}+2000$",
+    "$A_0=2000,\\ A_n=1.01\\times A_{n-1}+1000$"
+   ],
+   "correct": "D",
+   "answer": "Monthly rate $=12\\%\\div12=1\\%$, so multiply by $1.01$ each month and add the \\$1000 contribution. The starting value is $A_0=2000$."
+  },
+  {
+   "ref": "Q15",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.10.2.5"
+   ],
+   "question": "The IQs of Year 12 Shaw School students are normally distributed with mean $\\mu$ and standard deviation $\\sigma$. For this group, $16\\%$ of IQ scores are below 96 and $2.5\\%$ of the scores are above 132. Which of the following is true of these IQ scores?",
+   "options": [
+    "$\\mu=108,\\ \\sigma=12$",
+    "$\\mu=108,\\ \\sigma=18$",
+    "$\\mu=112,\\ \\sigma=12$",
+    "$\\mu=112,\\ \\sigma=18$"
+   ],
+   "correct": "A",
+   "answer": "By the empirical rule, $16\\%$ below means $z=-1$ and $2.5\\%$ above means $z=2$. So $96$ and $132$ are $3\\sigma$ apart: $3\\sigma=36$, $\\sigma=12$, and $\\mu=96+12=108$."
+  },
+  {
+   "ref": "Q17",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.2.8"
+   ],
+   "question": "Werner drove 420 kilometres in his hybrid car and had fuel consumption for the trip of 4.7 L/100 km. How many litres of fuel did Werner use on this trip?",
+   "answer": "Fuel $=\\dfrac{420}{100}\\times4.7=19.74$ L."
+  },
+  {
+   "ref": "Q18",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.4",
+    "12.5.1.5"
+   ],
+   "question": "The annual income earned by a married couple Bob and Janice is in the ratio $3:5$. If Bob earns \\$112 500 per year, find the total income earned by the couple.",
+   "answer": "3 parts $=\\$112\\,500$, so 1 part $=\\$37\\,500$. Total $=8$ parts $=8\\times37\\,500=\\$300\\,000$."
+  },
+  {
+   "ref": "Q19",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.1.4",
+    "12.2.1.1"
+   ],
+   "question": "Sean invested \\$5000 for 6 years at $5.4\\%$ per annum, compounded annually. Show that the equivalent simple annual interest rate to produce the same return as Sean's investment is approximately $6.18\\%$ per annum.",
+   "answer": "$FV=5000(1.054)^6=\\$6855.098\\ldots$, so the interest earned is $I=6855.098\\ldots-5000=\\$1855.098\\ldots$\n\nUsing $I=Prn$: $1855.098\\ldots=5000\\times r\\times6$, so $r=\\dfrac{1855.098\\ldots}{30\\,000}=0.061836\\ldots\\approx6.18\\%$ p.a."
+  },
+  {
+   "ref": "Q20",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.10"
+   ],
+   "question": "Solve the equation $5-\\dfrac{x}{3}=2x$.",
+   "answer": "Multiply both sides by 3: $15-x=6x$.\n\n$15=7x$, so $x=\\dfrac{15}{7}$."
+  },
+  {
+   "ref": "Q21",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.4"
+   ],
+   "question": "Nick wants to travel from town $A$ to town $G$ to visit Angus on the network shown below. The network diagram shows distances between towns $A$ to $G$ in kilometres.\n\nFind the shortest path Nick can take to visit Angus and its distance.",
+   "answer": "Compare the possible routes:\n\n- $A\\to B\\to E\\to G$: $8+11+5=24$\n- $A\\to C\\to E\\to G$: $9+8+5=22$\n- $A\\to C\\to F\\to G$: $9+7+7=23$\n- $A\\to D\\to F\\to G$: $5+12+7=24$\n\nShortest path: $A\\to C\\to E\\to G$, a distance of 22 km.",
+   "images": [
+    "assets/img/std2-2024-shore/q21.png"
+   ],
+   "answer_images": [
+    "assets/img/std2-2024-shore/q21-ans.png"
+   ]
+  },
+  {
+   "ref": "Q22(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.1.1",
+    "12.1.1.5"
+   ],
+   "question": "Tom runs his own business; Tom's Trinkets. Each trinket is sold for the same fixed price. The weekly income for the business for selling $n$ trinkets is sketched on the graph below.\n\nFind the selling price of each trinket.",
+   "answer": "The income line passes through $(50,1200)$, so the price is $\\dfrac{1200}{50}=\\$24$ per trinket.",
+   "images": [
+    "assets/img/std2-2024-shore/q22.png"
+   ]
+  },
+  {
+   "ref": "Q22(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.1",
+    "12.1.1.5"
+   ],
+   "question": "Tom sells trinkets for \\$24 each; his weekly income for selling $n$ trinkets is $I=24n$ (graphed below). Each week, Tom has fixed costs of \\$1200 and production costs of \\$9 per trinket.\n\nWrite the cost equation $C=\\ldots$ and use it to sketch Tom's costs on the axes.",
+   "answer": "$C=9n+1200$.\n\nSketch: a straight line with $C$-intercept $1200$ and gradient $9$, e.g. through $(0,1200)$ and $(200,3000)$.",
+   "images": [
+    "assets/img/std2-2024-shore/q22.png"
+   ],
+   "answer_images": [
+    "assets/img/std2-2024-shore/q22-ans.png"
+   ]
+  },
+  {
+   "ref": "Q22(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.5"
+   ],
+   "question": "Tom sells trinkets for \\$24 each and has weekly costs $C=9n+1200$, where $n$ is the number of trinkets sold. How many trinkets must Tom sell to break even?",
+   "answer": "Break even when income $=$ costs: $24n=9n+1200$, so $15n=1200$ and $n=80$ trinkets.\n\n(On the graph, the income and cost lines intersect at $(80,1920)$.)"
+  },
+  {
+   "ref": "Q22(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.5"
+   ],
+   "question": "Tom sells trinkets for \\$24 each (income $I=24n$) and has weekly costs $C=9n+1200$. On a graph of income and costs against $n$ for $0\\le n\\le200$, shade the 'profit zone'.",
+   "answer": "The profit zone is the region between the two lines to the right of the break-even point $(80,1920)$, where the income line lies above the cost line.",
+   "answer_images": [
+    "assets/img/std2-2024-shore/q22-ans.png"
+   ]
+  },
+  {
+   "ref": "Q22(e)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.5"
+   ],
+   "question": "Tom sells trinkets for \\$24 each and has weekly costs $C=9n+1200$. Last week, Tom unfortunately made a loss of \\$600. How many trinkets did Tom sell last week?",
+   "answer": "Loss $=$ costs $-$ income: $9n+1200-24n=600$, so $-15n=-600$ and $n=40$ trinkets.\n\n(On the graph, the vertical gap between the lines is \\$600 at $n=40$.)"
+  },
+  {
+   "ref": "Q23",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.7"
+   ],
+   "question": "The diagram shows a triangle with side lengths 8 cm, 10 cm and 11 cm. The angle between the 8 cm and 11 cm sides is $61^\\circ7'$.\n\nFind the area of the triangle, leaving your answer correct to the nearest square centimetre.",
+   "answer": "$A=\\tfrac12ab\\sin C=\\tfrac12\\times11\\times8\\times\\sin61^\\circ7'=38.53\\ldots\\approx39\\text{ cm}^2$.",
+   "images": [
+    "assets/img/std2-2024-shore/q23.png"
+   ]
+  },
+  {
+   "ref": "Q24",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.5"
+   ],
+   "question": "An ornamental spinner is formed by joining a hemisphere to a cone with measurements as shown below. The hemisphere has diameter 12 cm, and the cone has base radius 3 cm and perpendicular height 7 cm.\n\nFind the total volume of the spinner, leaving your answer correct to 3 significant figures.",
+   "answer": "Hemisphere radius $=6$ cm: $V_1=\\tfrac12\\times\\tfrac43\\pi(6)^3=144\\pi=452.389\\ldots$\n\nCone: $V_2=\\tfrac13\\pi(3)^2(7)=21\\pi=65.973\\ldots$\n\nTotal $V=165\\pi=518.36\\ldots\\approx518\\text{ cm}^3$.",
+   "images": [
+    "assets/img/std2-2024-shore/q24.png"
+   ]
+  },
+  {
+   "ref": "Q25(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.9",
+    "11.5.2.6"
+   ],
+   "question": "The equation for the trapezoidal rule is $A\\approx\\dfrac{h}{2}(d_f+d_l)$. Express $d_f$ as the subject of the equation.",
+   "answer": "$2A=h(d_f+d_l)$\n\n$\\dfrac{2A}{h}=d_f+d_l$\n\n$d_f=\\dfrac{2A}{h}-d_l$"
+  },
+  {
+   "ref": "Q25(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.6"
+   ],
+   "question": "Consider the block of land in the diagram below. Its two parallel sides are $x$ m and 16 m, and they are 9 m apart. Using the trapezoidal rule, the area of this block of land is approximately $126\\text{ m}^2$.\n\nFind the value of $x$.",
+   "answer": "$x=\\dfrac{2A}{h}-d_l=\\dfrac{2\\times126}{9}-16=28-16=12$.",
+   "images": [
+    "assets/img/std2-2024-shore/q25.png"
+   ]
+  },
+  {
+   "ref": "Q25(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.11",
+    "11.5.1.5"
+   ],
+   "question": "A block of land has an area of approximately $126\\text{ m}^2$. Last night 35 mm of rain fell across the whole region containing this block of land. Find the total volume of rain that fell on the block last night in kilolitres.",
+   "answer": "$35$ mm $=0.035$ m. $V=Ah=126\\times0.035=4.41\\text{ m}^3=4.41$ kL."
+  },
+  {
+   "ref": "Q26(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.1.4"
+   ],
+   "question": "The table shows the future values of an annuity of \\$1.\n\n| Periods | 2.0% | 2.5% | 3.0% | 3.5% | 4.0% |\n|---|---|---|---|---|---|\n| 4 | 4.1216 | 4.1525 | 4.1836 | 4.2149 | 4.2465 |\n| 5 | 5.2040 | 5.2563 | 5.3091 | 5.3625 | 5.4163 |\n| 6 | 6.3081 | 6.3877 | 6.4684 | 6.5502 | 6.6330 |\n| 7 | 7.4343 | 7.5474 | 7.6625 | 7.7794 | 7.8983 |\n| 8 | 8.5830 | 8.7361 | 8.8923 | 9.0517 | 9.2142 |\n| 9 | 9.7546 | 9.9545 | 10.1591 | 10.3685 | 10.5828 |\n| 10 | 10.9497 | 11.2034 | 11.4639 | 11.7314 | 12.0061 |\n\nMax contributed \\$500 at the end of every six months into a high interest account paying $6\\%$ interest per annum, compounded six-monthly. If Max sticks to his plan, find how much his investment will be worth in 4 years.",
+   "answer": "Rate per period $=6\\%\\div2=3\\%$; number of periods $=4\\times2=8$. Factor $=8.8923$.\n\n$FV=500\\times8.8923=\\$4446.15$.\n\n(The printed table gave 4.2853 for 4 periods at $2.5\\%$; the correct value 4.1525 is shown above. This entry is not needed for the question.)"
+  },
+  {
+   "ref": "Q26(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.1.4"
+   ],
+   "question": "Max's annuity is worth \\$4446.15 after 4 years (6% p.a. compounded six-monthly). Max's friend Josh made sure he had the same amount saved in the 4 years by investing a single amount at the start. What single amount did Josh invest at the same rate and compounding period to produce the same return over the 4 years?",
+   "answer": "$FV=PV(1+r)^n$ with $r=0.03$, $n=8$:\n\n$4446.15=PV(1.03)^8$, so $PV=\\dfrac{4446.15}{1.03^8}=3509.83\\ldots\\approx\\$3509.83$."
+  },
+  {
+   "ref": "Q26(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.1.7"
+   ],
+   "question": "Max contributed \\$500 every six months for 4 years (8 contributions) and finished with \\$4446.15. Josh invested a single amount of \\$3509.83 at the start and also finished with \\$4446.15 after 4 years. Find how much more interest was earned by Josh than Max in the 4 years.",
+   "answer": "Both finish with the same amount, so the difference in interest is the difference in what they put in.\n\nMax put in $8\\times500=\\$4000$; Josh put in \\$3509.83.\n\nExtra interest earned by Josh $=4000-3509.83=\\$490.17$.\n\n(Check: Josh's interest $=4446.15-3509.83=936.32$; Max's interest $=4446.15-4000=446.15$; difference $=490.17$.)"
+  },
+  {
+   "ref": "Q27(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.2.4"
+   ],
+   "question": "The value of one of Warren's investments is growing exponentially according to the formula $FV=8000(1+r)^n$, where $r$ is the percentage growth rate and $n$ is the number of years after 1 January 2020. On 1 January 2022, the investment was worth \\$11 520. The incomplete graph of Warren's investment is shown below.\n\nState the value of $A$, the vertical intercept of the graph.",
+   "answer": "When $n=0$, $FV=8000(1+r)^0=8000$, so $A=8000$.",
+   "images": [
+    "assets/img/std2-2024-shore/q27.png"
+   ]
+  },
+  {
+   "ref": "Q27(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.2.3",
+    "12.2.1.4"
+   ],
+   "question": "The value of one of Warren's investments is growing exponentially according to the formula $FV=8000(1+r)^n$, where $r$ is the percentage growth rate and $n$ is the number of years after 1 January 2020. On 1 January 2022, the investment was worth \\$11 520. Find the value of $r$, leaving your answer as a percentage.",
+   "answer": "When $n=2$: $11\\,520=8000(1+r)^2$\n\n$(1+r)^2=1.44$, so $1+r=1.2$ and $r=0.2=20\\%$."
+  },
+  {
+   "ref": "Q27(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.2.3"
+   ],
+   "question": "The value of Warren's investment is $FV=8000(1.2)^n$, where $n$ is the number of years after 1 January 2020. Find the value of the investment on 1 January 2026 if it continues to grow at the same rate.",
+   "answer": "1 January 2026 is 6 years after 1 January 2020, so $n=6$: $FV=8000(1.2)^6=\\$23\\,887.87$.\n\n**Note:** the school's solution used $n=4$, giving \\$16 588.80, which is the value on 1 January 2024."
+  },
+  {
+   "ref": "Q28(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.2",
+    "11.7.2.3"
+   ],
+   "question": "Alex is opening a fun fair with rides $A$ to $J$ as shown in the network diagram below. The edge lengths shown represent the lengths in metres of the paths between the rides.\n\nFind the minimum spanning tree and state the minimum total length of paths to keep every ride connected.",
+   "answer": "Using Kruskal's algorithm (shortest edges first, skipping any that form a cycle):\n\n$AJ=10$, $EF=11$, $AB=12$, $EG=12$, $BC=13$, ($FG=13$ would form a cycle), $IJ=14$, $DG=14$, $CD=15$, then $IH=19$ to connect $H$ (all cheaper edges to $H$-free vertices form cycles).\n\nEdges: $AJ, EF, AB, EG, BC, IJ, DG, CD, IH$ (9 edges for 10 vertices).\n\nLength $=10+11+12+12+13+14+14+15+19=120$ m.",
+   "images": [
+    "assets/img/std2-2024-shore/q28.png"
+   ],
+   "answer_images": [
+    "assets/img/std2-2024-shore/q28-ans.png"
+   ]
+  },
+  {
+   "ref": "Q28(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.2.6"
+   ],
+   "question": "The minimum spanning tree connecting the rides at Alex's fun fair has a total length of 120 m. Alex is given a quote of \\$4600 to concrete the paths in this minimum spanning tree. Find the cost per metre being charged for the paths.",
+   "answer": "$4600\\div120=\\$38.33$ per metre."
+  },
+  {
+   "ref": "Q29",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.2.2"
+   ],
+   "question": "The first table below shows the income tax rates for the 2023–2024 financial year. The tax rates for the 2024–2025 financial year are also shown. The brackets and rates were changed in 2024–2025 to give a 'tax cut' to most taxpayers.\n\n**Tax rates 2023–2024**\n\n| Taxable income | Tax on this income |\n|---|---|\n| 0 – \\$18 200 | Nil |\n| \\$18 201 – \\$45 000 | 19c for each \\$1 over \\$18 200 |\n| \\$45 001 – \\$120 000 | \\$5092 plus 32.5c for each \\$1 over \\$45 000 |\n| \\$120 001 – \\$180 000 | \\$29 467 plus 37c for each \\$1 over \\$120 000 |\n| \\$180 001 and over | \\$51 667 plus 45c for each \\$1 over \\$180 000 |\n\n**Tax rates 2024–2025**\n\n| Taxable income | Tax on this income |\n|---|---|\n| 0 – \\$18 200 | Nil |\n| \\$18 201 – \\$45 000 | 16c for each \\$1 over \\$18 200 |\n| \\$45 001 – \\$135 000 | \\$4288 plus 30c for each \\$1 over \\$45 000 |\n| \\$135 001 – \\$190 000 | \\$31 288 plus 37c for each \\$1 over \\$135 000 |\n| \\$190 001 and over | \\$51 638 plus 45c for each \\$1 over \\$190 000 |\n\nStef had a taxable income of \\$153 000 in financial year 2023–2024 and the same taxable income in 2024–2025. Find the size of Stef's 'tax cut' for the financial year 2024–2025.",
+   "answer": "2023–2024: $29\\,467+0.37(153\\,000-120\\,000)=29\\,467+12\\,210=\\$41\\,677$.\n\n2024–2025: $31\\,288+0.37(153\\,000-135\\,000)=31\\,288+6660=\\$37\\,948$.\n\nTax cut $=41\\,677-37\\,948=\\$3729$."
+  },
+  {
+   "ref": "Q30(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.10.2.3"
+   ],
+   "question": "A random variable is normally distributed with mean 0 and standard deviation 1. The table gives the probability that this random variable lies between 0 and $z$ for different values of $z$ (the shaded area in the diagram).\n\n| $z$ | 0.2 | 0.4 | 0.6 | 0.8 | 1.0 |\n|---|---|---|---|---|---|\n| Probability | 0.0793 | 0.1554 | 0.2258 | 0.2881 | 0.3413 |\n\nGerman Short-haired Pointers (GSPs) have mean life expectancy of $\\mu=13$ years, and standard deviation $\\sigma=2.5$ years.\n\nFind the $z$-score for a GSP that lives 15 years.",
+   "answer": "$z=\\dfrac{x-\\mu}{\\sigma}=\\dfrac{15-13}{2.5}=0.8$.",
+   "images": [
+    "assets/img/std2-2024-shore/q30.png"
+   ]
+  },
+  {
+   "ref": "Q30(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.10.2.3",
+    "12.10.3.1"
+   ],
+   "question": "A random variable is normally distributed with mean 0 and standard deviation 1. The table gives the probability that this random variable lies between 0 and $z$ for different values of $z$ (the shaded area in the diagram).\n\n| $z$ | 0.2 | 0.4 | 0.6 | 0.8 | 1.0 |\n|---|---|---|---|---|---|\n| Probability | 0.0793 | 0.1554 | 0.2258 | 0.2881 | 0.3413 |\n\nGerman Short-haired Pointers (GSPs) have mean life expectancy of $\\mu=13$ years, and standard deviation $\\sigma=2.5$ years.\n\nAndrew owns a GSP. What is the probability that Andrew's GSP lives to between 12 and 15 years of age?",
+   "answer": "$z$-scores: $\\dfrac{12-13}{2.5}=-0.4$ and $\\dfrac{15-13}{2.5}=0.8$.\n\nBy symmetry, $P(-0.4<z<0)=P(0<z<0.4)=0.1554$.\n\n$P(12<x<15)=0.1554+0.2881=0.4435$.",
+   "images": [
+    "assets/img/std2-2024-shore/q30.png"
+   ]
+  },
+  {
+   "ref": "Q31",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.4.5"
+   ],
+   "question": "James used his credit card on 12 August to purchase a new suit for \\$750. On 23 August he repaid \\$300. A statement for the credit card was issued on the last day of August.\n\nThe statement for August showed that interest was charged at $0.0383\\%$ per day, compounded daily, from (and including) the date of purchase up to (and including) the date of payment.\n\nCalculate the remaining amount for James to pay on the last day of August so that the card is paid off in full (\\$0 balance).",
+   "answer": "12 August to 23 August inclusive: $23-12+1=12$ days.\n\n$750(1.000383)^{12}=\\$753.4542\\ldots$; after the repayment: $753.4542\\ldots-300=\\$453.4542\\ldots$\n\n24 August to 31 August inclusive: $31-24+1=8$ days.\n\n$453.4542\\ldots\\times(1.000383)^{8}=454.8455\\ldots\\approx\\$454.85$."
+  },
+  {
+   "ref": "Q32",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.9.1.6",
+    "12.9.1.7",
+    "12.9.1.5"
+   ],
+   "question": "In a bag are 5 aqua marbles and 7 black marbles. Two marbles are simultaneously selected from the bag at random.\n\nComplete the probability tree below (A = aqua, B = black) and use it to find the probability of at least one of the two selected marbles being black.",
+   "answer": "Missing branches (after a black is drawn, 11 marbles remain: 5 aqua, 6 black): $P(A)=\\dfrac{5}{11}$, $P(B)=\\dfrac{6}{11}$.\n\n$P(\\text{at least one black})=1-P(AA)=1-\\dfrac{5}{12}\\times\\dfrac{4}{11}=1-\\dfrac{20}{132}=\\dfrac{28}{33}$.",
+   "images": [
+    "assets/img/std2-2024-shore/q32.png"
+   ],
+   "answer_images": [
+    "assets/img/std2-2024-shore/q32-ans.png"
+   ]
+  },
+  {
+   "ref": "Q33(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.3"
+   ],
+   "question": "Activities $A$ to $J$ are part of the set-up of a campsite by a group of campers. The network diagram below shows these activities and their completion time in minutes.\n\nComplete a forward and backward scan on the network diagram, showing the EST and LST at each vertex.",
+   "answer": "Forward scan (EST): Start 0; after $A$: 5; after $B$: 3; after $C$: 9; after $D$: 7; vertex before $H$: $\\max(9+2,7+3)=11$; vertex before $J$: $7+4=11$; Finish: $\\max(9+7,11+5,11+3)=16$.\n\nBackward scan (LST): Finish 16; before $H$: $16-5=11$; before $J$: $16-3=13$; after $C$: $\\min(16-7,11-2)=9$; after $D$: $\\min(11-3,13-4)=8$; after $A$: $9-4=5$; after $B$: $8-4=4$; Start 0.\n\nEST/LST pairs: $0|0$, $5|5$, $3|4$, $9|9$, $7|8$, $11|11$, $11|13$, $16|16$.",
+   "images": [
+    "assets/img/std2-2024-shore/q33.png"
+   ],
+   "answer_images": [
+    "assets/img/std2-2024-shore/q33-ans.png"
+   ]
+  },
+  {
+   "ref": "Q33(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.5"
+   ],
+   "question": "Activities $A$ to $J$ are part of the set-up of a campsite by a group of campers. The network diagram below shows these activities and their completion time in minutes.\n\nState the critical path(s).",
+   "answer": "Vertices with EST $=$ LST lie on critical paths: $ACE$ and $ACFH$ (both take 16 minutes).",
+   "images": [
+    "assets/img/std2-2024-shore/q33.png"
+   ],
+   "answer_images": [
+    "assets/img/std2-2024-shore/q33-ans.png"
+   ]
+  },
+  {
+   "ref": "Q33(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.7.1.8"
+   ],
+   "question": "Activities $A$ to $J$ are part of the set-up of a campsite by a group of campers. The network diagram below shows these activities and their completion time in minutes.\n\nA helpful stranger at the campsite is willing to help these campers complete one of the activities. The stranger's help will save 2 minutes on this activity.\n\nFind an activity that the helpful stranger could complete to save time for the set-up of the campsite and how much time it would save the group overall.",
+   "answer": "The activity must lie on both critical paths, so $A$ or $C$.\n\nReducing $A$ (or $C$) by 2 minutes makes $ACE$ and $ACFH$ take 14 minutes, but path $BDGH$ takes $3+4+3+5=15$ minutes (its activities only had 1 minute of float). The project now takes 15 minutes, so only **1 minute** is saved.",
+   "images": [
+    "assets/img/std2-2024-shore/q33.png"
+   ]
+  },
+  {
+   "ref": "Q34(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.6",
+    "12.8.2.4"
+   ],
+   "question": "'Life expectancy' measures how long, on average, a person is expected to live from the time they are born. The following table shows the life expectancy of Australian females.\n\n| Year of birth ($n$) | 1900 | 1920 | 1940 | 1960 | 1980 | 2000 | 2020 |\n|---|---|---|---|---|---|---|---|\n| Life expectancy ($L$ years) | 54.8 | 63.3 | 66.2 | 74.2 | 78.5 | 82.6 | 85.3 |\n\nFind the value of the correlation coefficient correct to 3 decimal places and hence describe the strength and nature of the relationship between the variables.",
+   "answer": "$r=0.9883\\ldots\\approx0.988$: a strong, positive (linear) correlation."
+  },
+  {
+   "ref": "Q34(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.7"
+   ],
+   "question": "'Life expectancy' measures how long, on average, a person is expected to live from the time they are born. The following table shows the life expectancy of Australian females.\n\n| Year of birth ($n$) | 1900 | 1920 | 1940 | 1960 | 1980 | 2000 | 2020 |\n|---|---|---|---|---|---|---|---|\n| Life expectancy ($L$ years) | 54.8 | 63.3 | 66.2 | 74.2 | 78.5 | 82.6 | 85.3 |\n\nUse your calculator to find the equation of the least squares regression line, writing each value correct to 3 decimal places.",
+   "answer": "$L=-426.271+0.254n$ (intercept $-426.2714\\ldots$, gradient $0.2542\\ldots$)."
+  },
+  {
+   "ref": "Q34(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.8.2.9",
+    "11.1.1.10"
+   ],
+   "question": "'Life expectancy' measures how long, on average, a person is expected to live from the time they are born. The following table shows the life expectancy of Australian females.\n\n| Year of birth ($n$) | 1900 | 1920 | 1940 | 1960 | 1980 | 2000 | 2020 |\n|---|---|---|---|---|---|---|---|\n| Life expectancy ($L$ years) | 54.8 | 63.3 | 66.2 | 74.2 | 78.5 | 82.6 | 85.3 |\n\nThe least squares regression line is $L=-426.271+0.254n$. Use this equation to predict the year of birth when the life expectancy of Australian females will first reach 100 years.",
+   "answer": "$100=-426.271+0.254n$\n\n$526.271=0.254n$, so $n=2071.93\\ldots$\n\nLife expectancy first reaches 100 years for females born during 2071."
+  },
+  {
+   "ref": "Q34(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.9"
+   ],
+   "question": "'Life expectancy' measures how long, on average, a person is expected to live from the time they are born. The following table shows the life expectancy of Australian females.\n\n| Year of birth ($n$) | 1900 | 1920 | 1940 | 1960 | 1980 | 2000 | 2020 |\n|---|---|---|---|---|---|---|---|\n| Life expectancy ($L$ years) | 54.8 | 63.3 | 66.2 | 74.2 | 78.5 | 82.6 | 85.3 |\n\nUsing the regression line $L=-426.271+0.254n$, life expectancy is predicted to reach 100 years for females born in 2071. Explain why you might not be confident in this prediction.",
+   "answer": "The prediction is an extrapolation well beyond the range of the data (1900–2020), so the linear trend may not continue (life expectancy cannot keep increasing linearly forever)."
+  },
+  {
+   "ref": "Q34(e)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.2",
+    "11.2.1.4"
+   ],
+   "question": "'Life expectancy' measures how long, on average, a person is expected to live from the time they are born. The following table shows the life expectancy of Australian females.\n\n| Year of birth ($n$) | 1900 | 1920 | 1940 | 1960 | 1980 | 2000 | 2020 |\n|---|---|---|---|---|---|---|---|\n| Life expectancy ($L$ years) | 54.8 | 63.3 | 66.2 | 74.2 | 78.5 | 82.6 | 85.3 |\n\nThe data has been plotted on the graph below. Sketch the line $L=-426.271+0.254n$ on the graph.",
+   "answer": "Find two points on the line:\n\n- $n=1900$: $L=-426.271+0.254\\times1900=56.329$\n- $n=2020$: $L=-426.271+0.254\\times2020=86.809$\n\nPlot $(1900,56.3)$ and $(2020,86.8)$ and join them with a straight line.",
+   "images": [
+    "assets/img/std2-2024-shore/q34e.png"
+   ],
+   "answer_images": [
+    "assets/img/std2-2024-shore/q34e-ans.png"
+   ]
+  },
+  {
+   "ref": "Q35",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.6"
+   ],
+   "question": "Harrison is studying a population of lizards in a grassland and used the capture-recapture technique to estimate the size of the population. He initially captured, tagged and released 40 of these lizards.\n\nA month later he again captured 40 lizards from the same grassland. He found that 5 of the first 15 lizards he examined from this second group were tagged.\n\nHow many of the remaining 25 lizards in the sample were tagged if Harrison's estimate for the lizard population in the grassland was 123 lizards?",
+   "answer": "Let $x$ be the number of tagged lizards among the remaining 25. Then\n\n$\\dfrac{123}{40}=\\dfrac{40}{5+x}$\n\n$123(5+x)=1600$, so $5+x=13.008\\ldots$ and $x=8.008\\ldots$\n\nSo 8 of the remaining lizards were tagged (check: $\\dfrac{40\\times40}{13}=123.1\\approx123$)."
+  },
+  {
+   "ref": "Q36",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.4.4",
+    "12.1.4.5"
+   ],
+   "question": "René organises a dance party. The number of attendees is inversely related to the ticket price to attend. There are 200 people who attend when the ticket price is \\$45. Find how many people will attend the dance party if René decides to charge \\$50 for each ticket.",
+   "answer": "Let $a$ be the number of attendees and $t$ the ticket price: $t=\\dfrac{k}{a}$.\n\n$45=\\dfrac{k}{200}$, so $k=9000$.\n\nWhen $t=50$: $50=\\dfrac{9000}{a}$, so $a=180$ people."
+  },
+  {
+   "ref": "Q37(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.6.1.1"
+   ],
+   "question": "The network diagram below shows the maximum flow (measured in kL/min) of water through pipes in a network from a source ($s$) to a sink ($t$).\n\nFind the inflow of node $C$.",
+   "answer": "Edges into $C$: $A\\to C$ (10) and $B\\to C$ (11). Inflow $=10+11=21$ kL/min.",
+   "images": [
+    "assets/img/std2-2024-shore/q37.png"
+   ]
+  },
+  {
+   "ref": "Q37(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.6.1.4",
+    "12.6.1.5"
+   ],
+   "question": "The network diagram below shows the maximum flow (measured in kL/min) of water through pipes in a network from a source ($s$) to a sink ($t$).\n\nOn Monday the pipe from $C$ to $E$ was blocked. What impact did this have on the maximum flow of water from the source to the sink?",
+   "answer": "Before the blockage, the minimum cut is through $D\\to t$ and $E\\to t$: $19+12=31$ kL/min, so the maximum flow is 31 kL/min (achievable, since $D$ can receive $14+9=23\\ge19$ and $E$ can receive $13+16\\ge12$).\n\nThe pipe $C\\to E$ (16) is not on this minimum cut. Without it, $E$ can still receive 13 from $B$, which is enough to send 12 to $t$, and the cut through $D\\to t$, $E\\to t$ is still 31.\n\nSo there is **no change**: the maximum flow remains 31 kL/min.",
+   "images": [
+    "assets/img/std2-2024-shore/q37.png"
+   ]
+  },
+  {
+   "ref": "Q38(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.1.4"
+   ],
+   "question": "A table of present value interest factors for an annuity of \\$1 is shown.\n\n| Number of periods | 0.5% | 0.75% | 1% | 1.25% | 1.5% | 1.75% | 2% |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.9950 | 0.9926 | 0.9901 | 0.9877 | $A$ | 0.9828 | 0.9804 |\n| 4 | 3.9505 | 3.9261 | 3.9020 | 3.8781 | 3.8544 | 3.8309 | 3.8077 |\n| 12 | 11.6189 | 11.4349 | 11.2551 | 11.0793 | 10.9075 | 10.7395 | 10.5753 |\n| 24 | 22.5629 | 21.8891 | 21.2434 | 20.6242 | 20.0304 | 19.4607 | 18.9139 |\n| 36 | 32.8710 | 31.4468 | 30.1075 | 28.8473 | 27.6607 | 26.5428 | 25.4888 |\n| 48 | 42.5803 | 40.1848 | 37.9740 | 35.9315 | 34.0426 | 32.2938 | 30.6731 |\n| 60 | 51.7256 | 48.1734 | 44.9550 | 42.0346 | 39.3803 | 36.9640 | 34.7609 |\n\nDetermine the value of $A$ in the table, correct to 4 decimal places.",
+   "answer": "For one period, the present value of \\$1 paid at the end of the period is $A=\\dfrac{1}{1.015}=0.98522\\ldots\\approx0.9852$."
+  },
+  {
+   "ref": "Q38(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.1.5",
+    "12.2.3.5"
+   ],
+   "question": "A table of present value interest factors for an annuity of \\$1 is shown.\n\n| Number of periods | 0.5% | 0.75% | 1% | 1.25% | 1.5% | 1.75% | 2% |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.9950 | 0.9926 | 0.9901 | 0.9877 | $A$ | 0.9828 | 0.9804 |\n| 4 | 3.9505 | 3.9261 | 3.9020 | 3.8781 | 3.8544 | 3.8309 | 3.8077 |\n| 12 | 11.6189 | 11.4349 | 11.2551 | 11.0793 | 10.9075 | 10.7395 | 10.5753 |\n| 24 | 22.5629 | 21.8891 | 21.2434 | 20.6242 | 20.0304 | 19.4607 | 18.9139 |\n| 36 | 32.8710 | 31.4468 | 30.1075 | 28.8473 | 27.6607 | 26.5428 | 25.4888 |\n| 48 | 42.5803 | 40.1848 | 37.9740 | 35.9315 | 34.0426 | 32.2938 | 30.6731 |\n| 60 | 51.7256 | 48.1734 | 44.9550 | 42.0346 | 39.3803 | 36.9640 | 34.7609 |\n\nHarry borrows \\$45 000 to purchase a car with interest charged at $9\\%$ per annum compounding monthly. Harry agrees to repay the loan by making equal monthly repayments over a 4-year period. How much is Harry's monthly repayment?",
+   "answer": "Rate per month $=9\\%\\div12=0.75\\%$; number of months $=4\\times12=48$. Factor $=40.1848$.\n\n$45\\,000=M\\times40.1848$, so $M=\\dfrac{45\\,000}{40.1848}=\\$1119.83$ per month.\n\n**Note:** the table printed in the school's paper had incorrect factors for every row except 1 period (e.g. it gave 44.5496 for 48 periods at $0.75\\%$; the correct factor is $\\dfrac{1-1.0075^{-48}}{0.0075}=40.1848$). Using the correct factor, this answer differs from the school's (which used 44.5496)."
+  },
+  {
+   "ref": "Q38(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.2"
+   ],
+   "question": "Harry borrows \\$45 000 at $9\\%$ per annum compounding monthly and repays \\$1119.83 per month. Complete the table below showing the missing values for Month 1 of Harry's reducible loan.\n\n| Month | Principal at start of month | Monthly interest | Monthly repayment | Balance at end of month |\n|---|---|---|---|---|\n| 1 | \\$45 000 | | | |",
+   "answer": "Monthly interest $=0.0075\\times45\\,000=\\$337.50$. Repayment $=\\$1119.83$.\n\nBalance $=45\\,000+337.50-1119.83=\\$44\\,217.67$.\n\n**Note:** the table printed in the school's paper had incorrect factors for every row except 1 period (e.g. it gave 44.5496 for 48 periods at $0.75\\%$; the correct factor is $\\dfrac{1-1.0075^{-48}}{0.0075}=40.1848$). Using the correct factor, the repayment and balance differ from the school's (\\$1010.11 and \\$44 327.39)."
+  },
+  {
+   "ref": "Q38(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.3.5"
+   ],
+   "question": "Harry borrows \\$45 000 and repays it with 48 equal monthly repayments of \\$1119.83. Find the total amount of interest that Harry pays over the term of his loan.",
+   "answer": "Total repaid $=48\\times1119.83=\\$53\\,751.84$. Interest $=53\\,751.84-45\\,000=\\$8751.84$.\n\n**Note:** the table printed in the school's paper had incorrect factors for every row except 1 period (e.g. it gave 44.5496 for 48 periods at $0.75\\%$; the correct factor is $\\dfrac{1-1.0075^{-48}}{0.0075}=40.1848$). Using the correct factor, this answer differs from the school's (\\$3485.28, from a repayment of \\$1010.11)."
+  },
+  {
+   "ref": "Q39",
+   "kind": "written",
+   "marks": 5,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.8",
+    "12.4.1.5",
+    "12.4.1.4",
+    "12.4.1.10"
+   ],
+   "question": "Matthew sailed 150 km from Gaussport ($G$) to Hamilton ($H$) on a bearing of $050^\\circ$T. He then sailed on a bearing of S$50^\\circ$E to Isaacville ($I$) which is 300 km from Hamilton.\n\nComplete the diagram, showing all the given information, and use it to find the distance (to the nearest kilometre) and bearing (to the nearest degree) that Matthew will need to sail from Isaacville back to Gaussport.",
+   "answer": "At $H$, the bearing back to $G$ is $230^\\circ$ and the bearing to $I$ is $130^\\circ$ (S$50^\\circ$E), so $\\angle GHI=230^\\circ-130^\\circ=100^\\circ$.\n\nCosine rule: $GI^2=150^2+300^2-2(150)(300)\\cos100^\\circ=128\\,128.3\\ldots$, so $GI=357.95\\ldots\\approx358$ km.\n\nSine rule at $I$: $\\dfrac{\\sin\\angle HIG}{150}=\\dfrac{\\sin100^\\circ}{358}$, so $\\angle HIG=24.37\\ldots^\\circ\\approx24^\\circ$.\n\nFrom $I$, the bearing of $H$ is $360^\\circ-50^\\circ=310^\\circ$ (N$50^\\circ$W). $G$ is a further $24^\\circ$ anticlockwise: bearing $=310^\\circ-24^\\circ=286^\\circ$T.\n\nMatthew must sail about 358 km on a bearing of $286^\\circ$T.",
+   "images": [
+    "assets/img/std2-2024-shore/q39.png"
+   ]
+  }
+ ]
+}
