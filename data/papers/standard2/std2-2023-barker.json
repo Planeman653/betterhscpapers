@@ -1,0 +1,940 @@
+{
+ "id": "std2-2023-barker",
+ "course": "standard2",
+ "school": "Barker",
+ "year": 2023,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5318",
+  "title": "Barker 2023 w. sol"
+ },
+ "indexed": "2026-12-12",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q7",
+   "reason": "Not in 2024 syllabus: percentage error"
+  },
+  {
+   "ref": "Q13",
+   "reason": "Not in 2024 syllabus: Eulerian trails"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.5.1.7"
+   ],
+   "question": "The number of significant figures in 210.8 is",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct": "D",
+   "answer": "All four digits 2, 1, 0, 8 are significant (the zero lies between non-zero digits). **(D)**"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.2.2"
+   ],
+   "question": "Which of the following could represent the graph of $y = 2^{-x}$?",
+   "options": [
+    "Graph (A)",
+    "Graph (B)",
+    "Graph (C)",
+    "Graph (D)"
+   ],
+   "correct": "B",
+   "answer": "$y = 2^{-x} = \\left(\\tfrac12\\right)^x$ is a decreasing exponential: it cuts the $y$-axis at $(0, 1)$, is always positive, and approaches the $x$-axis as $x$ increases.\n\n(A) is increasing; (C) and (D) are hyperbolas with the $y$-axis as an asymptote. **(B)**",
+   "images": [
+    "assets/img/std2-2023-barker/q2.png"
+   ]
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.4.1.1"
+   ],
+   "question": "In right-angled triangle $ABC$, the right angle is at $C$, $AC = 12$ m and $\\angle BAC = 32^\\circ$. Which of these expressions would correctly give the length of the hypotenuse, $AB$?",
+   "options": [
+    "$12 \\times \\cos 32^\\circ$",
+    "$\\dfrac{12}{\\cos 58^\\circ}$",
+    "$\\dfrac{12}{\\sin 58^\\circ}$",
+    "$12 \\times \\sin 32^\\circ$"
+   ],
+   "correct": "C",
+   "answer": "$\\angle ABC = 180^\\circ - 90^\\circ - 32^\\circ = 58^\\circ$, and $AC$ is opposite $\\angle B$:\n\n$$\\sin 58^\\circ = \\frac{12}{AB} \\implies AB = \\frac{12}{\\sin 58^\\circ}$$\n\n(This also equals $\\dfrac{12}{\\cos 32^\\circ}$.) **(C)**",
+   "images": [
+    "assets/img/std2-2023-barker/q3.png"
+   ]
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.8.2.6"
+   ],
+   "question": "The table shows the age and the number of texts sent in a day by 6 students.\n\n| Age (years) | 15 | 18 | 16 | 16 | 17 | 15 |\n|---|---|---|---|---|---|---|\n| Number of texts | 12 | 20 | 14 | 19 | 18 | 16 |\n\nThe value of Pearson's correlation coefficient ($r$), to 3 decimal places, is:",
+   "options": [
+    "0.748",
+    "0.749",
+    "0.750",
+    "0.751"
+   ],
+   "correct": "B",
+   "answer": "Entering the data in the calculator's statistics mode gives $r = 0.74932\\ldots \\approx 0.749$. **(B)**"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.9",
+    "12.4.1.7"
+   ],
+   "question": "The radial survey shows a property surveyed from point $O$: $A$ is on a bearing of $050^\\circ$ at 80 m, $B$ is on a bearing of $130^\\circ$ at 75 m and $C$ is on a bearing of $290^\\circ$ at 72 m. What is the area of $\\triangle AOC$ to the nearest square metre?",
+   "options": [
+    "1440 m$^2$",
+    "2206 m$^2$",
+    "2494 m$^2$",
+    "2954 m$^2$"
+   ],
+   "correct": "C",
+   "answer": "$\\angle AOC = 360^\\circ - 290^\\circ + 50^\\circ = 120^\\circ$.\n\n$$A = \\tfrac12 \\times 80 \\times 72 \\times \\sin 120^\\circ = 2494.15\\ldots \\approx 2494\\ \\text{m}^2$$ **(C)**",
+   "images": [
+    "assets/img/std2-2023-barker/q5.png"
+   ]
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.2.10",
+    "12.5.2.9"
+   ],
+   "question": "Calculate the annual cost of running a 450 watt appliance for 6 hours every day if the average rate for electricity is 19 cents/kWh.",
+   "options": [
+    "\\$187.25",
+    "\\$1 872",
+    "\\$18 725",
+    "\\$187 245"
+   ],
+   "correct": "A",
+   "answer": "$450$ W $= 0.45$ kW. Energy per year $= 0.45 \\times 6 \\times 365 = 985.5$ kWh.\n\nCost $= 985.5 \\times \\$0.19 = \\$187.245 \\approx \\$187.25$. **(A)**"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.8.6.2",
+    "11.8.4.3"
+   ],
+   "question": "The cumulative frequency table shows the results of a test out of 30.\n\n| Score ($x$) | Frequency ($f$) | Cumulative frequency |\n|---|---|---|\n| 20 | 4 | 4 |\n| 23 | 5 | 9 |\n| 25 | 6 | 15 |\n| 27 | 4 | 19 |\n| 28 | 5 | 24 |\n| 29 | 6 | 30 |\n| 30 | 1 | 31 |\n\nWhat is the interquartile range (IQR)?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "correct": "B",
+   "answer": "There are 31 scores. The median is the 16th score (27); $Q_1$ is the median of the lower 15 scores, the 8th score $= 23$; $Q_3$ is the 24th score $= 28$.\n\n$\\text{IQR} = 28 - 23 = 5$. **(B)**"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.6"
+   ],
+   "question": "Part of a curve is sketched on the number plane, passing through the points $(2, 10)$, $(5, 13)$ and $(8, 14)$. Using two applications of the Trapezoidal rule, estimate the area between the curve and the $x$-axis, between the lines $x = 2$ and $x = 8$.",
+   "options": [
+    "72 u$^2$",
+    "75 u$^2$",
+    "78 u$^2$",
+    "150 u$^2$"
+   ],
+   "correct": "B",
+   "answer": "Each strip has width $h = 3$.\n\n$$A \\approx \\frac{3}{2}(10 + 13) + \\frac{3}{2}(13 + 14) = 34.5 + 40.5 = 75\\ \\text{u}^2$$ **(B)**",
+   "images": [
+    "assets/img/std2-2023-barker/q9.png"
+   ]
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.12"
+   ],
+   "question": "Budi bought 480 shares in SUP Industries for a total cost of \\$1344. The dividend yield was 11.5%. What was the value of the dividend per share?",
+   "options": [
+    "\\$0.03",
+    "\\$0.32",
+    "\\$3.12",
+    "\\$31.20"
+   ],
+   "correct": "B",
+   "answer": "Price per share $= \\dfrac{1344}{480} = \\$2.80$.\n\nDividend per share $= 11.5\\% \\times \\$2.80 = \\$0.322 \\approx \\$0.32$. **(B)**"
+  },
+  {
+   "ref": "Q11",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.2"
+   ],
+   "question": "Dini bought a machine for \\$400 000 and sold it 10 years later. It depreciated using the declining balance method at a rate of 8% p.a. By how much had the machine depreciated when she sold it?",
+   "options": [
+    "\\$17 375.54",
+    "\\$22 624.46",
+    "\\$173 755.38",
+    "\\$226 244.62"
+   ],
+   "correct": "D",
+   "answer": "Salvage value $S = 400\\,000(1 - 0.08)^{10} = \\$173\\,755.38$.\n\nDepreciation $= 400\\,000 - 173\\,755.38 = \\$226\\,244.62$. **(D)**\n\n*Note: the original question says \"the car\" in its last sentence; it means the machine.*"
+  },
+  {
+   "ref": "Q12",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.7",
+    "12.8.2.9"
+   ],
+   "question": "Four students A, B, C and D sat the same Maths and English exams. Their scores are given in the table. Use your calculator to find the equation of the least-squares regression line, and then use it to estimate the Maths score for another student who scored 70 for English.\n\n| Student | A | B | C | D |\n|---|---|---|---|---|\n| Maths ($x$) | 60 | 75 | 42 | 53 |\n| English ($y$) | 80 | 85 | 60 | 64 |",
+   "options": [
+    "51",
+    "55",
+    "59",
+    "82.5"
+   ],
+   "correct": "B",
+   "answer": "The calculator gives $y = 25.136 + 0.819x$. Substituting $y = 70$:\n\n$$70 = 25.136 + 0.819x \\implies x = \\frac{44.864}{0.819} \\approx 54.8 \\approx 55$$ **(B)**"
+  },
+  {
+   "ref": "Q14",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.4"
+   ],
+   "question": "Blood alcohol content for a female can be estimated using the formula\n\n$$\\text{BAC}_\\text{female} = \\frac{10N - 7.5H}{5.5M}$$\n\nwhere $N$ is the number of standard drinks consumed, $H$ is the number of hours since she started drinking and $M$ is her mass in kilograms.\n\nChloe weighs 68 kg and had a BAC of 0.08 after drinking for 3 hours. How many standard drinks did she consume during that time?",
+   "options": [
+    "Between 5 and 6",
+    "Between 6 and 7",
+    "Between 7 and 8",
+    "Between 8 and 9"
+   ],
+   "correct": "A",
+   "answer": "$$0.08 = \\frac{10N - 7.5 \\times 3}{5.5 \\times 68} = \\frac{10N - 22.5}{374}$$\n\n$29.92 = 10N - 22.5 \\implies 10N = 52.42 \\implies N = 5.242$, which is between 5 and 6. **(A)**"
+  },
+  {
+   "ref": "Q15",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.2.1"
+   ],
+   "question": "The graph has four vertices and five edges: a four-sided cycle with one diagonal. How many different spanning trees does the graph have?",
+   "options": [
+    "6",
+    "7",
+    "8",
+    "9"
+   ],
+   "correct": "C",
+   "answer": "A spanning tree on 4 vertices has 3 edges. There are $\\binom{5}{3} = 10$ ways to choose 3 of the 5 edges, but 2 of these choices form a triangle (the diagonal splits the quadrilateral into two triangles) and are not trees.\n\n$10 - 2 = 8$ spanning trees. **(C)**",
+   "images": [
+    "assets/img/std2-2023-barker/q15.png"
+   ]
+  },
+  {
+   "ref": "Q16(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.1.1",
+    "11.2.1.4"
+   ],
+   "question": "The line $y = \\frac12 x + 1$ is drawn on a number plane for $-5 \\le x \\le 5$.\n\nComplete the table of values for $x - y = 1$ and draw the line $x - y = 1$ on the same axes.\n\n| $x$ | $-1$ | $0$ | $1$ | $2$ |\n|---|---|---|---|---|\n| $y$ | | | | |",
+   "answer": "$x - y = 1 \\implies y = x - 1$.\n\n| $x$ | $-1$ | $0$ | $1$ | $2$ |\n|---|---|---|---|---|\n| $y$ | $-2$ | $-1$ | $0$ | $1$ |\n\nPlot these points and join them with a straight line.",
+   "images": [
+    "assets/img/std2-2023-barker/q16.png"
+   ],
+   "answer_images": [
+    "assets/img/std2-2023-barker/q16a-ans.png"
+   ]
+  },
+  {
+   "ref": "Q16(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.2"
+   ],
+   "question": "What are the coordinates of the point of intersection of $x - y = 1$ and $y = \\frac12 x + 1$?",
+   "answer": "From the graph, or algebraically: $x - 1 = \\frac12 x + 1 \\implies \\frac12 x = 2 \\implies x = 4$, $y = 3$.\n\nThe point of intersection is $(4, 3)$.",
+   "images": [
+    "assets/img/std2-2023-barker/q16.png"
+   ]
+  },
+  {
+   "ref": "Q17(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.8.2.4"
+   ],
+   "question": "Consider the bivariate data shown in the scatterplot. Describe the strength of the relationship between $x$ and $y$ as strong, moderate or weak.",
+   "answer": "Strong (positive): the points lie close to a straight line with positive gradient.",
+   "images": [
+    "assets/img/std2-2023-barker/q17.png"
+   ]
+  },
+  {
+   "ref": "Q17(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.5",
+    "11.2.1.2"
+   ],
+   "question": "Find the equation of the line of best fit that is drawn on the scatterplot.",
+   "answer": "The line passes through $(0, 2)$ and $(4, 5)$.\n\nGradient $m = \\dfrac{5 - 2}{4 - 0} = \\dfrac34$, $y$-intercept $= 2$.\n\n$$y = \\tfrac34 x + 2$$",
+   "images": [
+    "assets/img/std2-2023-barker/q17.png"
+   ]
+  },
+  {
+   "ref": "Q18(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.2.1.5"
+   ],
+   "question": "The Magical Muffin Shop has a fixed cost of \\$160 per day and a variable cost of \\$4 per muffin produced. The selling price of each muffin is \\$6. The maximum daily production is 100 muffins.\n\nThe cost \\$$C$ of producing $n$ muffins is given in the table.\n\n| $n$ | 0 | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 | 100 |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| \\$$C$ | 160 | 200 | 240 | 280 | 320 | 360 | 400 | 440 | 480 | 520 | 560 |\n\nWrite down the equation for $C$ in terms of $n$.",
+   "answer": "Fixed cost \\$160 plus \\$4 per muffin:\n\n$$C = 160 + 4n$$"
+  },
+  {
+   "ref": "Q18(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.5"
+   ],
+   "question": "The Magical Muffin Shop has a fixed cost of \\$160 per day and a variable cost of \\$4 per muffin produced. The selling price of each muffin is \\$6. The maximum daily production is 100 muffins.\n\nThe cost \\$$C$ of producing $n$ muffins is given in the table.\n\n| $n$ | 0 | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 | 100 |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| \\$$C$ | 160 | 200 | 240 | 280 | 320 | 360 | 400 | 440 | 480 | 520 | 560 |\n\nThe income \\$$I$ generated by selling $n$ muffins is given in the table.\n\n| $n$ | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 | 90 |\n|---|---|---|---|---|---|---|---|---|---|\n| \\$$I$ | 60 | 120 | 180 | 240 | 300 | 360 | 420 | 480 | 540 |\n\nWhat is the break-even income?",
+   "answer": "Break-even when $I = C$: $6n = 160 + 4n \\implies 2n = 160 \\implies n = 80$.\n\nFrom both tables, at $n = 80$, $C = I = 480$. The break-even income is \\$480."
+  },
+  {
+   "ref": "Q19(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.3.2.1"
+   ],
+   "question": "Laura earns \\$45 000 as a sales representative. She also earns \\$3400 from interest on her bank account. Her allowable tax deductions total \\$7200.\n\n| Taxable income | Tax payable |\n|---|---|\n| \\$0 – \\$6000 | Nil |\n| \\$6001 – \\$20 000 | 17c for each \\$1 over \\$6000 |\n| \\$20 001 – \\$50 000 | \\$2380 plus 30c for each \\$1 over \\$20 000 |\n| \\$50 001 – \\$60 000 | \\$11 380 plus 42c for each \\$1 over \\$50 000 |\n| Over \\$60 000 | \\$15 580 plus 47c for each \\$1 over \\$60 000 |\n\nWhat is Laura's taxable income?",
+   "answer": "Taxable income $= 45\\,000 + 3400 - 7200 = \\$41\\,200$."
+  },
+  {
+   "ref": "Q19(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.2.2"
+   ],
+   "question": "Laura earns \\$45 000 as a sales representative. She also earns \\$3400 from interest on her bank account. Her allowable tax deductions total \\$7200.\n\n| Taxable income | Tax payable |\n|---|---|\n| \\$0 – \\$6000 | Nil |\n| \\$6001 – \\$20 000 | 17c for each \\$1 over \\$6000 |\n| \\$20 001 – \\$50 000 | \\$2380 plus 30c for each \\$1 over \\$20 000 |\n| \\$50 001 – \\$60 000 | \\$11 380 plus 42c for each \\$1 over \\$50 000 |\n| Over \\$60 000 | \\$15 580 plus 47c for each \\$1 over \\$60 000 |\n\nUsing the table, find her tax payable.",
+   "answer": "\\$41 200 is in the \\$20 001 – \\$50 000 bracket:\n\n$$\\text{Tax} = 2380 + 0.30 \\times (41\\,200 - 20\\,000) = 2380 + 6360 = \\$8740$$"
+  },
+  {
+   "ref": "Q19(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.2.6"
+   ],
+   "question": "Laura earns \\$45 000 as a sales representative. She also earns \\$3400 from interest on her bank account. Her allowable tax deductions total \\$7200.\n\n| Taxable income | Tax payable |\n|---|---|\n| \\$0 – \\$6000 | Nil |\n| \\$6001 – \\$20 000 | 17c for each \\$1 over \\$6000 |\n| \\$20 001 – \\$50 000 | \\$2380 plus 30c for each \\$1 over \\$20 000 |\n| \\$50 001 – \\$60 000 | \\$11 380 plus 42c for each \\$1 over \\$50 000 |\n| Over \\$60 000 | \\$15 580 plus 47c for each \\$1 over \\$60 000 |\n\nHer employer deducts \\$160 per week for tax. Will she receive a refund at the end of the financial year or will she have to pay extra tax? Show calculations in your answer (assume a 52-week year).",
+   "answer": "Tax withheld $= 160 \\times 52 = \\$8320$.\n\nTax payable is \\$8740 (from part (b)), and $\\$8320 < \\$8740$, so she must pay extra tax of $8740 - 8320 = \\$420$."
+  },
+  {
+   "ref": "Q19(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.2.2",
+    "11.3.2.1"
+   ],
+   "question": "Laura earns \\$45 000 as a sales representative. She also earns \\$3400 from interest on her bank account. Her allowable tax deductions total \\$7200.\n\n| Taxable income | Tax payable |\n|---|---|\n| \\$0 – \\$6000 | Nil |\n| \\$6001 – \\$20 000 | 17c for each \\$1 over \\$6000 |\n| \\$20 001 – \\$50 000 | \\$2380 plus 30c for each \\$1 over \\$20 000 |\n| \\$50 001 – \\$60 000 | \\$11 380 plus 42c for each \\$1 over \\$50 000 |\n| Over \\$60 000 | \\$15 580 plus 47c for each \\$1 over \\$60 000 |\n\nIn the following year Laura earns \\$79 000 and pays \\$19 000 in tax (using the same tax table). What amount did Laura claim as tax deductions?",
+   "answer": "Tax of \\$19 000 is more than \\$15 580, so her taxable income $T$ is over \\$60 000:\n\n$$15\\,580 + 0.47(T - 60\\,000) = 19\\,000 \\implies 0.47(T - 60\\,000) = 3420 \\implies T - 60\\,000 = 7276.60$$\n\n$T = \\$67\\,276.60$, so deductions $= 79\\,000 - 67\\,276.60 = \\$11\\,723.40$."
+  },
+  {
+   "ref": "Q20(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.9.1.2",
+    "12.9.1.6"
+   ],
+   "question": "Two standard dice have faces numbered 1 to 6. The faces of one die are painted red and the faces of the other die are painted green. The two dice are rolled and a score is recorded by doubling the number on the uppermost face of the red die and adding it to the number on the uppermost face of the green die.\n\nComplete a sample space diagram (rows: red die 1–6; columns: green die 1–6) showing all the possible scores.",
+   "answer": "Score $= 2 \\times \\text{red} + \\text{green}$.\n\n| Red (row) / Green (column) | 1 | 2 | 3 | 4 | 5 | 6 |\n|---|---|---|---|---|---|---|\n| **1** | 3 | 4 | 5 | 6 | 7 | 8 |\n| **2** | 5 | 6 | 7 | 8 | 9 | 10 |\n| **3** | 7 | 8 | 9 | 10 | 11 | 12 |\n| **4** | 9 | 10 | 11 | 12 | 13 | 14 |\n| **5** | 11 | 12 | 13 | 14 | 15 | 16 |\n| **6** | 13 | 14 | 15 | 16 | 17 | 18 |"
+  },
+  {
+   "ref": "Q20(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.9.1.2"
+   ],
+   "question": "Two standard dice have faces numbered 1 to 6. The faces of one die are painted red and the faces of the other die are painted green. The two dice are rolled and a score is recorded by doubling the number on the uppermost face of the red die and adding it to the number on the uppermost face of the green die.\n\nWhat is the lowest possible recorded score?",
+   "answer": "Lowest score $= 2 \\times 1 + 1 = 3$."
+  },
+  {
+   "ref": "Q20(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.9.1.4"
+   ],
+   "question": "Two standard dice have faces numbered 1 to 6. The faces of one die are painted red and the faces of the other die are painted green. The two dice are rolled and a score is recorded by doubling the number on the uppermost face of the red die and adding it to the number on the uppermost face of the green die.\n\nFind the probability that the score is 17.",
+   "answer": "A score of 17 occurs only for red 6, green 5, so $P(17) = \\dfrac{1}{36}$."
+  },
+  {
+   "ref": "Q20(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.9.1.2"
+   ],
+   "question": "Two standard dice have faces numbered 1 to 6. The faces of one die are painted red and the faces of the other die are painted green. The two dice are rolled and a score is recorded by doubling the number on the uppermost face of the red die and adding it to the number on the uppermost face of the green die.\n\nList all scores that occur least often.",
+   "answer": "From the sample space, 3, 4, 17 and 18 each occur only once (every other score occurs at least twice)."
+  },
+  {
+   "ref": "Q20(e)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.9.1.4"
+   ],
+   "question": "Two standard dice have faces numbered 1 to 6. The faces of one die are painted red and the faces of the other die are painted green. The two dice are rolled and a score is recorded by doubling the number on the uppermost face of the red die and adding it to the number on the uppermost face of the green die.\n\nFind the probability that the score is less than 7.",
+   "answer": "Scores less than 7: 3, 4, 5, 6 (red 1) and 5, 6 (red 2) — 6 outcomes.\n\n$$P(\\text{score} < 7) = \\frac{6}{36} = \\frac16$$"
+  },
+  {
+   "ref": "Q21(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.8"
+   ],
+   "question": "The bearing of town $B$ from town $A$ is $028^\\circ$T and the bearing of town $B$ from town $C$ is $340^\\circ$T. The distance $AB$ is 18 km. Town $C$ is due east of town $A$. Find the size of $\\angle ACB$.",
+   "answer": "From $C$, due west (towards $A$) is $270^\\circ$ and $B$ is on a bearing of $340^\\circ$.\n\n$\\angle ACB = 340^\\circ - 270^\\circ = 70^\\circ$.",
+   "images": [
+    "assets/img/std2-2023-barker/q21.png"
+   ]
+  },
+  {
+   "ref": "Q21(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.2"
+   ],
+   "question": "The bearing of town $B$ from town $A$ is $028^\\circ$T and the bearing of town $B$ from town $C$ is $340^\\circ$T. The distance $AB$ is 18 km. Town $C$ is due east of town $A$. Use the sine rule to find the distance $BC$ (to 3 decimal places).",
+   "answer": "$\\angle BAC = 90^\\circ - 28^\\circ = 62^\\circ$ and $\\angle ACB = 70^\\circ$.\n\n$$\\frac{BC}{\\sin 62^\\circ} = \\frac{18}{\\sin 70^\\circ} \\implies BC = \\frac{18 \\sin 62^\\circ}{\\sin 70^\\circ} = 16.913\\ \\text{km}$$",
+   "images": [
+    "assets/img/std2-2023-barker/q21.png"
+   ]
+  },
+  {
+   "ref": "Q21(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.5"
+   ],
+   "question": "The bearing of town $B$ from town $A$ is $028^\\circ$T and the bearing of town $B$ from town $C$ is $340^\\circ$T. The distance $AB$ is 18 km. Town $C$ is due east of town $A$. Using $BC = 16.913$ km, use the cosine rule to find the distance $AC$ (to 3 decimal places).",
+   "answer": "$\\angle ABC = 180^\\circ - 62^\\circ - 70^\\circ = 48^\\circ$.\n\n$$AC^2 = 18^2 + 16.913^2 - 2 \\times 18 \\times 16.913 \\times \\cos 48^\\circ = 202.637\\ldots$$\n\n$AC = 14.235$ km.",
+   "images": [
+    "assets/img/std2-2023-barker/q21.png"
+   ]
+  },
+  {
+   "ref": "Q21(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.8"
+   ],
+   "question": "The bearing of town $B$ from town $A$ is $028^\\circ$T and the bearing of town $B$ from town $C$ is $340^\\circ$T. The distance $AB$ is 18 km. Town $C$ is due east of town $A$. What is the bearing of $C$ from $B$?",
+   "answer": "The bearing of $B$ from $C$ is $340^\\circ$, so the bearing of $C$ from $B$ is the reverse bearing:\n\n$340^\\circ - 180^\\circ = 160^\\circ$T.",
+   "images": [
+    "assets/img/std2-2023-barker/q21.png"
+   ]
+  },
+  {
+   "ref": "Q22(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.9.1.6"
+   ],
+   "question": "The probability that a person infected with a particular virus will be cured when treated with a certain antiviral is 0.8. Two patients who are infected with this virus are both treated with this antiviral. Complete a probability tree diagram for the two patients, labelling each branch C (cured) or I (still infected) with its probability. (The first branch, C with probability 0.8, is shown.)",
+   "answer": "First patient: C (0.8), I (0.2). From each of these, the second patient: C (0.8), I (0.2).\n\n| Outcome | Probability |\n|---|---|\n| CC | $0.8 \\times 0.8 = 0.64$ |\n| CI | $0.8 \\times 0.2 = 0.16$ |\n| IC | $0.2 \\times 0.8 = 0.16$ |\n| II | $0.2 \\times 0.2 = 0.04$ |",
+   "images": [
+    "assets/img/std2-2023-barker/q22.png"
+   ]
+  },
+  {
+   "ref": "Q22(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.9.1.7"
+   ],
+   "question": "The probability that a person infected with a particular virus will be cured when treated with a certain antiviral is 0.8. Two patients who are infected with this virus are both treated with this antiviral. Find the probability that neither patient will be cured.",
+   "answer": "$P(\\text{II}) = 0.2 \\times 0.2 = 0.04$."
+  },
+  {
+   "ref": "Q22(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.9.1.7"
+   ],
+   "question": "The probability that a person infected with a particular virus will be cured when treated with a certain antiviral is 0.8. Two patients who are infected with this virus are both treated with this antiviral. What is the probability that exactly one of the patients will be cured?",
+   "answer": "$P(\\text{CI or IC}) = 0.8 \\times 0.2 + 0.2 \\times 0.8 = 0.16 + 0.16 = 0.32$."
+  },
+  {
+   "ref": "Q23(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.3.1"
+   ],
+   "question": "A ball is thrown vertically upwards in the air. The height of the ball, $h$ metres, is given by $h = -t^2 + 4t + 5$, where $t$ is the time in seconds.\n\nComplete the table of values.\n\n| $t$ | 0 | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|---|\n| $h$ | | | | | | |",
+   "answer": "| $t$ | 0 | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|---|\n| $h$ | 5 | 8 | 9 | 8 | 5 | 0 |\n\ne.g. $t = 1$: $h = -1 + 4 + 5 = 8$."
+  },
+  {
+   "ref": "Q23(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.3.3",
+    "12.1.3.2"
+   ],
+   "question": "A ball is thrown vertically upwards in the air. The height of the ball, $h$ metres, is given by $h = -t^2 + 4t + 5$, where $t$ is the time in seconds. Sketch the graph of $h$ against $t$ for $0 \\le t \\le 5$, with $t$ on the horizontal axis.",
+   "answer": "Plot the points from the table and join them with a smooth parabola: it starts at $(0, 5)$, rises to the vertex $(2, 9)$ and comes down to $(5, 0)$.",
+   "answer_images": [
+    "assets/img/std2-2023-barker/q23b-ans.png"
+   ]
+  },
+  {
+   "ref": "Q23(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.1.1"
+   ],
+   "question": "A ball is thrown vertically upwards in the air. The height of the ball, $h$ metres, is given by $h = -t^2 + 4t + 5$, where $t$ is the time in seconds. What is the exact height of the ball after 1.5 seconds?",
+   "answer": "$h = -(1.5)^2 + 4(1.5) + 5 = -2.25 + 6 + 5 = 8.75$ m."
+  },
+  {
+   "ref": "Q23(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.3.6"
+   ],
+   "question": "A ball is thrown vertically upwards in the air. The height of the ball, $h$ metres, is given by $h = -t^2 + 4t + 5$, where $t$ is the time in seconds. How far did the ball travel in the first second?",
+   "answer": "It rises from $h = 5$ at $t = 0$ to $h = 8$ at $t = 1$ (and is still going up), so it travels $8 - 5 = 3$ m."
+  },
+  {
+   "ref": "Q23(e)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.3.6",
+    "12.1.3.7"
+   ],
+   "question": "A ball is thrown vertically upwards in the air. The height of the ball, $h$ metres, is given by $h = -t^2 + 4t + 5$, where $t$ is the time in seconds. Through what total distance did the ball travel, if it stops at 5 seconds?",
+   "answer": "It rises from 5 m to the maximum of 9 m (4 m up), then falls from 9 m to 0 m (9 m down).\n\nTotal distance $= 4 + 9 = 13$ m."
+  },
+  {
+   "ref": "Q23(f)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.3.5",
+    "12.1.3.7"
+   ],
+   "question": "A ball is thrown vertically upwards in the air. The height of the ball, $h$ metres, is given by $h = -t^2 + 4t + 5$, where $t$ is the time in seconds. When did the maximum height occur?",
+   "answer": "At $t = 2$ seconds (the vertex of the parabola, $h = 9$ m; the axis of symmetry lies midway between $t = 0$ and $t = 4$, where $h = 5$)."
+  },
+  {
+   "ref": "Q24(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.5"
+   ],
+   "question": "A grain silo consists of a cylindrical base and a conical top. The cylinder has diameter 18 m and height 20 m; the cone on top has the same diameter and a height of 8 m. (Volume of a cone: $V = \\frac13 Ah$, where $A$ is the area of the circular base.) Find the volume of the silo, rounding your answer to 4 significant figures.",
+   "answer": "Radius $r = 9$ m.\n\n$$V = \\pi \\times 9^2 \\times 20 + \\tfrac13 \\times \\pi \\times 9^2 \\times 8 = 1620\\pi + 216\\pi = 1836\\pi = 5767.96\\ldots$$\n\n$V \\approx 5768$ m$^3$ (4 s.f.).",
+   "images": [
+    "assets/img/std2-2023-barker/q24.png"
+   ]
+  },
+  {
+   "ref": "Q24(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.5",
+    "11.1.1.2"
+   ],
+   "question": "A grain silo consists of a cylindrical base and a conical top. The cylinder has diameter 18 m and height 20 m; the cone on top has the same diameter and a height of 8 m. (Volume of a cone: $V = \\frac13 Ah$, where $A$ is the area of the circular base.) What is the depth of grain in the silo (to 2 decimal places) when it is 25% full?",
+   "answer": "25% of the volume $= 0.25 \\times 5768 = 1442$ m$^3$. This is less than the cylinder's volume ($1620\\pi \\approx 5089$ m$^3$), so the grain lies within the cylinder:\n\n$$\\pi \\times 9^2 \\times h = 1442 \\implies h = \\frac{1442}{81\\pi} \\approx 5.67\\ \\text{m}$$",
+   "images": [
+    "assets/img/std2-2023-barker/q24.png"
+   ]
+  },
+  {
+   "ref": "Q25(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.3.1.4"
+   ],
+   "question": "The table gives the future value of an annuity of \\$1 invested at the end of each period. By using the table, calculate the future value of an annuity if \\$6000 is invested at the end of each year for 5 years at 6% p.a.",
+   "answer": "Factor for 6% and 5 periods $= 5.6371$.\n\n$FV = 6000 \\times 5.6371 = \\$33\\,822.60$.",
+   "images": [
+    "assets/img/std2-2023-barker/q25-fv.png"
+   ]
+  },
+  {
+   "ref": "Q25(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.1.4"
+   ],
+   "question": "The table gives the present value of an annuity of \\$1 per period. An annuity of \\$3000 is deposited at the end of each quarter for 5 years. The interest rate is 8% p.a. Find the present value of the annuity.",
+   "answer": "Quarterly rate $= 8\\% \\div 4 = 2\\%$, number of periods $= 5 \\times 4 = 20$. Factor $= 16.3514$.\n\n$PV = 3000 \\times 16.3514 = \\$49\\,054.20$.",
+   "images": [
+    "assets/img/std2-2023-barker/q25-pv.png"
+   ]
+  },
+  {
+   "ref": "Q25(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.1.5",
+    "12.2.1.4"
+   ],
+   "question": "Using the present value table, find the amount of money that should be invested each quarter at 8% p.a. to produce \\$250 000 at the end of 5 years.",
+   "answer": "The future-value table does not go to 20 periods, so work through present value. Rate per quarter $r = 0.02$, $n = 20$.\n\nPresent value of \\$250 000: $PV = \\dfrac{250\\,000}{1.02^{20}} = \\$168\\,242.83$.\n\nInstalment $\\times 16.3514 = 168\\,242.83 \\implies$ instalment $= \\dfrac{168\\,242.83}{16.3514} \\approx \\$10\\,289.20$ per quarter.",
+   "images": [
+    "assets/img/std2-2023-barker/q25-pv.png"
+   ]
+  },
+  {
+   "ref": "Q26(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.2.6"
+   ],
+   "question": "A patient in hospital is given an antibiotic solution intravenously at the rate of 90 mL/h. How much antibiotic solution will the patient receive in 6 hours and 20 minutes?",
+   "answer": "6 h 20 min $= 6\\tfrac13$ h, so volume $= 6\\tfrac13 \\times 90 = 570$ mL."
+  },
+  {
+   "ref": "Q26(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.6"
+   ],
+   "question": "A patient in hospital is given an antibiotic solution intravenously at the rate of 90 mL/h. The solution comes in 199 mL containers. Over 6 hours and 20 minutes, how many times would the container need to be changed, assuming the patient started with a full container?",
+   "answer": "$570 \\div 199 = 2.86$, so 3 containers are needed in total.\n\nThe first container is already in place, so it must be changed 2 times."
+  },
+  {
+   "ref": "Q26(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.3"
+   ],
+   "question": "A patient in hospital is given an antibiotic solution intravenously at the rate of 90 mL/h. If 1 mL of this solution contains 16 drops, calculate the rate at which the patient receives the antibiotic in drops/minute (the drip rate).",
+   "answer": "$$90\\ \\text{mL/h} = \\frac{90 \\times 16}{60}\\ \\text{drops/min} = 24\\ \\text{drops/min}$$"
+  },
+  {
+   "ref": "Q27(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.4.4"
+   ],
+   "question": "The time taken to complete a task is inversely proportional to the number of workers doing the task. It takes 4 days for 30 workers to complete the task. Write an equation to model the relationship between the time taken, $T$ days, and the number of workers, $N$.",
+   "answer": "$T = \\dfrac{k}{N}$. Substituting $T = 4$, $N = 30$: $k = 4 \\times 30 = 120$.\n\n$$T = \\frac{120}{N}$$"
+  },
+  {
+   "ref": "Q27(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.4.5"
+   ],
+   "question": "The time taken to complete a task is inversely proportional to the number of workers: $T = \\dfrac{120}{N}$, where $T$ is in days and $N$ is the number of workers. How long would it take 13 workers to complete the task? Give your answer in days and hours (to the nearest hour).",
+   "answer": "$T = \\dfrac{120}{13} = 9.2308$ days.\n\n$0.2308 \\times 24 = 5.54$ h, so about 9 days and 6 hours."
+  },
+  {
+   "ref": "Q28(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.4.5"
+   ],
+   "question": "Emily has a credit card with an interest rate of 21.9% p.a., where interest is compounded daily on the balance owing. Both the purchase date and the payment date must be included in calculations. There is no interest-free period on any purchases. Her April statement is:\n\n| Date | Details | Amount (\\$) |\n|---|---|---|\n| 1 April | Opening balance | 40 |\n| 8 April | Purchase | 60 |\n| 17 April | Purchase | 30 |\n| 23 April | Payment | $-100$ |\n\nWhat is the daily percentage rate of interest charged on this account?",
+   "answer": "$21.9\\% \\div 365 = 0.06\\%$ per day (0.0006)."
+  },
+  {
+   "ref": "Q28(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.4.5"
+   ],
+   "question": "Emily has a credit card with an interest rate of 21.9% p.a., where interest is compounded daily on the balance owing. Both the purchase date and the payment date must be included in calculations. There is no interest-free period on any purchases. Her April statement is:\n\n| Date | Details | Amount (\\$) |\n|---|---|---|\n| 1 April | Opening balance | 40 |\n| 8 April | Purchase | 60 |\n| 17 April | Purchase | 30 |\n| 23 April | Payment | $-100$ |\n\nCalculate how much is owed at the end of 7 April, to the nearest cent.",
+   "answer": "1 April to 7 April is 7 days: $40 \\times 1.0006^7 = \\$40.17$."
+  },
+  {
+   "ref": "Q28(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.4.5"
+   ],
+   "question": "Emily has a credit card with an interest rate of 21.9% p.a., where interest is compounded daily on the balance owing. Both the purchase date and the payment date must be included in calculations. There is no interest-free period on any purchases. Her April statement is:\n\n| Date | Details | Amount (\\$) |\n|---|---|---|\n| 1 April | Opening balance | 40 |\n| 8 April | Purchase | 60 |\n| 17 April | Purchase | 30 |\n| 23 April | Payment | $-100$ |\n\nCalculate how much is owed at the end of 16 April, to the nearest cent.",
+   "answer": "After the \\$60 purchase on 8 April, 8 April to 16 April is 9 days: $(40.17 + 60) \\times 1.0006^9 = \\$100.71$."
+  },
+  {
+   "ref": "Q28(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.4.5",
+    "12.2.4.4"
+   ],
+   "question": "Emily has a credit card with an interest rate of 21.9% p.a., where interest is compounded daily on the balance owing. Both the purchase date and the payment date must be included in calculations. There is no interest-free period on any purchases. Her April statement is:\n\n| Date | Details | Amount (\\$) |\n|---|---|---|\n| 1 April | Opening balance | 40 |\n| 8 April | Purchase | 60 |\n| 17 April | Purchase | 30 |\n| 23 April | Payment | $-100$ |\n\nHence calculate the balance on this credit card at the end of April (30 days), correct to the nearest cent.",
+   "answer": "17 April to 22 April (6 days): $(100.71 + 30) \\times 1.0006^6 = \\$131.18$.\n\nPayment on 23 April: $131.18 - 100 = \\$31.18$.\n\n23 April to 30 April (8 days): $31.18 \\times 1.0006^8 = \\$31.33$."
+  },
+  {
+   "ref": "Q29(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.3"
+   ],
+   "question": "The network shows the activities required to complete a task, with times in hours: from Start, $A$ (4) and $B$ (7); after $A$, $C$ (8) and $D$ (6); after $B$, $E$ (5) and $F$ (3); $G$ (7) follows $C$; $H$ (1) follows $D$ and $E$; $J$ (4) follows $F$; $K$ (2) follows $G$, $H$ and $J$ and leads to Finish. Complete both forward and backward scans for this network, showing the earliest and latest starting times (in hours) at each vertex.",
+   "answer": "| Vertex (start of …) | EST | LST |\n|---|---|---|\n| Start ($A$, $B$) | 0 | 0 |\n| End of $A$ ($C$, $D$) | 4 | 4 |\n| End of $B$ ($E$, $F$) | 7 | 12 |\n| End of $C$ ($G$) | 12 | 12 |\n| End of $D$, $E$ ($H$) | 12 | 18 |\n| End of $F$ ($J$) | 10 | 15 |\n| End of $G$, $H$, $J$ ($K$) | 19 | 19 |\n| Finish | 21 | 21 |\n\nForward: e.g. the start of $K$ is $\\max(12 + 7,\\ 12 + 1,\\ 10 + 4) = 19$. Backward: e.g. the end of $B$ is $\\min(18 - 5,\\ 15 - 3) = 12$.\n\nThe critical path is $A\\,C\\,G\\,K$ and the minimum completion time is 21 hours.",
+   "images": [
+    "assets/img/std2-2023-barker/q29.png"
+   ]
+  },
+  {
+   "ref": "Q29(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.4"
+   ],
+   "question": "The network shows the activities required to complete a task, with times in hours: from Start, $A$ (4) and $B$ (7); after $A$, $C$ (8) and $D$ (6); after $B$, $E$ (5) and $F$ (3); $G$ (7) follows $C$; $H$ (1) follows $D$ and $E$; $J$ (4) follows $F$; $K$ (2) follows $G$, $H$ and $J$ and leads to Finish. What is the float time for task $E$?",
+   "answer": "Float $= \\text{LST at end of } E - \\text{EST at start of } E - \\text{duration} = 18 - 7 - 5 = 6$ hours.",
+   "images": [
+    "assets/img/std2-2023-barker/q29.png"
+   ]
+  },
+  {
+   "ref": "Q29(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.1.8",
+    "12.7.1.5"
+   ],
+   "question": "The network shows the activities required to complete a task, with times in hours: from Start, $A$ (4) and $B$ (7); after $A$, $C$ (8) and $D$ (6); after $B$, $E$ (5) and $F$ (3); $G$ (7) follows $C$; $H$ (1) follows $D$ and $E$; $J$ (4) follows $F$; $K$ (2) follows $G$, $H$ and $J$ and leads to Finish. If there is a delay of 6 hours between the completion of task $F$ and the start of task $J$, what effect will it have on the critical path? Justify your answer.",
+   "answer": "Path $B\\,F\\,J\\,K$ takes $7 + 3 + 4 + 2 = 16$ h, so it has $21 - 16 = 5$ hours of float.\n\nA 6-hour delay exceeds this float by 1 hour: the path now takes $16 + 6 = 22$ h. The minimum completion time increases to 22 hours and the new critical path is $B\\,F\\,J\\,K$.",
+   "images": [
+    "assets/img/std2-2023-barker/q29.png"
+   ]
+  },
+  {
+   "ref": "Q30",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.1.7"
+   ],
+   "question": "On a map of NSW, two towns are 130 mm apart. The scale of the map is 1 : 10 000 000. What is the actual distance between these two towns in kilometres?",
+   "answer": "$130 \\times 10\\,000\\,000 = 1\\,300\\,000\\,000$ mm $= 1\\,300\\,000$ m $= 1300$ km."
+  },
+  {
+   "ref": "Q31",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.1.7"
+   ],
+   "question": "A doctor used Young's formula to calculate the required medication dosage for a child:\n\n$$\\text{Child's dosage} = \\frac{\\text{age of child (years)} \\times \\text{adult dose}}{\\text{age of child (years)} + 12}$$\n\nThe doctor found that the child's dose was one quarter of the adult dose, regardless of the amount of the adult dose. How old is the child?",
+   "answer": "Let the age be $y$ and the adult dose $A$:\n\n$$\\frac{yA}{y + 12} = \\frac{A}{4} \\implies 4y = y + 12 \\implies 3y = 12 \\implies y = 4$$\n\nThe child is 4 years old."
+  },
+  {
+   "ref": "Q32(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.1"
+   ],
+   "question": "The activity chart lists the steps involved when Annabel makes her famous slice.\n\n| Code | Activity | Time (min) | Prerequisite |\n|---|---|---|---|\n| A | Preheat oven | 12 | – |\n| B | Melt butter | 5 | – |\n| C | Sift dry ingredients | 3 | – |\n| D | Mix ingredients | 2 | B, C |\n| E | Grease tin | 2 | – |\n| F | Press ingredients into tin | 1 | D, E |\n| G | Bake slice | 25 | A, F |\n| H | Prepare topping | 10 | – |\n| I | Cool slice | 5 | G |\n| J | Add topping | 3 | H, I |\n\nDraw a weighted, directed network for this activity chart.",
+   "answer": "Activities are edges, weighted by their times. $A$, $B$, $C$, $E$ and $H$ start at the Start vertex. $B$ and $C$ end at a common vertex from which $D$ leaves; $D$ and $E$ end at the vertex from which $F$ leaves; $A$ and $F$ end at the vertex from which $G$ leaves; then $I$ follows $G$; $H$ and $I$ end at the vertex from which $J$ leaves to Finish.",
+   "answer_images": [
+    "assets/img/std2-2023-barker/q32a-ans.png"
+   ]
+  },
+  {
+   "ref": "Q32(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.7.1.1"
+   ],
+   "question": "The activity chart lists the steps involved when Annabel makes her famous slice.\n\n| Code | Activity | Time (min) | Prerequisite |\n|---|---|---|---|\n| A | Preheat oven | 12 | – |\n| B | Melt butter | 5 | – |\n| C | Sift dry ingredients | 3 | – |\n| D | Mix ingredients | 2 | B, C |\n| E | Grease tin | 2 | – |\n| F | Press ingredients into tin | 1 | D, E |\n| G | Bake slice | 25 | A, F |\n| H | Prepare topping | 10 | – |\n| I | Cool slice | 5 | G |\n| J | Add topping | 3 | H, I |\n\nFor which activity is preparing the topping a prerequisite?",
+   "answer": "$J$ (add topping) — $H$ is listed as one of its prerequisites."
+  },
+  {
+   "ref": "Q32(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.5",
+    "12.7.1.2"
+   ],
+   "question": "The activity chart lists the steps involved when Annabel makes her famous slice.\n\n| Code | Activity | Time (min) | Prerequisite |\n|---|---|---|---|\n| A | Preheat oven | 12 | – |\n| B | Melt butter | 5 | – |\n| C | Sift dry ingredients | 3 | – |\n| D | Mix ingredients | 2 | B, C |\n| E | Grease tin | 2 | – |\n| F | Press ingredients into tin | 1 | D, E |\n| G | Bake slice | 25 | A, F |\n| H | Prepare topping | 10 | – |\n| I | Cool slice | 5 | G |\n| J | Add topping | 3 | H, I |\n\nWhat is the critical path?",
+   "answer": "$G$ can start when both $A$ (12 min) and $F$ are done; the longest route to $F$ is $B\\,D\\,F$: $5 + 2 + 1 = 8$ min $< 12$. So $G$ starts at 12 min, $I$ ends at $12 + 25 + 5 = 42$ min (later than $H$ at 10 min), and $J$ ends at 45 min.\n\nCritical path: $A\\,G\\,I\\,J$."
+  },
+  {
+   "ref": "Q32(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.7.1.6"
+   ],
+   "question": "The activity chart lists the steps involved when Annabel makes her famous slice.\n\n| Code | Activity | Time (min) | Prerequisite |\n|---|---|---|---|\n| A | Preheat oven | 12 | – |\n| B | Melt butter | 5 | – |\n| C | Sift dry ingredients | 3 | – |\n| D | Mix ingredients | 2 | B, C |\n| E | Grease tin | 2 | – |\n| F | Press ingredients into tin | 1 | D, E |\n| G | Bake slice | 25 | A, F |\n| H | Prepare topping | 10 | – |\n| I | Cool slice | 5 | G |\n| J | Add topping | 3 | H, I |\n\nWhat is the minimum time required to make this slice?",
+   "answer": "Length of the critical path: $12 + 25 + 5 + 3 = 45$ minutes."
+  },
+  {
+   "ref": "Q33(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.1.4",
+    "12.6.1.3"
+   ],
+   "question": "Water flows from the source to the sink through a network of pipes. The flow diagram shows the capacity, in litres per minute, of each pipe. The vertices represent pumps. What is the maximum flow of water through the network?",
+   "answer": "Find the minimum cut. The cut separating {Source, $A$, $C$} from the rest crosses $A \\to B$ (80), $C \\to D$ (95) and $C \\to D$ (25):\n\n$$80 + 95 + 25 = 200\\ \\text{L/min}$$\n\nOther cuts are larger (e.g. the edges leaving the source: $50 + 65 + 110 = 225$; the edges into the sink: $120 + 105 = 225$). By the maximum-flow minimum-cut theorem, the maximum flow is 200 L/min.",
+   "images": [
+    "assets/img/std2-2023-barker/q33.png"
+   ]
+  },
+  {
+   "ref": "Q33(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.6.1.5"
+   ],
+   "question": "Water flows from the source to the sink through a network of pipes. The flow diagram shows the capacity, in litres per minute, of each pipe. The vertices represent pumps. The network capacity is to be increased to 225 L/min. One new pipe is to be constructed between two of the existing pumps, such that all pipes are flowing at full capacity. Between which two pumps should the pipe be constructed, and what would be the capacity of the new pipe?",
+   "answer": "With every pipe full, check the flow at each pump:\n\n- $C$ receives $35 + 110 = 145$ but can send out only $95 + 25 = 120$: 25 L/min too much.\n- $B$ receives $80$ but must send out $40 + 65 = 105$: 25 L/min too little.\n- $A$: in $50 + 65 = 115$, out $80 + 35 = 115$; $D$: in $65 + 120 = 185$, out $95 + 90 = 185$; $E$: in $40 + 95 = 135$, out 135; $F$: in $135 + 90 = 225$, out $120 + 105 = 225$.\n\nA new pipe from $C$ to $B$ with capacity 25 L/min balances both pumps, and the flow becomes 225 L/min.",
+   "images": [
+    "assets/img/std2-2023-barker/q33.png"
+   ]
+  }
+ ]
+}
