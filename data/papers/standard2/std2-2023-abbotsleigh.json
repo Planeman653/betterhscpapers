@@ -1,0 +1,906 @@
+{
+ "id": "std2-2023-abbotsleigh",
+ "course": "standard2",
+ "school": "Abbotsleigh",
+ "year": 2023,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5318",
+  "title": "Abbotsleigh 2023 w. sol"
+ },
+ "indexed": "2026-12-12",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q8",
+   "reason": "Not in 2024 syllabus: percentage error of a measurement"
+  },
+  {
+   "ref": "Q28(a)",
+   "reason": "Not in 2024 syllabus: Eulerian circuits"
+  },
+  {
+   "ref": "Q28(b)",
+   "reason": "Not in 2024 syllabus: Eulerian circuits"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.7.2.1"
+   ],
+   "question": "A network diagram with vertices $A$, $B$, $C$, $D$, $E$ and $F$ is shown below. How many edges will the minimum spanning tree have?",
+   "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+   ],
+   "correct": "A",
+   "answer": "A spanning tree on $n$ vertices always has $n - 1$ edges. There are 6 vertices, so the minimum spanning tree has $6 - 1 = 5$ edges. **(A)**",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q1.png"
+   ]
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.10.3.1",
+    "12.10.2.5"
+   ],
+   "question": "The speeds (in km/h) which are recorded on a radar device approaching a section of road work are normally distributed, with a mean of 75 and a standard deviation of 10. The speed limit for the section is 80 km/h and 5000 vehicles passed the radar in one day. How many vehicles were travelling at 5 km/h above the speed limit or more?",
+   "options": [
+    "80",
+    "800",
+    "3400",
+    "4200"
+   ],
+   "correct": "B",
+   "answer": "85 km/h has $z = \\dfrac{85 - 75}{10} = 1$. By the empirical rule, $P(z \\ge 1) = 50\\% - 34\\% = 16\\%$.\n\nNumber of vehicles $= 0.16 \\times 5000 = 800$. **(B)**"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.1.10"
+   ],
+   "question": "Charlotte is thinking of a number. Let the number be $n$. When Charlotte subtracts 8 from the number and multiplies the result by 5, the answer is 2 more than $n$. Which equation can be used to find $n$?",
+   "options": [
+    "$5(n-8) = 2n$",
+    "$5n - 8 = 2n$",
+    "$5(n-8) = n + 2$",
+    "$5n - 8 = n + 2$"
+   ],
+   "correct": "C",
+   "answer": "Subtract 8 first: $n - 8$; then multiply by 5: $5(n - 8)$; this equals 2 more than $n$: $n + 2$. **(C)**"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.8.5.1"
+   ],
+   "question": "When an additional score is added to the data set below, the mean increases slightly, but the median remains the same.\n\nData set: 2, 4, 6, 10, 14, 14, 14, 16\n\nWhich of the following could have been the additional score?",
+   "options": [
+    "8",
+    "10",
+    "12",
+    "14"
+   ],
+   "correct": "C",
+   "answer": "Mean $= \\dfrac{80}{8} = 10$ and median $= \\dfrac{10 + 14}{2} = 12$.\n\nTo increase the mean the new score must exceed 10, and for the median of 9 scores (the 5th score) to stay 12, the new score must be 12. Check: $2, 4, 6, 10, \\mathbf{12}, 14, 14, 14, 16$ has median 12 and mean $\\frac{92}{9} \\approx 10.2$. (Adding 14 would make the median 14.) **(C)**"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.2.3"
+   ],
+   "question": "The speed limit on the M1 Motorway to Newcastle is 110 km/h. This is equivalent to:",
+   "options": [
+    "1.8 m/s",
+    "30.6 m/s",
+    "110 m/s",
+    "1833.3 m/s"
+   ],
+   "correct": "B",
+   "answer": "$110\\ \\text{km/h} = \\dfrac{110 \\times 1000\\ \\text{m}}{3600\\ \\text{s}} = 30.555\\ldots \\approx 30.6$ m/s. **(B)**"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.4.1.1"
+   ],
+   "question": "In triangle $ABC$, $\\angle A = 90^\\circ$, $\\angle B = 28^\\circ$ and $BC = 26$ m. The side $AC = x$. What is the value of $x$, correct to one decimal place?",
+   "options": [
+    "12.2 m",
+    "18.4 m",
+    "23.0 m",
+    "55.4 m"
+   ],
+   "correct": "A",
+   "answer": "$x$ is opposite the $28^\\circ$ angle and $BC$ is the hypotenuse: $\\sin 28^\\circ = \\dfrac{x}{26}$, so $x = 26\\sin 28^\\circ = 12.206\\ldots \\approx 12.2$ m. **(A)**",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q6.png"
+   ]
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.2.4"
+   ],
+   "question": "Sophia is planning to take a holiday a year from now, and there are four options that she is considering.\n\n| Holiday | Estimated cost |\n|---|---|\n| Backpacking Tasmania | \\$3 500 |\n| New Zealand Cruise | \\$4 300 |\n| Great Barrier Reef Adventure | \\$6 400 |\n| Grand Tour of Australia | \\$10 400 |\n\nShe earns \\$1 240 per week after deductions. She has calculated her weekly spending to be \\$750 and she needs to put \\$1 500 away each month to cover bills. If she saves the rest of her income towards her holiday, which is the most expensive holiday that she could afford to take?",
+   "options": [
+    "Backpacking Tasmania",
+    "New Zealand Cruise",
+    "Great Barrier Reef Adventure",
+    "Grand Tour of Australia"
+   ],
+   "correct": "C",
+   "answer": "Yearly income less spending $= 52 \\times (1240 - 750) = 52 \\times 490 = \\$25\\,480$.\n\nYearly bills $= 12 \\times 1500 = \\$18\\,000$. Available for the holiday $= 25\\,480 - 18\\,000 = \\$7480$.\n\nThe most expensive holiday under \\$7480 is the Great Barrier Reef Adventure (\\$6400). **(C)**"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.5.2.4"
+   ],
+   "question": "What is the surface area of this open-ended container? (It is a cylinder with diameter 10 cm and height 25 cm, open at both ends.)",
+   "options": [
+    "$250\\pi\\ \\text{cm}^2$",
+    "$275\\pi\\ \\text{cm}^2$",
+    "$300\\pi\\ \\text{cm}^2$",
+    "$600\\pi\\ \\text{cm}^2$"
+   ],
+   "correct": "A",
+   "answer": "Open-ended, so only the curved surface counts: $SA = 2\\pi r h = 2\\pi \\times 5 \\times 25 = 250\\pi\\ \\text{cm}^2$. **(A)**",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q9.png"
+   ]
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.4"
+   ],
+   "question": "What is the best description of the correlation for the data shown on this scatterplot?",
+   "options": [
+    "No correlation",
+    "Strong positive",
+    "Strong negative",
+    "Weak positive"
+   ],
+   "correct": "B",
+   "answer": "As $x$ increases, $y$ increases, and the points lie fairly close to a straight line (estimating the coordinates of the plotted points gives $r \\approx 0.9$). This is a strong positive correlation. **(B)**\n\n*Note: the school's answer key gives (D) weak positive; the points follow a clear, close linear trend, so strong positive is the better description.*",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q10.png"
+   ]
+  },
+  {
+   "ref": "Q11",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.6.1.2"
+   ],
+   "question": "Four cities have the following locations:\n\n- Sydney ($34^\\circ$S, $151^\\circ$E)\n- Manila ($15^\\circ$N, $151^\\circ$E)\n- Hawaii ($20^\\circ$N, $156^\\circ$W)\n- Canberra ($35^\\circ$S, $149^\\circ$E)\n\nWhich city will see the sun set last?",
+   "options": [
+    "Sydney",
+    "Manila",
+    "Hawaii",
+    "Canberra"
+   ],
+   "correct": "C",
+   "answer": "The Earth rotates from west to east, so places further west see the sun rise and set later. Hawaii ($156^\\circ$W) is the furthest west of the four cities. **(C)**"
+  },
+  {
+   "ref": "Q12",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.1"
+   ],
+   "question": "The directed network below indicates the sequence of activities needed to complete a project. How many activities have exactly two immediate predecessors?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "correct": "C",
+   "answer": "$H$ has immediate predecessors $D$ and $E$; $I$ has $F$ and $G$; $J$ has $H$ and $I$. Every other activity has one immediate predecessor (or none). So 3 activities. **(C)**",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q12.png"
+   ]
+  },
+  {
+   "ref": "Q13",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.2.1"
+   ],
+   "question": "A network diagram is shown. Which of the following could be both a spanning tree AND a path for the network diagram?",
+   "options": [
+    "![Option A](assets/img/std2-2023-abbotsleigh/q13a.png)",
+    "![Option B](assets/img/std2-2023-abbotsleigh/q13b.png)",
+    "![Option C](assets/img/std2-2023-abbotsleigh/q13c.png)",
+    "![Option D](assets/img/std2-2023-abbotsleigh/q13d.png)"
+   ],
+   "correct": "B",
+   "answer": "A path visits each vertex at most once along a single route (no branching), and a spanning tree connects all 7 vertices with 6 edges and no cycles.\n\n- (A) contains the cycle $A$–$B$–$C$, so it is not a tree.\n- (C) and (D) have vertex $D$ of degree 4, so they branch and are not paths.\n- (B) is $A$–$B$–$C$–$D$–$F$–$G$–$E$: all 6 edges are in the network, it visits every vertex once and has no cycle.\n\n**(B)**",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q13.png"
+   ]
+  },
+  {
+   "ref": "Q14",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.8"
+   ],
+   "question": "The bearing of Jessica's home from her friend Audrey's home is $230^\\circ$. What is the bearing of Audrey's home from Jessica's home?",
+   "options": [
+    "$040^\\circ$",
+    "$050^\\circ$",
+    "$120^\\circ$",
+    "$140^\\circ$"
+   ],
+   "correct": "B",
+   "answer": "The reverse bearing differs by $180^\\circ$: $230^\\circ - 180^\\circ = 050^\\circ$. **(B)**"
+  },
+  {
+   "ref": "Q15",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.1.5"
+   ],
+   "question": "A piece of artwork is currently valued at \\$22 225. It is estimated that the artwork will increase at an annual rate of 7.5% over the next two years. Which of these calculations would give the estimated value of the artwork in 2 years' time?",
+   "options": [
+    "$\\$22\\,225 \\times 1.075 \\times 2$",
+    "$\\$22\\,225 \\times 1.075$",
+    "$\\$22\\,225 \\times 1.075^{2}$",
+    "$\\$22\\,225 \\div 1.075^{2}$"
+   ],
+   "correct": "C",
+   "answer": "Appreciation compounds: $FV = PV(1 + r)^n = 22\\,225 \\times 1.075^2$. **(C)**"
+  },
+  {
+   "ref": "Q16",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.10"
+   ],
+   "question": "An outdoor spa has a pump which is rated at 350 watts and a heater which is rated at 1.2 kW. The table below shows the average usage of the pump and heater at different times of the year.\n\n| | Warmer months (October–March, 182 days) | Cooler months (April–September, 183 days) |\n|---|---|---|\n| Pump | Runs for 3 hours per day for spa usage and 1.5 hours per day filtration | Runs for 1.5 hours per day for spa usage and 1.2 hours per day filtration |\n| Heater | Heats for 5 minutes 12 times per day | Heats for 12 minutes 12 times per day |\n\nHow many kWh of energy would the spa use in a year?",
+   "answer": "Pump ($0.35$ kW): warmer months $3 + 1.5 = 4.5$ h/day; cooler months $1.5 + 1.2 = 2.7$ h/day.\n\n$$\\text{Pump} = 182 \\times 4.5 \\times 0.35 + 183 \\times 2.7 \\times 0.35 = 286.65 + 172.935 = 459.585\\ \\text{kWh}$$\n\nHeater ($1.2$ kW): warmer months $12 \\times 5 = 60$ min $= 1$ h/day; cooler months $12 \\times 12 = 144$ min $= 2.4$ h/day.\n\n$$\\text{Heater} = 182 \\times 1 \\times 1.2 + 183 \\times 2.4 \\times 1.2 = 218.4 + 527.04 = 745.44\\ \\text{kWh}$$\n\nTotal $= 459.585 + 745.44 = 1205.025 \\approx 1205$ kWh per year."
+  },
+  {
+   "ref": "Q17(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.2.2"
+   ],
+   "question": "The table below shows the current individual tax rates.\n\n| Taxable income | Tax on this income |\n|---|---|\n| \\$0 to \\$18 200 | Nil |\n| \\$18 201 – \\$45 000 | 19c for each \\$1 over \\$18 200 |\n| \\$45 001 – \\$120 000 | \\$5 092 plus 32.5c for each \\$1 over \\$45 000 |\n| \\$120 001 – \\$180 000 | \\$29 467 plus 37c for each \\$1 over \\$120 000 |\n| \\$180 001 and over | \\$51 667 plus 45c for each \\$1 over \\$180 000 |\n\nThe Medicare levy to be paid is 2% of the taxable income.\n\nEvelyn calculates her tax payable as \\$10 599. What is her taxable income?",
+   "answer": "\\$10 599 is more than \\$5092, so her income is in the \\$45 001 – \\$120 000 bracket:\n\n$$5092 + 0.325(I - 45\\,000) = 10\\,599$$\n$$I - 45\\,000 = \\frac{10\\,599 - 5092}{0.325} = 16\\,944.62$$\n$$I = \\$61\\,944.62$$"
+  },
+  {
+   "ref": "Q17(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.3.2.4"
+   ],
+   "question": "Evelyn's taxable income is \\$61 944.62. The Medicare levy to be paid is 2% of the taxable income. How much will she have to pay for the Medicare levy?",
+   "answer": "Levy $= 0.02 \\times 61\\,944.62 = \\$1238.89$"
+  },
+  {
+   "ref": "Q17(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.3.2.1"
+   ],
+   "question": "Evelyn's taxable income is \\$61 944.62. She had tax deductions of \\$1250. What was her yearly income?",
+   "answer": "Taxable income $=$ income $-$ deductions, so income $= 61\\,944.62 + 1250 = \\$63\\,194.62$."
+  },
+  {
+   "ref": "Q18(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.9.1.7"
+   ],
+   "question": "There are three candidates for team leader on a camp, Andie ($A$), Bec ($B$) and Cat ($C$). There are two candidates for team mascot at the camp, Miao ($M$) and Woof ($W$). Based on a survey of camp attendees, the probability tree shows the likelihood of the candidates being chosen for each position: $P(A) = \\frac13$, $P(B) = \\frac12$, $P(C) = \\frac16$, and for each leader $P(M) = \\frac13$, $P(W) = \\frac23$.\n\nWhat is the probability that Andie will be leader with Miao as mascot?",
+   "answer": "$P(A \\text{ and } M) = \\dfrac{1}{3} \\times \\dfrac{1}{3} = \\dfrac{1}{9}$",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q18.png"
+   ]
+  },
+  {
+   "ref": "Q18(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.9.1.6",
+    "12.9.1.7"
+   ],
+   "question": "There are three candidates for team leader on a camp, Andie ($A$), Bec ($B$) and Cat ($C$). There are two candidates for team mascot at the camp, Miao ($M$) and Woof ($W$). Based on a survey of camp attendees, the probability tree shows the likelihood of the candidates being chosen for each position: $P(A) = \\frac13$, $P(B) = \\frac12$, $P(C) = \\frac16$, and for each leader $P(M) = \\frac13$, $P(W) = \\frac23$.\n\nWhat is the probability that Andie will be the leader or Miao will be the mascot, but not both?",
+   "answer": "Andie and not Miao: $\\dfrac13 \\times \\dfrac23 = \\dfrac29$.\n\nMiao but not Andie: $\\dfrac12 \\times \\dfrac13 + \\dfrac16 \\times \\dfrac13 = \\dfrac16 + \\dfrac1{18} = \\dfrac{4}{18}$.\n\n$$P = \\frac{4}{18} + \\frac{4}{18} = \\frac{8}{18} = \\frac{4}{9}$$",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q18.png"
+   ]
+  },
+  {
+   "ref": "Q19(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.5",
+    "12.4.1.8"
+   ],
+   "question": "A helicopter leaves Underwood ($U$) and flies 70 km on a bearing of $055^\\circ$ to Vanna Beach ($V$). It then flies 82 km on a bearing of $150^\\circ$ to Weston ($W$).\n\nIt then plans to fly directly back to Underwood. Calculate the distance that it will fly back to Underwood.",
+   "answer": "At $V$, the angle between the direction back to $U$ (bearing $235^\\circ$) and the direction to $W$ (bearing $150^\\circ$) is $\\angle UVW = 235^\\circ - 150^\\circ = 85^\\circ$ (equivalently $55^\\circ + 30^\\circ$).\n\n$$UW^2 = 70^2 + 82^2 - 2 \\times 70 \\times 82 \\cos 85^\\circ$$\n$$UW = 103.07\\ldots \\approx 103.07\\ \\text{km}$$",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q19.png"
+   ]
+  },
+  {
+   "ref": "Q19(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.3",
+    "12.4.1.10"
+   ],
+   "question": "A helicopter leaves Underwood ($U$) and flies 70 km on a bearing of $055^\\circ$ to Vanna Beach ($V$). It then flies 82 km on a bearing of $150^\\circ$ to Weston ($W$).\n\nThe distance from Weston back to Underwood is 103.07 km and $\\angle UVW = 85^\\circ$. Determine the bearing (from Weston) on which it should fly to return to Underwood.",
+   "answer": "Let $\\theta = \\angle VWU$. By the sine rule:\n\n$$\\frac{\\sin\\theta}{70} = \\frac{\\sin 85^\\circ}{103.07} \\implies \\theta = \\sin^{-1}\\left(\\frac{70\\sin 85^\\circ}{103.07}\\right) = 42.58^\\circ \\approx 43^\\circ$$\n\nThe bearing of $V$ from $W$ is $150^\\circ + 180^\\circ = 330^\\circ$. $U$ is a further $43^\\circ$ anticlockwise (towards the west):\n\nBearing $= 330^\\circ - 43^\\circ = 287^\\circ$.",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q19.png"
+   ]
+  },
+  {
+   "ref": "Q20(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.5",
+    "12.1.1.2"
+   ],
+   "question": "Willow's business Fashion Face Masks makes and sells embroidered face masks. Willow purchases plain cloth masks and embroiders them with different patterns. The cost of each plain mask is \\$4 and Willow sells the embroidered masks for \\$10 each. Willow invests \\$420 in an embroidery machine and a thread kit to make 100 masks. The production cost and revenue generated from the sale of the embroidered masks can be modelled with two linear equations, as shown in the graph.\n\nUsing the graph, solve the two equations simultaneously and explain the significance of this solution for Willow's business.",
+   "answer": "The lines $R = 10n$ and $C = 420 + 4n$ intersect at $(70, 700)$ (check: $10n = 420 + 4n \\implies n = 70$, $R = C = \\$700$).\n\nThis is the break-even point: when 70 masks are sold, revenue equals cost (\\$700). Willow must sell more than 70 masks to make a profit.",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q20.png"
+   ]
+  },
+  {
+   "ref": "Q20(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.1.5",
+    "11.2.1.5"
+   ],
+   "question": "Willow's business Fashion Face Masks makes and sells embroidered face masks. Willow purchases plain cloth masks and embroiders them with different patterns. The cost of each plain mask is \\$4 and Willow sells the embroidered masks for \\$10 each. Willow invests \\$420 in an embroidery machine and a thread kit to make 100 masks. The production cost and revenue generated from the sale of the embroidered masks can be modelled with two linear equations, as shown in the graph.\n\nHow many masks does Willow need to sell to obtain a revenue of \\$350?",
+   "answer": "From the revenue line ($R = 10n$): $10n = 350$, so 35 masks.",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q20.png"
+   ]
+  },
+  {
+   "ref": "Q20(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.5"
+   ],
+   "question": "Willow's business Fashion Face Masks makes and sells embroidered face masks. Willow purchases plain cloth masks and embroiders them with different patterns. The cost of each plain mask is \\$4 and Willow sells the embroidered masks for \\$10 each. Willow invests \\$420 in an embroidery machine and a thread kit to make 100 masks. The production cost and revenue generated from the sale of the embroidered masks can be modelled with two linear equations, as shown in the graph.\n\nHow much profit does Willow make if she sells 100 masks?",
+   "answer": "Revenue $= 10 \\times 100 = \\$1000$. Cost $= 420 + 4 \\times 100 = \\$820$.\n\nProfit $= 1000 - 820 = \\$180$.\n\n*Note: the school's solution reads the cost as \\$810 from the graph, giving \\$190; from the given costs, the cost of 100 masks is \\$820.*",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q20.png"
+   ]
+  },
+  {
+   "ref": "Q21(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.2.2"
+   ],
+   "question": "Xanthe bought a car for use with her cross-country training for \\$24 000. For taxation purposes she needs to work out the depreciated value of the car each year. She initially decided to do this using the declining balance method at a rate of 25% p.a. Show that the depreciation of the car in the first four years is more than three times greater than the depreciation between the fourth and eighth years using this method.",
+   "answer": "$$S_4 = 24\\,000(1 - 0.25)^4 = \\$7593.75, \\qquad S_8 = 24\\,000(0.75)^8 = \\$2402.71$$\n\nDepreciation in the first 4 years $= 24\\,000 - 7593.75 = \\$16\\,406.25$.\n\nDepreciation between years 4 and 8 $= 7593.75 - 2402.71 = \\$5191.04$.\n\n$3 \\times 5191.04 = \\$15\\,573.12 < \\$16\\,406.25$, so the first-four-year depreciation is more than three times the later depreciation."
+  },
+  {
+   "ref": "Q21(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.2.1",
+    "12.2.2.3"
+   ],
+   "question": "Xanthe bought a car for \\$24 000. Using the declining balance method at 25% p.a., its value after 8 years is \\$2402.71. She decided to change to the straight-line method, as calculations were easier, but wants the value after eight years to be the same as she calculated using the declining balance method. By what amount should she depreciate the car each year, and what percentage is this of the new car's value?",
+   "answer": "Total depreciation $= 24\\,000 - 2402.71 = \\$21\\,597.29$ over 8 years.\n\n$$D = \\frac{21\\,597.29}{8} = \\$2699.66 \\text{ per year}$$\n\nAs a percentage of the new value: $\\dfrac{2699.66}{24\\,000} \\times 100\\% \\approx 11.25\\%$ per year."
+  },
+  {
+   "ref": "Q22(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.3",
+    "12.7.1.6"
+   ],
+   "question": "The network diagram shows the nine activities needed to complete a project. The time (in minutes) needed for each activity is shown.\n\n- From the start: $G$ (7) and $H$ (9).\n- After $G$: $I$ (5). After $H$: $K$ (8), $P$ (11) and $R$ (13), with $P$ and $R$ ending at the finish.\n- $I$ and $K$ end at the same node; after both: $L$ (10), ending at the finish, and $M$ (6).\n- After $M$: $N$ (7), ending at the finish.\n\nComplete forward and backward scans and find the minimum time needed to complete the project.",
+   "answer": "Forward scan (EST of each node):\n- after $G$: 7; after $H$: 9\n- after $I$ and $K$: $\\max(7 + 5, 9 + 8) = 17$\n- after $M$: $17 + 6 = 23$\n- finish: $\\max(17 + 10,\\ 23 + 7,\\ 9 + 11,\\ 9 + 13) = 30$\n\nBackward scan (LST of each node): finish 30; after $M$: $30 - 7 = 23$; after $I$/$K$: $\\min(30 - 10, 23 - 6) = 17$; after $H$: $\\min(17 - 8, 30 - 11, 30 - 13) = 9$; after $G$: $17 - 5 = 12$; start 0.\n\nMinimum completion time $= 30$ minutes.",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q22.png"
+   ]
+  },
+  {
+   "ref": "Q22(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.5"
+   ],
+   "question": "The network diagram shows the nine activities needed to complete a project. The time (in minutes) needed for each activity is shown.\n\n- From the start: $G$ (7) and $H$ (9).\n- After $G$: $I$ (5). After $H$: $K$ (8), $P$ (11) and $R$ (13), with $P$ and $R$ ending at the finish.\n- $I$ and $K$ end at the same node; after both: $L$ (10), ending at the finish, and $M$ (6).\n- After $M$: $N$ (7), ending at the finish.\n\nThe minimum completion time is 30 minutes. What is the critical path for the project?",
+   "answer": "The critical path is $H \\to K \\to M \\to N$ ($9 + 8 + 6 + 7 = 30$ minutes); every node on it has EST $=$ LST.",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q22.png"
+   ]
+  },
+  {
+   "ref": "Q22(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.4"
+   ],
+   "question": "The network diagram shows the nine activities needed to complete a project. The time (in minutes) needed for each activity is shown.\n\n- From the start: $G$ (7) and $H$ (9).\n- After $G$: $I$ (5). After $H$: $K$ (8), $P$ (11) and $R$ (13), with $P$ and $R$ ending at the finish.\n- $I$ and $K$ end at the same node; after both: $L$ (10), ending at the finish, and $M$ (6).\n- After $M$: $N$ (7), ending at the finish.\n\nWhat is the float time of activity $I$?",
+   "answer": "$I$ can start at 7 (EST) and must finish by 17 (the LST of the node it ends at).\n\nFloat $= 17 - 7 - 5 = 5$ minutes.",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q22.png"
+   ]
+  },
+  {
+   "ref": "Q23(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.3.2"
+   ],
+   "question": "Chloe borrows \\$24 000 through a reducing balance loan. Interest is calculated monthly. Repayments of \\$800 are deducted at the end of each month. Chloe uses the spreadsheet below to show the progress of her loan.\n\n| | A | B | C | D | E |\n|---|---|---|---|---|---|\n| 1 | $N$ | $P$ | $I$ | $P + I$ | $P + I - R$ |\n| 2 | 1 | \\$24,000.00 | \\$160.00 | \\$24,160.00 | \\$23,360.00 |\n| 3 | 2 | \\$23,360.00 | \\$155.73 | \\$23,515.73 | \\$22,715.73 |\n| 4 | 3 | \\$22,715.73 | \\$151.44 | \\$22,867.17 | \\$22,067.17 |\n| 5 | 4 | \\$22,067.17 | \\$147.11 | \\$22,214.29 | \\$21,414.29 |\n| 6 | 5 | | | | |\n| 7 | 6 | | | | $X$ |\n\nWhat is the annual percentage interest rate?",
+   "answer": "Monthly rate $= \\dfrac{160}{24\\,000} \\times 100\\% = 0.6\\dot{6}\\%$.\n\nAnnual rate $= 12 \\times 0.6\\dot{6}\\% = 8\\%$ p.a."
+  },
+  {
+   "ref": "Q23(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.3.2",
+    "12.2.3.3"
+   ],
+   "question": "Chloe borrows \\$24 000 through a reducing balance loan. Interest is calculated monthly. Repayments of \\$800 are deducted at the end of each month. Chloe uses the spreadsheet below to show the progress of her loan.\n\n| | A | B | C | D | E |\n|---|---|---|---|---|---|\n| 1 | $N$ | $P$ | $I$ | $P + I$ | $P + I - R$ |\n| 2 | 1 | \\$24,000.00 | \\$160.00 | \\$24,160.00 | \\$23,360.00 |\n| 3 | 2 | \\$23,360.00 | \\$155.73 | \\$23,515.73 | \\$22,715.73 |\n| 4 | 3 | \\$22,715.73 | \\$151.44 | \\$22,867.17 | \\$22,067.17 |\n| 5 | 4 | \\$22,067.17 | \\$147.11 | \\$22,214.29 | \\$21,414.29 |\n| 6 | 5 | | | | |\n| 7 | 6 | | | | $X$ |\n\nThe interest rate is 8% p.a. Complete the next two rows to find the amount $X$, which would appear in cell E7.",
+   "answer": "Monthly rate $= \\dfrac{0.08}{12}$.\n\n| $N$ | $P$ | $I$ | $P + I$ | $P + I - R$ |\n|---|---|---|---|---|\n| 5 | \\$21,414.29 | \\$142.76 | \\$21,557.05 | \\$20,757.05 |\n| 6 | \\$20,757.05 | \\$138.38 | \\$20,895.43 | \\$20,095.43 |\n\n$X = \\$20\\,095.43$"
+  },
+  {
+   "ref": "Q24(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.10.2.5"
+   ],
+   "question": "A business produces cans of Solo lemon drink. The capacity of the cans is normally distributed with a mean capacity of 375 mL and a standard deviation of 3 mL.\n\nWithin what limits will the capacity of the cans almost certainly lie?",
+   "answer": "About 99.7% of values lie within 3 standard deviations of the mean:\n\nLower limit $= 375 - 3 \\times 3 = 366$ mL; upper limit $= 375 + 3 \\times 3 = 384$ mL.\n\nAlmost all cans have a capacity between 366 mL and 384 mL."
+  },
+  {
+   "ref": "Q24(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.10.3.1",
+    "12.10.2.3"
+   ],
+   "question": "A business produces cans of Solo lemon drink. The capacity of the cans is normally distributed with a mean capacity of 375 mL and a standard deviation of 3 mL.\n\nWhat percentage of cans lie between 372 mL and 381 mL?",
+   "answer": "$z_{372} = \\dfrac{372 - 375}{3} = -1$, $\\quad z_{381} = \\dfrac{381 - 375}{3} = 2$.\n\nBy the empirical rule: between $z = -1$ and $0$ is $\\tfrac{68}{2} = 34\\%$; between $0$ and $2$ is $\\tfrac{95}{2} = 47.5\\%$.\n\nPercentage $= 34\\% + 47.5\\% = 81.5\\%$"
+  },
+  {
+   "ref": "Q25(a),(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.8.2.1",
+    "12.8.2.2"
+   ],
+   "question": "The table below shows the arm span and height of seven adults.\n\n| Arm span (cm) | 136 | 138 | 140 | 144 | 144 | 146 | 148 |\n|---|---|---|---|---|---|---|---|\n| Height (cm) | 142 | 142 | 146 | 148 | 149 | 150 | 152 |\n\nConstruct a scatterplot of the data (arm span on the horizontal axis) and draw a line of best fit on it.",
+   "answer": "Plot the seven points (arm span, height), then draw a straight line through the middle of the points with about as many points above it as below it, as shown.",
+   "answer_images": [
+    "assets/img/std2-2023-abbotsleigh/q25-ans.png"
+   ]
+  },
+  {
+   "ref": "Q25(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.8.2.4"
+   ],
+   "question": "The table below shows the arm span and height of seven adults.\n\n| Arm span (cm) | 136 | 138 | 140 | 144 | 144 | 146 | 148 |\n|---|---|---|---|---|---|---|---|\n| Height (cm) | 142 | 142 | 146 | 148 | 149 | 150 | 152 |\n\nClassify the direction and the strength of the linear association between arm span and height.",
+   "answer": "Strong positive linear association: height increases with arm span and the points lie close to a straight line."
+  },
+  {
+   "ref": "Q25(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.9"
+   ],
+   "question": "The table below shows the arm span and height of seven adults.\n\n| Arm span (cm) | 136 | 138 | 140 | 144 | 144 | 146 | 148 |\n|---|---|---|---|---|---|---|---|\n| Height (cm) | 142 | 142 | 146 | 148 | 149 | 150 | 152 |\n\nUsing a line of best fit for this data, what is the expected height of Peter, who has an arm span of 139 cm?",
+   "answer": "From the line of best fit, an arm span of 139 cm gives a height of about 144 cm.\n\n(The least-squares line $y \\approx 0.866x + 23.7$ gives $0.866 \\times 139 + 23.7 \\approx 144.2$ cm.)",
+   "answer_images": [
+    "assets/img/std2-2023-abbotsleigh/q25-ans.png"
+   ]
+  },
+  {
+   "ref": "Q25(e)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.8.2.6"
+   ],
+   "question": "The table below shows the arm span and height of seven adults.\n\n| Arm span (cm) | 136 | 138 | 140 | 144 | 144 | 146 | 148 |\n|---|---|---|---|---|---|---|---|\n| Height (cm) | 142 | 142 | 146 | 148 | 149 | 150 | 152 |\n\nFind Pearson's correlation coefficient. Answer to 4 decimal places.",
+   "answer": "Using the calculator's statistics mode: $r = 0.9811$"
+  },
+  {
+   "ref": "Q26",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.5",
+    "11.1.1.9"
+   ],
+   "question": "A pool ball has a volume of 75.8 cm³. At the start of a game the 15 balls are held in a triangular plastic rack, arranged in a triangle with 5 balls along each side (as shown). Find the side length of the plastic rack required to hold all the balls at the start of the game.",
+   "answer": "$$75.8 = \\frac{4}{3}\\pi r^3 \\implies r^3 = \\frac{3 \\times 75.8}{4\\pi} = 18.095\\ldots \\implies r = 2.625\\ldots \\approx 2.63\\ \\text{cm}$$\n\nEach side of the rack holds 5 balls, i.e. 5 diameters $= 10r$:\n\nSide length $= 10 \\times 2.625 \\approx 26.3$ cm.",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q26.png"
+   ]
+  },
+  {
+   "ref": "Q27",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.9",
+    "12.5.1.7"
+   ],
+   "question": "A section of a floor plan is shown, drawn to a scale of 1 : 125. On the plan, the rectangle made up of the bedroom, bathroom and hallway measures 60 mm by 104 mm. A tradesman is to paint the ceiling of the bedroom, bathroom and hallway. He paints at a constant rate of 12 m² per hour. He is paid to the nearest hour, at a rate of \\$65/hr. Find the labour cost to paint the ceiling if 2 coats of paint are required.",
+   "answer": "Actual dimensions: $60 \\times 125 = 7500$ mm $= 7.5$ m and $104 \\times 125 = 13\\,000$ mm $= 13$ m.\n\nCeiling area $= 7.5 \\times 13 = 97.5\\ \\text{m}^2$; two coats $= 195\\ \\text{m}^2$.\n\nTime $= \\dfrac{195}{12} = 16.25$ hours $\\approx 16$ hours (nearest hour).\n\nLabour cost $= 16 \\times 65 = \\$1040$",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q27.png"
+   ]
+  },
+  {
+   "ref": "Q28(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.2"
+   ],
+   "question": "The network diagram shows the pipes providing water from a dam to six farms ($C$, $D$, $E$, $F$, $G$, $H$). These pipes connect the farms to each other and to the dam. The lengths of the pipes (in km) are shown.\n\nFind a minimum spanning tree for the network.",
+   "answer": "Kruskal's algorithm — take the shortest edges that do not form a cycle:\n\n$GH = 1$, $DE = 3$, $FH = 3$, $EF = 4$, $CD = 4$, $D\\text{–Dam} = 5$.\n\n(Next would be $EH = 6$ and $G\\text{–Dam} = 6$, but each would form a cycle.)\n\nThe minimum spanning tree has edges $GH$, $FH$, $EF$, $DE$, $CD$ and $D$–Dam, joining all 7 vertices.",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q28.png"
+   ]
+  },
+  {
+   "ref": "Q28(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.3"
+   ],
+   "question": "The network diagram shows the pipes providing water from a dam to six farms ($C$, $D$, $E$, $F$, $G$, $H$). These pipes connect the farms to each other and to the dam. The lengths of the pipes (in km) are shown.\n\nThe system of pipes is due for replacement. What is the minimum length of pipe that can be used to service all of the farms?",
+   "answer": "This is the length of the minimum spanning tree (edges $GH$, $FH$, $EF$, $DE$, $CD$, $D$–Dam):\n\n$1 + 3 + 3 + 4 + 4 + 5 = 20$ km",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q28.png"
+   ]
+  },
+  {
+   "ref": "Q29",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.10.3.3",
+    "12.10.2.3"
+   ],
+   "question": "At a school swimming carnival, the finish times for students under 17 who competed in the 50 m backstroke race are found to be normally distributed with a mean race time of 42 seconds and a standard deviation of 3 seconds. The standard normal distribution table is shown; the values in the table represent the area under the normal curve to the left of the $z$-score. Using the standardised scores and the standard normal distribution table, find the probability that a randomly chosen competitor achieves a finish time between 43 and 46 seconds. Give your answer as a percentage correct to one decimal place.",
+   "answer": "$$z_{43} = \\frac{43 - 42}{3} = 0.33, \\qquad z_{46} = \\frac{46 - 42}{3} = 1.33$$\n\nFrom the table: $P(z < 0.33) = 0.62930$ and $P(z < 1.33) = 0.90824$.\n\n$$P(0.33 < z < 1.33) = 0.90824 - 0.62930 = 0.27894 \\approx 27.9\\%$$",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q29.png"
+   ]
+  },
+  {
+   "ref": "Q30(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.1.4"
+   ],
+   "question": "Ava contributes \\$8500 to an investment account every quarter of a year for 2 years. The account pays 8% interest per annum, compounded quarterly. The table shows future value interest factors for an annuity of \\$1.\n\nWhat is the future value of Ava's annuity at the end of 2 years?",
+   "answer": "Quarterly rate $= 8\\% \\div 4 = 2\\%$; periods $= 2 \\times 4 = 8$. Table factor (2%, 8 periods) $= 8.5380$.\n\n$$FV = 8500 \\times 8.5380 = \\$72\\,573$$\n\n*Note: the table's 2%, 8-period factor is misprinted — the correct factor is $\\frac{1.02^8 - 1}{0.02} = 8.5830$, which would give \\$72 955.50.*",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q30.png"
+   ]
+  },
+  {
+   "ref": "Q30(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.3.1.4"
+   ],
+   "question": "Ava contributes \\$8500 to an investment account every quarter of a year for 2 years. The future value of the annuity at the end of 2 years is \\$72 573. Calculate the total amount of interest that Ava will earn on her investment at the end of 2 years.",
+   "answer": "Contributions $= 8 \\times 8500 = \\$68\\,000$.\n\nInterest $= 72\\,573 - 68\\,000 = \\$4573$"
+  },
+  {
+   "ref": "Q31(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.1.1",
+    "12.6.1.3"
+   ],
+   "question": "For the network shown below (with a source and a sink), the capacity of the cut shown (dashed line) is 30.\n\nWhat is the value of $x$?",
+   "answer": "Count only the edges that flow from the source side to the sink side of the cut: 8, 11, $x$ and 8 (the edge of capacity 10 lies entirely on the sink side).\n\n$$8 + 11 + x + 8 = 30 \\implies x = 3$$",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q31.png"
+   ]
+  },
+  {
+   "ref": "Q31(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.1.4"
+   ],
+   "question": "For the network shown below, the edge marked $x$ has capacity 3. What is the maximum flow of this network? Identify a minimum cut.",
+   "answer": "The two edges leaving the source have capacities 6 and 7, so the cut through just these two edges has capacity $6 + 7 = 13$, and no flow can exceed 13.\n\nA flow of 13 is achievable: send 7 along the edges of capacity 7, 9 and 8 (source $\\to$ lower-left vertex $\\to$ lower-right vertex $\\to$ sink), and 6 along the edges of capacity 6, 8 and 7 (source $\\to$ upper-left vertex $\\to$ top vertex $\\to$ sink).\n\nBy the maximum-flow minimum-cut theorem, the minimum cut is the cut through the edges 6 and 7 next to the source, and the maximum flow is 13.",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q31.png"
+   ]
+  },
+  {
+   "ref": "Q32",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.6"
+   ],
+   "question": "In the Atherton region in the tropical forests, 96 rare birds were captured, tagged, and released. Five months later, 72 birds were recaptured from the same region, and it was found that 18 of these birds had previously been tagged. Use an appropriate method to give an estimate of the number of rare birds in this rainforest region.",
+   "answer": "Capture–recapture: the proportion tagged in the sample equals the proportion tagged in the population $P$:\n\n$$\\frac{96}{P} = \\frac{18}{72} \\implies 18P = 96 \\times 72 \\implies P = \\frac{6912}{18} = 384$$\n\nApproximately 384 rare birds."
+  },
+  {
+   "ref": "Q33(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.2.1.5"
+   ],
+   "question": "Miss Ward sells soap bubble markers for \\$20 each at a market. Each bubble marker costs her \\$14.75 to build and she has to pay a fee of \\$150 to sell these at the market.\n\nWrite an equation to describe the relationship between income and the number of bubble markers sold.",
+   "answer": "$I = 20n$, where $I$ is the income in dollars and $n$ is the number of bubble markers sold."
+  },
+  {
+   "ref": "Q33(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.2.1.5"
+   ],
+   "question": "Miss Ward sells soap bubble markers for \\$20 each at a market. Each bubble marker costs her \\$14.75 to build and she has to pay a fee of \\$150 to sell these at the market.\n\nWrite an equation to describe the relationship between costs and the number of bubble markers.",
+   "answer": "$C = 14.75n + 150$, where $C$ is the cost in dollars and $n$ is the number of bubble markers."
+  },
+  {
+   "ref": "Q33(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.5"
+   ],
+   "question": "Miss Ward sells soap bubble markers for \\$20 each at a market. Each bubble marker costs her \\$14.75 to build and she has to pay a fee of \\$150 to sell these at the market.\n\nHow many bubble markers must Miss Ward sell to make a profit?",
+   "answer": "Break-even when $I = C$:\n\n$$20n = 14.75n + 150 \\implies 5.25n = 150 \\implies n = 28.57\\ldots$$\n\nShe must sell at least 29 bubble markers to make a profit."
+  },
+  {
+   "ref": "Q34(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.1.7"
+   ],
+   "question": "Alyssa purchased a car for \\$56 789. This table shows the stamp duty rates for a motor vehicle in NSW.\n\n| Vehicle value | Rate |\n|---|---|\n| \\$0 – \\$4999 | Nil |\n| \\$5000 – \\$44 999 | \\$3 for every \\$100 (or part thereof) |\n| \\$45 000 and over | \\$1300 plus \\$6 for every \\$100 (or part thereof) over \\$45 000 |\n\nUsing the table, calculate the stamp duty payable on the car.",
+   "answer": "Amount over \\$45 000: $56\\,789 - 45\\,000 = \\$11\\,789$, which is $117.89 \\to 118$ lots of \\$100 (or part thereof).\n\nStamp duty $= 1300 + 6 \\times 118 = \\$2008$"
+  },
+  {
+   "ref": "Q34(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.2"
+   ],
+   "question": "Alyssa purchased a car for \\$56 789. The car has an expected depreciation rate of 12% per annum (declining balance). What is the salvage value of the car after 6 years?",
+   "answer": "$$S = V_0(1 - r)^n = 56\\,789(1 - 0.12)^6 = \\$26\\,373.04$$"
+  },
+  {
+   "ref": "Q35(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.4.1.9"
+   ],
+   "question": "Ella took a compass radial survey of a block of land $QRST$ from a point $O$: $R$ is 55 m from $O$ on a bearing of $311^\\circ$, $S$ is 32 m on a bearing of $039^\\circ$, $T$ is 40 m on a bearing of $142^\\circ$ and $Q$ is 42 m on a bearing of $260^\\circ$.\n\nFind the size of $\\angle ROS$.",
+   "answer": "$\\angle ROS = (360^\\circ - 311^\\circ) + 39^\\circ = 49^\\circ + 39^\\circ = 88^\\circ$",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q35.png"
+   ]
+  },
+  {
+   "ref": "Q35(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.7",
+    "12.4.1.9"
+   ],
+   "question": "Ella took a compass radial survey of a block of land $QRST$ from a point $O$: $R$ is 55 m from $O$ on a bearing of $311^\\circ$, $S$ is 32 m on a bearing of $039^\\circ$, $T$ is 40 m on a bearing of $142^\\circ$ and $Q$ is 42 m on a bearing of $260^\\circ$.\n\nGiven $\\angle ROS = 88^\\circ$, calculate the area of triangle $ROS$ correct to the nearest square metre.",
+   "answer": "$$A = \\frac12 ab\\sin C = \\frac12 \\times 55 \\times 32 \\times \\sin 88^\\circ = 879.46\\ldots \\approx 879\\ \\text{m}^2$$",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q35.png"
+   ]
+  },
+  {
+   "ref": "Q35(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.5",
+    "12.4.1.9"
+   ],
+   "question": "Ella took a compass radial survey of a block of land $QRST$ from a point $O$: $R$ is 55 m from $O$ on a bearing of $311^\\circ$, $S$ is 32 m on a bearing of $039^\\circ$, $T$ is 40 m on a bearing of $142^\\circ$ and $Q$ is 42 m on a bearing of $260^\\circ$.\n\nElla then realises that the southern side of the field, $QT$, does not have a fence correctly installed. What is the length of fencing required to be repaired?",
+   "answer": "$\\angle QOT = 260^\\circ - 142^\\circ = 118^\\circ$.\n\n$$QT^2 = 42^2 + 40^2 - 2 \\times 42 \\times 40 \\cos 118^\\circ$$\n$$QT = 70.295\\ldots \\approx 70.30\\ \\text{m}$$",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q35.png"
+   ]
+  },
+  {
+   "ref": "Q36(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.8.2.5"
+   ],
+   "question": "The Mathematics and Chemistry Olympiad results for a group of students are recorded on this scatterplot (Chemistry exam result on the horizontal axis, Mathematics exam result on the vertical axis), with a line of best fit drawn. The line passes through $(30, 120)$ and $(90, 30)$.\n\nCalculate the gradient of the line of best fit.",
+   "answer": "$$m = \\frac{30 - 120}{90 - 30} = \\frac{-90}{60} = -\\frac{3}{2} = -1.5$$",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q36.png"
+   ]
+  },
+  {
+   "ref": "Q36(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.4",
+    "12.8.2.3"
+   ],
+   "question": "The Mathematics and Chemistry Olympiad results for a group of students are recorded on this scatterplot (Chemistry exam result on the horizontal axis, Mathematics exam result on the vertical axis), with a line of best fit drawn. The line passes through $(30, 120)$ and $(90, 30)$.\n\nIdentify the correlation between the Mathematics and Chemistry results.",
+   "answer": "**Negative, linear and strong**: students with higher Chemistry results tend to have lower Mathematics results, and the points follow the straight line fairly closely (estimating the plotted points gives $r \\approx -0.86$).\n\n*Note: the school's answer describes the correlation as weak; with the points this close to the line it is better described as strong (or at least moderate).*",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q36.png"
+   ]
+  },
+  {
+   "ref": "Q37(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.5",
+    "12.4.1.10"
+   ],
+   "question": "A mother pelican ($M$) leaves her nest ($O$) and flies on a bearing of $048^\\circ$ for 9.5 km. A baby bird ($B$) leaves the same nest and flies due South for 4 km.\n\nFind the distance that the two birds are apart at this time.",
+   "answer": "$\\angle MOB = 180^\\circ - 48^\\circ = 132^\\circ$.\n\n$$MB = \\sqrt{4^2 + 9.5^2 - 2 \\times 4 \\times 9.5 \\cos 132^\\circ} = 12.534\\ldots \\approx 12.53\\ \\text{km}$$",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q37.png"
+   ]
+  },
+  {
+   "ref": "Q37(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.3",
+    "12.4.1.8"
+   ],
+   "question": "A mother pelican ($M$) leaves her nest ($O$) and flies on a bearing of $048^\\circ$ for 9.5 km. A baby bird ($B$) leaves the same nest and flies due South for 4 km.\n\nThe birds are 12.53 km apart. Find the bearing of the baby bird from its mother.",
+   "answer": "Let $\\alpha = \\angle OMB$. By the sine rule:\n\n$$\\frac{\\sin\\alpha}{4} = \\frac{\\sin 132^\\circ}{12.53} \\implies \\alpha = 13.72^\\circ \\approx 13^\\circ 43'$$\n\nThe bearing of $O$ from $M$ is $048^\\circ + 180^\\circ = 228^\\circ$. $B$ (due south of $O$) is $13^\\circ 43'$ further round towards south:\n\nBearing of $B$ from $M = 228^\\circ - 13^\\circ 43' = 214^\\circ 17'$ (about $214^\\circ$).",
+   "images": [
+    "assets/img/std2-2023-abbotsleigh/q37.png"
+   ]
+  }
+ ]
+}
