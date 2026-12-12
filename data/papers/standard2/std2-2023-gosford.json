@@ -1,0 +1,858 @@
+{
+ "id": "std2-2023-gosford",
+ "course": "standard2",
+ "school": "Gosford",
+ "year": 2023,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5318",
+  "title": "Gosford 2023 w. sol"
+ },
+ "indexed": "2026-12-13",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q4",
+   "reason": "Not in 2024 syllabus: Pareto charts"
+  },
+  {
+   "ref": "Q13",
+   "reason": "Not in 2024 syllabus: percentage error of a measurement"
+  },
+  {
+   "ref": "Q14",
+   "reason": "Not in 2024 syllabus: Eulerian trails and circuits"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.8.4.6",
+    "11.8.7.4"
+   ],
+   "question": "A set of data is displayed in this box-and-whisker plot. Which of the following best describes this set of data?",
+   "options": [
+    "Symmetrical",
+    "Positively skewed",
+    "Negatively skewed",
+    "Normally distributed"
+   ],
+   "images": [
+    "assets/img/std2-2023-gosford/q1.png"
+   ],
+   "answer": "**B.** The five-number summary is $140, 150, 155, 190, 200$. The median sits close to the lower quartile and the box stretches much further above the median ($155$ to $190$) than below it ($150$ to $155$), so the data is spread out towards the higher values: it is **positively skewed**.\n\n*Note: the school's answer key gives C (negatively skewed), which is incorrect. The longer tail is on the upper side.*",
+   "correct": "B"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.4.1.7",
+    "11.4.2.1"
+   ],
+   "question": "Koddy, \"a revhead\", is the driver at fault in a car accident. Which of the following is covered by Koddy's compulsory third-party (CTP) insurance?",
+   "options": [
+    "Repairs to Koddy's car",
+    "Injury to the other driver",
+    "Damage to the other driver's car",
+    "Cost of repairing a building damaged in the accident"
+   ],
+   "answer": "**B.** Compulsory third-party insurance covers injury (or death) caused to other people. It does not cover damage to vehicles or property.",
+   "correct": "B"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.8"
+   ],
+   "question": "The locations of three towns, $A$, $B$ and $C$, are shown below. $C$ is due south of $A$. What is the bearing of town $A$ from town $B$?",
+   "options": [
+    "$048^\\circ$",
+    "$132^\\circ$",
+    "$228^\\circ$",
+    "$312^\\circ$"
+   ],
+   "images": [
+    "assets/img/std2-2023-gosford/q3.png"
+   ],
+   "answer": "**D.** The bearing of $B$ from $A$ is $180^\\circ-48^\\circ=132^\\circ$. The back bearing is $132^\\circ+180^\\circ=312^\\circ$.",
+   "correct": "D"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.5",
+    "12.2.1.4"
+   ],
+   "question": "The price of a loaf of bread is \\$2.85. Given that the price is only increasing due to inflation at a rate of $1.3\\%$ per annum, what is the expected price of a loaf of bread after $14$ years?",
+   "options": [
+    "\\$3.37",
+    "\\$3.41",
+    "\\$4.15",
+    "\\$6.26"
+   ],
+   "answer": "**B.** $FV=PV(1+r)^n=2.85\\times(1.013)^{14}=\\$3.41$ (to the nearest cent).",
+   "correct": "B"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.2",
+    "11.7.2.1"
+   ],
+   "question": "A weighted network is shown below. What is the weight of the minimum spanning tree?",
+   "options": [
+    "$8$",
+    "$12$",
+    "$13$",
+    "$18$"
+   ],
+   "images": [
+    "assets/img/std2-2023-gosford/q6.png"
+   ],
+   "answer": "**B.** Choose edges from smallest to largest without forming a cycle: $MN=1$, $JK=2$, $KL=4$, $KM=5$. The edge $LM=6$ would form a cycle. Weight $=1+2+4+5=12$.",
+   "correct": "B"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.1.5",
+    "12.2.3.5"
+   ],
+   "question": "Finley bought a car for \\$30 000. He made a deposit of \\$2200 and agreed to payments of \\$820 per month for four years. What is the total amount of interest paid for the loan?",
+   "options": [
+    "\\$9360",
+    "\\$11 560",
+    "\\$39 360",
+    "\\$41 560"
+   ],
+   "answer": "**B.** Amount borrowed $=30\\,000-2200=\\$27\\,800$. Total repayments $=820\\times48=\\$39\\,360$. Interest $=39\\,360-27\\,800=\\$11\\,560$.",
+   "correct": "B"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.2.1",
+    "12.1.2.2"
+   ],
+   "question": "The graph of $y=3^x$ is",
+   "options": [
+    "a straight line",
+    "a parabola",
+    "a hyperbola",
+    "an exponential"
+   ],
+   "answer": "**D.** The variable is in the index, so $y=3^x$ is an exponential curve.",
+   "correct": "D"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.10.3.1",
+    "12.10.3.3"
+   ],
+   "question": "A random variable is normally distributed with mean $0$ and standard deviation $1$. The table gives the probability that this random variable lies between $0$ and $z$ for different values of $z$; these probabilities are represented by the shaded area in the diagram. Using the table, what is the probability that a value from this random variable is greater than $0.6$?",
+   "options": [
+    "$0.1554$",
+    "$0.2257$",
+    "$0.2743$",
+    "$0.7743$"
+   ],
+   "images": [
+    "assets/img/std2-2023-gosford/q9-table.png",
+    "assets/img/std2-2023-gosford/q9-curve.png"
+   ],
+   "answer": "**C.** Half of the area lies above the mean, and $P(0<Z<0.6)=0.2257$. So $P(Z>0.6)=0.5-0.2257=0.2743$.",
+   "correct": "C"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.8.4.10",
+    "11.8.4.9"
+   ],
+   "question": "A survey was conducted where people were asked which of two brands of smartphones they preferred. The results were: $48\\%$ preferred Brand X and $52\\%$ preferred Brand Y.\n\nA graph displaying the data is to be included in a magazine article. The editor of the magazine wishes to ensure that the graph is not misleading in any way. Which graph should the editor choose to include in the article?",
+   "options": [
+    "![Graph A](assets/img/std2-2023-gosford/q10a.png)",
+    "![Graph B](assets/img/std2-2023-gosford/q10b.png)",
+    "![Graph C](assets/img/std2-2023-gosford/q10c.png)",
+    "![Graph D](assets/img/std2-2023-gosford/q10d.png)"
+   ],
+   "answer": "**D.** Graph D starts the vertical axis at $0$ and uses columns of equal width. A and C start the axis at $46\\%$, which exaggerates the difference (C also adds a misleading 3D effect), and B uses columns of different widths.",
+   "correct": "D"
+  },
+  {
+   "ref": "Q11",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.1.7",
+    "12.2.1.4"
+   ],
+   "question": "Ava and Lily each invest \\$8000. Ava's investment earns simple interest at a rate of $7.5\\%$ per annum. Lily's investment earns interest at the rate of $7.5\\%$ per annum compounding annually. At the end of three years, correct to the nearest cent, Ava will have:",
+   "options": [
+    "\\$138.38 less than Lily",
+    "\\$138.38 more than Lily",
+    "\\$211.57 less than Lily",
+    "\\$211.57 more than Lily"
+   ],
+   "answer": "**A.** Ava: $8000+8000\\times0.075\\times3=\\$9800$. Lily: $8000(1.075)^3=\\$9938.38$. So Ava has $9938.38-9800=\\$138.38$ less than Lily.",
+   "correct": "A"
+  },
+  {
+   "ref": "Q12",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.2"
+   ],
+   "question": "Three years ago an appliance was valued at \\$2467. Its value has depreciated by $15\\%$ each year, based on the declining-balance method. What is its salvage value today, to the nearest dollar?",
+   "options": [
+    "\\$952",
+    "\\$1110",
+    "\\$1357",
+    "\\$1515"
+   ],
+   "answer": "**D.** $S=V_0(1-r)^n=2467\\times(0.85)^3=\\$1515$ (to the nearest dollar).",
+   "correct": "D"
+  },
+  {
+   "ref": "Q15",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.7"
+   ],
+   "question": "The triangle below has an area of $18\\ \\text{cm}^2$. What is the value of $x$?",
+   "options": [
+    "$3$ cm",
+    "$6$ cm",
+    "$12$ cm",
+    "$24$ cm"
+   ],
+   "images": [
+    "assets/img/std2-2023-gosford/q15.png"
+   ],
+   "answer": "**B.** $A=\\frac12ab\\sin C$, so $18=\\frac12\\times x\\times 2x\\times\\sin150^\\circ=\\frac{x^2}{2}$. Hence $x^2=36$ and $x=6$ cm.",
+   "correct": "B"
+  },
+  {
+   "ref": "Q16",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.9.1.8",
+    "12.9.1.4"
+   ],
+   "question": "A regular deck of playing cards contains the same number of cards of each suit: hearts, diamonds, spades and clubs.\n\nCaillan conducted an experiment where he randomly selected a card from a regular deck, recorded the suit of the card, returned it to the deck and shuffled the cards. He repeated this experiment $20$ times and his results are recorded in the table below.\n\n| Suit | Hearts | Diamonds | Spades | Clubs |\n|---|---|---|---|---|\n| Frequency | 5 | 4 | 4 | 7 |\n\nFor which suit(s) does the experimental probability equal the theoretical probability?",
+   "answer": "The theoretical probability of each suit is $\\frac14$.\n\nThe experimental probabilities are: hearts $\\frac{5}{20}=\\frac14$, diamonds $\\frac{4}{20}=\\frac15$, spades $\\frac{4}{20}=\\frac15$, clubs $\\frac{7}{20}$.\n\nSo only **hearts** has an experimental probability equal to the theoretical probability."
+  },
+  {
+   "ref": "Q17",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.8.8.2",
+    "11.8.6.2"
+   ],
+   "question": "A set of six scores is shown below, where $x$ is the largest of the six scores.\n\n$$9,\\ 12,\\ 26,\\ 32,\\ 40,\\ x$$\n\nThe scores are whole numbers. What is the smallest value of $x$ that would be considered an outlier?",
+   "answer": "Lower half $9, 12, 26$ gives $Q_1=12$. Upper half $32, 40, x$ gives $Q_3=40$. So $IQR=40-12=28$.\n\nAn outlier at the top end is **more than** $Q_3+1.5\\times IQR=40+1.5\\times28=82$.\n\nThe smallest whole-number value of $x$ that is an outlier is **$x=83$**.\n\n*Note: the paper does not say the scores are whole numbers (added here). Without that condition, any $x>82$ is an outlier and there is no smallest value.*"
+  },
+  {
+   "ref": "Q18",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.1.5",
+    "11.2.1.1",
+    "12.2.2.1"
+   ],
+   "question": "The graph below shows the depreciation of a laptop over time. What is the gradient of the line and what does it represent?",
+   "images": [
+    "assets/img/std2-2023-gosford/q18.png"
+   ],
+   "answer": "The line passes through $(0, 2500)$ and $(30, 0)$, so\n$$m=\\frac{0-2500}{30-0}=-\\frac{250}{3}\\approx-83.33$$\nThe gradient represents the rate of depreciation: the value of the laptop **decreases by about \\$83.33 per month**."
+  },
+  {
+   "ref": "Q19",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.3",
+    "12.5.2.6"
+   ],
+   "question": "A patient requires $2400$ mL of fluid to be delivered at a constant rate by means of a drip over $12$ hours. Each mL of fluid is equivalent to $15$ drops. How many drops per minute need to be delivered?",
+   "answer": "Total drops $=2400\\times15=36\\,000$. Time $=12\\times60=720$ minutes.\n\nRate $=\\dfrac{36\\,000}{720}=50$ drops per minute."
+  },
+  {
+   "ref": "Q20(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.9.1.5"
+   ],
+   "question": "The probability that Arabella will score more than $100$ points in a game of bowling is $\\dfrac{21}{30}$. Isabella states that the probability that Arabella will score less than $100$ points in a game of bowling is $\\dfrac{9}{30}$. Is Isabella correct? Give a reason for your answer.",
+   "answer": "Not necessarily. The complement of \"more than $100$\" is \"$100$ or less\", so $\\frac{9}{30}$ is the probability of scoring **at most** $100$ points. Isabella has not allowed for a score of exactly $100$, so her statement is only true if a score of exactly $100$ is impossible."
+  },
+  {
+   "ref": "Q20(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.9.1.7"
+   ],
+   "question": "The probability that Arabella will score more than $100$ points in a game of bowling is $\\dfrac{21}{30}$. Arabella plays two games of bowling. What is the probability that she scores more than $100$ points in the first game and then again in the second game?",
+   "answer": "Treating the games as independent:\n$$\\frac{21}{30}\\times\\frac{21}{30}=\\frac{49}{100}=0.49$$"
+  },
+  {
+   "ref": "Q21",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.8.5.1",
+    "11.8.5.4"
+   ],
+   "question": "Five boxes of varying weight are arranged from lightest (Box 1) to heaviest (Box 5). The following data is given about the weights of the boxes.\n\nMode: $0.6$ kg, Mean: $1.2$ kg, Median: $0.9$ kg, Range: $1.5$ kg\n\nFind the weight of each box.",
+   "answer": "The median is the middle box, so **Box 3** $=0.9$ kg.\n\nThe mode $0.6$ kg appears at least twice and is below the median, so **Box 1 = Box 2** $=0.6$ kg.\n\nThe range is $1.5$ kg, so **Box 5** $=0.6+1.5=2.1$ kg.\n\nThe total weight is $5\\times1.2=6$ kg, so **Box 4** $=6-(0.6+0.6+0.9+2.1)=1.8$ kg."
+  },
+  {
+   "ref": "Q22",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.6",
+    "11.4.1.1"
+   ],
+   "question": "The capture-recapture technique was used to estimate a population of koalas in a national park in 2023.\n\n- $48$ koalas were caught, tagged and released.\n- Later, $45$ koalas were caught at random.\n- $9$ of these $45$ koalas had been tagged.\n\nThe estimated population of koalas in 2023 was $20\\%$ less than the estimated population for 2016. What was the estimated population for 2016?",
+   "answer": "Let $N$ be the 2023 population:\n$$\\frac{48}{N}=\\frac{9}{45}\\quad\\Rightarrow\\quad N=\\frac{48\\times45}{9}=240$$\nThis is $80\\%$ of the 2016 population, so the 2016 population $=\\dfrac{240}{0.8}=300$ koalas."
+  },
+  {
+   "ref": "Q23",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.1",
+    "11.5.2.2"
+   ],
+   "question": "A shape consisting of a quadrant and a right-angled triangle is shown. What is the perimeter of this shape, correct to one decimal place?",
+   "images": [
+    "assets/img/std2-2023-gosford/q23.png"
+   ],
+   "answer": "The other short side of the triangle (the radius of the quadrant) is\n$$r=\\sqrt{10^2-6^2}=8\\text{ cm}$$\nArc length $=\\dfrac{90}{360}\\times2\\pi\\times8=12.566\\ldots$ cm.\n\nThe boundary is the straight side $8+6$, the arc and the $10$ cm side:\n$$P=8+6+12.566\\ldots+10\\approx\\mathbf{36.6\\text{ cm}}$$\n\n*Note: the paper's solution gives 36.57 m. The units are centimetres and the question asks for one decimal place.*"
+  },
+  {
+   "ref": "Q24",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.1.13",
+    "12.2.1.12"
+   ],
+   "question": "Will purchased $200$ BHP shares at \\$42.56 per share. The brokerage fee for the purchase was \\$9.95. Will was paid a dividend of \\$1.20 per share, then immediately sold the shares for \\$45.31 each. The brokerage fee for the sale was \\$9.95. What was Will's total profit?",
+   "answer": "Cost of buying $=200\\times42.56+9.95=\\$8521.95$.\n\nDividend $=200\\times1.20=\\$240$.\n\nNet proceeds from the sale $=200\\times45.31-9.95=\\$9052.05$.\n\nProfit $=9052.05+240-8521.95=\\mathbf{\\$770.10}$."
+  },
+  {
+   "ref": "Q25",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.10",
+    "12.5.2.9",
+    "11.4.2.3"
+   ],
+   "question": "Emily watches television for three hours every day. Her television uses $350$ watts of power and her electricity is charged at $37.56$ cents per kWh. How much does it cost Emily to run her television for a year?",
+   "answer": "$350\\text{ W}=0.35\\text{ kW}$.\n\nEnergy used in a year $=0.35\\times3\\times365=383.25$ kWh.\n\nCost $=383.25\\times\\$0.3756\\approx\\mathbf{\\$143.95}$."
+  },
+  {
+   "ref": "Q26",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.7"
+   ],
+   "question": "Clark's formula is used to determine the dosage of medicine for children.\n$$\\text{Dosage}=\\frac{\\text{weight in kg}\\times\\text{adult dosage}}{70}$$\nThe adult daily dosage of a medicine contains $3150$ mg of a particular drug. Sophia, a child who weighs $35$ kg, is to be given tablets each containing $525$ mg of this drug. How many tablets should Sophia be given daily?",
+   "answer": "$$\\text{Dosage}=\\frac{35\\times3150}{70}=1575\\text{ mg}$$\nNumber of tablets $=\\dfrac{1575}{525}=3$ tablets daily."
+  },
+  {
+   "ref": "Q27",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.3"
+   ],
+   "question": "Jack is driving on the M1 at a speed of $110$ km/h and has to brake suddenly. He has a reaction time of two seconds and a braking distance of $59.2$ metres. Calculate his stopping distance, correct to one decimal place.",
+   "answer": "$110\\text{ km/h}=\\dfrac{110\\,000}{3600}=30.555\\ldots$ m/s.\n\nReaction distance $=30.555\\ldots\\times2=61.11\\ldots$ m.\n\nStopping distance $=61.11\\ldots+59.2\\approx\\mathbf{120.3}$ m."
+  },
+  {
+   "ref": "Q28",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.1.5",
+    "12.6.1.4"
+   ],
+   "question": "The network diagram below shows capacities for flow from the source $S$ to the sink $T$. The minimum cut is $60$, as shown.\n\nBy changing the weight of exactly two of the edges, increase the maximum flow to $80$. State the two edges you change and their new weights.",
+   "images": [
+    "assets/img/std2-2023-gosford/q28.png"
+   ],
+   "answer": "The cut shown crosses $AC$, $BC$ and $DT$: $20+15+25=60$. To increase the maximum flow by $20$, edges on this cut must be increased.\n\n**Increase $AC$ from $20$ to $30$ and $DT$ from $25$ to $35$.**\n\nCheck: flow $30$ along $S\\to A\\to C\\to T$, $15$ along $S\\to B\\to C\\to T$ and $35$ along $S\\to B\\to D\\to T$ gives a total of $80$. The cut shown now has capacity $30+15+35=80$, so the maximum flow is $80$.\n\n(Other pairs of changes can also work, for example $SB$ from $50$ to $60$ together with $DT$ from $25$ to $45$.)"
+  },
+  {
+   "ref": "Q29",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.1.5",
+    "11.3.1.4"
+   ],
+   "question": "Jack, the greatest butcher on the Central Coast, earns a yearly salary of \\$63 752. His annual leave loading is $17\\frac12\\%$ of four weeks' pay. Calculate his total pay for his four weeks of annual leave.",
+   "answer": "One week's pay $=\\dfrac{63\\,752}{52}=\\$1226$.\n\nFour weeks' pay $=4\\times1226=\\$4904$.\n\nLeave loading $=0.175\\times4904=\\$858.20$.\n\nTotal pay $=4904+858.20=\\mathbf{\\$5762.20}$."
+  },
+  {
+   "ref": "Q30",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.4",
+    "11.5.1.7"
+   ],
+   "question": "Approximately $71\\%$ of Earth's surface is covered by water. Assume Earth is a sphere with radius $6400$ km. Calculate the number of square kilometres covered by water. Give your answer in scientific notation, correct to one decimal place.",
+   "answer": "Surface area $=4\\pi r^2=4\\pi\\times6400^2=514\\,718\\,540\\ldots\\ \\text{km}^2$.\n\nArea of water $=0.71\\times514\\,718\\,540\\ldots=365\\,450\\,163\\ldots\\approx\\mathbf{3.7\\times10^{8}\\ \\text{km}^2}$."
+  },
+  {
+   "ref": "Q31",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.4"
+   ],
+   "question": "Find the size of the obtuse angle $ABC$, correct to the nearest degree.",
+   "images": [
+    "assets/img/std2-2023-gosford/q31.png"
+   ],
+   "answer": "By the sine rule:\n$$\\frac{\\sin B}{15}=\\frac{\\sin26^\\circ}{7}\\quad\\Rightarrow\\quad\\sin B=\\frac{15\\sin26^\\circ}{7}=0.9394\\ldots$$\nThe acute solution is $B\\approx70^\\circ$. Since $\\angle ABC$ is obtuse,\n$$\\angle ABC=180^\\circ-70^\\circ=\\mathbf{110^\\circ}$$"
+  },
+  {
+   "ref": "Q32",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.1",
+    "12.1.1.2",
+    "11.2.1.4"
+   ],
+   "question": "Graph the following pair of equations on the same number plane and identify the coordinates of the point of intersection of the two lines.\n$$y=2x+7\\qquad\\qquad x-2y+8=0$$",
+   "answer": "Rearranging the second equation: $y=\\dfrac{x}{2}+4$.\n\n- $y=2x+7$: $y$-intercept $7$, gradient $2$, passes through $(-3,1)$ (the steeper line on the graph).\n- $y=\\dfrac{x}{2}+4$: $y$-intercept $4$, gradient $\\frac12$, passes through $(2,5)$.\n\nThe lines cross at **$(-2, 3)$**. Check: $2(-2)+7=3$ and $-2-2(3)+8=0$.",
+   "answer_images": [
+    "assets/img/std2-2023-gosford/q32-ans.png"
+   ]
+  },
+  {
+   "ref": "Q33(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.9"
+   ],
+   "question": "Part of the floor plan of a house is shown. The plan is drawn to scale. All measurements are in millimetres.\n\nUse the plan to find the dimensions of the bathroom, in millimetres.",
+   "images": [
+    "assets/img/std2-2023-gosford/q33.png"
+   ],
+   "answer": "Reading the internal dimensions (between the walls), the bathroom is **$2000$ mm $\\times$ $2000$ mm**."
+  },
+  {
+   "ref": "Q33(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.9"
+   ],
+   "question": "Part of the floor plan of a house is shown. The plan is drawn to scale. All measurements are in millimetres.\n\nUse the plan to find the length of $AB$, the internal length of the rumpus room, in millimetres.",
+   "images": [
+    "assets/img/std2-2023-gosford/q33.png"
+   ],
+   "answer": "$AB=3600+90+2000+90+3915=\\mathbf{9695}$ mm."
+  },
+  {
+   "ref": "Q33(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.7",
+    "12.5.1.9"
+   ],
+   "question": "Part of the floor plan of a house is shown. The plan is drawn to scale. All measurements are in millimetres.\n\nOn the original printed plan, the overall external width of $7250$ mm ($6050+1200$) measures $72.5$ mm, and each of the three identical windows of the rumpus room measures $18$ mm long. Calculate the scale of the plan, and use it to find the width of the windows to be purchased, in millimetres.",
+   "images": [
+    "assets/img/std2-2023-gosford/q33.png"
+   ],
+   "answer": "Scale $=72.5:7250=1:100$.\n\nActual window width $=18\\times100=\\mathbf{1800}$ mm.\n\n*Note: the paper's solution states a window width between 150 mm and 200 mm, which is incorrect (the windows on the plan are about 18 mm long, not 1.7 mm). The measurements taken from the printed page have been added to this question so it can be answered on screen.*"
+  },
+  {
+   "ref": "Q34(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.3.6",
+    "12.1.3.7"
+   ],
+   "question": "A movie theatre has $200$ seats. Each ticket currently costs \\$8 and the owners are selling all $200$ tickets for each session. They decide to increase the price of tickets to see if they can increase the income from each session. It is assumed that for each one dollar increase in ticket price, $10$ fewer tickets will be sold. The graph shows the relationship between the increase in ticket price and the income.\n\nWhat ticket price should be charged to maximise the income from a movie session?",
+   "images": [
+    "assets/img/std2-2023-gosford/q34.png"
+   ],
+   "answer": "The vertex of the parabola is at an increase of \\$6, so the ticket price is $8+6=\\mathbf{\\$14}$."
+  },
+  {
+   "ref": "Q34(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.3.6"
+   ],
+   "question": "A movie theatre has $200$ seats. Each ticket currently costs \\$8 and the owners are selling all $200$ tickets for each session. They decide to increase the price of tickets to see if they can increase the income from each session. It is assumed that for each one dollar increase in ticket price, $10$ fewer tickets will be sold. The graph shows the relationship between the increase in ticket price and the income.\n\nWhat is the number of tickets sold when the income is maximised?",
+   "images": [
+    "assets/img/std2-2023-gosford/q34.png"
+   ],
+   "answer": "Income is maximised for a \\$6 increase, so tickets sold $=200-10\\times6=\\mathbf{140}$."
+  },
+  {
+   "ref": "Q34(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.3.6",
+    "12.1.1.5"
+   ],
+   "question": "A movie theatre has $200$ seats. Each ticket currently costs \\$8 and the owners are selling all $200$ tickets for each session. They decide to increase the price of tickets to see if they can increase the income from each session. It is assumed that for each one dollar increase in ticket price, $10$ fewer tickets will be sold. The graph shows the relationship between the increase in ticket price and the income.\n\nThe cost to the theatre owners of running each session is \\$500 plus \\$2 per ticket sold. Calculate the profit earned by the theatre owners when the income from a session is maximised.",
+   "images": [
+    "assets/img/std2-2023-gosford/q34.png"
+   ],
+   "answer": "At maximum income the increase is \\$6, so $140$ tickets are sold at \\$14.\n\nIncome $=140\\times14=\\$1960$.\n\nCost $=500+2\\times140=\\$780$.\n\nProfit $=1960-780=\\mathbf{\\$1180}$."
+  },
+  {
+   "ref": "Q35(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.8.5.4"
+   ],
+   "question": "All the students in a class of $30$ did a test. The marks, out of $10$, are shown in the dot plot.\n\nFind the standard deviation, correct to two decimal places.",
+   "images": [
+    "assets/img/std2-2023-gosford/q35.png"
+   ],
+   "answer": "Using a calculator with the frequencies from the dot plot (the whole class is the population):\n$$\\sigma\\approx\\mathbf{4.22}$$"
+  },
+  {
+   "ref": "Q35(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.8.5.4",
+    "11.8.4.7"
+   ],
+   "question": "All the students in a class of $30$ did a test. The marks, out of $10$, are shown in the dot plot.\n\nThe mean test mark is $5.4$ and the standard deviation is $4.22$. Using the dot plot, calculate the percentage of the marks which lie within one standard deviation of the mean.",
+   "images": [
+    "assets/img/std2-2023-gosford/q35.png"
+   ],
+   "answer": "Within one standard deviation: $5.4\\pm4.22$, i.e. from $1.18$ to $9.62$. This includes the marks $2,3,4,8,9$:\n$$2+2+2+1+6=13\\text{ students}$$\nPercentage $=\\dfrac{13}{30}\\times100\\approx\\mathbf{43.3\\%}$."
+  },
+  {
+   "ref": "Q35(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.10.1.1",
+    "11.8.4.6"
+   ],
+   "question": "All the students in a class of $30$ did a test. The marks, out of $10$, are shown in the dot plot.\n\nAmanda states that for any data set, $68\\%$ of the scores should lie within one standard deviation of the mean. With reference to the dot plot, explain why Amanda's statement is NOT relevant in this context.",
+   "images": [
+    "assets/img/std2-2023-gosford/q35.png"
+   ],
+   "answer": "The $68\\%$ rule applies only to **normally distributed** data (a symmetric, bell-shaped distribution). The dot plot shows this data is not normally distributed: the marks cluster at the two ends ($0$ and $9$ to $10$) with few in the middle. So there is no reason for about $68\\%$ of marks to lie within one standard deviation of the mean."
+  },
+  {
+   "ref": "Q36(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.10.2.4",
+    "12.10.2.3"
+   ],
+   "question": "The results of two class tests are normally distributed. The means and standard deviations of the tests are shown in the table.\n\n| | Test 1 | Test 2 |\n|---|---|---|\n| Mean ($\\mu$) | 60 | 58 |\n| Standard deviation ($\\sigma$) | 6.2 | 6 |\n\nZara scored $63$ in Test 1 and $62$ in Test 2. She states she has performed better in Test 1 than in Test 2 relative to the class. Justify whether you agree or disagree with her statement with appropriate calculations.",
+   "answer": "$$z_1=\\frac{63-60}{6.2}\\approx0.48\\qquad z_2=\\frac{62-58}{6}\\approx0.67$$\n**Disagree.** Her $z$-score is higher in Test 2, so relative to the class she performed better in Test 2."
+  },
+  {
+   "ref": "Q36(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.10.3.1",
+    "12.9.1.10"
+   ],
+   "question": "The results of two class tests are normally distributed. The means and standard deviations of the tests are shown in the table.\n\n| | Test 1 | Test 2 |\n|---|---|---|\n| Mean ($\\mu$) | 60 | 58 |\n| Standard deviation ($\\sigma$) | 6.2 | 6 |\n\nIf $150$ students sat Test 2, how many students would you expect to have scored less than $64$?",
+   "answer": "$z=\\dfrac{64-58}{6}=1$.\n\nBy the empirical rule, $P(z<1)=50\\%+34\\%=84\\%$.\n\nExpected number $=0.84\\times150=\\mathbf{126}$ students."
+  },
+  {
+   "ref": "Q37(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.5",
+    "12.1.1.2"
+   ],
+   "question": "A manufacturer spends \\$60 000 on a machine which produces a specific part for jet engines. The graphs and equations representing the manufacturer's cost ($C$) and income ($I$) from the sale of the parts are shown on the diagram.\n\nAt the break-even point, how many parts are sold?",
+   "images": [
+    "assets/img/std2-2023-gosford/q37.png"
+   ],
+   "answer": "At break-even, income equals cost:\n$$20N=60\\,000+5N$$\n$$15N=60\\,000$$\n$$N=\\mathbf{4000}\\text{ parts}$$"
+  },
+  {
+   "ref": "Q37(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.5",
+    "12.1.1.4"
+   ],
+   "question": "A manufacturer spends \\$60 000 on a machine which produces a specific part for jet engines. The graphs and equations representing the manufacturer's cost ($C$) and income ($I$) from the sale of the parts are shown on the diagram.\n\nThe dashed lines on the diagram mark a particular number of parts, labelled $\\mathrm{N}$ on the horizontal axis. What profit is made per part when $\\mathrm{N}$ parts are sold?",
+   "images": [
+    "assets/img/std2-2023-gosford/q37.png"
+   ],
+   "answer": "From the dashed lines, when $\\mathrm N$ parts are sold the income is \\$120 000 and the cost is \\$90 000.\n\n$20\\mathrm N=120\\,000$, so $\\mathrm N=6000$ parts (check: $60\\,000+5\\times6000=90\\,000$).\n\nProfit $=120\\,000-90\\,000=\\$30\\,000$.\n\nProfit per part $=\\dfrac{30\\,000}{6000}=\\mathbf{\\$5}$."
+  },
+  {
+   "ref": "Q38(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.10.3.3",
+    "12.10.3.1"
+   ],
+   "question": "A random variable is normally distributed with mean $0$ and standard deviation $1$. The probabilities given in the table for different values of $z$ are represented by the shaded area in the diagram below the table.\n\nUsing the table, find $P(z<1.16)$.",
+   "images": [
+    "assets/img/std2-2023-gosford/q38.png"
+   ],
+   "answer": "Reading row $1.1$, column $0.06$: $P(z<1.16)=\\mathbf{0.8770}$."
+  },
+  {
+   "ref": "Q38(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.10.2.3"
+   ],
+   "question": "The arm spans (in metres) of a group of $10\\,000$ residents of a town are normally distributed with a mean of $1.68$ metres and a standard deviation of $0.24$ metres. Alexa has an arm span of $1.4832$ metres.\n\nCalculate the $z$-score of Alexa's arm span.",
+   "answer": "$$z=\\frac{x-\\mu}{\\sigma}=\\frac{1.4832-1.68}{0.24}=\\mathbf{-0.82}$$"
+  },
+  {
+   "ref": "Q38(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.10.3.3",
+    "12.9.1.10"
+   ],
+   "question": "The arm spans (in metres) of a group of $10\\,000$ residents of a town are normally distributed with a mean of $1.68$ metres and a standard deviation of $0.24$ metres. Alexa has an arm span of $1.4832$ metres.\n\nThe table gives $P(Z<z)$ for the standard normal distribution (the shaded area in the diagram). Determine how many of the residents are expected to have an arm span less than $1.4832$ metres.",
+   "images": [
+    "assets/img/std2-2023-gosford/q38.png"
+   ],
+   "answer": "$z=\\dfrac{1.4832-1.68}{0.24}=-0.82$.\n\nBy symmetry, $P(z<-0.82)=1-P(z<0.82)=1-0.7939=0.2061$.\n\nExpected number $=0.2061\\times10\\,000=\\mathbf{2061}$ residents."
+  },
+  {
+   "ref": "Q39",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.1"
+   ],
+   "question": "The network below shows the activities that need to occur for a project to be completed (the dashed edge is a dummy activity). Construct an activity table for activities $A$ to $H$, listing the duration and immediate predecessor(s) of each.",
+   "images": [
+    "assets/img/std2-2023-gosford/q39.png"
+   ],
+   "answer": "| Activity | Duration | Immediate predecessor(s) |\n|---|---|---|\n| A | 4 | none |\n| B | 4 | A |\n| C | 5 | A |\n| D | 8 | A |\n| E | 9 | D |\n| F | 7 | B, C |\n| G | 3 | B |\n| H | 2 | E, F, G |\n\nThe dummy activity makes $B$ (as well as $C$) a predecessor of $F$."
+  },
+  {
+   "ref": "Q40",
+   "kind": "written",
+   "marks": 5,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.5",
+    "11.5.2.1"
+   ],
+   "question": "$OXY$ is a sector of a circle with an angle of $50^\\circ$ at the centre and radius $1200$ millimetres. How much longer, to the nearest millimetre, is the arc $XY$ than the interval $XY$?",
+   "images": [
+    "assets/img/std2-2023-gosford/q40.png"
+   ],
+   "answer": "Interval $XY$ (cosine rule):\n$$XY^2=1200^2+1200^2-2\\times1200\\times1200\\times\\cos50^\\circ$$\n$$XY=1014.28\\ldots\\text{ mm}$$\nArc $XY$:\n$$l=\\frac{50}{360}\\times2\\pi\\times1200=1047.19\\ldots\\text{ mm}$$\nDifference $=1047.19\\ldots-1014.28\\ldots=32.9\\ldots\\approx\\mathbf{33}$ mm."
+  },
+  {
+   "ref": "Q41(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.11",
+    "11.5.1.1"
+   ],
+   "question": "A house has a roof area of $216\\ \\text{m}^2$. All the rain that falls onto this roof is diverted into a cylindrical water tank which has a diameter of $3.6$ m. During a storm, $35$ mm of rain falls onto the roof.\n\nCalculate the volume of water that fell onto the roof. Give your answer in $\\text{m}^3$.",
+   "answer": "$35\\text{ mm}=0.035$ m.\n\n$$V=Ah=216\\times0.035=\\mathbf{7.56\\ \\text{m}^3}$$"
+  },
+  {
+   "ref": "Q41(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.5",
+    "11.1.1.2"
+   ],
+   "question": "A house has a roof area of $216\\ \\text{m}^2$. All the rain that falls onto this roof is diverted into a cylindrical water tank which has a diameter of $3.6$ m. During a storm, $35$ mm of rain falls onto the roof.\n\nThe volume of water that fell onto the roof is $7.56\\ \\text{m}^3$. Calculate the increase in the depth of water in the tank due to the rain that falls onto the roof during the storm. Give your answer in metres to two decimal places. The volume of a cylinder is given by $V=\\pi r^2h$.",
+   "answer": "Radius $=1.8$ m.\n$$7.56=\\pi\\times1.8^2\\times h$$\n$$h=\\frac{7.56}{\\pi\\times1.8^2}=0.7427\\ldots\\approx\\mathbf{0.74}\\text{ m}$$"
+  },
+  {
+   "ref": "Q42(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.7"
+   ],
+   "question": "Spencer, a football coach, is studying the relationship between the weight of players in kilograms ($w$) and their vertical jump ($v$). Spencer believes that players who weigh less are able to jump higher. The data from $10$ players is shown in the table.\n\n| $w$ | 84.5 | 83.3 | 58.7 | 74.1 | 70.7 | 72.3 | 75.8 | 71.8 | 63.2 | 65.9 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| $v$ | 21.9 | 20.5 | 20.8 | 19.9 | 20.6 | 18.8 | 22.8 | 20.6 | 20.0 | 21.8 |\n\nFind the equation of the least-squares regression line. Give each value correct to two decimal places.",
+   "answer": "Using a calculator with $w$ as the independent variable:\n$$v=0.03w+18.75$$"
+  },
+  {
+   "ref": "Q42(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.8.2.6",
+    "12.8.2.4"
+   ],
+   "question": "Spencer, a football coach, is studying the relationship between the weight of players in kilograms ($w$) and their vertical jump ($v$). Spencer believes that players who weigh less are able to jump higher. The data from $10$ players is shown in the table.\n\n| $w$ | 84.5 | 83.3 | 58.7 | 74.1 | 70.7 | 72.3 | 75.8 | 71.8 | 63.2 | 65.9 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| $v$ | 21.9 | 20.5 | 20.8 | 19.9 | 20.6 | 18.8 | 22.8 | 20.6 | 20.0 | 21.8 |\n\nBy calculating Pearson's correlation coefficient for the data, correct to three decimal places, justify whether the data confirms the association that Spencer believes exists between weight and vertical jump.",
+   "answer": "From the calculator, $r\\approx\\mathbf{0.199}$.\n\nThis is a **weak positive** correlation. Spencer's belief (lighter players jump higher) would need a negative correlation, so the data does not confirm it."
+  },
+  {
+   "ref": "Q43(a)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.1.3"
+   ],
+   "question": "The network diagram shows the tasks that must be completed to finish a project. Each edge weight is the time taken to complete the task, in days.\n\nFind the earliest starting time (EST) and latest starting time (LST) for each activity.",
+   "images": [
+    "assets/img/std2-2023-gosford/q43.png"
+   ],
+   "answer": "**Forward scan** (earliest time at each vertex, taking the largest): after $A$: $3$; after $B$: $2$; after $C$: $6$; after $D$: $9$; where $E$, $F$, $G$ meet: $\\max(2+5,\\ 3+7,\\ 9+5)=14$; after $I$: $16$; where $H$, $J$ meet: $\\max(14+4,\\ 16+4)=20$; finish: $23$.\n\n**Backward scan** (latest time at each vertex, taking the smallest): finish $23$; before $K$: $20$; after $I$: $16$; where $E$, $F$, $G$ meet: $\\min(20-4,\\ 16-2)=14$; after $D$: $9$; after $C$: $6$; after $B$: $\\min(14-5,\\ 6-4)=2$; after $A$: $14-7=7$; start: $0$.\n\nEST of an activity is the earliest time at its starting vertex. LST is the latest time at its end vertex minus its duration.\n\n| Activity | A | B | C | D | E | F | G | H | I | J | K |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n| EST | 0 | 0 | 2 | 6 | 2 | 3 | 9 | 14 | 14 | 16 | 20 |\n| LST | 4 | 0 | 2 | 6 | 9 | 7 | 9 | 16 | 14 | 16 | 20 |\n\n*Note: the paper's solution shows 3 and 3 in the boxes after activity A. The latest time there is $14-7=7$, so those boxes should read 3 (earliest) and 7 (latest).*"
+  },
+  {
+   "ref": "Q43(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.6"
+   ],
+   "question": "The network diagram shows the tasks that must be completed to finish a project. Each edge weight is the time taken to complete the task, in days.\n\nWhat is the minimum completion time for the project?",
+   "images": [
+    "assets/img/std2-2023-gosford/q43.png"
+   ],
+   "answer": "The longest path is $B$, $C$, $D$, $G$, $I$, $J$, $K$: $2+4+3+5+2+4+3=23$. The minimum completion time is **$23$ days**."
+  },
+  {
+   "ref": "Q43(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.5",
+    "12.7.1.2"
+   ],
+   "question": "The network diagram shows the tasks that must be completed to finish a project. Each edge weight is the time taken to complete the task, in days.\n\nWhat is the critical path for the project?",
+   "images": [
+    "assets/img/std2-2023-gosford/q43.png"
+   ],
+   "answer": "The critical path is the longest path from start to finish ($23$ days): **$B-C-D-G-I-J-K$**."
+  },
+  {
+   "ref": "Q43(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.1.4"
+   ],
+   "question": "The network diagram shows the tasks that must be completed to finish a project. Each edge weight is the time taken to complete the task, in days.\n\nWhat is the float time of activity $E$?",
+   "images": [
+    "assets/img/std2-2023-gosford/q43.png"
+   ],
+   "answer": "$E$ can start at day $2$ at the earliest. The vertex at the end of $E$ must be reached by day $14$, so the latest start is $14-5=9$.\n\nFloat $=\\text{LST}-\\text{EST}=9-2=\\mathbf{7}$ days."
+  }
+ ]
+}
