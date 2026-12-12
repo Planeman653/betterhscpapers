@@ -1,0 +1,672 @@
+{
+ "id": "adv-2025-gosford",
+ "course": "advanced",
+ "school": "Gosford",
+ "year": 2025,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "Gosford 2025 w. sol"
+ },
+ "indexed": "2026-12-13",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q1",
+   "reason": "Not in 2024 syllabus: bivariate data (Pearson's correlation coefficient)"
+  },
+  {
+   "ref": "Q24(a)",
+   "reason": "Not in 2024 syllabus: bivariate data (Pearson's correlation coefficient)"
+  },
+  {
+   "ref": "Q24(b)",
+   "reason": "Not in 2024 syllabus: bivariate data (least-squares regression line)"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.4.1.7"
+   ],
+   "question": "What is $\\displaystyle\\int (4x-1)^5\\,dx$?",
+   "answer": "$\\displaystyle\\int (4x-1)^5\\,dx=\\frac{(4x-1)^6}{6\\times 4}+C=\\frac{1}{24}(4x-1)^6+C$.",
+   "options": [
+    "$\\frac{1}{6}(4x-1)^6+C$",
+    "$\\frac{1}{24}(4x-1)^6+C$",
+    "$24(4x-1)^6+C$",
+    "$6(4x-1)^6+C$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.7.3.8"
+   ],
+   "question": "The probability that Young's soccer team wins this weekend is $\\dfrac{4}{9}$. The probability that Young's rugby league team wins this weekend is $\\dfrac{3}{4}$. Assume the results of the two teams are independent. What is the probability that neither team wins this weekend?",
+   "answer": "$P(\\text{neither wins})=\\left(1-\\dfrac49\\right)\\left(1-\\dfrac34\\right)=\\dfrac59\\times\\dfrac14=\\dfrac{5}{36}$.",
+   "options": [
+    "$\\frac{5}{36}$",
+    "$\\frac{2}{3}$",
+    "$\\frac{5}{12}$",
+    "$\\frac{1}{9}$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.3.4"
+   ],
+   "question": "$A$ and $B$ are two chance events such that $P(A)=0.45$, $P(B)=0.3$ and $P(A\\mid B)=0.6$. What is the value of $P(B\\mid A)$?",
+   "answer": "$P(A\\cap B)=P(A\\mid B)P(B)=0.6\\times0.3=0.18$, so $P(B\\mid A)=\\dfrac{0.18}{0.45}=0.4$.",
+   "options": [
+    "$0.4$",
+    "$0.5$",
+    "$0.8$",
+    "$0.9$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.10.4",
+    "11.1.10.1"
+   ],
+   "question": "Given that $$f(x)=\\begin{cases}5-(x-3)^2, & x\\le 2\\\\ mx+3, & x>2\\end{cases}$$ what is the value of $m$ for which $f(x)$ is continuous at $x=2$?",
+   "answer": "For continuity the two pieces must agree at $x=2$: $5-(2-3)^2=2m+3$, so $4=2m+3$ and $m=\\dfrac12$.",
+   "options": [
+    "$\\frac{7}{2}$",
+    "$\\frac{3}{2}$",
+    "$\\frac{1}{2}$",
+    "$2$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.3.9"
+   ],
+   "question": "Let $h(x)=\\dfrac{f(x)}{g(x)}$ where $f(2)=2$, $f'(2)=1$, $g(2)=5$ and $g'(2)=4$. What is the gradient of the tangent to the graph of $y=h(x)$ at $x=2$?",
+   "answer": "$h'(2)=\\dfrac{g(2)f'(2)-f(2)g'(2)}{[g(2)]^2}=\\dfrac{5\\times1-2\\times4}{25}=-\\dfrac{3}{25}$.",
+   "options": [
+    "$\\frac{3}{25}$",
+    "$13$",
+    "$-\\frac{3}{25}$",
+    "$\\frac{13}{25}$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.9.8",
+    "11.1.9.3"
+   ],
+   "question": "Let $f(x)=\\sqrt{2+x}$ and $g(x)=2x+3$. What is the domain of the composite function $f(g(x))$?",
+   "answer": "$f(g(x))=\\sqrt{2+(2x+3)}=\\sqrt{2x+5}$, which requires $2x+5\\ge0$, so the domain is $[-2.5,\\infty)$.",
+   "options": [
+    "$x\\in[-2.5,\\,2.5]$",
+    "$x\\in[-2.5,\\,\\infty)$",
+    "$x\\in\\mathbb{R}$",
+    "$x\\in(-\\infty,\\,2.5]$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.6.1.6",
+    "11.6.1.10"
+   ],
+   "question": "The diagram shows the graph of $y=f(x)$. Which of the following best represents the graph of $y=f(2x+3)$?",
+   "answer": "$f(2x+3)=f\\!\\left(2\\left(x+\\dfrac32\\right)\\right)$: a horizontal dilation by factor $\\dfrac12$, then a translation $\\dfrac32$ units left. The $x$-intercepts $0$ and $2$ become $0$ and $1$, then $-\\dfrac32$ and $-\\dfrac12$. This is graph D.",
+   "options": [
+    "![Graph A](assets/img/adv-2025-gosford/q8a.png)",
+    "![Graph B](assets/img/adv-2025-gosford/q8b.png)",
+    "![Graph C](assets/img/adv-2025-gosford/q8c.png)",
+    "![Graph D](assets/img/adv-2025-gosford/q8d.png)"
+   ],
+   "correct": "D",
+   "images": [
+    "assets/img/adv-2025-gosford/q8.png"
+   ]
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.5.3"
+   ],
+   "question": "Which expression is equal to $\\displaystyle\\int 6^{3x-2}\\,dx$?",
+   "answer": "$\\dfrac{d}{dx}\\left(6^{3x-2}\\right)=3\\ln6\\times6^{3x-2}$, so $\\displaystyle\\int 6^{3x-2}\\,dx=\\dfrac{6^{3x-2}}{3\\ln6}+C$.",
+   "options": [
+    "$\\dfrac{6^{3x-2}}{3\\ln 6}+C$",
+    "$\\dfrac{6^{3x-2}}{\\ln 6}+C$",
+    "$3\\ln 6\\times 6^{3x-2}+C$",
+    "$\\ln 6\\times 6^{3x-2}+C$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.3.5"
+   ],
+   "question": "The $z$-scores on a test are normally distributed such that $P(-N<z<N)=p$ for some constants $N>0$ and $0<p<1$. What is the value of $P(z<N)$?",
+   "answer": "By symmetry each tail has area $\\dfrac{1-p}{2}$, so $P(z<N)=\\dfrac{1-p}{2}+p=\\dfrac{1+p}{2}$.",
+   "options": [
+    "$\\dfrac{1-p}{2}$",
+    "$1-\\dfrac{p}{2}$",
+    "$\\dfrac{1+p}{2}$",
+    "$\\dfrac{1+2p}{3}$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q11",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.4.4"
+   ],
+   "question": "Find the vertex of the parabola $y=x^2-6x+10$.",
+   "answer": "Completing the square: $y=x^2-6x+10=(x-3)^2+1$.\n\nTherefore the vertex is $(3,1)$."
+  },
+  {
+   "ref": "Q12",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.3.1.10",
+    "11.2.3.4"
+   ],
+   "question": "Solve the equation $\\cos x=\\dfrac{\\sqrt3}{2}$ for $0\\le x\\le 2\\pi$.",
+   "answer": "The related angle is $\\dfrac{\\pi}{6}$, and $\\cos x>0$ in quadrants 1 and 4.\n\n$$x=\\frac{\\pi}{6}\\quad\\text{or}\\quad x=2\\pi-\\frac{\\pi}{6}=\\frac{11\\pi}{6}$$"
+  },
+  {
+   "ref": "Q13",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.9"
+   ],
+   "question": "Solve the equation $\\log_2(1-x)+\\log_2(3-x)=3$.",
+   "answer": "Both logarithms require $1-x>0$ and $3-x>0$, so $x<1$.\n\n$$\\log_2\\big[(1-x)(3-x)\\big]=3$$\n$$(1-x)(3-x)=2^3$$\n$$x^2-4x-5=0$$\n$$(x-5)(x+1)=0$$\n\nSince $x<1$, the only solution is $x=-1$."
+  },
+  {
+   "ref": "Q14",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "In the triangle shown, two sides of length 7 cm and 9 cm enclose an angle of $47^\\circ$, and the third side is $x$ cm. Use the cosine rule to find the value of $x$, correct to two significant figures.",
+   "answer": "$$x^2=7^2+9^2-2(7)(9)\\cos47^\\circ$$\n$$x=\\sqrt{130-126\\cos47^\\circ}=6.638\\ldots$$\n\nSo $x\\approx 6.6$.",
+   "images": [
+    "assets/img/adv-2025-gosford/q14.png"
+   ]
+  },
+  {
+   "ref": "Q15",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.3.11",
+    "11.4.3.8"
+   ],
+   "question": "Differentiate $x^2(3x+5)^3$ with respect to $x$.",
+   "answer": "Using the product rule and chain rule:\n\n$$\\frac{d}{dx}\\left[x^2(3x+5)^3\\right]=2x(3x+5)^3+x^2\\cdot 3(3x+5)^2\\cdot 3$$\n$$=x(3x+5)^2\\big[2(3x+5)+9x\\big]$$\n$$=5x(3x+5)^2(3x+2)$$"
+  },
+  {
+   "ref": "Q16",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.2"
+   ],
+   "question": "Find, in simplest general form, the equation of the tangent to the curve $y=e^x+\\log_e(2x-1)$ at the point where $x=1$.",
+   "answer": "$$y'=e^x+\\frac{2}{2x-1}$$\n\nAt $x=1$ the gradient is $m=e+2$, and $y=e+\\ln 1=e$.\n\n$$y-e=(e+2)(x-1)$$\n$$(e+2)x-y-2=0$$"
+  },
+  {
+   "ref": "Q17",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.1.9",
+    "12.6.1.6"
+   ],
+   "question": "A discrete random variable $X$ with mean $2$ has the following probability distribution, where $a$ and $b$ are constants.\n\n| $x$ | 0 | 1 | 2 | 3 |\n|---|---|---|---|---|\n| $p(x)$ | $a$ | $0.1$ | $b$ | $0.3$ |\n\nFind the values of $a$ and $b$.",
+   "answer": "The probabilities sum to 1: $a+0.1+b+0.3=1$, so $a+b=0.6$.\n\nThe mean is 2: $0\\times a+1\\times0.1+2b+3\\times0.3=2$, so $2b+1=2$ and $b=0.5$.\n\nHence $a=0.1$ and $b=0.5$."
+  },
+  {
+   "ref": "Q18",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.2.7",
+    "12.6.2.6"
+   ],
+   "question": "A probability density function is given by $$f(x)=\\begin{cases}\\dfrac{3x^2}{117}, & 2\\le x\\le k\\\\ 0, & \\text{for all other }x.\\end{cases}$$ Find the value of $k$.",
+   "answer": "The total area under a probability density function is 1:\n\n$$\\int_2^k\\frac{3x^2}{117}\\,dx=1$$\n$$\\left[\\frac{x^3}{117}\\right]_2^k=1$$\n$$k^3-8=117$$\n$$k^3=125,\\quad k=5$$"
+  },
+  {
+   "ref": "Q19(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.3.6"
+   ],
+   "question": "The numbers of years of teaching experience of the 4800 secondary teachers teaching in Australia are normally distributed with mean 20 years and standard deviation 6 years. Use the empirical rule to determine how many more teachers there are with at most 14 years of experience than with at least 32 years of experience.",
+   "answer": "14 years and 32 years correspond to $z=-1$ and $z=2$.\n\nBy the empirical rule, $P(z\\le-1)=16\\%$ and $P(z\\ge2)=2.5\\%$.\n\nAt most 14 years: $0.16\\times4800=768$ teachers.\n\nAt least 32 years: $0.025\\times4800=120$ teachers.\n\nSo there are $768-120=648$ more teachers with at most 14 years of experience."
+  },
+  {
+   "ref": "Q19(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.3.6",
+    "11.7.3.4"
+   ],
+   "question": "The numbers of years of teaching experience of the 4800 secondary teachers teaching in Australia are normally distributed with mean 20 years and standard deviation 6 years. Teachers with more than 14 years of teaching experience are known as highly accomplished teachers. Use the empirical rule to find, to the nearest whole number, the percentage of highly accomplished teachers who have more than 26 years of teaching experience.",
+   "answer": "14 years and 26 years correspond to $z=-1$ and $z=1$.\n\n$$P(z>1\\mid z>-1)=\\frac{P(z>1)}{P(z>-1)}=\\frac{16\\%}{84\\%}=0.1904\\ldots$$\n\nSo about $19\\%$ of highly accomplished teachers have more than 26 years of experience."
+  },
+  {
+   "ref": "Q20(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.7.2.3"
+   ],
+   "question": "A bag contains 11 blue lollies and 9 green lollies. David takes out a lolly from the bag without looking and eats it. He then takes out another lolly without looking and eats it. What is the probability of David choosing a blue lolly in his first selection?",
+   "answer": "$P(\\text{blue})=\\dfrac{11}{20}$"
+  },
+  {
+   "ref": "Q20(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.7"
+   ],
+   "question": "A bag contains 11 blue lollies and 9 green lollies. David takes out a lolly from the bag without looking and eats it. He then takes out another lolly without looking and eats it. By drawing a tree diagram, or otherwise, find the probability that David eats two lollies of different colours.",
+   "answer": "The tree diagram is shown below.\n\n$$P(\\text{different colours})=P(BG)+P(GB)=\\frac{11}{20}\\times\\frac{9}{19}+\\frac{9}{20}\\times\\frac{11}{19}=\\frac{99}{190}$$",
+   "answer_images": [
+    "assets/img/adv-2025-gosford/q20b-sol.png"
+   ]
+  },
+  {
+   "ref": "Q20(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.2.7",
+    "11.1.1.6"
+   ],
+   "question": "David opens a bag of blue and green lollies. He notices that it contains 10 green lollies, but he does not count the blue lollies. He then eats two lollies, one after the other, without looking at their colour. If the probability that David eats two green lollies is $\\dfrac38$, how many blue lollies were in the bag?",
+   "answer": "Let $x$ be the number of blue lollies. Then\n\n$$P(GG)=\\frac{10}{x+10}\\times\\frac{9}{x+9}=\\frac38$$\n$$720=3(x+10)(x+9)$$\n$$x^2+19x-150=0$$\n$$(x+25)(x-6)=0$$\n\nSince $x\\ge0$, there were $6$ blue lollies."
+  },
+  {
+   "ref": "Q21(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.8",
+    "11.4.4.5"
+   ],
+   "question": "Consider the curve given by $y=x^3-3x^2$ for $-1\\le x\\le 3.5$. Find any stationary points and determine their nature.",
+   "answer": "$$y'=3x^2-6x=3x(x-2),\\qquad y''=6x-6$$\n\nStationary points occur when $y'=0$, so $x=0$ or $x=2$.\n\nAt $x=0$: $y=0$ and $y''=-6<0$, so $(0,0)$ is a local maximum.\n\nAt $x=2$: $y=-4$ and $y''=6>0$, so $(2,-4)$ is a local minimum.\n\n(The school's solution has a stray extra line mentioning a maximum at $x=\\frac13$; there is no stationary point there.)"
+  },
+  {
+   "ref": "Q21(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.7",
+    "12.5.1.6"
+   ],
+   "question": "Consider the curve given by $y=x^3-3x^2$ for $-1\\le x\\le 3.5$. Find any points of inflection.",
+   "answer": "$y''=6x-6=0$ when $x=1$.\n\n| $x$ | $0.5$ | $1$ | $1.5$ |\n|---|---|---|---|\n| $y''$ | $-3$ | $0$ | $3$ |\n\nThe concavity changes at $x=1$, and $y(1)=-2$, so $(1,-2)$ is a point of inflection."
+  },
+  {
+   "ref": "Q21(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.9"
+   ],
+   "question": "Consider the curve given by $y=x^3-3x^2$ for $-1\\le x\\le 3.5$. Sketch the curve over this domain, clearly labelling any stationary points, points of inflection, intercepts and end points.",
+   "answer": "Key features:\n\n- local maximum (and $y$-intercept) $(0,0)$;\n- local minimum $(2,-4)$;\n- point of inflection $(1,-2)$;\n- $x$-intercepts: $x^2(x-3)=0$, so $(0,0)$ and $(3,0)$;\n- end points $(-1,-4)$ and $(3.5,\\,6.125)$, both included.",
+   "answer_images": [
+    "assets/img/adv-2025-gosford/q21c-sol.png"
+   ]
+  },
+  {
+   "ref": "Q21(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.2",
+    "12.5.2.1"
+   ],
+   "question": "State the global maximum value of $y=x^3-3x^2$ on the domain $-1\\le x\\le 3.5$.",
+   "answer": "The local maximum value is $y=0$ (at $x=0$). The end points have $y(-1)=-4$ and $y(3.5)=6.125$.\n\nSo the global maximum is $y=6.125$, occurring at $x=3.5$."
+  },
+  {
+   "ref": "Q22(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.5.2.4"
+   ],
+   "question": "Given that $y=\\log_e(3^x-2x)$, find the missing value of $y$ in the table, correct to three decimal places.\n\n| $x$ | 1 | 1.5 | 2 | 2.5 | 3 |\n|---|---|---|---|---|---|\n| $y$ | $0$ | $0.787$ | $1.609$ |  | $3.045$ |",
+   "answer": "$y=\\log_e\\left(3^{2.5}-2\\times2.5\\right)=\\log_e(10.588\\ldots)\\approx 2.360$"
+  },
+  {
+   "ref": "Q22(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "The table gives values of $y=\\log_e(3^x-2x)$.\n\n| $x$ | 1 | 1.5 | 2 | 2.5 | 3 |\n|---|---|---|---|---|---|\n| $y$ | $0$ | $0.787$ | $1.609$ | $2.360$ | $3.045$ |\n\nUsing the table and the trapezoidal rule, find an approximation for $\\displaystyle\\int_1^3\\log_e(3^x-2x)\\,dx$, correct to three decimal places.",
+   "answer": "With $h=0.5$:\n\n$$\\int_1^3\\log_e(3^x-2x)\\,dx\\approx\\frac{0.5}{2}\\Big[0+3.045+2(0.787+1.609+2.360)\\Big]=3.13925\\approx3.139$$"
+  },
+  {
+   "ref": "Q23",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.1.13",
+    "11.3.1.10"
+   ],
+   "question": "Find all solutions of $(\\tan\\theta-1)(\\sqrt3\\sin\\theta-\\cos\\theta)(\\sqrt3\\sin\\theta+\\cos\\theta)=0$, where $0\\le\\theta\\le\\pi$.",
+   "answer": "At least one factor must be zero. Note that $\\theta=\\dfrac{\\pi}{2}$ is excluded, since $\\tan\\theta$ is undefined there.\n\n- $\\tan\\theta=1$ gives $\\theta=\\dfrac{\\pi}{4}$.\n- $\\sqrt3\\sin\\theta=\\cos\\theta$ gives $\\tan\\theta=\\dfrac{1}{\\sqrt3}$, so $\\theta=\\dfrac{\\pi}{6}$.\n- $\\sqrt3\\sin\\theta=-\\cos\\theta$ gives $\\tan\\theta=-\\dfrac{1}{\\sqrt3}$, so $\\theta=\\dfrac{5\\pi}{6}$.\n\nTherefore $\\theta=\\dfrac{\\pi}{6},\\ \\dfrac{\\pi}{4},\\ \\dfrac{5\\pi}{6}$."
+  },
+  {
+   "ref": "Q25",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.1",
+    "11.1.1.6"
+   ],
+   "question": "Find the values of any constant $A$ such that $\\displaystyle\\int_0^3(x^2+A)\\,dx=2A^2$.",
+   "answer": "$$\\left[\\frac{x^3}{3}+Ax\\right]_0^3=2A^2$$\n$$9+3A=2A^2$$\n$$2A^2-3A-9=0$$\n$$(A-3)(2A+3)=0$$\n\nSo $A=3$ or $A=-\\dfrac32$."
+  },
+  {
+   "ref": "Q26(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.10",
+    "12.4.1.9"
+   ],
+   "question": "A particle is moving in a straight line. At time $t$ seconds it has displacement $x$ metres from a fixed point $O$ on the line and velocity $v(t)=3\\sqrt{t+1}-9$ metres per second. The particle starts at $O$. Show that $x(t)=2(t+1)\\sqrt{t+1}-9t-2$.",
+   "answer": "$$x(t)=\\int\\left(3(t+1)^{\\frac12}-9\\right)dt=2(t+1)^{\\frac32}-9t+C$$\n\nWhen $t=0$, $x=0$: $0=2+C$, so $C=-2$.\n\n$$x(t)=2(t+1)\\sqrt{t+1}-9t-2$$"
+  },
+  {
+   "ref": "Q26(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.10"
+   ],
+   "question": "A particle is moving in a straight line. At time $t$ seconds it has displacement $x$ metres from a fixed point $O$ on the line and velocity $v(t)=3\\sqrt{t+1}-9$ metres per second. The particle starts at $O$. Its displacement is $x(t)=2(t+1)\\sqrt{t+1}-9t-2$. Find when the particle is at rest, and where it is then in relation to $O$.",
+   "answer": "At rest, $v=0$: $3\\sqrt{t+1}=9$, so $t+1=9$ and $t=8$.\n\n$$x(8)=2(9)(3)-72-2=-20$$\n\nThe particle is at rest after 8 seconds, 20 m from $O$ on the negative side (the direction in which it first moved)."
+  },
+  {
+   "ref": "Q26(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.10",
+    "11.4.5.2"
+   ],
+   "question": "A particle is moving in a straight line. At time $t$ seconds it has displacement $x$ metres from a fixed point $O$ on the line and velocity $v(t)=3\\sqrt{t+1}-9$ metres per second. The particle starts at $O$. Its displacement is $x(t)=2(t+1)\\sqrt{t+1}-9t-2$. Find the total distance travelled by the particle in the first 24 seconds.",
+   "answer": "The velocity changes sign only at $t=8$ (where $3\\sqrt{t+1}-9=0$).\n\n$$x(0)=0,\\quad x(8)=-20,\\quad x(24)=2(25)(5)-216-2=32$$\n\nDistance $=|-20-0|+|32-(-20)|=20+52=72$ m."
+  },
+  {
+   "ref": "Q27(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.3.1.12",
+    "11.3.1.11"
+   ],
+   "question": "Prove that $(1+\\tan x)^2=2\\tan x+\\sec^2x$.",
+   "answer": "$$\\text{LHS}=1+2\\tan x+\\tan^2x=2\\tan x+(1+\\tan^2x)=2\\tan x+\\sec^2x=\\text{RHS}$$"
+  },
+  {
+   "ref": "Q27(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.5",
+    "12.4.6.3"
+   ],
+   "question": "Using the identity $(1+\\tan x)^2=2\\tan x+\\sec^2x$, find the area bounded by the curve $y=(1+\\tan x)^2$ and the $x$-axis for $-\\dfrac{\\pi}{6}\\le x\\le\\dfrac{\\pi}{6}$. Give your answer with a rational denominator.",
+   "answer": "Since $y=(1+\\tan x)^2\\ge0$,\n\n$$A=\\int_{-\\pi/6}^{\\pi/6}\\left(\\frac{2\\sin x}{\\cos x}+\\sec^2x\\right)dx=\\Big[-2\\ln|\\cos x|+\\tan x\\Big]_{-\\pi/6}^{\\pi/6}$$\n$$=\\left(-2\\ln\\frac{\\sqrt3}{2}+\\frac{1}{\\sqrt3}\\right)-\\left(-2\\ln\\frac{\\sqrt3}{2}-\\frac{1}{\\sqrt3}\\right)=\\frac{2}{\\sqrt3}=\\frac{2\\sqrt3}{3}\\text{ units}^2$$"
+  },
+  {
+   "ref": "Q28(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.1.3",
+    "11.3.1.1"
+   ],
+   "question": "In the diagram, $A$, $B$ and $C$ are three points on level ground and $P$ is a point vertically above $C$. $AB=20$ km, $PA=9.12$ km, $PB=15.52$ km, $\\angle CAB=40^\\circ$ and $\\angle ACB=120^\\circ$. Find the length of $AC$ correct to the nearest 0.1 km.",
+   "answer": "$\\angle ABC=180^\\circ-120^\\circ-40^\\circ=20^\\circ$.\n\nBy the sine rule:\n\n$$\\frac{AC}{\\sin20^\\circ}=\\frac{20}{\\sin120^\\circ}$$\n$$AC=\\frac{20\\sin20^\\circ}{\\sin120^\\circ}=7.8986\\ldots\\approx7.9\\text{ km}$$",
+   "course": "extension1",
+   "images": [
+    "assets/img/adv-2025-gosford/q28.png"
+   ]
+  },
+  {
+   "ref": "Q28(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.1.3"
+   ],
+   "question": "In the diagram, $A$, $B$ and $C$ are three points on level ground and $P$ is a point vertically above $C$. $AB=20$ km, $PA=9.12$ km, $PB=15.52$ km, $\\angle CAB=40^\\circ$ and $\\angle ACB=120^\\circ$. Using $AC=\\dfrac{20\\sin20^\\circ}{\\sin120^\\circ}$ (about 7.9 km), find the angle of elevation of $P$ from $A$ correct to the nearest minute.",
+   "answer": "Triangle $PAC$ is right-angled at $C$, so with $\\theta=\\angle PAC$:\n\n$$\\cos\\theta=\\frac{AC}{PA}=\\frac{7.8986\\ldots}{9.12}$$\n$$\\theta\\approx30^\\circ0'$$\n\nNote: the school's solution gives $29^\\circ59'$, which comes from using the rounded value $AC=7.9$. Keeping the unrounded value gives $30^\\circ0'$.",
+   "course": "extension1",
+   "images": [
+    "assets/img/adv-2025-gosford/q28.png"
+   ]
+  },
+  {
+   "ref": "Q28(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.1.3"
+   ],
+   "question": "In the diagram, $A$, $B$ and $C$ are three points on level ground and $P$ is a point vertically above $C$. $AB=20$ km, $PA=9.12$ km, $PB=15.52$ km, $\\angle CAB=40^\\circ$ and $\\angle ACB=120^\\circ$. Find the angle between $PA$ and $PB$ correct to the nearest minute.",
+   "answer": "In triangle $APB$, by the cosine rule:\n\n$$\\cos\\alpha=\\frac{9.12^2+15.52^2-20^2}{2\\times9.12\\times15.52}=-0.2683\\ldots$$\n$$\\alpha\\approx105^\\circ34'$$",
+   "course": "extension1",
+   "images": [
+    "assets/img/adv-2025-gosford/q28.png"
+   ]
+  },
+  {
+   "ref": "Q29(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.1",
+    "11.3.1.12"
+   ],
+   "question": "Show that $\\dfrac{d}{dx}\\left(\\sin^3x\\right)=3\\cos x-3\\cos^3x$.",
+   "answer": "By the chain rule,\n\n$$\\frac{d}{dx}\\left(\\sin^3x\\right)=3\\sin^2x\\cos x=3\\cos x(1-\\cos^2x)=3\\cos x-3\\cos^3x$$"
+  },
+  {
+   "ref": "Q29(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.1"
+   ],
+   "question": "Using the result $\\dfrac{d}{dx}\\left(\\sin^3x\\right)=3\\cos x-3\\cos^3x$, or otherwise, find the exact value of $\\displaystyle\\int_0^{\\pi/6}\\cos^3x\\,dx$.",
+   "answer": "Rearranging, $\\cos^3x=\\cos x-\\dfrac13\\dfrac{d}{dx}\\left(\\sin^3x\\right)$.\n\n$$\\int_0^{\\pi/6}\\cos^3x\\,dx=\\Big[\\sin x-\\tfrac13\\sin^3x\\Big]_0^{\\pi/6}=\\frac12-\\frac13\\times\\frac18=\\frac{11}{24}$$"
+  },
+  {
+   "ref": "Q30(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.3.14",
+    "12.6.3.13"
+   ],
+   "question": "The weight, in grams, of beans in a tin is normally distributed with mean $\\mu$ and standard deviation $7.8$. It is known that $10.03\\%$ of tins contain less than 200 g of beans. Use the probability table to find the mean weight, $\\mu$, of beans in a tin, correct to two decimal places.\n\nThe table gives the area under the standard normal curve to the left of the $z$-score.\n\n| $z$ | 0.00 | 0.01 | 0.02 | 0.03 | 0.04 | 0.05 | 0.06 | 0.07 | 0.08 | 0.09 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| -1.5 | 0.0668 | 0.0655 | 0.0643 | 0.0630 | 0.0618 | 0.0606 | 0.0594 | 0.0582 | 0.0571 | 0.0559 |\n| -1.4 | 0.0808 | 0.0793 | 0.0778 | 0.0764 | 0.0749 | 0.0735 | 0.0721 | 0.0708 | 0.0694 | 0.0681 |\n| -1.3 | 0.0968 | 0.0951 | 0.0934 | 0.0918 | 0.0901 | 0.0885 | 0.0869 | 0.0853 | 0.0838 | 0.0823 |\n| -1.2 | 0.1151 | 0.1131 | 0.1112 | 0.1093 | 0.1075 | 0.1056 | 0.1038 | 0.1020 | 0.1003 | 0.0985 |\n| -1.1 | 0.1357 | 0.1335 | 0.1314 | 0.1292 | 0.1271 | 0.1251 | 0.1230 | 0.1210 | 0.1190 | 0.1170 |\n| -1.0 | 0.1587 | 0.1562 | 0.1539 | 0.1515 | 0.1492 | 0.1469 | 0.1446 | 0.1423 | 0.1401 | 0.1379 |\n| -0.9 | 0.1841 | 0.1814 | 0.1788 | 0.1762 | 0.1736 | 0.1711 | 0.1685 | 0.1660 | 0.1635 | 0.1611 |\n| -0.8 | 0.2119 | 0.2090 | 0.2061 | 0.2033 | 0.2005 | 0.1977 | 0.1949 | 0.1922 | 0.1894 | 0.1867 |\n| -0.7 | 0.2420 | 0.2389 | 0.2358 | 0.2327 | 0.2296 | 0.2266 | 0.2236 | 0.2206 | 0.2177 | 0.2148 |\n| -0.6 | 0.2743 | 0.2709 | 0.2676 | 0.2643 | 0.2611 | 0.2578 | 0.2546 | 0.2514 | 0.2483 | 0.2451 |\n| -0.5 | 0.3085 | 0.3050 | 0.3015 | 0.2981 | 0.2946 | 0.2912 | 0.2877 | 0.2843 | 0.2810 | 0.2776 |\n| 1.7 | 0.9554 | 0.9564 | 0.9573 | 0.9582 | 0.9591 | 0.9599 | 0.9608 | 0.9616 | 0.9625 | 0.9633 |\n| 1.8 | 0.9641 | 0.9649 | 0.9656 | 0.9664 | 0.9671 | 0.9678 | 0.9686 | 0.9693 | 0.9699 | 0.9706 |\n| 1.9 | 0.9713 | 0.9719 | 0.9726 | 0.9732 | 0.9738 | 0.9744 | 0.9750 | 0.9756 | 0.9761 | 0.9767 |\n| 2.0 | 0.9772 | 0.9778 | 0.9783 | 0.9788 | 0.9793 | 0.9798 | 0.9803 | 0.9808 | 0.9812 | 0.9817 |\n| 2.1 | 0.9821 | 0.9826 | 0.9830 | 0.9834 | 0.9838 | 0.9842 | 0.9846 | 0.9850 | 0.9854 | 0.9857 |\n| 2.2 | 0.9861 | 0.9864 | 0.9868 | 0.9871 | 0.9875 | 0.9878 | 0.9881 | 0.9884 | 0.9887 | 0.9890 |\n| 2.3 | 0.9893 | 0.9896 | 0.9898 | 0.9901 | 0.9904 | 0.9906 | 0.9909 | 0.9911 | 0.9913 | 0.9916 |\n| 2.4 | 0.9918 | 0.9920 | 0.9922 | 0.9925 | 0.9927 | 0.9929 | 0.9931 | 0.9932 | 0.9934 | 0.9936 |\n| 2.5 | 0.9938 | 0.9940 | 0.9941 | 0.9943 | 0.9945 | 0.9946 | 0.9948 | 0.9949 | 0.9951 | 0.9952 |\n",
+   "answer": "$P(X<200)=0.1003$, and from the table this corresponds to $z=-1.28$.\n\n$$-1.28=\\frac{200-\\mu}{7.8}$$\n$$\\mu=200+1.28\\times7.8\\approx209.98\\text{ g}$$"
+  },
+  {
+   "ref": "Q30(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.3.14",
+    "12.6.3.5"
+   ],
+   "question": "The weight, in grams, of beans in a tin is normally distributed with mean $205$ and standard deviation $\\sigma$. Given that $97.5\\%$ of tins contain between 200 g and 210 g of beans, draw a normal distribution graph to illustrate this information, and use the probability table to find the value of $\\sigma$, correct to two decimal places.\n\nThe table gives the area under the standard normal curve to the left of the $z$-score.\n\n| $z$ | 0.00 | 0.01 | 0.02 | 0.03 | 0.04 | 0.05 | 0.06 | 0.07 | 0.08 | 0.09 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| -1.5 | 0.0668 | 0.0655 | 0.0643 | 0.0630 | 0.0618 | 0.0606 | 0.0594 | 0.0582 | 0.0571 | 0.0559 |\n| -1.4 | 0.0808 | 0.0793 | 0.0778 | 0.0764 | 0.0749 | 0.0735 | 0.0721 | 0.0708 | 0.0694 | 0.0681 |\n| -1.3 | 0.0968 | 0.0951 | 0.0934 | 0.0918 | 0.0901 | 0.0885 | 0.0869 | 0.0853 | 0.0838 | 0.0823 |\n| -1.2 | 0.1151 | 0.1131 | 0.1112 | 0.1093 | 0.1075 | 0.1056 | 0.1038 | 0.1020 | 0.1003 | 0.0985 |\n| -1.1 | 0.1357 | 0.1335 | 0.1314 | 0.1292 | 0.1271 | 0.1251 | 0.1230 | 0.1210 | 0.1190 | 0.1170 |\n| -1.0 | 0.1587 | 0.1562 | 0.1539 | 0.1515 | 0.1492 | 0.1469 | 0.1446 | 0.1423 | 0.1401 | 0.1379 |\n| -0.9 | 0.1841 | 0.1814 | 0.1788 | 0.1762 | 0.1736 | 0.1711 | 0.1685 | 0.1660 | 0.1635 | 0.1611 |\n| -0.8 | 0.2119 | 0.2090 | 0.2061 | 0.2033 | 0.2005 | 0.1977 | 0.1949 | 0.1922 | 0.1894 | 0.1867 |\n| -0.7 | 0.2420 | 0.2389 | 0.2358 | 0.2327 | 0.2296 | 0.2266 | 0.2236 | 0.2206 | 0.2177 | 0.2148 |\n| -0.6 | 0.2743 | 0.2709 | 0.2676 | 0.2643 | 0.2611 | 0.2578 | 0.2546 | 0.2514 | 0.2483 | 0.2451 |\n| -0.5 | 0.3085 | 0.3050 | 0.3015 | 0.2981 | 0.2946 | 0.2912 | 0.2877 | 0.2843 | 0.2810 | 0.2776 |\n| 1.7 | 0.9554 | 0.9564 | 0.9573 | 0.9582 | 0.9591 | 0.9599 | 0.9608 | 0.9616 | 0.9625 | 0.9633 |\n| 1.8 | 0.9641 | 0.9649 | 0.9656 | 0.9664 | 0.9671 | 0.9678 | 0.9686 | 0.9693 | 0.9699 | 0.9706 |\n| 1.9 | 0.9713 | 0.9719 | 0.9726 | 0.9732 | 0.9738 | 0.9744 | 0.9750 | 0.9756 | 0.9761 | 0.9767 |\n| 2.0 | 0.9772 | 0.9778 | 0.9783 | 0.9788 | 0.9793 | 0.9798 | 0.9803 | 0.9808 | 0.9812 | 0.9817 |\n| 2.1 | 0.9821 | 0.9826 | 0.9830 | 0.9834 | 0.9838 | 0.9842 | 0.9846 | 0.9850 | 0.9854 | 0.9857 |\n| 2.2 | 0.9861 | 0.9864 | 0.9868 | 0.9871 | 0.9875 | 0.9878 | 0.9881 | 0.9884 | 0.9887 | 0.9890 |\n| 2.3 | 0.9893 | 0.9896 | 0.9898 | 0.9901 | 0.9904 | 0.9906 | 0.9909 | 0.9911 | 0.9913 | 0.9916 |\n| 2.4 | 0.9918 | 0.9920 | 0.9922 | 0.9925 | 0.9927 | 0.9929 | 0.9931 | 0.9932 | 0.9934 | 0.9936 |\n| 2.5 | 0.9938 | 0.9940 | 0.9941 | 0.9943 | 0.9945 | 0.9946 | 0.9948 | 0.9949 | 0.9951 | 0.9952 |\n",
+   "answer": "The interval is symmetric about the mean, so each tail contains $1.25\\%$ (see the graph).\n\n$$P(X\\le210)=0.975+0.0125=0.9875$$\n\nFrom the table, $z=2.24$.\n\n$$2.24=\\frac{210-205}{\\sigma}$$\n$$\\sigma=\\frac{5}{2.24}\\approx2.23\\text{ g}$$",
+   "answer_images": [
+    "assets/img/adv-2025-gosford/q30b-sol.png"
+   ]
+  },
+  {
+   "ref": "Q31",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.9"
+   ],
+   "question": "Solve the equation $x^{\\ln 2}=8$.",
+   "answer": "Here $x>0$. Taking natural logarithms of both sides:\n\n$$\\ln2\\times\\ln x=\\ln8=3\\ln2$$\n$$\\ln x=3$$\n$$x=e^3$$"
+  },
+  {
+   "ref": "Q32(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.3.1.10"
+   ],
+   "question": "The diagram shows the graphs of $y=\\sqrt3\\sin x$ and $y=\\cos x$ for $0\\le x\\le 2\\pi$. Show that the $x$-coordinates, $\\alpha$ and $\\beta$, of the points of intersection of the two curves are the solutions of the equation $\\tan x=\\dfrac{1}{\\sqrt3}$ for $0\\le x\\le2\\pi$.",
+   "answer": "At a point of intersection, $\\sqrt3\\sin x=\\cos x$.\n\n$\\cos x\\ne0$ there (if $\\cos x=0$ then $\\sin x=\\pm1$, so the equation fails). Dividing by $\\sqrt3\\cos x$:\n\n$$\\tan x=\\frac{1}{\\sqrt3}$$",
+   "images": [
+    "assets/img/adv-2025-gosford/q32.png"
+   ]
+  },
+  {
+   "ref": "Q32(b)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.5",
+    "12.4.7.1"
+   ],
+   "question": "The diagram shows the graphs of $y=\\sqrt3\\sin x$ and $y=\\cos x$ for $0\\le x\\le 2\\pi$. The $x$-coordinates of their points of intersection are the solutions of $\\tan x=\\dfrac{1}{\\sqrt3}$. Hence show that the region enclosed by the two curves has an area of 4 square units.",
+   "answer": "$\\tan x=\\dfrac{1}{\\sqrt3}$ gives $x=\\dfrac{\\pi}{6},\\ \\dfrac{7\\pi}{6}$.\n\nOn this interval $\\sqrt3\\sin x\\ge\\cos x$, so\n\n$$A=\\int_{\\pi/6}^{7\\pi/6}\\left(\\sqrt3\\sin x-\\cos x\\right)dx=\\Big[-\\sqrt3\\cos x-\\sin x\\Big]_{\\pi/6}^{7\\pi/6}$$\n$$=\\left(\\frac32+\\frac12\\right)-\\left(-\\frac32-\\frac12\\right)=4\\text{ units}^2$$",
+   "images": [
+    "assets/img/adv-2025-gosford/q32.png"
+   ]
+  },
+  {
+   "ref": "Q33(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.3"
+   ],
+   "question": "A metal container of volume $0.66\\pi\\text{ m}^3$ is to be made in the shape of a hollow cylinder of radius $r$ metres and height $h$ metres, closed at the bottom and capped at the top with a hemispherical shell of the same radius. The area of the metal required is $A\\text{ m}^2$. Given that a sphere of radius $r$ has volume $\\dfrac43\\pi r^3$ and surface area $4\\pi r^2$, and a cylinder of radius $r$ and height $h$ has volume $\\pi r^2h$ and surface area $2\\pi r^2+2\\pi rh$, show that $A=\\dfrac{33\\pi}{25r}+\\dfrac{5\\pi r^2}{3}$.",
+   "answer": "Volume (hemisphere plus cylinder):\n\n$$\\frac23\\pi r^3+\\pi r^2h=0.66\\pi\\quad\\Rightarrow\\quad h=\\frac{33}{50r^2}-\\frac{2r}{3}$$\n\nSurface area (hemisphere, base and curved side):\n\n$$A=2\\pi r^2+\\pi r^2+2\\pi rh$$\n$$=3\\pi r^2+2\\pi r\\left(\\frac{33}{50r^2}-\\frac{2r}{3}\\right)$$\n$$=3\\pi r^2+\\frac{33\\pi}{25r}-\\frac{4\\pi r^2}{3}$$\n$$=\\frac{33\\pi}{25r}+\\frac{5\\pi r^2}{3}$$",
+   "images": [
+    "assets/img/adv-2025-gosford/q33.png"
+   ]
+  },
+  {
+   "ref": "Q33(b)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.4",
+    "12.5.2.5"
+   ],
+   "question": "A metal container of volume $0.66\\pi\\text{ m}^3$ is to be made in the shape of a hollow cylinder of radius $r$ metres and height $h$ metres, closed at the bottom and capped at the top with a hemispherical shell of the same radius. The area of the metal required is $A\\text{ m}^2$. It can be shown that $A=\\dfrac{33\\pi}{25r}+\\dfrac{5\\pi r^2}{3}$. Find the dimensions of such a container that uses the least amount of metal.",
+   "answer": "$$\\frac{dA}{dr}=-\\frac{33\\pi}{25r^2}+\\frac{10\\pi r}{3},\\qquad\\frac{d^2A}{dr^2}=\\frac{66\\pi}{25r^3}+\\frac{10\\pi}{3}$$\n\nSetting $\\dfrac{dA}{dr}=0$:\n\n$$r^3=\\frac{99}{250},\\qquad r=\\sqrt[3]{\\frac{99}{250}}$$\n\nSince $\\dfrac{d^2A}{dr^2}>0$ for all $r>0$, this gives the minimum area.\n\nFrom the volume, $h=\\dfrac{0.66-\\frac23r^3}{r^2}$. Substituting $r^3=0.396$:\n\n$$h=\\frac{0.66-0.264}{r^2}=\\frac{0.396}{r^2}=\\frac{r^3}{r^2}=r$$\n\nThe least metal is used when $r=h=\\sqrt[3]{\\dfrac{99}{250}}\\approx0.734$ m.",
+   "images": [
+    "assets/img/adv-2025-gosford/q33.png"
+   ]
+  }
+ ]
+}
