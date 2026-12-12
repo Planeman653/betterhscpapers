@@ -1,0 +1,664 @@
+{
+ "id": "adv-2025-hornsby-girls",
+ "course": "advanced",
+ "school": "Hornsby Girls",
+ "year": 2025,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "Hornsby Girls 2025 w. sol"
+ },
+ "indexed": "2026-12-13",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q1",
+   "reason": "Not in 2024 syllabus: box plots (matching a stem-and-leaf plot to a box-and-whisker plot)"
+  },
+  {
+   "ref": "Q18(a)",
+   "reason": "Not in 2024 syllabus: bivariate data (Pearson's correlation coefficient)"
+  },
+  {
+   "ref": "Q18(b)",
+   "reason": "Not in 2024 syllabus: bivariate data (describing linear association)"
+  },
+  {
+   "ref": "Q18(c)",
+   "reason": "Not in 2024 syllabus: bivariate data (least-squares regression line)"
+  },
+  {
+   "ref": "Q18(d)",
+   "reason": "Not in 2024 syllabus: bivariate data (extrapolation from a regression line)"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.3.8",
+    "11.7.2.6"
+   ],
+   "question": "$A$ and $B$ are two independent events with $P(A \\cup B) = \\dfrac{5}{8}$ and $P(A) = \\dfrac{1}{6}$. What is the value of $P(B)$?",
+   "options": [
+    "$\\dfrac{5}{48}$",
+    "$\\dfrac{11}{24}$",
+    "$\\dfrac{11}{20}$",
+    "$\\dfrac{15}{4}$"
+   ],
+   "correct": "C",
+   "answer": "Since $A$ and $B$ are independent, $P(A\\cap B)=P(A)P(B)$, so\n$$\\tfrac58 = \\tfrac16 + P(B) - \\tfrac16 P(B) = \\tfrac16 + \\tfrac56 P(B)$$\n$$P(B) = \\tfrac{11}{24}\\times\\tfrac65 = \\tfrac{11}{20}.$$"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.9.3",
+    "11.5.2.11"
+   ],
+   "question": "What is the domain of the function $f(x) = \\ln(x-2) + \\sqrt{3-x}$?",
+   "options": [
+    "$(-\\infty, \\infty)$",
+    "$(0, \\infty)$",
+    "$(3, 2]$",
+    "$(2, 3]$"
+   ],
+   "correct": "D",
+   "answer": "$\\ln(x-2)$ requires $x>2$ and $\\sqrt{3-x}$ requires $x\\le 3$. Together, $2<x\\le 3$, that is $(2,3]$."
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.5.2.9",
+    "11.5.2.7"
+   ],
+   "question": "What is the solution of the equation $x = \\log_2 2\\sqrt2 + \\log_2 \\sqrt2$?",
+   "options": [
+    "$x=2$",
+    "$x=3$",
+    "$x=4$",
+    "$x=5$"
+   ],
+   "correct": "A",
+   "answer": "$x = \\log_2\\left(2\\sqrt2\\times\\sqrt2\\right) = \\log_2 4 = 2.$"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.4.8.8"
+   ],
+   "question": "Given that $\\displaystyle\\int_2^8 f(x)\\,dx = C$ and $\\displaystyle\\int_6^8 f(x)\\,dx = D$, what is the value of $\\displaystyle\\int_2^6 f(x)\\,dx$?",
+   "options": [
+    "$C+D$",
+    "$C+D-2$",
+    "$C-D$",
+    "$D-C$"
+   ],
+   "correct": "C",
+   "answer": "$$\\int_2^6 f(x)\\,dx = \\int_2^8 f(x)\\,dx - \\int_6^8 f(x)\\,dx = C - D.$$"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.1.5"
+   ],
+   "question": "For what values of $x$ is the curve $f(x) = 2x^3 + x^2$ concave down?",
+   "options": [
+    "$x < -\\dfrac{1}{6}$",
+    "$x > -\\dfrac{1}{6}$",
+    "$x < 6$",
+    "$x > 6$"
+   ],
+   "correct": "A",
+   "answer": "$f'(x)=6x^2+2x$ and $f''(x)=12x+2$. The curve is concave down when $12x+2<0$, that is $x<-\\tfrac16$."
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.1",
+    "12.3.3.4"
+   ],
+   "question": "If $f(x) = \\tan\\big(g(x^2)\\big)$, where $g(x)$ is a differentiable function, what is $f'(x)$?",
+   "options": [
+    "$2x\\sec^2\\big(g(x^2)\\big)$",
+    "$2x\\,g'(x^2)\\sec^2\\big(g(2x)\\big)$",
+    "$2x\\,g(x^2)\\sec^2\\big(g(x^2)\\big)$",
+    "$2x\\,g'(x^2)\\sec^2\\big(g(x^2)\\big)$"
+   ],
+   "correct": "D",
+   "answer": "By the chain rule,\n$$f'(x) = \\sec^2\\big(g(x^2)\\big)\\times g'(x^2)\\times 2x = 2x\\,g'(x^2)\\sec^2\\big(g(x^2)\\big).$$"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.4.6",
+    "11.1.4.5"
+   ],
+   "question": "Consider the diagram of the parabola $y = -x^2 + bx + c$. It has vertex $(2, 5)$, $y$-intercept $1$ and an $x$-intercept at $2+\\sqrt5$. What are the values of $b$ and $c$?",
+   "options": [
+    "$b=4,\\ c=1$",
+    "$b=2,\\ c=2+\\sqrt5$",
+    "$b=-2,\\ c=2+\\sqrt5$",
+    "$b=-4,\\ c=1$"
+   ],
+   "correct": "A",
+   "images": [
+    "assets/img/adv-2025-hornsby-girls/q8.png"
+   ],
+   "answer": "The $y$-intercept is $1$, so $c=1$. The axis of symmetry is $x=-\\dfrac{b}{2(-1)}=\\dfrac b2 = 2$, so $b=4$."
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.10",
+    "12.5.1.5"
+   ],
+   "question": "The displacement of a car to the east of its starting point along a straight road that runs east–west is $x$ kilometres. At time $t$ hours the car's velocity is $\\dfrac{dx}{dt}$ and its acceleration is $\\dfrac{d^2x}{dt^2}$. The graph of $x = f(t)$ is shown.\n\nWhen the car is at point $P$, which statement reflects its motion?",
+   "options": [
+    "The car is west of its starting point, it is moving east, and its speed is decreasing.",
+    "The car is west of its starting point, it is moving east, and its speed is increasing.",
+    "The car is west of its starting point, it is moving west, and its speed is decreasing.",
+    "The car is west of its starting point, it is moving west, and its speed is increasing."
+   ],
+   "correct": "C",
+   "images": [
+    "assets/img/adv-2025-hornsby-girls/q9.png"
+   ],
+   "answer": "At $P$, $x<0$, so the car is west of its starting point. The gradient is negative, so it is moving west. The curve is concave up, so the acceleration is positive, opposite in sign to the velocity: the speed is decreasing."
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.2",
+    "12.1.1.3"
+   ],
+   "question": "The graph of $y = 2\\sin x + 1$ is translated up $m$ units and then vertically dilated by a factor of $n$ from the $x$-axis, where $m$ and $n$ are positive numbers. What is the range of the new curve?",
+   "options": [
+    "$[mn-2n,\\ mn+n]$",
+    "$[mn-n,\\ mn+3n]$",
+    "$[mn+n,\\ mn+3n]$",
+    "$[mn+2n,\\ mn+n]$"
+   ],
+   "correct": "B",
+   "answer": "$y=2\\sin x+1$ has range $[-1,3]$. After translating up $m$ units the range is $[m-1,\\,m+3]$. Dilating by a factor of $n$ gives $[mn-n,\\ mn+3n]$."
+  },
+  {
+   "ref": "Q11",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.1"
+   ],
+   "question": "The first three terms of an arithmetic sequence are $x+6$, $2x-5$ and $4x-11$. Find the value of $x$.",
+   "answer": "For an arithmetic sequence, $T_2 - T_1 = T_3 - T_2$:\n$$(2x-5)-(x+6) = (4x-11)-(2x-5)$$\n$$x - 11 = 2x - 6$$\n$$x = -5.$$"
+  },
+  {
+   "ref": "Q12(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.6.1.6"
+   ],
+   "question": "The table shows the probability distribution of a discrete random variable $X$.\n\n| $x$ | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|\n| $P(X=x)$ | 0 | 0.2 | 0.5 | 0.2 | 0.1 |\n\nShow that the expected value $E(X) = 3.2$.",
+   "answer": "$$E(X)=\\sum xP(x) = 1(0)+2(0.2)+3(0.5)+4(0.2)+5(0.1) = 0+0.4+1.5+0.8+0.5 = 3.2$$"
+  },
+  {
+   "ref": "Q12(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.1.6",
+    "12.6.1.9"
+   ],
+   "question": "The table shows the probability distribution of a discrete random variable $X$, which has $E(X)=3.2$.\n\n| $x$ | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|\n| $P(X=x)$ | 0 | 0.2 | 0.5 | 0.2 | 0.1 |\n\nCalculate the standard deviation of $X$, correct to 2 decimal places.",
+   "answer": "$$E(X^2)=\\sum x^2P(x) = 0+0.8+4.5+3.2+2.5 = 11$$\n$$\\text{Var}(X)=E(X^2)-\\mu^2 = 11-3.2^2 = 0.76$$\n$$\\sigma=\\sqrt{0.76}\\approx 0.87$$"
+  },
+  {
+   "ref": "Q13",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.2",
+    "12.4.5.2"
+   ],
+   "question": "Let $P(t)$ be a function such that $\\dfrac{dP}{dt} = 900e^{3t}$. When $t=0$, $P=2000$. Find an expression for $P(t)$.",
+   "answer": "$$P(t)=\\int 900e^{3t}\\,dt = 300e^{3t}+C$$\nWhen $t=0$, $P=2000$: $2000 = 300 + C$, so $C=1700$.\n$$P(t) = 300e^{3t}+1700$$"
+  },
+  {
+   "ref": "Q14(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.4.3.10"
+   ],
+   "question": "Differentiate $y = (3x+1)^4$ with respect to $x$.",
+   "answer": "By the chain rule,\n$$\\frac{dy}{dx} = 4(3x+1)^3\\times 3 = 12(3x+1)^3.$$"
+  },
+  {
+   "ref": "Q14(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.2.3"
+   ],
+   "question": "Differentiate $y = \\ln(\\sin x)$ with respect to $x$.",
+   "answer": "Using $\\dfrac{d}{dx}\\ln f(x) = \\dfrac{f'(x)}{f(x)}$,\n$$\\frac{dy}{dx} = \\frac{\\cos x}{\\sin x} = \\cot x.$$"
+  },
+  {
+   "ref": "Q15(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.3.8",
+    "12.2.3.2"
+   ],
+   "question": "A ball is dropped from a height of 2 metres onto a hard floor and bounces. After each bounce, the maximum height reached by the ball is 75% of the previous maximum height. Thus, after it first hits the floor, it reaches a height of 1.5 metres before falling again, and after the second bounce, it reaches a height of 1.125 metres before falling again.\n\nFind the maximum height reached after the fifth bounce, correct to 4 significant figures.",
+   "answer": "Let $h_n$ be the maximum height after the $n$th bounce. Then $h_1 = 2(0.75)$, $h_2 = 2(0.75)^2$, and in general $h_n = 2(0.75)^n$.\n$$h_5 = 2(0.75)^5 = 0.474609\\ldots \\approx 0.4746\\ \\text{m}$$"
+  },
+  {
+   "ref": "Q15(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.3.7",
+    "12.2.3.8"
+   ],
+   "question": "A ball is dropped from a height of 2 metres onto a hard floor and bounces. After each bounce, the maximum height reached by the ball is 75% of the previous maximum height. Thus, after it first hits the floor, it reaches a height of 1.5 metres before falling again, and after the second bounce, it reaches a height of 1.125 metres before falling again.\n\nFind the total distance travelled by the ball from the time after it reaches the maximum height following the 5th bounce. Give your answer correct to 4 significant figures.",
+   "answer": "Let $h_n = 2(0.75)^n$ be the maximum height after the $n$th bounce. Starting at the top of the 5th bounce, the ball falls $h_5$, then for every later bounce it rises and falls the same height:\n$$D = h_5 + 2(h_6+h_7+h_8+\\ldots)$$\nThe bracket is a geometric series with first term $h_6$ and $r=0.75$. Since $|r|<1$, it has a limiting sum:\n$$D = 2(0.75)^5 + 2\\times\\frac{2(0.75)^6}{1-0.75} = 0.4746\\ldots + 2.8476\\ldots = 3.3222\\ldots$$\nThe ball travels approximately $3.322$ m."
+  },
+  {
+   "ref": "Q16",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.3.8",
+    "11.2.3.7"
+   ],
+   "question": "The diagram shows a shape $APQBCD$. The shape consists of a rectangle $ABCD$ with an arc $PQ$ on the side $AB$. $BC = 4.6$ m and $DC = 7.0$ m. The arc $PQ$ is an arc of a circle with centre $O$ and radius $2.1$ m, and $\\angle POQ = 120^\\circ$.\n\nWhat is the area of the shape $APQBCD$? Give your answer correct to one decimal place.",
+   "images": [
+    "assets/img/adv-2025-hornsby-girls/q16.png"
+   ],
+   "answer": "$120^\\circ = \\dfrac{2\\pi}{3}$ radians. The region above $PQ$ is a minor segment:\n$$A_{\\text{segment}} = \\tfrac12 r^2\\theta - \\tfrac12 r^2\\sin\\theta = \\tfrac12(2.1)^2\\left(\\tfrac{2\\pi}{3}-\\sin\\tfrac{2\\pi}{3}\\right) = 2.70855\\ldots\\ \\text{m}^2$$\n$$A = A_{\\text{rectangle}} + A_{\\text{segment}} = 7.0\\times 4.6 + 2.70855\\ldots = 34.908\\ldots$$\nThe area is $34.9\\ \\text{m}^2$."
+  },
+  {
+   "ref": "Q17",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.4.5"
+   ],
+   "question": "Find $\\displaystyle\\int \\sin x\\cos^3 x\\,dx$.",
+   "answer": "Let $u=\\cos x$, so $\\dfrac{du}{dx}=-\\sin x$. Using the reverse chain rule,\n$$\\int \\sin x\\cos^3x\\,dx = -\\int(\\cos x)^3(-\\sin x)\\,dx = -\\frac{\\cos^4 x}{4}+C.$$"
+  },
+  {
+   "ref": "Q19(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.4.5",
+    "11.1.3.6"
+   ],
+   "question": "On the same set of axes, sketch the graphs of the functions $f(x) = x-3$ and $g(x) = (3-x)(x+1)$, showing the $x$-intercepts.",
+   "answer": "$y=f(x)$ is a straight line with gradient $1$, $x$-intercept $3$ and $y$-intercept $-3$.\n\n$y=g(x)$ is a concave down parabola with $x$-intercepts $-1$ and $3$, $y$-intercept $3$ and vertex $(1,4)$.\n\nThe two graphs meet at $(3,0)$ and $(-2,-5)$.",
+   "answer_images": [
+    "assets/img/adv-2025-hornsby-girls/q19a-sol.png"
+   ]
+  },
+  {
+   "ref": "Q19(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.4.10",
+    "11.1.4.9"
+   ],
+   "question": "Using the graphs of $f(x) = x-3$ and $g(x) = (3-x)(x+1)$, or otherwise, solve the inequality $x-3 > (3-x)(x+1)$.",
+   "answer": "The graphs intersect where $x-3 = (3-x)(x+1)$:\n$$(x-3) + (x-3)(x+1) = 0 \\implies (x-3)(x+2)=0 \\implies x=3,\\ -2.$$\nThe line $y=f(x)$ lies above the parabola $y=g(x)$ outside these points, so\n$$x<-2 \\quad\\text{or}\\quad x>3.$$"
+  },
+  {
+   "ref": "Q20",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.1.10"
+   ],
+   "question": "Find all values of $\\theta$, where $0^\\circ \\le \\theta \\le 360^\\circ$, such that $\\cos(\\theta - 30^\\circ) = \\dfrac{\\sqrt3}{2}$.",
+   "answer": "Since $0^\\circ\\le\\theta\\le360^\\circ$, we have $-30^\\circ \\le \\theta-30^\\circ \\le 330^\\circ$. The related angle is $30^\\circ$ and cosine is positive in the 1st and 4th quadrants, so\n$$\\theta - 30^\\circ = -30^\\circ,\\ 30^\\circ,\\ 330^\\circ$$\n$$\\theta = 0^\\circ,\\ 60^\\circ,\\ 360^\\circ.$$"
+  },
+  {
+   "ref": "Q21",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.1.4",
+    "12.2.2.3"
+   ],
+   "question": "The sum of the first $n$ terms of an arithmetic sequence is $S_n = 3n^2 - 4n$, where $n \\ge 1$. Find the $n$th term, $T_n$, **and** state the common difference.",
+   "answer": "For $n>1$,\n$$T_n = S_n - S_{n-1} = 3n^2-4n - \\left[3(n-1)^2-4(n-1)\\right] = 6n-7.$$\nThis also holds for $n=1$, since $T_1=S_1=-1$. So $T_n = 6n-7$.\n\nThe common difference is\n$$d = T_n - T_{n-1} = (6n-7)-(6n-13) = 6.$$"
+  },
+  {
+   "ref": "Q22",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "A triangle has one side that is 8 metres in length with an opposite angle of $82^\\circ28'$. A second angle is $41^\\circ25'$, with an opposite side of $x$ metres.\n\nFind the length of $x$, correct to the nearest centimetre.",
+   "images": [
+    "assets/img/adv-2025-hornsby-girls/q22.png"
+   ],
+   "answer": "By the sine rule,\n$$\\frac{x}{\\sin 41^\\circ25'} = \\frac{8}{\\sin 82^\\circ28'}$$\n$$x = \\frac{8\\sin 41^\\circ25'}{\\sin 82^\\circ28'} = 5.3383\\ldots$$\nSo $x = 5.34$ m (534 cm), to the nearest centimetre."
+  },
+  {
+   "ref": "Q23",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.1.9",
+    "11.1.9.4"
+   ],
+   "question": "Sketch a graph of a continuous function $y=f(x)$ with all of the following properties:\n\n- $f(x)$ is odd\n- $f(3) = 0$ and $f'(1) = 0$\n- $f''(x) > 0$ for $x > 0$",
+   "answer": "Because $f$ is odd, the graph has $180^\\circ$ rotational symmetry about the origin. Therefore:\n\n- $f(0)=0$, and since $f(3)=0$ also $f(-3)=0$\n- $f'(1)=0$ gives $f'(-1)=0$\n- concave up for $x>0$ means concave down for $x<0$\n\nSo there is a minimum turning point at $x=1$, a maximum turning point at $x=-1$, a point of inflection at the origin, and $x$-intercepts at $-3$, $0$ and $3$. One such graph is shown.",
+   "answer_images": [
+    "assets/img/adv-2025-hornsby-girls/q23-sol.png"
+   ]
+  },
+  {
+   "ref": "Q24",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.1.12",
+    "11.3.1.11"
+   ],
+   "question": "Show that $\\sec^2 A \\equiv \\dfrac{\\text{cosec}\\,A}{\\text{cosec}\\,A - \\sin A}$.",
+   "answer": "$$\\text{RHS} = \\frac{\\frac{1}{\\sin A}}{\\frac{1}{\\sin A}-\\sin A} = \\frac{\\frac{1}{\\sin A}}{\\frac{1-\\sin^2A}{\\sin A}} = \\frac{1}{1-\\sin^2 A} = \\frac{1}{\\cos^2 A} = \\sec^2 A = \\text{LHS}$$"
+  },
+  {
+   "ref": "Q25(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.3"
+   ],
+   "question": "A photograph with an area of $20\\text{ cm}^2$ is to be framed. The frame has a width of 1 cm at the top and bottom and a width of 2 cm on each side, as shown below. Let the frame have length $x$ cm.\n\nShow that the area, $A$, of the frame and photograph combined is $A = \\dfrac{2x^2+12x}{x-4}$.",
+   "images": [
+    "assets/img/adv-2025-hornsby-girls/q25.png"
+   ],
+   "answer": "The photograph has length $(x-4)$ cm, so its height is $\\dfrac{20}{x-4}$ cm. The total height including the frame is\n$$\\frac{20}{x-4}+2 = \\frac{20+2(x-4)}{x-4} = \\frac{2x+12}{x-4}.$$\nTherefore\n$$A = x\\times\\frac{2x+12}{x-4} = \\frac{2x^2+12x}{x-4}.$$"
+  },
+  {
+   "ref": "Q25(b)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.4",
+    "12.5.2.5"
+   ],
+   "question": "A photograph with an area of $20\\text{ cm}^2$ is to be framed. The frame has a width of 1 cm at the top and bottom and a width of 2 cm on each side, as shown below. Let the frame have length $x$ cm.\n\nThe area of the frame and photograph combined is $A = \\dfrac{2x^2+12x}{x-4}$. Find the exact value of $x$ such that this area is a minimum. Show that your answer gives a minimum area.",
+   "images": [
+    "assets/img/adv-2025-hornsby-girls/q25.png"
+   ],
+   "answer": "By the quotient rule, with $x>4$,\n$$\\frac{dA}{dx} = \\frac{(x-4)(4x+12)-(2x^2+12x)(1)}{(x-4)^2} = \\frac{2x^2-16x-48}{(x-4)^2} = \\frac{2(x^2-8x-24)}{(x-4)^2}.$$\nStationary points occur when $x^2-8x-24=0$:\n$$x = \\frac{8\\pm\\sqrt{160}}{2} = 4\\pm2\\sqrt{10}.$$\nSince $x>4$, $x = 4+2\\sqrt{10}\\approx 10.32$.\n\n| $x$ | 10 | $4+2\\sqrt{10}$ | 11 |\n|---|---|---|---|\n| $\\dfrac{dA}{dx}$ | $-\\dfrac{8}{36}$ | $0$ | $\\dfrac{18}{49}$ |\n\nThe derivative changes from negative to positive, so this is a local minimum. It is the only stationary point for $x>4$, so the area is a minimum when $x = 4+2\\sqrt{10}$ cm."
+  },
+  {
+   "ref": "Q26(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.4.3.8",
+    "12.3.4.1"
+   ],
+   "question": "Show that $\\dfrac{d}{dx}\\Big((2x+4)e^x\\Big) = (2x+6)e^x$.",
+   "answer": "By the product rule,\n$$\\frac{d}{dx}\\Big((2x+4)e^x\\Big) = 2e^x + (2x+4)e^x = (2x+6)e^x.$$"
+  },
+  {
+   "ref": "Q26(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.1",
+    "12.4.5.5"
+   ],
+   "question": "Using the result $\\dfrac{d}{dx}\\Big((2x+4)e^x\\Big) = (2x+6)e^x$, or otherwise, evaluate $\\displaystyle\\int_0^1 2xe^x\\,dx$.",
+   "answer": "From the given derivative, $\\displaystyle\\int (2xe^x+6e^x)\\,dx = (2x+4)e^x + C$. Hence\n$$\\int_0^1 2xe^x\\,dx = \\Big[(2x+4)e^x\\Big]_0^1 - \\int_0^1 6e^x\\,dx$$\n$$= (6e-4) - 6(e-1) = 2.$$"
+  },
+  {
+   "ref": "Q26(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "Using the trapezoidal rule with 3 function values, find an approximation to the area between the curve $y = 2xe^x$ and the $x$-axis from $x=0$ to $x=1$. Express your answer correct to three significant figures.",
+   "answer": "Three function values give two subintervals of width $h=\\tfrac12$.\n\n| $x$ | $0$ | $\\tfrac12$ | $1$ |\n|---|---|---|---|\n| $y=2xe^x$ | $0$ | $e^{1/2}$ | $2e$ |\n\n$$A \\approx \\frac{h}{2}\\left[y_0+y_2+2y_1\\right] = \\frac14\\left(0+2e+2e^{1/2}\\right) = 2.1835\\ldots \\approx 2.18$$"
+  },
+  {
+   "ref": "Q26(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.2.5",
+    "12.5.1.5"
+   ],
+   "question": "For $y = 2xe^x$, the exact value of $\\displaystyle\\int_0^1 2xe^x\\,dx$ is $2$, while the trapezoidal rule with 3 function values gives approximately $2.18$. By comparing these, comment on the concavity of $y = 2xe^x$ for $0 \\le x \\le 1$.",
+   "answer": "The trapezoidal rule gives an overestimate ($2.18>2$), so the chords lie above the curve. This indicates that $y=2xe^x$ is concave up for $0\\le x\\le 1$.\n\n(Check: $y'' = 2(x+2)e^x>0$ on this interval.)"
+  },
+  {
+   "ref": "Q27",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.8.5",
+    "12.4.7.2"
+   ],
+   "question": "$A$ is a point on the curve $y = 3\\sin 2x$ with coordinates $(a, 3\\sin 2a)$. By considering the area enclosed between the curve $y=3\\sin 2x$, the horizontal line through $A$ with equation $y = 3\\sin 2a$, and the lines $x=0$ and $x=\\dfrac{\\pi}{4}$, find the value of $a$, correct to 3 decimal places, such that\n$$\\int_0^{\\pi/4}\\left(3\\sin 2x - 3\\sin 2a\\right)dx = 0.$$",
+   "images": [
+    "assets/img/adv-2025-hornsby-girls/q27.png"
+   ],
+   "answer": "The integral is zero when the shaded area below the line (from $0$ to $a$) equals the shaded area above the line (from $a$ to $\\frac\\pi4$):\n$$\\int_0^a(3\\sin2a-3\\sin2x)\\,dx = \\int_a^{\\pi/4}(3\\sin2x-3\\sin2a)\\,dx.$$\nNote that $3\\sin 2a$ is a constant. Rearranging gives\n$$\\int_0^{\\pi/4}3\\sin 2x\\,dx = \\int_0^{\\pi/4}3\\sin 2a\\,dx$$\n$$\\left[-\\tfrac32\\cos 2x\\right]_0^{\\pi/4} = \\Big[3x\\sin 2a\\Big]_0^{\\pi/4}$$\n$$\\tfrac32 = \\tfrac{3\\pi}{4}\\sin 2a$$\n$$\\sin 2a = \\frac{2}{\\pi}$$\nSince $0<a<\\dfrac{\\pi}{4}$, $2a = \\sin^{-1}\\dfrac2\\pi = 0.69010\\ldots$, so $a \\approx 0.345$."
+  },
+  {
+   "ref": "Q28(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.6.1.6",
+    "11.1.5.1"
+   ],
+   "question": "The graph of a hyperbola $y=f(x)$ is shown. It has asymptotes $x=1$ and $y=1$ and passes through the origin.\n\nJustify that the equation of $y=f(x)$ is $f(x) = \\dfrac{x}{x-1}$. Show full working.",
+   "images": [
+    "assets/img/adv-2025-hornsby-girls/q28.png"
+   ],
+   "answer": "The graph is a hyperbola $y=\\dfrac kx$ translated 1 unit right and 1 unit up, because its asymptotes are $x=1$ and $y=1$. So\n$$y = \\frac{k}{x-1}+1.$$\nIt passes through $(0,0)$: $0 = -k+1$, so $k=1$. Therefore\n$$f(x) = \\frac{1}{x-1}+1 = \\frac{1+(x-1)}{x-1} = \\frac{x}{x-1}.$$"
+  },
+  {
+   "ref": "Q28(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.4.9",
+    "11.4.3.6"
+   ],
+   "question": "Find the exact value of $m$ for which the line $y=mx$ is a tangent to the curve $y=\\dfrac{x}{x-1}$.",
+   "answer": "For intersections,\n$$\\frac{x}{x-1} = mx \\implies x = mx^2 - mx \\implies mx^2-(m+1)x = 0.$$\nA tangent requires a double root, so (with $m\\ne0$) the discriminant is zero:\n$$\\Delta = (m+1)^2 - 4(m)(0) = (m+1)^2 = 0 \\implies m=-1.$$"
+  },
+  {
+   "ref": "Q29",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.3.5"
+   ],
+   "question": "The line $y = c - \\dfrac{x}{2}$ is a normal to the curve $y = x^3 + ax^2 + bx - 4$ at the point $(2, 7)$. What are the values of $a$, $b$ and $c$?",
+   "answer": "$(2,7)$ lies on the line: $7 = c-1$, so $c=8$.\n\n$(2,7)$ lies on the curve: $7 = 8+4a+2b-4$, so\n$$4a+2b = 3 \\quad (1)$$\nThe normal has gradient $-\\tfrac12$, so the tangent at $x=2$ has gradient $2$. Since $y' = 3x^2+2ax+b$:\n$$12+4a+b = 2 \\implies 4a+b = -10 \\quad (2)$$\n$(1)-(2)$: $b = 13$. Then $4a = 3-26 = -23$, so $a = -\\dfrac{23}{4}$.\n\n$$a=-\\tfrac{23}{4},\\quad b=13,\\quad c=8$$"
+  },
+  {
+   "ref": "Q30",
+   "kind": "written",
+   "marks": 5,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.9",
+    "12.5.1.4",
+    "12.5.1.7"
+   ],
+   "question": "Sketch the curve $y = \\dfrac{x^3}{6}+\\dfrac{x^2}{4}-3x+1$ by finding all stationary points and testing their nature. Also, find the points of inflection and the $y$-intercept.",
+   "answer": "$$y' = \\frac{x^2}{2}+\\frac{x}{2}-3 = \\frac12(x+3)(x-2), \\qquad y'' = x+\\frac12$$\n**Stationary points** ($y'=0$): $x=-3$ or $x=2$.\n\n- At $x=-3$: $y = \\tfrac{31}{4}$ and $y'' = -\\tfrac52<0$, so $\\left(-3, 7\\tfrac34\\right)$ is a maximum turning point.\n- At $x=2$: $y = -\\tfrac83$ and $y'' = \\tfrac52>0$, so $\\left(2,-2\\tfrac23\\right)$ is a minimum turning point.\n\n**Inflection:** $y''=0$ at $x=-\\tfrac12$.\n\n| $x$ | $-1$ | $-\\tfrac12$ | $0$ |\n|---|---|---|---|\n| $y''$ | $-\\tfrac12$ | $0$ | $\\tfrac12$ |\n\nConcavity changes, so $\\left(-\\tfrac12, \\tfrac{61}{24}\\right)$ is a point of inflection.\n\n**$y$-intercept:** when $x=0$, $y=1$.",
+   "answer_images": [
+    "assets/img/adv-2025-hornsby-girls/q30-sol.png"
+   ]
+  },
+  {
+   "ref": "Q31(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.10",
+    "12.4.5.2"
+   ],
+   "question": "A particle is moving along the $x$-axis such that at time $t$ seconds its displacement from the origin is $x$ metres. The acceleration of the particle is given by $a = \\dfrac{8}{e^{2t}}+\\dfrac{3}{e^{t}}$. Initially its velocity is $-6$ m/s and its displacement is $5$ m.\n\nFind the equation for the displacement $x$ of the particle in terms of $t$.",
+   "answer": "$$v = \\int\\left(8e^{-2t}+3e^{-t}\\right)dt = -4e^{-2t}-3e^{-t}+c$$\nWhen $t=0$, $v=-6$: $-6 = -7+c$, so $c=1$.\n$$x = \\int\\left(-4e^{-2t}-3e^{-t}+1\\right)dt = 2e^{-2t}+3e^{-t}+t+k$$\nWhen $t=0$, $x=5$: $5=5+k$, so $k=0$.\n$$x = 2e^{-2t}+3e^{-t}+t$$"
+  },
+  {
+   "ref": "Q31(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.10",
+    "11.5.2.5"
+   ],
+   "question": "A particle is moving along the $x$-axis such that at time $t$ seconds its displacement from the origin is $x$ metres. The acceleration of the particle is given by $a = \\dfrac{8}{e^{2t}}+\\dfrac{3}{e^{t}}$. Initially its velocity is $-6$ m/s and its displacement is $5$ m.\n\nAt what time and where does the particle come to rest?",
+   "answer": "Integrating the acceleration and using the initial conditions gives\n$$v = -4e^{-2t}-3e^{-t}+1, \\qquad x = 2e^{-2t}+3e^{-t}+t.$$\nThe particle is at rest when $v=0$. Let $m=e^{-t}$:\n$$4m^2+3m-1=0 \\implies (4m-1)(m+1)=0.$$\nSince $m=e^{-t}>0$, $m=\\tfrac14$, so $t=\\ln 4 \\approx 1.386$ s.\n\nThen\n$$x = 2\\left(\\tfrac14\\right)^2+3\\left(\\tfrac14\\right)+\\ln4 = \\tfrac78+\\ln 4 \\approx 2.26\\ \\text{m}.$$"
+  },
+  {
+   "ref": "Q32(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.3.6"
+   ],
+   "question": "Four students want to organise a netball game. All four students have the same probability, $P(T)$, of being available next Tuesday. All four students have the same probability, $P(W)$, of being available next Wednesday. Josie is one of the four students.\n\nIt is known that $P(T)=\\dfrac25$, $P(W\\mid T)=\\dfrac14$ and $P(T\\mid W)=\\dfrac13$.\n\nIs Josie's availability next Tuesday independent of her availability next Wednesday? Justify your answer.",
+   "answer": "Independence requires $P(T\\mid W)=P(T)$. Here $P(T\\mid W)=\\tfrac13$ but $P(T)=\\tfrac25$. Since $P(T\\mid W)\\ne P(T)$, the events are **not** independent."
+  },
+  {
+   "ref": "Q32(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.3.4"
+   ],
+   "question": "Four students want to organise a netball game. All four students have the same probability, $P(T)$, of being available next Tuesday. All four students have the same probability, $P(W)$, of being available next Wednesday. Josie is one of the four students.\n\nIt is known that $P(T)=\\dfrac25$, $P(W\\mid T)=\\dfrac14$ and $P(T\\mid W)=\\dfrac13$.\n\nShow that the probability that Josie is available next Wednesday is $\\dfrac{3}{10}$.",
+   "answer": "$$P(T\\cap W) = P(W\\mid T)\\,P(T) = \\tfrac14\\times\\tfrac25 = \\tfrac1{10}$$\nAlso $P(T\\mid W)=\\dfrac{P(T\\cap W)}{P(W)}$, so\n$$P(W) = \\frac{P(T\\cap W)}{P(T\\mid W)} = \\frac{1/10}{1/3} = \\frac{3}{10}.$$"
+  },
+  {
+   "ref": "Q32(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.3.8",
+    "11.7.2.6"
+   ],
+   "question": "Four students want to organise a netball game. Each student is available next Wednesday with probability $\\dfrac{3}{10}$, independently of the other students. What is the probability that at least one of the four students is NOT available next Wednesday?",
+   "answer": "$$P(\\text{at least one not available}) = 1-P(\\text{all four available}) = 1-\\left(\\frac{3}{10}\\right)^4 = \\frac{9919}{10\\,000}$$"
+  },
+  {
+   "ref": "Q33(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "course": "extension1",
+   "dotpoints": [
+    "11.3.1.3",
+    "11.3.1.2"
+   ],
+   "question": "The figure shows three buoys at sea at $A$, $B$ and $C$. A helicopter flies along $FH$ and then $HG$, where $F$, $G$ and $H$ are three points of the same height vertically above $A$, $B$ and $C$ respectively. When the helicopter reaches $H$, the angles of depression of $A$ and $B$ from the helicopter are $60^\\circ$ and $30^\\circ$ respectively. The true bearings of $A$ and $B$ from $C$ are $250^\\circ$ and $130^\\circ$ respectively. The distance between $A$ and $B$ is $100\\sqrt{13}$ km.\n\nShow that the distance between $A$ and $C$ is $100$ km.",
+   "images": [
+    "assets/img/adv-2025-hornsby-girls/q33.png"
+   ],
+   "answer": "Let $HC=h$ and $AC=x$. The angles of depression equal the angles of elevation from $A$ and $B$, so $\\angle HAC=60^\\circ$ and $\\angle HBC=30^\\circ$.\n\nIn $\\triangle AHC$: $h = x\\tan60^\\circ = \\sqrt3\\,x$.\n\nIn $\\triangle BHC$: $BC = \\dfrac{h}{\\tan30^\\circ} = \\sqrt3\\,h = 3x$.\n\nFrom the bearings, $\\angle ACB = 250^\\circ-130^\\circ = 120^\\circ$. By the cosine rule in $\\triangle ABC$:\n$$\\left(100\\sqrt{13}\\right)^2 = x^2+(3x)^2-2(x)(3x)\\cos120^\\circ$$\n$$130\\,000 = 13x^2$$\n$$x^2 = 10\\,000.$$\nSince $x>0$, $AC = 100$ km."
+  },
+  {
+   "ref": "Q33(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.2.10",
+    "11.1.6.5"
+   ],
+   "question": "Three buoys are at sea at $A$, $B$ and $C$. The true bearings of $A$ and $B$ from $C$ are $250^\\circ$ and $130^\\circ$ respectively, $AC = 100$ km and $BC = 300$ km.\n\nAt 9 a.m., two destroyers start travelling from $A$ and $B$ towards $C$ and continue past $C$ in the same straight lines. The destroyer starting at $A$ travels along $AC$ with a uniform speed of $20$ km/h, while the destroyer starting at $B$ travels along $BC$ with a uniform speed of $50$ km/h.\n\nShow that the distance between the two destroyers after travelling for $t$ hours is $10\\sqrt{1300-450t+39t^2}$ km.",
+   "answer": "$\\angle ACB = 250^\\circ-130^\\circ=120^\\circ$. After $t$ hours the destroyers are $p = 100-20t$ and $q = 300-50t$ kilometres from $C$, measured towards $A$ and $B$. By the cosine rule,\n$$d^2 = (100-20t)^2+(300-50t)^2-2(100-20t)(300-50t)\\cos120^\\circ$$\n$$= (100-20t)^2+(300-50t)^2+(100-20t)(300-50t)$$\n$$= 130\\,000-45\\,000t+3900t^2$$\n$$= 100(1300-450t+39t^2).$$\nHence $d = 10\\sqrt{1300-450t+39t^2}$.\n\n(The formula still holds after a destroyer passes $C$: its signed distance becomes negative, which accounts for the change in the angle between the two destroyers.)"
+  },
+  {
+   "ref": "Q33(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.4.10",
+    "11.1.6.5"
+   ],
+   "question": "Two destroyers start travelling at 9 a.m. The distance between them after $t$ hours is $10\\sqrt{1300-450t+39t^2}$ km. The destroyers are \"on alert\" when they are less than $40$ km apart. During what times will the two destroyers be on alert?",
+   "answer": "$$10\\sqrt{1300-450t+39t^2}<40$$\n$$1300-450t+39t^2<16$$\n$$39t^2-450t+1284<0$$\nThe roots of $39t^2-450t+1284=0$ are\n$$t = \\frac{450\\pm\\sqrt{450^2-4(39)(1284)}}{78} = \\frac{75\\pm\\sqrt{61}}{13},$$\nso $5.168\\ldots < t < 6.370\\ldots$ hours.\n\nThis is from about 5 h 10 min to 6 h 22 min after 9 a.m., so the destroyers are on alert from about **2:10 pm to 3:22 pm**."
+  }
+ ]
+}
