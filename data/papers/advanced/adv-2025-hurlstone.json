@@ -1,0 +1,750 @@
+{
+ "id": "adv-2025-hurlstone",
+ "course": "advanced",
+ "school": "Hurlstone",
+ "year": 2025,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "Hurlstone 2025 w. sol"
+ },
+ "indexed": "2026-12-14",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q17(a)",
+   "reason": "Not in the Advanced course: box plots"
+  },
+  {
+   "ref": "Q17(b)",
+   "reason": "Not in the Advanced course: box plots and summary statistics"
+  },
+  {
+   "ref": "Q18(a)",
+   "reason": "Not in the Advanced course: bivariate data"
+  },
+  {
+   "ref": "Q18(b)",
+   "reason": "Not in the Advanced course: bivariate data"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.9.3"
+   ],
+   "question": "What is the range of the function $f(x)=\\dfrac{3}{\\sqrt{x-2}}+1$?",
+   "options": [
+    "$(-\\infty,\\infty)$",
+    "$(0,\\infty)$",
+    "$(1,\\infty)$",
+    "$(2,\\infty)$"
+   ],
+   "correct": "C",
+   "answer": "$\\dfrac{3}{\\sqrt{x-2}}$ takes every positive value, so $f(x)>1$. The range is $(1,\\infty)$."
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.9"
+   ],
+   "question": "Given that $a=\\log 5$ and $b=\\log 2$, which expression gives $\\log 100$ in terms of $a$ and $b$?",
+   "options": [
+    "$2(a+b)$",
+    "$2a+b$",
+    "$2ab$",
+    "$(ab)^2$"
+   ],
+   "correct": "A",
+   "answer": "$\\log 100=2\\log 10=2\\log(5\\times2)=2(a+b)$"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.2.4"
+   ],
+   "question": "If $\\tan x=3$ and $\\sin x<0$, what is the exact value of $\\cos x$?",
+   "options": [
+    "$\\sqrt{10}$",
+    "$3$",
+    "$\\dfrac{-1}{\\sqrt{10}}$",
+    "$-\\sqrt{10}$"
+   ],
+   "correct": "C",
+   "answer": "$x$ is in the third quadrant, with hypotenuse $\\sqrt{1^2+3^2}=\\sqrt{10}$, so $\\cos x=-\\dfrac{1}{\\sqrt{10}}$."
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.2.1.2"
+   ],
+   "question": "Two geologists on a large flat mining claim drive 20 km from port $A$ on a bearing of $150^\\circ$T to a point $B$. They then drive 40 km on a bearing of $020^\\circ$T to point $C$. What is the bearing of $B$ from $C$?",
+   "options": [
+    "$020^\\circ$T",
+    "$050^\\circ$T",
+    "$200^\\circ$T",
+    "$220^\\circ$T"
+   ],
+   "correct": "C",
+   "answer": "The bearing of $C$ from $B$ is $020^\\circ$, so the bearing of $B$ from $C$ is $020^\\circ+180^\\circ=200^\\circ$T.",
+   "images": [
+    "assets/img/adv-2025-hurlstone/q4.png"
+   ]
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.3.8",
+    "11.7.2.6"
+   ],
+   "question": "Three runners compete in a race. The probabilities that they finish in under 10 seconds are $\\frac14$, $\\frac16$ and $\\frac25$ respectively. What is the probability that at least one of the three finishes in under 10 seconds?",
+   "options": [
+    "$\\dfrac{1}{60}$",
+    "$\\dfrac{37}{60}$",
+    "$\\dfrac38$",
+    "$\\dfrac58$"
+   ],
+   "correct": "D",
+   "answer": "$1-\\frac34\\times\\frac56\\times\\frac35=1-\\frac38=\\frac58$"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.1.8"
+   ],
+   "question": "For a function $y=f(x)$ it is known that $f(2)=-5$, $f'(2)=0$ and $f''(2)=3$. Which statement is true about the graph of $y=f(x)$?",
+   "options": [
+    "It passes through the point $(2,0)$",
+    "There is a local minimum at $(2,-5)$",
+    "It is concave down at $(2,-5)$",
+    "There is a point of inflexion at $(2,4)$"
+   ],
+   "correct": "B",
+   "answer": "The point $(2,-5)$ is stationary and $f''(2)>0$, so it is a local minimum."
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.7"
+   ],
+   "question": "The curve $y=2x^3-ax^2+6x$ has a point of inflection at $x=4$. What is the value of $a$?",
+   "options": [
+    "$-18$",
+    "$-24$",
+    "$18$",
+    "$24$"
+   ],
+   "correct": "D",
+   "answer": "$y''=12x-2a$. At $x=4$: $48-2a=0$, so $a=24$."
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.2.6",
+    "11.1.8.4"
+   ],
+   "question": "What is the value of $\\displaystyle\\int_{-4}^{4}\\sqrt{16-x^2}\\,dx$?",
+   "options": [
+    "$16$",
+    "$4\\pi$",
+    "$8\\pi$",
+    "$32$"
+   ],
+   "correct": "C",
+   "answer": "This is the area of a semicircle of radius 4: $\\frac12\\pi(4)^2=8\\pi$."
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.5"
+   ],
+   "question": "What is the exact area bounded by $y=\\sin x$, $y=\\cos x$, $x=\\dfrac{\\pi}{2}$ and the $y$-axis?",
+   "options": [
+    "$2-2\\sqrt2$",
+    "$2+2\\sqrt2$",
+    "$-2+2\\sqrt2$",
+    "$-2-2\\sqrt2$"
+   ],
+   "correct": "C",
+   "answer": "$\\displaystyle\\int_0^{\\pi/4}(\\cos x-\\sin x)\\,dx+\\int_{\\pi/4}^{\\pi/2}(\\sin x-\\cos x)\\,dx=(\\sqrt2-1)+(\\sqrt2-1)=2\\sqrt2-2$",
+   "images": [
+    "assets/img/adv-2025-hurlstone/q9.png"
+   ]
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.3.3"
+   ],
+   "question": "The graphs show the temperature $T$ (°C) of an egg as a function of time $t$ (minutes). An egg is taken out of the refrigerator and immediately put into boiling water. Which graph matches this situation?",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct": "B",
+   "answer": "At $t=0$ the egg is just above $0^\\circ$C (refrigerator temperature), then it warms quickly and approaches $100^\\circ$C: graph B.",
+   "images": [
+    "assets/img/adv-2025-hurlstone/q10a.png",
+    "assets/img/adv-2025-hurlstone/q10b.png",
+    "assets/img/adv-2025-hurlstone/q10c.png",
+    "assets/img/adv-2025-hurlstone/q10d.png"
+   ]
+  },
+  {
+   "ref": "Q11",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.11.6"
+   ],
+   "question": "Solve the equation $|3x-2|=10$.",
+   "answer": "$3x-2=10$ or $3x-2=-10$, so $x=4$ or $x=-\\dfrac83$."
+  },
+  {
+   "ref": "Q12",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.8",
+    "11.5.2.5"
+   ],
+   "question": "A YouTuber predicts that every person who views their latest video will share it with 5 other people after a day. The YouTuber shares the video to 8 people on the first day. After how many whole days should the video reach 1 million unique views?",
+   "answer": "The daily views form a GP with $a=8$, $r=5$. Total views: $S_n=\\dfrac{8(5^n-1)}{4}=2(5^n-1)$.\n\n$2(5^n-1)\\ge10^6\\Rightarrow5^n\\ge500\\,001$\n\n$n\\ge\\dfrac{\\ln 500\\,001}{\\ln5}=8.153\\ldots$\n\nSo it takes **9 days**.\n\n*Note: the school's solution writes 5 000 001 in place of 500 001; the value 8.153 and the answer of 9 days are correct.*"
+  },
+  {
+   "ref": "Q13(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "The population of stray cats is modelled by $P=P_0e^{kt}$, where $P_0$ and $k$ are constants and $t$ is in days. Initially a town had 30 stray cats. In 12 days the population increased to 120. Show that $P_0=30$.",
+   "answer": "At $t=0$, $P=30$: $30=P_0e^0=P_0$."
+  },
+  {
+   "ref": "Q13(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.8",
+    "11.5.2.5"
+   ],
+   "question": "The population of stray cats is modelled by $P=P_0e^{kt}$, where $P_0$ and $k$ are constants and $t$ is in days. Initially a town had 30 stray cats. In 12 days the population increased to 120. Determine the exact value of $k$.",
+   "answer": "$120=30e^{12k}\\Rightarrow e^{12k}=4\\Rightarrow k=\\dfrac{\\ln4}{12}=\\dfrac{\\ln2}{6}$"
+  },
+  {
+   "ref": "Q13(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "The population of stray cats is modelled by $P=P_0e^{kt}$, where $P_0$ and $k$ are constants and $t$ is in days. Initially a town had 30 stray cats. In 12 days the population increased to 120. Determine the population of cats after 30 days.",
+   "answer": "$P=30e^{30\\ln4/12}=30\\times4^{2.5}=960$"
+  },
+  {
+   "ref": "Q14(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.9"
+   ],
+   "question": "Consider the function $f(x)=\\dfrac{2x^2}{x^2-4}$. Show that there is a horizontal asymptote at $y=2$.",
+   "answer": "$\\displaystyle\\lim_{x\\to\\pm\\infty}\\dfrac{2x^2}{x^2-4}=\\lim_{x\\to\\pm\\infty}\\dfrac{2}{1-\\frac{4}{x^2}}=2$"
+  },
+  {
+   "ref": "Q14(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.1.9"
+   ],
+   "question": "Consider the function $f(x)=\\dfrac{2x^2}{x^2-4}$. Determine the vertical asymptotes of the function.",
+   "answer": "$x^2-4=0$, so the vertical asymptotes are $x=2$ and $x=-2$."
+  },
+  {
+   "ref": "Q14(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.9"
+   ],
+   "question": "Consider the function $f(x)=\\dfrac{2x^2}{x^2-4}$. Sketch the function, showing all asymptotes and intercepts.",
+   "answer": "The function is even, passes through $(0,0)$ (its only intercept), and has asymptotes $x=\\pm2$ and $y=2$.",
+   "answer_images": [
+    "assets/img/adv-2025-hurlstone/q14c-ans.png"
+   ]
+  },
+  {
+   "ref": "Q15",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.1.7",
+    "11.1.4.10"
+   ],
+   "question": "The quadratic equation $x^2+(m+6)x+8m=0$ has two distinct roots. Find all possible values of $m$.",
+   "answer": "$\\Delta=(m+6)^2-32m=m^2-20m+36$\n\nDistinct roots need $\\Delta>0$: $(m-2)(m-18)>0$\n\n$m<2$ or $m>18$"
+  },
+  {
+   "ref": "Q16",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.3.4",
+    "11.7.1.9"
+   ],
+   "question": "In a workplace of 25 employees, each employee speaks French or German or both. 36% of the employees speak German and 20% speak both. Find the probability that a person chosen speaks German, given that they speak French. Give your answer to the nearest percent.",
+   "answer": "$P(F)=1-(0.36-0.20)=0.84$\n\n$P(G\\mid F)=\\dfrac{0.20}{0.84}\\approx24\\%$"
+  },
+  {
+   "ref": "Q19(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.6.1.6"
+   ],
+   "question": "The table shows the probability distribution of a discrete random variable.\n\n| $x$ | 0 | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|---|\n| $P(X=x)$ | 0 | 0.3 | 0.5 | 0.1 | 0.1 |\n\nFind the expected value, $E(X)$.",
+   "answer": "$E(X)=0.3+1.0+0.3+0.4=2$"
+  },
+  {
+   "ref": "Q19(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.1.6"
+   ],
+   "question": "The table shows the probability distribution of a discrete random variable.\n\n| $x$ | 0 | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|---|\n| $P(X=x)$ | 0 | 0.3 | 0.5 | 0.1 | 0.1 |\n\nCalculate the standard deviation, correct to one decimal place.",
+   "answer": "$E(X^2)=0.3+2+0.9+1.6=4.8$\n\n$\\text{Var}(X)=4.8-2^2=0.8$, so $\\sigma=\\sqrt{0.8}\\approx0.9$"
+  },
+  {
+   "ref": "Q20(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.2.3",
+    "11.7.2.7"
+   ],
+   "question": "A game involves rolling two six-sided dice, followed by a third six-sided die. To win, the number on the third die must lie between the two numbers rolled previously. For example, if the first two dice show 1 and 4, only a 2 or 3 wins. What is the probability that a player has no chance of winning before rolling the third die?",
+   "answer": "There is no chance if the first two numbers are equal (6 outcomes) or consecutive (10 outcomes): $\\dfrac{16}{36}=\\dfrac49$."
+  },
+  {
+   "ref": "Q20(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.7.2.7"
+   ],
+   "question": "A game involves rolling two six-sided dice, followed by a third six-sided die. To win, the number on the third die must lie between the two numbers rolled previously. For example, if the first two dice show 1 and 4, only a 2 or 3 wins. What is the probability that a player wins the game?",
+   "answer": "A difference of 2, 3, 4 or 5 occurs in 8, 6, 4 and 2 outcomes, leaving 1, 2, 3 and 4 winning numbers.\n\n$P(\\text{win})=\\dfrac{8(1)+6(2)+4(3)+2(4)}{36\\times6}=\\dfrac{40}{216}=\\dfrac{5}{27}$"
+  },
+  {
+   "ref": "Q21(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "Triangle $ABC$ has $AB=3$ cm, $BC=6$ cm and $CA=5$ cm. Use the cosine rule to calculate $\\angle BAC$ to the nearest degree.",
+   "answer": "$\\cos A=\\dfrac{3^2+5^2-6^2}{2\\times3\\times5}=-\\dfrac{1}{15}$, so $\\angle BAC\\approx94^\\circ$.",
+   "images": [
+    "assets/img/adv-2025-hurlstone/q21.png"
+   ]
+  },
+  {
+   "ref": "Q21(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "Triangle $ABC$ has $AB=3$ cm, $BC=6$ cm and $CA=5$ cm. Calculate the area of the triangle, correct to two significant figures.",
+   "answer": "$A=\\frac12(3)(5)\\sin 93.8^\\circ\\approx7.5\\ \\text{cm}^2$",
+   "images": [
+    "assets/img/adv-2025-hurlstone/q21.png"
+   ]
+  },
+  {
+   "ref": "Q22",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.1.12"
+   ],
+   "question": "Prove that $\\tan\\theta\\sin\\theta+\\cos\\theta=\\sec\\theta$.",
+   "answer": "$\\text{LHS}=\\dfrac{\\sin^2\\theta}{\\cos\\theta}+\\cos\\theta=\\dfrac{\\sin^2\\theta+\\cos^2\\theta}{\\cos\\theta}=\\dfrac{1}{\\cos\\theta}=\\sec\\theta$"
+  },
+  {
+   "ref": "Q23(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.2"
+   ],
+   "question": "Sketch the graph of $y=4\\sin x-1$ for $-2\\pi\\le x\\le2\\pi$, showing all important features.",
+   "answer": "Amplitude 4, period $2\\pi$, centre line $y=-1$, maximum 3, minimum $-5$, $y$-intercept $-1$.",
+   "answer_images": [
+    "assets/img/adv-2025-hurlstone/q23a-ans.png"
+   ]
+  },
+  {
+   "ref": "Q23(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.1.2"
+   ],
+   "question": "What is the range of $y=4\\sin x-1$?",
+   "answer": "$[-5,\\,3]$"
+  },
+  {
+   "ref": "Q23(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.1.2"
+   ],
+   "question": "Explain how the graph of $y=4\\sin\\left(x+\\dfrac{\\pi}{2}\\right)-1$ is obtained from the graph of $y=4\\sin x-1$.",
+   "answer": "It is translated $\\dfrac{\\pi}{2}$ units to the left."
+  },
+  {
+   "ref": "Q24",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.1.13"
+   ],
+   "question": "Solve $2\\sin^2x-3\\sin x-2=0$ for $0\\le x\\le2\\pi$.",
+   "answer": "$(2\\sin x+1)(\\sin x-2)=0$\n\n$\\sin x=2$ has no solutions, so $\\sin x=-\\frac12$.\n\n$x=\\dfrac{7\\pi}{6},\\ \\dfrac{11\\pi}{6}$"
+  },
+  {
+   "ref": "Q25(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.3.8"
+   ],
+   "question": "A cam has a cross-section consisting of a semicircle $AXC$ with radius $\\dfrac r2$ and a sector $ABC$ with centre $A$, radius $r$ and angle $\\theta$ radians. Find the perimeter $ABCX$ of the cam in terms of $r$ and $\\theta$.",
+   "answer": "$P=AB+\\text{arc }BC+\\text{arc }CXA=r+r\\theta+\\dfrac{\\pi r}{2}$",
+   "images": [
+    "assets/img/adv-2025-hurlstone/q25.png"
+   ]
+  },
+  {
+   "ref": "Q25(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.3.8"
+   ],
+   "question": "A cam has a cross-section consisting of a semicircle $AXC$ with radius $\\dfrac r2$ and a sector $ABC$ with centre $A$, radius $r$ and angle $\\theta$ radians. If the area of the cross-section is 1 square unit, show that $\\theta=\\dfrac{8-\\pi r^2}{4r^2}$.",
+   "answer": "$1=\\dfrac12r^2\\theta+\\dfrac12\\pi\\left(\\dfrac r2\\right)^2=\\dfrac12r^2\\theta+\\dfrac{\\pi r^2}{8}$\n\n$8=4r^2\\theta+\\pi r^2$, so $\\theta=\\dfrac{8-\\pi r^2}{4r^2}$.",
+   "images": [
+    "assets/img/adv-2025-hurlstone/q25.png"
+   ]
+  },
+  {
+   "ref": "Q26(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.3.2.1"
+   ],
+   "question": "Differentiate $y=3\\ln x$.",
+   "answer": "$\\dfrac{dy}{dx}=\\dfrac3x$"
+  },
+  {
+   "ref": "Q26(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.1",
+    "11.4.3.9"
+   ],
+   "question": "Differentiate $y=\\dfrac{\\sin x}{x+1}$.",
+   "answer": "$\\dfrac{dy}{dx}=\\dfrac{(x+1)\\cos x-\\sin x}{(x+1)^2}$"
+  },
+  {
+   "ref": "Q27(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.2.6"
+   ],
+   "question": "Given $f(x)=x^2-x$, expand and simplify $f(x+h)$.",
+   "answer": "$f(x+h)=x^2+2xh+h^2-x-h$"
+  },
+  {
+   "ref": "Q27(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.2.9"
+   ],
+   "question": "Differentiate $f(x)=x^2-x$ from first principles.",
+   "answer": "$f'(x)=\\displaystyle\\lim_{h\\to0}\\dfrac{f(x+h)-f(x)}{h}=\\lim_{h\\to0}\\dfrac{2xh+h^2-h}{h}=\\lim_{h\\to0}(2x+h-1)=2x-1$"
+  },
+  {
+   "ref": "Q28",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.3.5"
+   ],
+   "question": "The line $y=mx-b$ is a tangent to the curve $y=x^3-3x+2$ at the point $(-2,0)$. Find the values of $m$ and $b$.",
+   "answer": "$y'=3x^2-3$, so at $x=-2$ the gradient is $9$.\n\nTangent: $y=9(x+2)=9x+18$.\n\nComparing with $y=mx-b$: $m=9$ and $b=-18$.\n\n*Note: the school's solution gives $b=18$, which overlooks the minus sign in $y=mx-b$.*"
+  },
+  {
+   "ref": "Q29(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.2.11"
+   ],
+   "question": "Consider the function $y=(3-x)(x-1)^3$. State the $x$ and $y$ intercepts.",
+   "answer": "$x$-intercepts: $1$ and $3$. $y$-intercept: $-3$."
+  },
+  {
+   "ref": "Q29(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.4"
+   ],
+   "question": "Consider the function $y=(3-x)(x-1)^3$. Given that $\\dfrac{d}{dx}\\left[(3-x)(x-1)^3\\right]=2(x-1)^2(5-2x)$, find the stationary points and determine their nature.",
+   "answer": "$y'=0$ at $x=1$ and $x=\\frac52$, giving $(1,0)$ and $\\left(\\frac52,\\frac{27}{16}\\right)$.\n\n$y'>0$ on both sides of $x=1$: horizontal point of inflection at $(1,0)$.\n\n$y'$ changes from $+$ to $-$ at $x=\\frac52$: local maximum at $\\left(\\frac52,\\frac{27}{16}\\right)$."
+  },
+  {
+   "ref": "Q29(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.9"
+   ],
+   "question": "Consider the function $y=(3-x)(x-1)^3$. Sketch the curve, clearly showing intercepts and stationary points.",
+   "answer": "Horizontal point of inflection at $(1,0)$, local maximum at $\\left(\\frac52,\\frac{27}{16}\\right)$, intercepts $(1,0)$, $(3,0)$ and $(0,-3)$.",
+   "answer_images": [
+    "assets/img/adv-2025-hurlstone/q29c-ans.png"
+   ]
+  },
+  {
+   "ref": "Q30",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.4.7.2"
+   ],
+   "question": "Find $\\displaystyle\\int\\sec^2 2x\\,dx$.",
+   "answer": "$\\dfrac12\\tan2x+C$"
+  },
+  {
+   "ref": "Q31",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.10",
+    "12.4.6.3"
+   ],
+   "question": "Find the exact value of $\\displaystyle\\int_{-a}^{a}\\dfrac{e^x-e^{-x}}{e^x+e^{-x}}\\,dx$.",
+   "answer": "$\\Big[\\ln(e^x+e^{-x})\\Big]_{-a}^{a}=\\ln(e^a+e^{-a})-\\ln(e^{-a}+e^{a})=0$\n\n(The integrand is odd.)"
+  },
+  {
+   "ref": "Q32",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.9",
+    "12.4.5.2"
+   ],
+   "question": "Arnold sells toothpaste. The price–demand function $p(x)$ gives the price per tube when $x$ tubes are demanded per week. When demand is 50 tubes per week, the price is \\$2.35 per tube, and the marginal price–demand function is $p'(x)=-0.015e^{-0.01x}$. Find the price–demand equation.",
+   "answer": "$p(x)=\\displaystyle\\int-0.015e^{-0.01x}\\,dx=1.5e^{-0.01x}+C$\n\n$2.35=1.5e^{-0.5}+C$, so $C\\approx1.44$.\n\n$p(x)=1.5e^{-0.01x}+1.44$"
+  },
+  {
+   "ref": "Q33(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.5"
+   ],
+   "question": "The graph shows the curve $y=6x^2-4x^3$, which meets the $x$-axis at the origin and at $\\left(\\frac32,0\\right)$. The point $(k,0)$, $k>\\frac32$, is such that the area $A_1$ (between the curve and the axis from $0$ to $\\frac32$) equals the area $A_2$ (from $\\frac32$ to $k$). Show that $A_1=\\dfrac{27}{16}$ square units.",
+   "answer": "$A_1=\\Big[2x^3-x^4\\Big]_0^{3/2}=\\dfrac{27}{4}-\\dfrac{81}{16}=\\dfrac{27}{16}$",
+   "images": [
+    "assets/img/adv-2025-hurlstone/q33.png"
+   ]
+  },
+  {
+   "ref": "Q33(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.4"
+   ],
+   "question": "The graph shows the curve $y=6x^2-4x^3$, which meets the $x$-axis at the origin and at $\\left(\\frac32,0\\right)$. The point $(k,0)$, $k>\\frac32$, is such that the area $A_1$ (between the curve and the axis from $0$ to $\\frac32$) equals the area $A_2$ (from $\\frac32$ to $k$). Given that $A_1=\\dfrac{27}{16}$, determine the value of $k$.",
+   "answer": "Equal areas above and below the axis give $\\displaystyle\\int_0^k(6x^2-4x^3)\\,dx=0$.\n\n$2k^3-k^4=0\\Rightarrow k^3(2-k)=0$\n\nSince $k>\\frac32$, $k=2$.",
+   "images": [
+    "assets/img/adv-2025-hurlstone/q33.png"
+   ]
+  },
+  {
+   "ref": "Q34",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.1",
+    "12.4.1.8"
+   ],
+   "question": "It is given that $\\dfrac{d}{dx}\\left(x^2\\ln x\\right)=2x\\ln x+x$. Find $\\displaystyle\\int x\\ln x\\,dx$.",
+   "answer": "$\\displaystyle\\int(2x\\ln x+x)\\,dx=x^2\\ln x+C$\n\n$\\displaystyle\\int x\\ln x\\,dx=\\dfrac12x^2\\ln x-\\dfrac14x^2+C$"
+  },
+  {
+   "ref": "Q35(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "The diagram shows the curve $y=\\sqrt{0.75+\\cos^2x}$. The shaded region is bounded by the curve, the $x$-axis and the lines $x=0$ and $x=\\dfrac{\\pi}{3}$.\n\n| $x$ | $0$ | | $\\dfrac{\\pi}{6}$ | | $\\dfrac{\\pi}{3}$ |\n|---|---|---|---|---|---|\n| $y$ | 1.32 | | 1.22 | | 1 |\n\nComplete the table with the remaining values of $x$ (evenly spaced) and $y$, for 5 function values.",
+   "answer": "$x=\\dfrac{\\pi}{12}$: $y=1.30$. $\\quad x=\\dfrac{\\pi}{4}$: $y=1.12$.\n\n*Note: the school's solution gives 1.29 at $x=\\frac{\\pi}{12}$, but $\\sqrt{0.75+\\cos^2\\frac{\\pi}{12}}=1.2973\\ldots$, which is 1.30 to 2 decimal places.*",
+   "images": [
+    "assets/img/adv-2025-hurlstone/q35.png"
+   ]
+  },
+  {
+   "ref": "Q35(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "The diagram shows the curve $y=\\sqrt{0.75+\\cos^2x}$. The shaded region is bounded by the curve, the $x$-axis and the lines $x=0$ and $x=\\dfrac{\\pi}{3}$.\n\nUse the trapezoidal rule with 5 function values to estimate the area of the shaded region, correct to 2 decimal places.",
+   "answer": "$h=\\dfrac{\\pi}{12}$, with $y=1.32,\\ 1.30,\\ 1.22,\\ 1.12,\\ 1$.\n\n$A\\approx\\dfrac{\\pi}{24}\\left[1.32+1+2(1.30+1.22+1.12)\\right]\\approx1.26$",
+   "images": [
+    "assets/img/adv-2025-hurlstone/q35.png"
+   ]
+  },
+  {
+   "ref": "Q36(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.3.4",
+    "12.3.3.3"
+   ],
+   "question": "Consider $L=\\dfrac{7}{\\sin\\theta}+\\dfrac{5}{\\cos\\theta}$. Find an expression for $\\dfrac{dL}{d\\theta}$.",
+   "answer": "$\\dfrac{dL}{d\\theta}=-\\dfrac{7\\cos\\theta}{\\sin^2\\theta}+\\dfrac{5\\sin\\theta}{\\cos^2\\theta}$"
+  },
+  {
+   "ref": "Q36(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.1.13",
+    "12.5.1.4"
+   ],
+   "question": "Consider $L=\\dfrac{7}{\\sin\\theta}+\\dfrac{5}{\\cos\\theta}$. For what values of $\\theta$, where $0\\le\\theta\\le2\\pi$, is $\\dfrac{dL}{d\\theta}=0$? Give your answers to three decimal places.",
+   "answer": "$5\\sin^3\\theta=7\\cos^3\\theta$, so $\\tan^3\\theta=\\dfrac75$ and $\\tan\\theta=\\sqrt[3]{1.4}$.\n\n$\\theta=0.841$ or $3.983$"
+  },
+  {
+   "ref": "Q37(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.3"
+   ],
+   "question": "A wire of length 5 metres is bent to form the hypotenuse $PQ$ and base $QR$ of a right-angled triangle $PQR$, with the right angle at $R$. Let $QR=x$ metres. Show that the area of the triangle is $\\dfrac12x\\sqrt{25-10x}$ square metres.",
+   "answer": "$PQ=5-x$, so $PR^2=(5-x)^2-x^2=25-10x$.\n\n$A=\\dfrac12x\\sqrt{25-10x}$",
+   "images": [
+    "assets/img/adv-2025-hurlstone/q37.png"
+   ]
+  },
+  {
+   "ref": "Q37(b)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.4"
+   ],
+   "question": "A wire of length 5 metres is bent to form the hypotenuse $PQ$ and base $QR$ of a right-angled triangle $PQR$, with the right angle at $R$. Let $QR=x$ metres. The area is $A=\\dfrac12x\\sqrt{25-10x}$. What is the maximum possible area of the triangle?",
+   "answer": "$\\dfrac{dA}{dx}=\\dfrac{25-15x}{2\\sqrt{25-10x}}=0\\Rightarrow x=\\dfrac53$\n\n$\\dfrac{dA}{dx}$ changes from positive to negative, so this is a maximum.\n\n$A=\\dfrac12\\times\\dfrac53\\times\\sqrt{25-\\dfrac{50}{3}}=\\dfrac{25\\sqrt3}{18}\\approx2.41\\ \\text{m}^2$",
+   "images": [
+    "assets/img/adv-2025-hurlstone/q37.png"
+   ]
+  }
+ ]
+}
