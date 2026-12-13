@@ -1,0 +1,766 @@
+{
+ "id": "std2-2023-hurlstone",
+ "course": "standard2",
+ "school": "Hurlstone",
+ "year": 2023,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5318",
+  "title": "Hurlstone 2023 w. sol"
+ },
+ "indexed": "2026-12-14",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q2",
+   "reason": "Not in 2024 syllabus: percentage error"
+  },
+  {
+   "ref": "Q14",
+   "reason": "Not in 2024 syllabus: deciles"
+  },
+  {
+   "ref": "Q16(a)",
+   "reason": "Not in 2024 syllabus: Pareto charts"
+  },
+  {
+   "ref": "Q16(b)",
+   "reason": "Not in 2024 syllabus: Pareto charts"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.8.5.1",
+    "11.8.4.7"
+   ],
+   "question": "The stem-and-leaf plot shows the ages of customers in a bookstore.\n\n| Stem | Leaf |\n|---|---|\n| 0 | 4 5 5 |\n| 1 | 2 2 3 8 8 |\n| 2 | 3 6 8 |\n| 3 | 2 3 4 4 7 |\n| 4 | 0 1 6 |\n| 5 | 7 9 9 |\n\nWhat is the median age of customers in the bookstore?",
+   "options": [
+    "$26$",
+    "$28$",
+    "$30$",
+    "$32$"
+   ],
+   "correct": "C",
+   "answer": "There are 22 scores, so the median is the average of the 11th and 12th: $\\dfrac{28+32}{2}=30$."
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.8.2.4"
+   ],
+   "question": "Which diagram best represents a relationship with a correlation coefficient of $r=-0.87$?",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct": "B",
+   "answer": "$r=-0.87$ is a strong negative linear association with some scatter: diagram B. (C is a perfect negative relationship, $r=-1$.)",
+   "images": [
+    "assets/img/std2-2023-hurlstone/q3a.png",
+    "assets/img/std2-2023-hurlstone/q3b.png",
+    "assets/img/std2-2023-hurlstone/q3c.png",
+    "assets/img/std2-2023-hurlstone/q3d.png"
+   ]
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.2.8"
+   ],
+   "question": "A car travels 420 km on 40 L of fuel. What is the fuel consumption of the car?",
+   "options": [
+    "13.3 L/100 km",
+    "10.5 L/100 km",
+    "9.5 L/100 km",
+    "8.3 L/100 km"
+   ],
+   "correct": "C",
+   "answer": "$\\dfrac{40}{420}\\times100\\approx9.5$ L/100 km"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.6.2.6"
+   ],
+   "question": "Morgan lives in Santiago (UTC $-5$ hours) and her friend Tracey lives in Hanoi (UTC $+7$ hours). At 6:00 pm every Tuesday, Santiago time, Morgan calls Tracey. What is the time and day in Hanoi when Tracey answers the phone?",
+   "options": [
+    "6:00 am on Tuesday",
+    "6:00 am on Wednesday",
+    "6:00 pm on Tuesday",
+    "6:00 pm on Wednesday"
+   ],
+   "correct": "B",
+   "answer": "Hanoi is $7-(-5)=12$ hours ahead, so it is 6:00 am on Wednesday."
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.1.4"
+   ],
+   "question": "A directed network diagram is shown. The source is the leftmost vertex and the sink is the rightmost vertex. What is the maximum flow through this network?",
+   "options": [
+    "$11$",
+    "$12$",
+    "$13$",
+    "$14$"
+   ],
+   "correct": "C",
+   "answer": "Take the cut through the edge of capacity 3 (from the top-right vertex to the middle vertex), the edge of capacity 4 (top-right vertex to sink) and the edge of capacity 6 (source to bottom vertex): $3+4+6=13$. A flow of 13 can be achieved, so the maximum flow is 13.",
+   "images": [
+    "assets/img/std2-2023-hurlstone/q6.png"
+   ]
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.1.2",
+    "12.1.1.2"
+   ],
+   "question": "Which of the following pairs of simultaneous equations can be solved using the diagram?",
+   "options": [
+    "$y=\\frac34x+3$ and $y=x-1$",
+    "$y=-\\frac34x+3$ and $y=x-1$",
+    "$y=\\frac34x+3$ and $y=x+1$",
+    "$y=-\\frac34x+3$ and $y=x+1$"
+   ],
+   "correct": "B",
+   "answer": "The falling line has $y$-intercept 3 and gradient $-\\frac34$. The rising line has $y$-intercept $-1$ and gradient 1.",
+   "images": [
+    "assets/img/std2-2023-hurlstone/q7.png"
+   ]
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.2.2.4"
+   ],
+   "question": "The time taken to build a tower varies directly with the height of the tower. It takes 120 days to build a tower that is 45 metres tall. How long would it take to build a tower that is 63 metres tall?",
+   "options": [
+    "24 days",
+    "85 days",
+    "138 days",
+    "168 days"
+   ],
+   "correct": "D",
+   "answer": "$t=kh$, so $k=\\dfrac{120}{45}$ and $t=\\dfrac{120}{45}\\times63=168$ days."
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.2.1"
+   ],
+   "question": "Karen purchases a car for \\$80 000. She sells the car five years later for half its purchase price. What is the average annual depreciation of the car?",
+   "options": [
+    "8%",
+    "10%",
+    "\\$8000",
+    "\\$10 000"
+   ],
+   "correct": "C",
+   "answer": "$\\dfrac{80\\,000-40\\,000}{5}=\\$8000$ per year"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.2.1.5"
+   ],
+   "question": "A taxi driver charges his passengers a flat fee of \\$3 to begin a journey and then \\$1.75 per kilometre travelled. It costs him \\$0.25 in fuel per kilometre travelled. Which equation best represents the profit, $P$, generated by driving $n$ kilometres per trip?",
+   "options": [
+    "$P=3n-1.5$",
+    "$P=1.5n-3$",
+    "$P=3-1.5n$",
+    "$P=3+1.5n$"
+   ],
+   "correct": "D",
+   "answer": "$P=3+1.75n-0.25n=3+1.5n$"
+  },
+  {
+   "ref": "Q11",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.9"
+   ],
+   "question": "The area, $A$, of an annulus is given by the formula $A=\\pi R^2-\\pi r^2$, where $r$ is a positive number. Which of the following is a correct rearrangement of the formula?",
+   "options": [
+    "$r=\\sqrt{\\dfrac{\\pi R^2-A}{\\pi}}$",
+    "$r=\\sqrt{\\dfrac{A-\\pi R^2}{\\pi}}$",
+    "$r=A-\\dfrac{R^2}{\\pi}$",
+    "$r=\\pi-\\dfrac{R^2}{A}$"
+   ],
+   "correct": "A",
+   "answer": "$\\pi r^2=\\pi R^2-A$, so $r=\\sqrt{\\dfrac{\\pi R^2-A}{\\pi}}$."
+  },
+  {
+   "ref": "Q12",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.1.5"
+   ],
+   "question": "Ben makes regular contributions each month into an annuity with an interest rate of 6% per annum, compounding monthly. The table shows the future value of an annuity of \\$1 for various interest rates per period ($r$) and numbers of periods ($n$).\n\n| $n$ | 0.5% | 1% | 2% | 4% | 8% |\n|---|---|---|---|---|---|\n| 2 | 2.005 | 2.010 | 2.020 | 2.040 | 2.080 |\n| 4 | 4.030 | 4.060 | 4.122 | 4.246 | 4.506 |\n| 6 | 6.076 | 6.152 | 6.308 | 6.633 | 7.336 |\n| 8 | 8.141 | 8.286 | 8.583 | 9.214 | 10.637 |\n| 12 | 12.336 | 12.683 | 13.412 | 15.026 | 18.977 |\n\nBen wishes to save for a \\$5000 holiday in one year's time. How much will Ben need to contribute each month?",
+   "options": [
+    "\\$61 680",
+    "\\$31 540",
+    "\\$792.64",
+    "\\$405.32"
+   ],
+   "correct": "D",
+   "answer": "$r=0.5\\%$, $n=12$, factor $12.336$. Contribution $=\\dfrac{5000}{12.336}=\\$405.32$.\n\n*Note: the school's paper headed this table \"present value interest factors\", but the values are future value factors.*"
+  },
+  {
+   "ref": "Q13",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.9.1.11"
+   ],
+   "question": "A group containing people under 40 years of age and over 40 years of age were surveyed about whether they preferred cats or dogs as pets.\n\n| | Under 40 | Over 40 | Total |\n|---|---|---|---|\n| Prefer cats | 28 | 63 | 91 |\n| Prefer dogs | 51 | 58 | 109 |\n| Total | 79 | 121 | 200 |\n\nA person under 40 years of age is selected at random. What is the probability, to the nearest percentage, that this person prefers cats?",
+   "options": [
+    "14%",
+    "31%",
+    "35%",
+    "55%"
+   ],
+   "correct": "C",
+   "answer": "$\\dfrac{28}{79}\\approx35\\%$"
+  },
+  {
+   "ref": "Q15",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.1"
+   ],
+   "question": "What is the size of the angle $\\theta$ (correct to the nearest minute) in the isosceles triangle?",
+   "options": [
+    "$36^\\circ52'$",
+    "$38^\\circ41'$",
+    "$51^\\circ19'$",
+    "$65^\\circ8'$"
+   ],
+   "correct": "C",
+   "answer": "$\\cos\\theta=\\dfrac58$, so $\\theta=51^\\circ19'$.",
+   "images": [
+    "assets/img/std2-2023-hurlstone/q15.png"
+   ]
+  },
+  {
+   "ref": "Q17",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.12"
+   ],
+   "question": "Tom owns 500 shares in a tech company called Pear. The total value of his shares is \\$5630, and he receives a dividend of 84.45 cents per share. Calculate the dividend yield.",
+   "answer": "Price per share $=\\dfrac{5630}{500}=\\$11.26$.\n\nDividend yield $=\\dfrac{0.8445}{11.26}\\times100\\%=7.5\\%$"
+  },
+  {
+   "ref": "Q18",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.1.6"
+   ],
+   "question": "A park ranger wants to estimate the number of brumbies in Kosciuszko National Park. On her first visit she captures, tags and releases 40 brumbies. A few months later she captures 60 brumbies and notices that 15 of them had already been tagged. Using the capture-recapture method, what is the estimated number of brumbies in the park?",
+   "answer": "$\\dfrac{40}{N}=\\dfrac{15}{60}$, so $N=160$ brumbies."
+  },
+  {
+   "ref": "Q19(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.1.4"
+   ],
+   "question": "The table shows the distances (km) by rail between seven towns $A$ to $G$.\n\n| | A | B | C | D | E | F | G |\n|---|---|---|---|---|---|---|---|\n| A | – | 30 | – | – | – | – | 45 |\n| B | 30 | – | 65 | – | – | – | 25 |\n| C | – | 65 | – | 45 | 30 | 40 | 20 |\n| D | – | – | 45 | – | 40 | – | – |\n| E | – | – | 30 | 40 | – | 15 | – |\n| F | – | – | 40 | – | 15 | – | 10 |\n| G | 45 | 25 | 20 | – | – | 10 | – |\n\nDraw a network diagram to represent the information in the table.",
+   "answer": "The network has edges $AB=30$, $AG=45$, $BC=65$, $BG=25$, $CD=45$, $CE=30$, $CF=40$, $CG=20$, $DE=40$, $EF=15$, $FG=10$.",
+   "answer_images": [
+    "assets/img/std2-2023-hurlstone/q19a-ans.png"
+   ]
+  },
+  {
+   "ref": "Q19(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.3",
+    "11.7.2.2"
+   ],
+   "question": "The table shows the distances (km) by rail between seven towns $A$ to $G$.\n\n| | A | B | C | D | E | F | G |\n|---|---|---|---|---|---|---|---|\n| A | – | 30 | – | – | – | – | 45 |\n| B | 30 | – | 65 | – | – | – | 25 |\n| C | – | 65 | – | 45 | 30 | 40 | 20 |\n| D | – | – | 45 | – | 40 | – | – |\n| E | – | – | 30 | 40 | – | 15 | – |\n| F | – | – | 40 | – | 15 | – | 10 |\n| G | 45 | 25 | 20 | – | – | 10 | – |\n\nThe government wishes to use the minimum length of railway possible while ensuring that all towns can be accessed. What is the minimum length of railway required?",
+   "answer": "Minimum spanning tree: $FG\\,(10)$, $EF\\,(15)$, $CG\\,(20)$, $BG\\,(25)$, $AB\\,(30)$, $DE\\,(40)$.\n\nTotal $=140$ km."
+  },
+  {
+   "ref": "Q20",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.2.6",
+    "11.3.2.2",
+    "11.3.2.4"
+   ],
+   "question": "The table shows the income tax rates for the 2022–2023 financial year.\n\n| Taxable income | Tax on this income |\n|---|---|\n| 0 – \\$18 200 | Nil |\n| \\$18 201 – \\$45 000 | 19 cents for each \\$1 over \\$18 200 |\n| \\$45 001 – \\$120 000 | \\$5092 plus 32.5 cents for each \\$1 over \\$45 000 |\n| \\$120 001 – \\$180 000 | \\$29 467 plus 37 cents for each \\$1 over \\$120 000 |\n| \\$180 001 and over | \\$51 667 plus 45 cents for each \\$1 over \\$180 000 |\n\nScott had a taxable income of \\$76 400. During the year, he paid \\$405 per week in Pay As You Go (PAYG) tax. Scott is also required to pay the 2% Medicare levy. Calculate whether Scott is required to pay more income tax, or receives a refund, and by how much.",
+   "answer": "Tax $=5092+0.325\\times31\\,400=\\$15\\,297$\n\nMedicare levy $=0.02\\times76\\,400=\\$1528$\n\nTotal $=\\$16\\,825$. PAYG paid $=405\\times52=\\$21\\,060$.\n\nScott receives a refund of $21\\,060-16\\,825=\\$4235$."
+  },
+  {
+   "ref": "Q21(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.3.2"
+   ],
+   "question": "Chloe borrowed \\$28 000 at 6% per annum to buy a car, with monthly repayments of \\$1100. The first three months are shown. Assume each month has the same length, so $I=P\\times\\dfrac{r}{12}$.\n\n| Month | Principal $P$ | Interest $I$ | $P+I$ | $P+I-R$ |\n|---|---|---|---|---|\n| 1 | \\$28 000.00 | \\$140.00 | \\$28 140.00 | \\$27 040.00 |\n| 2 | \\$27 040.00 | \\$135.20 | \\$27 175.20 | \\$26 075.20 |\n| 3 | \\$26 075.20 | \\$130.38 | \\$26 205.58 | \\$25 105.58 |\n\nHow much interest did Chloe pay in the first three months?",
+   "answer": "$140.00+135.20+130.38=\\$405.58$"
+  },
+  {
+   "ref": "Q21(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.2",
+    "12.2.3.5"
+   ],
+   "question": "Chloe borrowed \\$28 000 at 6% per annum to buy a car, with monthly repayments of \\$1100. The first three months are shown. Assume each month has the same length, so $I=P\\times\\dfrac{r}{12}$.\n\n| Month | Principal $P$ | Interest $I$ | $P+I$ | $P+I-R$ |\n|---|---|---|---|---|\n| 1 | \\$28 000.00 | \\$140.00 | \\$28 140.00 | \\$27 040.00 |\n| 2 | \\$27 040.00 | \\$135.20 | \\$27 175.20 | \\$26 075.20 |\n| 3 | \\$26 075.20 | \\$130.38 | \\$26 205.58 | \\$25 105.58 |\n\nHow much of the principal would be repaid after the 4th payment?",
+   "answer": "Month 4 interest $=25\\,105.58\\times0.005=\\$125.53$.\n\nBalance $=25\\,105.58+125.53-1100=\\$24\\,131.11$.\n\nPrincipal repaid $=28\\,000-24\\,131.11=\\$3868.89$."
+  },
+  {
+   "ref": "Q21(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.4"
+   ],
+   "question": "Chloe borrowed \\$28 000 at 6% per annum to buy a car, with monthly repayments of \\$1100. The first three months are shown. Assume each month has the same length, so $I=P\\times\\dfrac{r}{12}$.\n\n| Month | Principal $P$ | Interest $I$ | $P+I$ | $P+I-R$ |\n|---|---|---|---|---|\n| 1 | \\$28 000.00 | \\$140.00 | \\$28 140.00 | \\$27 040.00 |\n| 2 | \\$27 040.00 | \\$135.20 | \\$27 175.20 | \\$26 075.20 |\n| 3 | \\$26 075.20 | \\$130.38 | \\$26 205.58 | \\$25 105.58 |\n\nChloe decides to increase the 4th payment to \\$11 100. How much interest would she save in the 5th month?",
+   "answer": "The extra \\$10 000 reduces the balance by \\$10 000, so the month 5 interest is reduced by $10\\,000\\times0.005=\\$50$."
+  },
+  {
+   "ref": "Q22",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.6",
+    "11.3.1.2"
+   ],
+   "question": "A master painter takes 4 hours to paint a wall and expects to be paid \\$45 per hour. His apprentice takes 6 hours to paint the same sized wall and expects to be paid \\$20 per hour. How much will it cost to hire both of them to paint the wall together?",
+   "answer": "In one hour together they paint $\\dfrac14+\\dfrac16=\\dfrac{5}{12}$ of the wall, so they take $\\dfrac{12}{5}=2.4$ hours.\n\nCost $=2.4\\times(45+20)=\\$156$"
+  },
+  {
+   "ref": "Q23(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.2.1.1",
+    "11.2.1.5"
+   ],
+   "question": "Jack is saving to buy his uncle's used car. Jack's uncle depreciates the car using the straight-line method. The graphs show Jack's savings account $(J)$ and the value of the car $(V)$. What is the initial difference between Jack's savings and the value of the car?",
+   "answer": "$50\\,000-12\\,000=\\$38\\,000$",
+   "images": [
+    "assets/img/std2-2023-hurlstone/q23.png"
+   ]
+  },
+  {
+   "ref": "Q23(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.1.4"
+   ],
+   "question": "Jack is saving to buy his uncle's used car. Jack's uncle depreciates the car using the straight-line method. The graphs show Jack's savings account $(J)$ and the value of the car $(V)$. How long does it take for Jack to be able to afford the car?",
+   "answer": "The lines intersect at $(42,\\,25\\,000)$: **42 weeks**.",
+   "images": [
+    "assets/img/std2-2023-hurlstone/q23.png"
+   ]
+  },
+  {
+   "ref": "Q23(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.1.5"
+   ],
+   "question": "Jack is saving to buy his uncle's used car. Jack's uncle depreciates the car using the straight-line method. The graphs show Jack's savings account $(J)$ and the value of the car $(V)$. With reference to the graph, how much money does Jack save per week?",
+   "answer": "Gradient of $J=\\dfrac{40\\,000-12\\,000}{90}=\\$311.11$ per week.",
+   "images": [
+    "assets/img/std2-2023-hurlstone/q23.png"
+   ]
+  },
+  {
+   "ref": "Q24",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.4.5"
+   ],
+   "question": "Jake uses a credit card that charges 22% per annum interest, compounded daily. The card does not have an interest-free period and interest is charged on the amount owing, including on the day of purchase. At the beginning of March, Jake owed \\$900 on his credit card. On the 10th of March, he purchased a phone for \\$799. Calculate the amount owing at the end of March.",
+   "answer": "$900$ attracts interest for 31 days and $799$ for 22 days.\n\n$900\\left(1+\\dfrac{0.22}{365}\\right)^{31}+799\\left(1+\\dfrac{0.22}{365}\\right)^{22}=916.97+809.66=\\$1726.63$\n\n*Note: the school's solution adds these to \\$1726.33, which is an arithmetic error.*"
+  },
+  {
+   "ref": "Q25(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.6"
+   ],
+   "question": "A surveyor wishes to calculate the surface area of Lake Jindabyne. She maps out a rectangular section that encloses the lake. All measurements are in kilometres. Using two applications of the trapezoidal rule, find an approximation for the area of the section of land mapped out on the **south** side of the lake.",
+   "answer": "$h=12$. $A\\approx\\dfrac{12}{2}\\left[(10+0)+(0+7)\\right]=102\\ \\text{km}^2$",
+   "images": [
+    "assets/img/std2-2023-hurlstone/q25.png"
+   ]
+  },
+  {
+   "ref": "Q25(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.6",
+    "11.5.2.3"
+   ],
+   "question": "A surveyor wishes to calculate the surface area of Lake Jindabyne. She maps out a rectangular section that encloses the lake. All measurements are in kilometres. Hence, calculate the area of the surface of Lake Jindabyne, given that the south side has an area of $102\\ \\text{km}^2$.",
+   "answer": "North side: $\\dfrac{12}{2}\\left[(13+8)+(8+10)\\right]=234\\ \\text{km}^2$\n\nLake $=24\\times30-234-102=384\\ \\text{km}^2$",
+   "images": [
+    "assets/img/std2-2023-hurlstone/q25.png"
+   ]
+  },
+  {
+   "ref": "Q26(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.10",
+    "12.5.2.9"
+   ],
+   "question": "Samantha lives with her parents and two siblings. Every evening her parents watch television together for 2 hours, and Samantha and her two siblings each use their own device for 4 hours. The television uses 250 watts and each child's device uses 120 watts. How much electricity, in kilowatt-hours, is used by the television and devices each week?",
+   "answer": "Daily: $250\\times2+3\\times120\\times4=1940$ Wh.\n\nWeekly: $1940\\times7=13\\,580$ Wh $=13.58$ kWh."
+  },
+  {
+   "ref": "Q26(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.10",
+    "11.4.2.3"
+   ],
+   "question": "Samantha lives with her parents and two siblings. Every evening her parents watch television together for 2 hours, and Samantha and her two siblings each use their own device for 4 hours. The television uses 250 watts and each child's device uses 120 watts. The average peak rate for electricity is \\$0.12/kWh and the household receives a 20% discount for paying bills on time. How much does it cost to run the television and devices each year?",
+   "answer": "Yearly use $=13.58\\times52=706.16$ kWh.\n\nCost $=706.16\\times0.12\\times0.8=\\$67.79$\n\n(Using 365 days gives \\$67.98.)"
+  },
+  {
+   "ref": "Q27(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.1.1",
+    "12.7.1.6",
+    "12.7.1.3"
+   ],
+   "question": "The activity table shows the stages of a construction project.\n\n| Activity | Immediate prerequisite(s) | Duration (days) |\n|---|---|---|\n| A | — | 2 |\n| B | A | 5 |\n| C | — | 4 |\n| D | B, C | 2 |\n| E | D | 3 |\n| F | E | 1 |\n| G | F | 3 |\n\nBy drawing an activity chart, determine the minimum time for the project to be completed.",
+   "answer": "Forward scanning gives a minimum completion time of **16 days** ($2+5+2+3+1+3$).",
+   "answer_images": [
+    "assets/img/std2-2023-hurlstone/q27a-ans.png"
+   ]
+  },
+  {
+   "ref": "Q27(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.5"
+   ],
+   "question": "The activity table shows the stages of a construction project.\n\n| Activity | Immediate prerequisite(s) | Duration (days) |\n|---|---|---|\n| A | — | 2 |\n| B | A | 5 |\n| C | — | 4 |\n| D | B, C | 2 |\n| E | D | 3 |\n| F | E | 1 |\n| G | F | 3 |\n\nIdentify the activities in the critical path.",
+   "answer": "$A$–$B$–$D$–$E$–$F$–$G$"
+  },
+  {
+   "ref": "Q27(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.4"
+   ],
+   "question": "The activity table shows the stages of a construction project.\n\n| Activity | Immediate prerequisite(s) | Duration (days) |\n|---|---|---|\n| A | — | 2 |\n| B | A | 5 |\n| C | — | 4 |\n| D | B, C | 2 |\n| E | D | 3 |\n| F | E | 1 |\n| G | F | 3 |\n\nDetermine the float time of the non-critical activity.",
+   "answer": "The non-critical activity is $C$: LST $-$ EST $=3-0=3$ days."
+  },
+  {
+   "ref": "Q28",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.8.5.1"
+   ],
+   "question": "Charlie has completed three Mathematics assessment tasks with a mean mark of 76%. What mark, out of 100, does he need in his next task to increase his mean mark to 80%?",
+   "answer": "$4\\times80-3\\times76=320-228=92$"
+  },
+  {
+   "ref": "Q29(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.5"
+   ],
+   "question": "The diagram shows the location of three cafés. Café $B$ is 7.5 km due south of Café $A$, Café $C$ is 3 km from Café $B$, and the bearing of Café $C$ from Café $B$ is $045^\\circ$. Calculate the distance from Café $A$ to Café $C$, correct to 2 decimal places.",
+   "answer": "$AC^2=7.5^2+3^2-2\\times7.5\\times3\\cos45^\\circ=33.43\\ldots$\n\n$AC=5.78$ km",
+   "images": [
+    "assets/img/std2-2023-hurlstone/q29.png"
+   ]
+  },
+  {
+   "ref": "Q29(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.10",
+    "12.4.1.3",
+    "12.4.1.8"
+   ],
+   "question": "The diagram shows the location of three cafés. Café $B$ is 7.5 km due south of Café $A$, Café $C$ is 3 km from Café $B$, and the bearing of Café $C$ from Café $B$ is $045^\\circ$. Find the bearing of Café $A$ from Café $C$, to the nearest degree.",
+   "answer": "$\\sin A=\\dfrac{3\\sin45^\\circ}{5.782}$, so $\\angle BAC=21.5^\\circ$.\n\nThe bearing of $A$ from $C$ is $360^\\circ-21.5^\\circ\\approx338^\\circ$.",
+   "images": [
+    "assets/img/std2-2023-hurlstone/q29.png"
+   ]
+  },
+  {
+   "ref": "Q30(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.1.2"
+   ],
+   "question": "Gloria invests \\$5000 at the beginning of each quarter into an account earning 4% per annum, compounding quarterly. The amount in the account at the end of the $n$th quarter is given by the recurrence relation\n$$A_n=A_{n-1}(1.01)+5000(1.01),$$\nwhere $n=1,2,3,\\ldots$ and $A_0=0$. Find the amount in the account at the end of the third quarter, to the nearest cent.",
+   "answer": "$A_1=5050$\n\n$A_2=5050(1.01)+5050=10\\,150.50$\n\n$A_3=10\\,150.50(1.01)+5050=\\$15\\,302.01$"
+  },
+  {
+   "ref": "Q30(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.3.1.2"
+   ],
+   "question": "Gloria invests \\$5000 at the beginning of each quarter into an account earning 4% per annum, compounding quarterly. The amount in the account at the end of the $n$th quarter is given by the recurrence relation\n$$A_n=A_{n-1}(1.01)+5000(1.01),$$\nwhere $n=1,2,3,\\ldots$ and $A_0=0$. Calculate the amount of interest earned in the first three quarters.",
+   "answer": "$15\\,302.01-3\\times5000=\\$302.01$"
+  },
+  {
+   "ref": "Q31(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.8.7.2",
+    "11.8.4.6"
+   ],
+   "question": "Dr Auz researches the resting heart rates of cyclists and weightlifters. He constructs parallel box plots to compare the resting heart rates of 200 cyclists and 200 weightlifters. Compare the shape of the distribution of the cyclists' resting heart rates to that of the weightlifters.",
+   "answer": "The cyclists' distribution is positively skewed; the weightlifters' distribution is symmetrical.",
+   "images": [
+    "assets/img/std2-2023-hurlstone/q31.png"
+   ]
+  },
+  {
+   "ref": "Q31(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.8.7.4"
+   ],
+   "question": "Dr Auz researches the resting heart rates of cyclists and weightlifters. He constructs parallel box plots to compare the resting heart rates of 200 cyclists and 200 weightlifters. Dr Auz concludes that 50 cyclists have resting heart rates in the same range as 150 weightlifters. Is he correct? Justify your answer with calculations.",
+   "answer": "The ranges overlap from 55 to 70 bpm.\n\nCyclists from 55 to 70: the top 25% $=50$ cyclists.\n\nWeightlifters from 55 to 70: the bottom 50% $=100$ weightlifters.\n\nSo he is **not** correct: it is 100 weightlifters, not 150.",
+   "images": [
+    "assets/img/std2-2023-hurlstone/q31.png"
+   ]
+  },
+  {
+   "ref": "Q32(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.8.2.1"
+   ],
+   "question": "A healthy human body temperature is $37.0^\\circ$C. For eight randomly selected people, the difference in body temperature from $37.0^\\circ$C $(x)$ and resting heart rate in beats per minute $(y)$ were recorded.\n\n| $x$ | $-0.2$ | $-0.3$ | $-0.3$ | $-0.2$ | $-0.1$ | $0$ | $0.2$ | $0.5$ |\n|---|---|---|---|---|---|---|---|---|\n| $y$ | 63 | 77 | 70 | 74 | 65 | 78 | 79 | 86 |\n\nSome of the points have not been plotted on the graph. Complete the scatterplot by adding the remaining points from the table.",
+   "answer": "Add $(-0.3,70)$, $(-0.2,74)$, $(0,78)$ and $(0.2,79)$.",
+   "images": [
+    "assets/img/std2-2023-hurlstone/q32.png"
+   ],
+   "answer_images": [
+    "assets/img/std2-2023-hurlstone/q32a-ans.png"
+   ]
+  },
+  {
+   "ref": "Q32(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.8.2.5"
+   ],
+   "question": "A healthy human body temperature is $37.0^\\circ$C. For eight randomly selected people, the difference in body temperature from $37.0^\\circ$C $(x)$ and resting heart rate in beats per minute $(y)$ were recorded.\n\n| $x$ | $-0.2$ | $-0.3$ | $-0.3$ | $-0.2$ | $-0.1$ | $0$ | $0.2$ | $0.5$ |\n|---|---|---|---|---|---|---|---|---|\n| $y$ | 63 | 77 | 70 | 74 | 65 | 78 | 79 | 86 |\n\nA line of best fit has been drawn on the graph. Find the equation of this line.",
+   "answer": "$y$-intercept $=75$; gradient $=\\dfrac{85-69}{0.8}=20$.\n\n$y=20x+75$",
+   "images": [
+    "assets/img/std2-2023-hurlstone/q32.png"
+   ]
+  },
+  {
+   "ref": "Q32(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.9"
+   ],
+   "question": "A healthy human body temperature is $37.0^\\circ$C. For eight randomly selected people, the difference in body temperature from $37.0^\\circ$C $(x)$ and resting heart rate in beats per minute $(y)$ were recorded.\n\n| $x$ | $-0.2$ | $-0.3$ | $-0.3$ | $-0.2$ | $-0.1$ | $0$ | $0.2$ | $0.5$ |\n|---|---|---|---|---|---|---|---|---|\n| $y$ | 63 | 77 | 70 | 74 | 65 | 78 | 79 | 86 |\n\nThe line of best fit is $y=20x+75$. Predict the resting heart rate of a person with a body temperature of $37.3^\\circ$C, to the nearest whole number.",
+   "answer": "$x=0.3$: $y=20(0.3)+75=81$ bpm"
+  },
+  {
+   "ref": "Q32(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.8.2.9"
+   ],
+   "question": "A healthy human body temperature is $37.0^\\circ$C. For eight randomly selected people, the difference in body temperature from $37.0^\\circ$C $(x)$ and resting heart rate in beats per minute $(y)$ were recorded.\n\n| $x$ | $-0.2$ | $-0.3$ | $-0.3$ | $-0.2$ | $-0.1$ | $0$ | $0.2$ | $0.5$ |\n|---|---|---|---|---|---|---|---|---|\n| $y$ | 63 | 77 | 70 | 74 | 65 | 78 | 79 | 86 |\n\nExplain why it would not be reliable to use the line of best fit to predict the resting heart rate of a person with a body temperature of $37.6^\\circ$C.",
+   "answer": "$x=0.6$ lies outside the range of the data ($-0.3$ to $0.5$), so this is extrapolation."
+  },
+  {
+   "ref": "Q33(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.5"
+   ],
+   "question": "A feeding trough is in the shape of a half cylinder of diameter 60 cm and length 2.1 m. Find the volume of the trough in cubic centimetres, correct to 2 decimal places.",
+   "answer": "$V=\\tfrac12\\pi\\times30^2\\times210=296\\,880.51\\ \\text{cm}^3$",
+   "images": [
+    "assets/img/std2-2023-hurlstone/q33.png"
+   ]
+  },
+  {
+   "ref": "Q33(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.4"
+   ],
+   "question": "A feeding trough is in the shape of a half cylinder of diameter 60 cm and length 2.1 m. The trough is made from sheet metal and is open at the top. Find the area of sheet metal required, to the nearest square centimetre.",
+   "answer": "Two semicircular ends: $\\pi\\times30^2=2827.4$\n\nCurved surface: $\\pi\\times30\\times210=19\\,792.0$\n\nTotal $\\approx22\\,619\\ \\text{cm}^2$",
+   "images": [
+    "assets/img/std2-2023-hurlstone/q33.png"
+   ]
+  },
+  {
+   "ref": "Q34",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.3"
+   ],
+   "question": "Vicky buys a new oven for \\$9500 and will trade it in after ten years. She will use whichever depreciation method gives the greater salvage value after ten years: straight-line depreciation of \\$750 per year, or declining balance depreciation of 20% per year. The graph shows the salvage value using the declining balance method. Draw on the grid the salvage value using the straight-line method. Hence, which method should Vicky select?",
+   "answer": "Straight-line: $S=9500-750n$, a line from $(0,9500)$ to $(10,2000)$.\n\nDeclining balance: $S=9500(0.8)^{10}\\approx\\$1020$.\n\nSince $\\$2000>\\$1020$, Vicky should select **straight-line** depreciation.",
+   "images": [
+    "assets/img/std2-2023-hurlstone/q34.png"
+   ],
+   "answer_images": [
+    "assets/img/std2-2023-hurlstone/q34-ans.png"
+   ]
+  },
+  {
+   "ref": "Q35(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.10.3.1",
+    "12.10.2.3"
+   ],
+   "question": "The heights of adults in the Northern Hemisphere are normally distributed with a mean of 167 cm and a standard deviation of 5 cm. The heights of adults in the Southern Hemisphere are normally distributed with a mean of 171 cm and a standard deviation of 6 cm. Joanna is 177 cm tall and lives in the Southern Hemisphere. What percentage of adults in the Southern Hemisphere are taller than Joanna?",
+   "answer": "$z=\\dfrac{177-171}{6}=1$. Percentage above $z=1$ is $\\dfrac{100-68}{2}=16\\%$."
+  },
+  {
+   "ref": "Q35(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.10.2.4",
+    "12.10.2.5"
+   ],
+   "question": "The heights of adults in the Northern Hemisphere are normally distributed with a mean of 167 cm and a standard deviation of 5 cm. The heights of adults in the Southern Hemisphere are normally distributed with a mean of 171 cm and a standard deviation of 6 cm. Joanna's friend Naomi has a height whose $z$-score in the Northern Hemisphere equals its $z$-score in the Southern Hemisphere. Naomi claims: \"Less than 0.15% of the world's population are the same height as me.\" Using calculations, explain whether her claim is correct.",
+   "answer": "$\\dfrac{x-167}{5}=\\dfrac{x-171}{6}\\Rightarrow x=147$ cm, giving $z=-4$ in both hemispheres.\n\nOnly about $0.15\\%$ of each population has $z<-3$, and Naomi's height is further below the mean than that, so the claim is **correct**.\n\n*Note: the school's explanation says her height is less than three standard deviations below the mean; it is more than three (four) standard deviations below.*"
+  },
+  {
+   "ref": "Q36",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.9",
+    "12.4.1.6",
+    "12.4.1.7"
+   ],
+   "question": "A farmer divides a paddock $ABCD$ into four triangular areas. The diagram shows the compass radial survey of the paddock. Find the area of the shaded region $OBCD$, correct to one decimal place.",
+   "answer": "$\\cos\\angle BOC=\\dfrac{10^2+12^2-18^2}{2\\times10\\times12}=-\\dfrac13$, so $\\angle BOC=109.47^\\circ$.\n\n$\\angle BOD=283^\\circ-142^\\circ=141^\\circ$, so $\\angle COD=31.53^\\circ$.\n\n$\\text{Area}=\\tfrac12(10)(12)\\sin109.47^\\circ+\\tfrac12(12)(15)\\sin31.53^\\circ=56.57+47.06\\approx103.6\\ \\text{km}^2$",
+   "images": [
+    "assets/img/std2-2023-hurlstone/q36.png"
+   ]
+  }
+ ]
+}
