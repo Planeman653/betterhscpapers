@@ -1,0 +1,699 @@
+{
+ "id": "adv-2025-manly",
+ "course": "advanced",
+ "school": "Manly",
+ "year": 2025,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "Manly 2025 w. sol"
+ },
+ "indexed": "2026-12-15",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q13(a)",
+   "reason": "Only asks to shade a region on a printed Venn diagram."
+  },
+  {
+   "ref": "Q18(b)",
+   "reason": "Not in 2024 syllabus: effect of adding a score on the mean and standard deviation of a dataset (and hence on z-scores)."
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.3.8"
+   ],
+   "question": "An amount of \\$6000 is invested at an interest rate of 3% per annum. What is the future value of the investment after five years if the interest is compounded monthly?",
+   "answer": "Monthly rate $= 0.0025$ and there are $60$ months: $A = 6000(1.0025)^{60} = \\$6969.70$.",
+   "options": [
+    "\\$6075.38",
+    "\\$6900.00",
+    "\\$6955.64",
+    "\\$6969.70"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.9.5",
+    "11.1.9.4"
+   ],
+   "question": "Which of the following functions is neither even nor odd?",
+   "answer": "$\\cos x$ is even and $2x$ is odd, so their sum is neither: $f(-x) = \\cos x - 2x$, which equals neither $f(x)$ nor $-f(x)$. (A and C are odd; D is even.)",
+   "options": [
+    "$f(x) = \\sin(x) - x$",
+    "$f(x) = \\cos(x) + 2x$",
+    "$f(x) = \\tan(3x) + x^3$",
+    "$f(x) = \\sin(x^2 + 4)$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.5.2.9",
+    "11.5.2.7"
+   ],
+   "question": "Which of the following is equivalent to $\\log_a\\left(\\dfrac{2xy^3}{\\sqrt{z}}\\right)$?",
+   "answer": "$\\log_a\\left(\\dfrac{2xy^3}{\\sqrt z}\\right) = \\log_a 2x + \\log_a y^3 - \\log_a z^{\\frac12} = \\log_a 2x + 3\\log_a y - \\dfrac12\\log_a z$.",
+   "options": [
+    "$\\log_a 2x + (\\log_a y)^3 - \\sqrt{\\log_a z}$",
+    "$\\dfrac{\\log_a 2x \\, \\log_a y^3}{\\log_a z^{\\frac{1}{2}}}$",
+    "$2\\log_a x + \\log_a y^3 - \\log_a \\sqrt{z}$",
+    "$\\log_a 2x + 3\\log_a y - \\dfrac{1}{2}\\log_a z$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.3.4",
+    "11.7.3.2"
+   ],
+   "question": "A deck of cards contains 6 black cards and 5 red cards. Oliver randomly draws two cards at the same time. Given that one of the cards Oliver has drawn is red, what is the probability that the other card he has drawn is also red?",
+   "answer": "\"One of the cards is red\" means at least one is red. $P(\\text{both red}) = \\dfrac{5}{11}\\times\\dfrac{4}{10} = \\dfrac{2}{11}$ and $P(\\text{at least one red}) = 1 - \\dfrac{6}{11}\\times\\dfrac{5}{10} = \\dfrac{8}{11}$.\n\nSo $P(\\text{both red} \\mid \\text{at least one red}) = \\dfrac{2/11}{8/11} = \\dfrac14$.",
+   "options": [
+    "$\\dfrac14$",
+    "$\\dfrac13$",
+    "$\\dfrac25$",
+    "$\\dfrac{2}{11}$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.4",
+    "11.4.4.2"
+   ],
+   "question": "The diagram shows the graph of $y = f'(x)$. The graph crosses or touches the $x$-axis only at $x = 1$ and $x = 2$.\n\nWhich of the following is correct for the graph of $y = f(x)$?",
+   "answer": "At $x = 1$, $f'(x)$ changes from positive to negative, so $f$ has a local maximum there. (At $x = 2$, $f'$ changes from negative to positive, giving a local minimum.) The flat section of the graph of $f'$ at $x = 1$ does not make it a point of inflection of $f$, since $f'$ changes sign.",
+   "options": [
+    "It has a local maximum at $x = 1$",
+    "It has a local minimum at $x = 1$",
+    "It has a local maximum at $x = 2$",
+    "It has a horizontal point of inflection at $x = 1$"
+   ],
+   "correct": "A",
+   "images": [
+    "assets/img/adv-2025-manly/q5.png"
+   ]
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.4.7.2",
+    "12.4.4.4"
+   ],
+   "question": "What is $\\displaystyle\\int \\left(\\pi + \\sin(\\pi x)\\right) dx$?",
+   "answer": "$\\pi$ is a constant, so its integral is $\\pi x$, and $\\displaystyle\\int \\sin(\\pi x)\\,dx = -\\frac{1}{\\pi}\\cos(\\pi x) + C$.",
+   "options": [
+    "$\\dfrac12\\pi^2 - \\pi\\cos(\\pi x) + C$",
+    "$\\pi x + \\dfrac{1}{\\pi}\\cos(\\pi x) + C$",
+    "$\\pi x - \\dfrac{1}{\\pi}\\cos(\\pi x) + C$",
+    "$\\pi x - \\pi\\cos(\\pi x) + C$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.9.3",
+    "11.1.4.4"
+   ],
+   "question": "What is the range of the function $f(x) = \\sqrt{-3x^2 + 6x + 5}$?",
+   "answer": "$-3x^2 + 6x + 5 = 8 - 3(x-1)^2$, which has maximum value $8$. The square root is only defined when this is at least $0$, so $0 \\le f(x) \\le \\sqrt8 = 2\\sqrt2$.",
+   "options": [
+    "$(0, \\infty)$",
+    "$[-0.6,\\ 2.6]$",
+    "$\\left[0,\\ 2\\sqrt2\\right]$",
+    "$(0,\\ 2.6]$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.6.1.6",
+    "11.6.1.10"
+   ],
+   "question": "The graph of $y = \\dfrac{1}{x-2} + 1$ is reflected in the $x$-axis. It is then translated two units vertically downwards. What is the equation of the resulting graph?",
+   "answer": "Reflecting gives $y = -\\dfrac{1}{x-2} - 1$; translating down 2 gives $y = -\\dfrac{1}{x-2} - 3 = \\dfrac{-1 - 3(x-2)}{x-2} = \\dfrac{-3x+5}{x-2}$.",
+   "options": [
+    "$y = \\dfrac{-3x+5}{x-2}$",
+    "$y = \\dfrac{-3x-7}{x+2}$",
+    "$y = \\dfrac{x+1}{x+2}$",
+    "$y = \\dfrac{x-3}{x-2}$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.3.7"
+   ],
+   "question": "Let $0 < q < p$, where $p$ and $q$ are the first and second terms of a geometric progression. What is its limiting sum?",
+   "answer": "$a = p$ and $r = \\dfrac{q}{p}$ with $0 < r < 1$, so $S_\\infty = \\dfrac{p}{1 - \\frac{q}{p}} = \\dfrac{p^2}{p-q}$.",
+   "options": [
+    "$\\dfrac{p}{1-q}$",
+    "$\\dfrac{pq}{q-p}$",
+    "$\\dfrac{p^2}{p+q}$",
+    "$\\dfrac{p^2}{p-q}$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.2",
+    "12.2.3.5"
+   ],
+   "question": "In a geometric sequence, $T_3 = -45$, $S_5 = -305$ and $S_6 = 910$. What is the 9th term of the sequence?",
+   "answer": "$T_6 = S_6 - S_5 = 1215$. Then $r^3 = \\dfrac{T_6}{T_3} = \\dfrac{1215}{-45} = -27$, so $r = -3$ and $T_9 = T_6\\, r^3 = 1215 \\times (-27) = -32805$.",
+   "options": [
+    "$-32805$",
+    "$-10935$",
+    "$10935$",
+    "$32805$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q11",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.2.3.5",
+    "12.1.1.2"
+   ],
+   "question": "State the amplitude and period of the trigonometric graph shown.",
+   "answer": "The graph oscillates between $-1$ and $1$, so the **amplitude is 1**.\n\nOne full cycle (for example, from the peak at $x=0$ to the next peak at $x=\\pi$) has length $\\pi$, so the **period is $\\pi$**.",
+   "images": [
+    "assets/img/adv-2025-manly/q11.png"
+   ]
+  },
+  {
+   "ref": "Q12",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.6.1.6",
+    "11.6.1.10"
+   ],
+   "question": "The function $f(x) = 3\\ln(x+1) + 2$ undergoes the following transformations, in the order given, to form a new function $g(x)$:\n\n1. Horizontal translation 2 units to the right.\n2. Vertical translation 3 units up.\n3. Vertical dilation by a factor of 2.\n\nBy showing these transformations, find the algebraic expression for $g(x)$.",
+   "answer": "1. Translating 2 units right (replace $x$ by $x-2$): $y = 3\\ln(x-2+1) + 2 = 3\\ln(x-1) + 2$.\n2. Translating 3 units up: $y = 3\\ln(x-1) + 5$.\n3. Dilating vertically by a factor of 2 (multiply the whole function by 2): $y = 2\\left(3\\ln(x-1) + 5\\right)$.\n\n$$g(x) = 6\\ln(x-1) + 10$$"
+  },
+  {
+   "ref": "Q13(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.6",
+    "11.7.2.5"
+   ],
+   "question": "$A$ and $B$ are two events which are not mutually exclusive, with $P(A) = 0.3$, $P(B) = 0.5$ and $P(A \\cap B) = 0.2$. Find $P(\\overline{A} \\cup B)$.",
+   "answer": "The only outcomes **not** in $\\overline{A} \\cup B$ are those in $A$ but not in $B$.\n\n$$P(\\overline{A}\\cup B) = 1 - P(A \\text{ only}) = 1 - (0.3 - 0.2) = 0.9$$"
+  },
+  {
+   "ref": "Q14",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.1.6"
+   ],
+   "question": "The probability distribution for a discrete random variable $X$ is shown in the table.\n\n| $x$ | 0 | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|---|\n| $P(X=x)$ | 0.1 | 0.15 | 0.2 | 0.25 | 0.3 |\n\nFind the expected value and variance of $X$.",
+   "answer": "$$E(X) = \\sum x\\,P(x) = 0(0.1) + 1(0.15) + 2(0.2) + 3(0.25) + 4(0.3) = 2.5$$\n\n$$E(X^2) = 0 + 1(0.15) + 4(0.2) + 9(0.25) + 16(0.3) = 8$$\n\n$$\\text{Var}(X) = E(X^2) - \\left[E(X)\\right]^2 = 8 - 2.5^2 = 1.75$$"
+  },
+  {
+   "ref": "Q15(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.7.2.4",
+    "12.7.2.2"
+   ],
+   "question": "The table shows the future values of an annuity of \\$1 for different interest rates for 7, 8 and 9 years. Contributions are made at the end of each year.\n\n| Years | 2.0% | 2.5% | 3.0% | 3.5% |\n|---|---|---|---|---|\n| 7 | 7.434 | 7.547 | 7.662 | 7.779 |\n| 8 | 8.583 | 8.736 | 8.892 | 9.052 |\n| 9 | 9.755 | 9.955 | 10.159 | 10.368 |\n\nWhat is the future value of an annuity based on a contribution of \\$600 per year for eight years at 3% per annum?",
+   "answer": "The table value for 8 years at 3.0% is $8.892$.\n\n$$\\text{FV} = 600 \\times 8.892 = \\$5335.20$$"
+  },
+  {
+   "ref": "Q15(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.2.4",
+    "12.7.2.2"
+   ],
+   "question": "The table shows the future values of an annuity of \\$1 for different interest rates for 7, 8 and 9 years. Contributions are made at the end of each year.\n\n| Years | 2.0% | 2.5% | 3.0% | 3.5% |\n|---|---|---|---|---|\n| 7 | 7.434 | 7.547 | 7.662 | 7.779 |\n| 8 | 8.583 | 8.736 | 8.892 | 9.052 |\n| 9 | 9.755 | 9.955 | 10.159 | 10.368 |\n\nWhat is the yearly amount that needs to be contributed to provide a future value of \\$15 000 after seven years at 2.5% per annum?",
+   "answer": "The table value for 7 years at 2.5% is $7.547$.\n\n$$\\text{Yearly contribution} = \\frac{15\\,000}{7.547} = \\$1987.54$$"
+  },
+  {
+   "ref": "Q16",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.9",
+    "11.5.2.7"
+   ],
+   "question": "Solve $\\log_2(1-x) + \\log_2(3-x) = 3$.",
+   "answer": "The logarithms are defined only if $1-x>0$ and $3-x>0$, that is, $x<1$.\n\n$$\\log_2\\big[(1-x)(3-x)\\big] = 3$$\n$$(1-x)(3-x) = 2^3$$\n$$x^2 - 4x + 3 = 8$$\n$$x^2 - 4x - 5 = 0$$\n$$(x+1)(x-5) = 0$$\n\nSo $x=-1$ or $x=5$. Since $x<1$, reject $x=5$. The only solution is $x=-1$."
+  },
+  {
+   "ref": "Q17(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.8",
+    "11.4.4.2"
+   ],
+   "question": "For the curve $y = x^4 - 2x^2$, find any stationary points and determine their nature.",
+   "answer": "$$y' = 4x^3 - 4x = 4x(x-1)(x+1)$$\n\n$y'=0$ when $x = -1, 0, 1$. The second derivative is $y'' = 12x^2 - 4$.\n\n- At $x=-1$: $y=-1$ and $y''=8>0$, so $(-1,-1)$ is a local minimum.\n- At $x=0$: $y=0$ and $y''=-4<0$, so $(0,0)$ is a local maximum.\n- At $x=1$: $y=-1$ and $y''=8>0$, so $(1,-1)$ is a local minimum.\n\n*Note: the paper's solutions label $(0,0)$ a minimum turning point; it is a maximum.*"
+  },
+  {
+   "ref": "Q17(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.7",
+    "12.5.1.6"
+   ],
+   "question": "For the curve $y = x^4 - 2x^2$, find any points of inflection.",
+   "answer": "$y'' = 12x^2 - 4 = 0$ when $x = \\pm\\dfrac{1}{\\sqrt3}$, and at these points $y = \\dfrac19 - \\dfrac23 = -\\dfrac59$.\n\nCheck that the concavity changes:\n\n| $x$ | $-1$ | $-\\frac{1}{\\sqrt3}$ | $0$ | $\\frac{1}{\\sqrt3}$ | $1$ |\n|---|---|---|---|---|---|\n| $y''$ | $8$ | $0$ | $-4$ | $0$ | $8$ |\n\nThe concavity changes at both, so the points of inflection are\n$$\\left(-\\frac{1}{\\sqrt3}, -\\frac59\\right) \\quad\\text{and}\\quad \\left(\\frac{1}{\\sqrt3}, -\\frac59\\right).$$"
+  },
+  {
+   "ref": "Q17(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.9"
+   ],
+   "question": "Sketch the curve $y = x^4 - 2x^2$, showing all stationary points and inflection points.",
+   "answer": "The function is even, so the graph is symmetrical about the $y$-axis. It cuts the $x$-axis where $x^2(x^2-2)=0$, at $x = 0, \\pm\\sqrt2$.\n\n- Local maximum at $(0,0)$.\n- Local minima at $(\\pm1,-1)$.\n- Points of inflection at $\\left(\\pm\\dfrac{1}{\\sqrt3}, -\\dfrac59\\right)$.\n\n*Note: the sketch in the paper's solutions labels the inflection points $(-0.56,-0.52)$ and $(0.59,-0.57)$; they are at approximately $(\\pm0.58,-0.56)$.*",
+   "answer_images": [
+    "assets/img/adv-2025-manly/q17c-sol.png"
+   ]
+  },
+  {
+   "ref": "Q18(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.3.10",
+    "12.6.3.11"
+   ],
+   "question": "The mean and standard deviation of the test marks of a class are $\\mu$ and $\\sigma$ respectively. The table shows the test marks and $z$-scores of two students.\n\n| | Test mark | $z$-score |\n|---|---|---|\n| Chloe | 42 | $-0.5$ |\n| Tiffany | 60 | $1$ |\n\nFind the values of $\\mu$ and $\\sigma$.",
+   "answer": "The two $z$-scores differ by $1 - (-0.5) = 1.5$, so the two marks are $1.5$ standard deviations apart:\n$$1.5\\sigma = 60 - 42 = 18 \\implies \\sigma = 12$$\n\nTiffany's mark is one standard deviation above the mean:\n$$\\mu = 60 - 12 = 48$$"
+  },
+  {
+   "ref": "Q19",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.6.3",
+    "12.4.8.1"
+   ],
+   "question": "Find $\\displaystyle\\int_1^4 \\frac{4x-2}{x^2-x+3}\\,dx$ in its simplest exact form.",
+   "answer": "The numerator is twice the derivative of the denominator:\n\n$$\\int_1^4 \\frac{4x-2}{x^2-x+3}\\,dx = 2\\int_1^4 \\frac{2x-1}{x^2-x+3}\\,dx$$\n$$= 2\\Big[\\ln(x^2-x+3)\\Big]_1^4$$\n$$= 2(\\ln 15 - \\ln 3)$$\n$$= 2\\ln 5$$"
+  },
+  {
+   "ref": "Q20(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.3.13"
+   ],
+   "question": "Data on a random sample of 1000 melons grown on a farm using a particular brand of chemical fertiliser is collected by an agricultural scientist. The mean melon weight was 3400 grams with a standard deviation of 530 grams. The data is normally distributed. Melons weighing below 2500 grams are considered underweight and cannot be sold.\n\nThe table gives the probability that a normally distributed random variable with mean 0 and standard deviation 1 lies below $z$, for some positive values of $z$ (the shaded area in the diagram).\n\n| $z$ | 1.0 | 1.1 | 1.2 | 1.3 | 1.4 | 1.5 | 1.6 | 1.7 | 1.8 | 1.9 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| $P(Z<z)$ | 0.841 | 0.864 | 0.885 | 0.903 | 0.919 | 0.933 | 0.945 | 0.955 | 0.964 | 0.971 |\n\nUse $z$-scores and calculations to show that 4.5% of the melons are expected to be underweight.",
+   "answer": "$$z = \\frac{x-\\mu}{\\sigma} = \\frac{2500-3400}{530} = -1.698\\ldots \\approx -1.7$$\n\nFrom the table, $P(Z<1.7) = 0.955$. By the symmetry of the normal distribution,\n$$P(Z<-1.7) = P(Z>1.7) = 1 - 0.955 = 0.045.$$\n\nSo $4.5\\%$ of the melons are expected to be underweight.",
+   "images": [
+    "assets/img/adv-2025-manly/q20.png"
+   ]
+  },
+  {
+   "ref": "Q20(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.3.15",
+    "12.6.3.13"
+   ],
+   "question": "Data on a random sample of 1000 melons grown on a farm using a particular brand of chemical fertiliser is collected by an agricultural scientist. The mean melon weight was 3400 grams with a standard deviation of 530 grams. The data is normally distributed. Melons weighing below 2500 grams are considered underweight and cannot be sold.\n\nThe table gives the probability that a normally distributed random variable with mean 0 and standard deviation 1 lies below $z$, for some positive values of $z$ (the shaded area in the diagram).\n\n| $z$ | 1.0 | 1.1 | 1.2 | 1.3 | 1.4 | 1.5 | 1.6 | 1.7 | 1.8 | 1.9 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| $P(Z<z)$ | 0.841 | 0.864 | 0.885 | 0.903 | 0.919 | 0.933 | 0.945 | 0.955 | 0.964 | 0.971 |\n\nWith this first fertiliser, 4.5% of melons are expected to be underweight. In a later study, the weights of melons grown using a different fertiliser were found to have a mean of 3220 grams with a standard deviation of 600 grams. By referring to the data, justify a recommendation to a farmer about whether they should consider using this fertiliser rather than the one used in the first study.",
+   "answer": "For the second fertiliser:\n$$z = \\frac{2500-3220}{600} = -1.2$$\n$$P(Z<-1.2) = 1 - P(Z<1.2) = 1 - 0.885 = 0.115$$\n\nSo $11.5\\%$ of melons would be underweight, compared with $4.5\\%$ for the first fertiliser.\n\n**Recommendation:** the farmer should not switch. More than twice as many melons could not be sold, and the mean weight is also lower (3220 g compared with 3400 g).\n\n*Note: the paper's solutions use $3200$ instead of $3220$ in the $z$-score (that would give $-1.17$); the correct value is exactly $-1.2$, and the conclusion is unchanged.*",
+   "images": [
+    "assets/img/adv-2025-manly/q20.png"
+   ]
+  },
+  {
+   "ref": "Q21",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.1.13",
+    "11.3.1.11"
+   ],
+   "question": "Solve $3\\tan x = \\tan x \\sec^2 x$ for $0 \\le x \\le 2\\pi$. Give your answers correct to 2 decimal places.",
+   "answer": "Do not divide by $\\tan x$; factorise instead:\n$$\\tan x\\,(\\sec^2 x - 3) = 0$$\n\nUsing $\\sec^2 x = 1 + \\tan^2 x$:\n$$\\tan x\\,(\\tan^2 x - 2) = 0$$\n\nSo $\\tan x = 0$ or $\\tan x = \\pm\\sqrt2$.\n\n- $\\tan x = 0$: $x = 0,\\ \\pi,\\ 2\\pi$.\n- $\\tan x = \\pm\\sqrt2$: the related angle is $\\tan^{-1}\\sqrt2 = 0.9553\\ldots$, so $x = 0.96,\\ 2.19,\\ 4.10,\\ 5.33$.\n\nTherefore $x = 0,\\ 0.96,\\ 2.19,\\ 3.14,\\ 4.10,\\ 5.33,\\ 6.28$."
+  },
+  {
+   "ref": "Q22",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.2.3",
+    "11.3.1.12"
+   ],
+   "question": "If $y = \\ln\\left(\\dfrac{\\cos x}{1-\\sin x}\\right)$, show that $\\dfrac{dy}{dx} = \\sec x$.",
+   "answer": "Using a log law, $y = \\ln(\\cos x) - \\ln(1-\\sin x)$.\n\n$$\\frac{dy}{dx} = \\frac{-\\sin x}{\\cos x} - \\frac{-\\cos x}{1-\\sin x}$$\n$$= \\frac{-\\sin x(1-\\sin x) + \\cos^2 x}{\\cos x(1-\\sin x)}$$\n$$= \\frac{-\\sin x + \\sin^2 x + \\cos^2 x}{\\cos x(1-\\sin x)}$$\n$$= \\frac{1-\\sin x}{\\cos x(1-\\sin x)}$$\n$$= \\frac{1}{\\cos x} = \\sec x$$"
+  },
+  {
+   "ref": "Q23(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.2.6"
+   ],
+   "question": "A probability density function is defined by\n$$f(x) = \\begin{cases} b & 2 \\le x \\le 5 \\\\ 2b & 5 < x \\le 7 \\\\ 0 & \\text{otherwise.} \\end{cases}$$\n\nFind the value of $b$.",
+   "answer": "The total area under a probability density function is 1:\n$$\\int_2^5 b\\,dx + \\int_5^7 2b\\,dx = 1$$\n$$3b + 4b = 1$$\n$$b = \\frac17$$\n\n*Note: the paper's solutions write the integrands as $bx$ and $2bx$; they should be $b$ and $2b$.*"
+  },
+  {
+   "ref": "Q23(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.2.6",
+    "11.1.10.2"
+   ],
+   "question": "A probability density function is defined by\n$$f(x) = \\begin{cases} b & 2 \\le x \\le 5 \\\\ 2b & 5 < x \\le 7 \\\\ 0 & \\text{otherwise.} \\end{cases}$$\n\nGiven that $b = \\dfrac17$, sketch the probability density function.",
+   "answer": "The graph is made of horizontal pieces:\n\n- $y=0$ for $x<2$ (open circle at $(2,0)$);\n- $y=\\dfrac17$ for $2 \\le x \\le 5$ (closed circles at both ends);\n- $y=\\dfrac27$ for $5 < x \\le 7$ (open circle at $x=5$, closed circle at $x=7$);\n- $y=0$ for $x>7$ (open circle at $(7,0)$).",
+   "answer_images": [
+    "assets/img/adv-2025-manly/q23b-sol.png"
+   ]
+  },
+  {
+   "ref": "Q23(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.9",
+    "12.6.2.3"
+   ],
+   "question": "A probability density function is defined by\n$$f(x) = \\begin{cases} b & 2 \\le x \\le 5 \\\\ 2b & 5 < x \\le 7 \\\\ 0 & \\text{otherwise.} \\end{cases}$$\n\nGiven that $b = \\dfrac17$, find an expression for the cumulative distribution function.",
+   "answer": "For $2 \\le x \\le 5$:\n$$F(x) = \\int_2^x \\frac17\\,dt = \\frac{x-2}{7}$$\n\nFor $5 < x \\le 7$, add the area $F(5) = \\dfrac37$ already accumulated:\n$$F(x) = \\frac37 + \\int_5^x \\frac27\\,dt = \\frac37 + \\frac{2x-10}{7} = \\frac{2x-7}{7}$$\n\nTherefore\n$$F(x) = \\begin{cases} 0 & x < 2 \\\\ \\dfrac{x-2}{7} & 2 \\le x \\le 5 \\\\ \\dfrac{2x-7}{7} & 5 < x \\le 7 \\\\ 1 & x > 7. \\end{cases}$$\n\n*Note: the paper's solutions give only the two middle pieces; a cumulative distribution function is also $0$ for $x<2$ and $1$ for $x>7$.*"
+  },
+  {
+   "ref": "Q24",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "In triangle $ABC$, $\\angle A = 73^\\circ$, $\\angle B = 50^\\circ$, $\\angle C = 57^\\circ$ and $BC = 4.8$ cm (diagram not to scale). Find the area of triangle $ABC$, correct to two decimal places.",
+   "answer": "By the sine rule,\n$$\\frac{AC}{\\sin 50^\\circ} = \\frac{4.8}{\\sin 73^\\circ} \\implies AC = \\frac{4.8\\sin 50^\\circ}{\\sin 73^\\circ} = 3.845\\ldots \\text{ cm}$$\n\nThen\n$$\\text{Area} = \\tfrac12 \\times BC \\times AC \\times \\sin C = \\tfrac12 \\times 4.8 \\times 3.845\\ldots \\times \\sin 57^\\circ = 7.74 \\text{ cm}^2$$\n\n(Keep full calculator accuracy until the final step.)",
+   "images": [
+    "assets/img/adv-2025-manly/q24.png"
+   ]
+  },
+  {
+   "ref": "Q25",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.2",
+    "12.3.1.3"
+   ],
+   "question": "Find, in exact form, the equation of the tangent to the curve $y = 4^x$ at $x = \\dfrac12$.",
+   "answer": "$$\\frac{dy}{dx} = (\\ln 4)\\,4^x$$\n\nAt $x=\\dfrac12$: $y = 4^{1/2} = 2$ and the gradient is $m = (\\ln 4)(4^{1/2}) = 2\\ln 4$.\n\n$$y - 2 = 2\\ln 4\\left(x - \\tfrac12\\right)$$\n$$y = (2\\ln 4)x + 2 - \\ln 4$$"
+  },
+  {
+   "ref": "Q26(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.3.4.1"
+   ],
+   "question": "Differentiate $x^2 \\ln x$.",
+   "answer": "By the product rule,\n$$\\frac{d}{dx}\\left(x^2\\ln x\\right) = x^2 \\cdot \\frac1x + 2x\\ln x = x + 2x\\ln x$$"
+  },
+  {
+   "ref": "Q26(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.4.2",
+    "12.4.4.4"
+   ],
+   "question": "Using the result $\\dfrac{d}{dx}\\left(x^2\\ln x\\right) = x + 2x\\ln x$, find $\\displaystyle\\int x\\ln x\\,dx$.",
+   "answer": "Integrating both sides of the given result:\n$$\\int (x + 2x\\ln x)\\,dx = x^2\\ln x + C_1$$\n$$2\\int x\\ln x\\,dx = x^2\\ln x - \\int x\\,dx + C_1$$\n$$\\int x\\ln x\\,dx = \\frac12 x^2\\ln x - \\frac14 x^2 + C$$"
+  },
+  {
+   "ref": "Q27",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.2.5",
+    "12.2.2.6"
+   ],
+   "question": "A virus infects 120 people on the first day. On each following day, it infects 10 more new people than it infected the previous day: 130 new people on the second day, 140 new people on the third day, and so on.\n\nHow many days will it take for the virus to infect a total of more than 10 000 people?",
+   "answer": "The daily numbers form an arithmetic sequence with $a = 120$ and $d = 10$. We need $S_n > 10\\,000$:\n\n$$\\frac n2\\left[240 + 10(n-1)\\right] > 10\\,000$$\n$$10n^2 + 230n > 20\\,000$$\n$$n^2 + 23n - 2000 > 0$$\n\nThe roots of $n^2 + 23n - 2000 = 0$ are\n$$n = \\frac{-23 \\pm \\sqrt{23^2 + 8000}}{2} = -57.68\\ldots \\ \\text{or}\\ 34.68\\ldots$$\n\nSince $n>0$, we need $n > 34.68$, so it takes **35 days**.\n\nCheck: $S_{34} = 9690$ and $S_{35} = 10\\,150$."
+  },
+  {
+   "ref": "Q28(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.2.2"
+   ],
+   "question": "A worker invests \\$$M$ into an account at the beginning of each month. The account earns 3% p.a. interest, compounded monthly.\n\nShow that the total amount in the account at the end of the second month, $A_2$, is given by $A_2 = M(1.0025 + 1.0025^2)$.",
+   "answer": "The monthly interest rate is $\\dfrac{0.03}{12} = 0.0025$.\n\nAt the end of the first month:\n$$A_1 = M(1.0025)$$\n\nAnother $M$ is deposited at the beginning of the second month, then the whole balance earns interest:\n$$A_2 = (A_1 + M)(1.0025) = M(1.0025)^2 + M(1.0025) = M(1.0025 + 1.0025^2)$$"
+  },
+  {
+   "ref": "Q28(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.2.2",
+    "12.2.3.5"
+   ],
+   "question": "A worker invests \\$$M$ into an account at the beginning of each month. The account earns 3% p.a. interest, compounded monthly. The amount at the end of the second month is $A_2 = M(1.0025 + 1.0025^2)$.\n\nShow that the amount in the account after $n$ months is given by $A_n = 401M(1.0025^n - 1)$.",
+   "answer": "Continuing the pattern,\n$$A_n = M(1.0025 + 1.0025^2 + \\cdots + 1.0025^n)$$\n\nThe bracket is a geometric series with $a = r = 1.0025$ and $n$ terms:\n$$A_n = M \\times \\frac{1.0025\\,(1.0025^n - 1)}{1.0025 - 1}$$\n$$= M \\times \\frac{1.0025}{0.0025}\\,(1.0025^n - 1)$$\n$$= 401M(1.0025^n - 1)$$"
+  },
+  {
+   "ref": "Q28(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.2.4"
+   ],
+   "question": "A worker invests \\$$M$ into an account at the beginning of each month. The account earns 3% p.a. interest, compounded monthly. The amount in the account after $n$ months is $A_n = 401M(1.0025^n - 1)$.\n\nFind the amount \\$$M$ that needs to be invested at the beginning of each month so that the worker has \\$500 000 after investing for 25 years.",
+   "answer": "25 years is $n = 300$ months.\n\n$$500\\,000 = 401M(1.0025^{300} - 1)$$\n$$M = \\frac{500\\,000}{401(1.0025^{300}-1)} = \\$1118.26 \\text{ per month}$$"
+  },
+  {
+   "ref": "Q29",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.2.10",
+    "11.2.1.2"
+   ],
+   "question": "A plane is to make a trip between three islands. Balsam Island ($B$) is on a bearing of $097^\\circ$ from Aster Island ($A$). Calendula Island ($C$) is on a bearing of $132^\\circ$ from Aster Island.\n\nThe plane flies 327 km straight from Aster Island to Balsam Island. It then flies 449 km straight to Calendula Island, as shown in the diagram (not to scale).\n\nWhat is the bearing of Calendula Island from Balsam Island, to the nearest degree?",
+   "answer": "$$\\angle BAC = 132^\\circ - 97^\\circ = 35^\\circ$$\n\nBy the sine rule in $\\triangle ABC$:\n$$\\frac{\\sin\\angle BCA}{327} = \\frac{\\sin 35^\\circ}{449} \\implies \\angle BCA = 24.69\\ldots^\\circ$$\n\n(The obtuse alternative is impossible, since $327 < 449$.)\n\n$$\\angle ABC = 180^\\circ - 35^\\circ - 24.69^\\circ = 120.31^\\circ$$\n\nThe bearing of $A$ from $B$ is $97^\\circ + 180^\\circ = 277^\\circ$, so the bearing of $C$ from $B$ is\n$$277^\\circ - 120.31^\\circ = 156.69^\\circ \\approx 157^\\circ$$",
+   "images": [
+    "assets/img/adv-2025-manly/q29.png"
+   ]
+  },
+  {
+   "ref": "Q30(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.1.2",
+    "12.2.3.1"
+   ],
+   "question": "A sequence is defined recursively by $T_1 = 256$ and $T_n = \\dfrac{T_{n-1}}{4}$.\n\nList the first four terms of the sequence.",
+   "answer": "$256,\\ 64,\\ 16,\\ 4$"
+  },
+  {
+   "ref": "Q30(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.3.7"
+   ],
+   "question": "A sequence is defined recursively by $T_1 = 256$ and $T_n = \\dfrac{T_{n-1}}{4}$.\n\nFind the limiting sum of the sequence, if it exists. If it does not exist, explain why.",
+   "answer": "The sequence is geometric with $a = 256$ and $r = \\dfrac14$. Since $|r|<1$, the limiting sum exists:\n$$S_\\infty = \\frac{a}{1-r} = \\frac{256}{1-\\frac14} = \\frac{1024}{3}$$"
+  },
+  {
+   "ref": "Q31(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.3.7",
+    "11.2.3.6"
+   ],
+   "question": "A sector of a circle of radius $r$ and included angle $\\theta$ has a perimeter of 48 centimetres.\n\nShow that the area of the sector is $A = r(24 - r)$.",
+   "answer": "The perimeter is two radii plus the arc:\n$$48 = 2r + r\\theta \\implies \\theta = \\frac{48-2r}{r}$$\n\nThen\n$$A = \\frac12 r^2\\theta = \\frac12 r^2\\left(\\frac{48-2r}{r}\\right) = r(24-r)$$",
+   "images": [
+    "assets/img/adv-2025-manly/q31.png"
+   ]
+  },
+  {
+   "ref": "Q31(b)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.4",
+    "12.5.2.3"
+   ],
+   "question": "A sector of a circle of radius $r$ and included angle $\\theta$ has a perimeter of 48 centimetres. Its area is $A = r(24-r)$.\n\nFind the radius $r$ and included angle $\\theta$ of the sector if the area is a maximum.",
+   "answer": "$$A = 24r - r^2, \\qquad \\frac{dA}{dr} = 24 - 2r$$\n\n$\\dfrac{dA}{dr} = 0$ when $r = 12$.\n\n$\\dfrac{d^2A}{dr^2} = -2 < 0$, so the area is a maximum at $r=12$.\n\nThe perimeter condition $48 = 2r + r\\theta$ gives\n$$\\theta = \\frac{48 - 24}{12} = 2 \\text{ radians}$$\n\nSo the maximum area occurs when $r = 12$ cm and $\\theta = 2$ radians.",
+   "images": [
+    "assets/img/adv-2025-manly/q31.png"
+   ]
+  },
+  {
+   "ref": "Q32(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.2.1",
+    "12.1.1.2"
+   ],
+   "question": "The number of daylight hours varies throughout the course of a year and can be modelled by a function of the form $H(t) = k\\cos(a(t+b)) + c$, where $H$ is the number of hours of daylight and $t$ is the number of days from the 1st of January.\n\nIn Canberra, the day with the shortest daylight has 10.7 hours of daylight. The day with the longest daylight has 15.5 hours of daylight.\n\nGiven that $H(t) = k\\cos\\left(\\dfrac{2\\pi}{365}(t+10)\\right) + c$, find the values of $k$ and $c$. (Assume one year is 365 days.)",
+   "answer": "The centre of the oscillation is the average of the maximum and minimum:\n$$c = \\frac{15.5 + 10.7}{2} = 13.1$$\n\nThe amplitude is half their difference:\n$$k = \\frac{15.5 - 10.7}{2} = 2.4$$\n\n($k$ is positive since 1 January is close to the longest day in Canberra.)\n\n*Note: the paper's solutions show $c = \\dfrac{15.5-10.7}{2}$; it should be $\\dfrac{15.5+10.7}{2} = 13.1$.*"
+  },
+  {
+   "ref": "Q32(b)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.1.1.3",
+    "12.1.2.1"
+   ],
+   "question": "The number of daylight hours varies throughout the course of a year and can be modelled by a function of the form $H(t) = k\\cos(a(t+b)) + c$, where $H$ is the number of hours of daylight and $t$ is the number of days from the 1st of January.\n\nIn Canberra, the day with the shortest daylight has 10.7 hours of daylight. The day with the longest daylight has 15.5 hours of daylight.\n\nThe daylight hours are given by $H(t) = 2.4\\cos\\left(\\dfrac{2\\pi}{365}(t+10)\\right) + 13.1$. (Assume one year is 365 days.)\n\nA nature photographer needs at least 13 hours of daylight to take his photographs. Over what days of the year will the photographer be able to take photographs of nature? Answer in number of days from the 1st of January.",
+   "answer": "First solve $H(t) = 13$:\n$$2.4\\cos\\left(\\frac{2\\pi}{365}(t+10)\\right) + 13.1 = 13$$\n$$\\cos\\left(\\frac{2\\pi}{365}(t+10)\\right) = -\\frac{1}{24}$$\n\nThe related angle is $\\cos^{-1}\\dfrac{1}{24} = 1.52911\\ldots$, and cosine is negative in the 2nd and 3rd quadrants:\n$$\\frac{2\\pi}{365}(t+10) = \\pi - 1.52911\\ldots \\ \\text{ or } \\ \\pi + 1.52911\\ldots$$\n$$t = 83.67\\ldots \\ \\text{ or } \\ t = 261.33\\ldots$$\n\nFrom the graph of $H(t)$, $H(t) \\ge 13$ for $0 \\le t \\le 83.67$ and for $t \\ge 261.33$.\n\nSo, in whole days, the photographer can take photographs for\n$$0 \\le t \\le 83 \\quad\\text{or}\\quad 262 \\le t \\le 364.$$\n\n*Note: the paper's solutions end the second interval at $t = 365$; since $t = 0$ is 1 January, the last day of a 365-day year is $t = 364$.*",
+   "answer_images": [
+    "assets/img/adv-2025-manly/q32b-sol.png"
+   ]
+  },
+  {
+   "ref": "Q33(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.4.9",
+    "11.1.1.6"
+   ],
+   "question": "The graphs of $y = 2x - 3$ and $y = \\sqrt{\\dfrac{x}{2}}$ intersect at point $A$, as shown in the diagram.\n\nFind the coordinates of point $A$.",
+   "answer": "$$\\sqrt{\\frac x2} = 2x - 3$$\n\nSquaring both sides:\n$$\\frac x2 = (2x-3)^2$$\n$$8x^2 - 25x + 18 = 0$$\n$$(x-2)(8x-9) = 0$$\n\nSo $x = 2$ or $x = \\dfrac98$. When $x = \\dfrac98$, $2x-3 = -\\dfrac34 < 0$, which cannot equal a square root, so reject it.\n\nWhen $x=2$, $y=1$. So $A = (2, 1)$.",
+   "images": [
+    "assets/img/adv-2025-manly/q33.png"
+   ]
+  },
+  {
+   "ref": "Q33(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.5",
+    "12.4.8.1"
+   ],
+   "question": "The graphs of $y = 2x - 3$ and $y = \\sqrt{\\dfrac{x}{2}}$ intersect at the point $A(2, 1)$. The shaded region in the diagram is bounded by the curve, the line and the $x$-axis.\n\nFind the area of the shaded region.",
+   "answer": "The line cuts the $x$-axis where $2x - 3 = 0$, at $x = \\dfrac32$.\n\nThe shaded area is the area under the curve from $0$ to $2$, minus the triangle under the line from $\\dfrac32$ to $2$ (base $\\dfrac12$, height $1$):\n\n$$A = \\int_0^2 \\sqrt{\\frac x2}\\,dx - \\frac12\\times\\frac12\\times 1$$\n$$= \\frac{1}{\\sqrt2}\\left[\\frac23 x^{3/2}\\right]_0^2 - \\frac14$$\n$$= \\frac{1}{\\sqrt2}\\times\\frac23\\times 2\\sqrt2 - \\frac14$$\n$$= \\frac43 - \\frac14 = \\frac{13}{12} \\text{ units}^2$$",
+   "images": [
+    "assets/img/adv-2025-manly/q33.png"
+   ]
+  },
+  {
+   "ref": "Q34(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.8",
+    "11.5.2.5"
+   ],
+   "question": "A block of ice is removed from the refrigerator. The amount $M$ grams of ice remaining after $t$ minutes is given by $M = M_0 e^{-kt}$, where $M_0$ is the initial amount of ice.\n\nAfter 35 minutes, only half of the ice remains. Find the value of $k$ to 3 significant figures.",
+   "answer": "When $t = 35$, $M = \\dfrac12 M_0$:\n$$\\frac12 M_0 = M_0 e^{-35k}$$\n$$-35k = \\ln\\frac12$$\n$$k = \\frac{\\ln 2}{35} = 0.0198042\\ldots \\approx 0.0198$$"
+  },
+  {
+   "ref": "Q34(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.8",
+    "11.5.2.5"
+   ],
+   "question": "A block of ice is removed from the refrigerator. The amount $M$ grams of ice remaining after $t$ minutes is given by $M = M_0 e^{-kt}$, where $M_0$ is the initial amount of ice. After 35 minutes, only half of the ice remains, so $k = \\dfrac{\\ln 2}{35}$.\n\nAfter how many hours and minutes will 5% of the original amount of ice remain?",
+   "answer": "$$0.05 M_0 = M_0 e^{-kt}$$\n$$-kt = \\ln 0.05$$\n$$t = \\frac{\\ln 0.05}{-k} = 151.27\\ldots \\text{ minutes}$$\n\nSo 5% of the ice remains after about **2 hours and 31 minutes**.\n\n*Note: the paper's solutions have a line reading $\\ln(0.05) = e^{-kt}$; it should be $\\ln(0.05) = -kt$.*"
+  }
+ ]
+}
