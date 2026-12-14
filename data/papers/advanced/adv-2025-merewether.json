@@ -1,0 +1,791 @@
+{
+ "id": "adv-2025-merewether",
+ "course": "advanced",
+ "school": "Merewether",
+ "year": 2025,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "Merewether 2025 w. sol"
+ },
+ "indexed": "2026-12-15",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q25(a)",
+   "reason": "Not in 2024 syllabus: bivariate data (least-squares regression line)."
+  },
+  {
+   "ref": "Q25(b)",
+   "reason": "Not in 2024 syllabus: bivariate data (extrapolation from a regression line)."
+  },
+  {
+   "ref": "Q26(a)",
+   "reason": "Only asks to complete a printed probability tree diagram."
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.1.2"
+   ],
+   "question": "The diagram shows the graph of $y = a\\sin(bx)$ in the domain $[0, 2\\pi]$.\n\nWhich equation describes this graph?",
+   "answer": "The amplitude is $3$ and the graph starts by going down, so $a = -3$. The period is $\\pi$, so $\\dfrac{2\\pi}{b} = \\pi$ and $b = 2$. Hence $y = -3\\sin 2x$.",
+   "options": [
+    "$y = 2\\sin 3x$",
+    "$y = 3\\sin 2x$",
+    "$y = -2\\sin 3x$",
+    "$y = -3\\sin 2x$"
+   ],
+   "correct": "D",
+   "images": [
+    "assets/img/adv-2025-merewether/q1.png"
+   ]
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.1.8",
+    "11.3.1.7"
+   ],
+   "question": "Which expression is equivalent to $\\cos^2\\left(\\dfrac{\\pi}{2} - \\theta\\right)\\cot\\theta$?",
+   "answer": "$\\cos\\left(\\dfrac{\\pi}{2} - \\theta\\right) = \\sin\\theta$, so the expression is $\\sin^2\\theta \\times \\dfrac{\\cos\\theta}{\\sin\\theta} = \\sin\\theta\\cos\\theta$.\n\n*Note: the original paper gives option D as $\\sin^2\\theta\\cot\\theta$, which is also equivalent (the school marks only B). Option D has been changed to $\\sin^2\\theta\\tan\\theta$ so that only one option is correct.*",
+   "options": [
+    "$\\cos^2\\theta\\,\\cot\\theta$",
+    "$\\sin\\theta\\cos\\theta$",
+    "$\\dfrac{\\sin^3\\theta}{\\cos\\theta}$",
+    "$\\sin^2\\theta\\,\\tan\\theta$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.3.5"
+   ],
+   "question": "What is the gradient of the normal to the curve $f(x) = (3x - 5)(x + 1)$ at the $y$-intercept?",
+   "answer": "$f(x) = 3x^2 - 2x - 5$, so $f'(x) = 6x - 2$ and $f'(0) = -2$. The normal has gradient $-\\dfrac{1}{-2} = \\dfrac12$.",
+   "options": [
+    "$-\\dfrac12$",
+    "$\\dfrac12$",
+    "$-2$",
+    "$2$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.5.2.7",
+    "11.5.2.9"
+   ],
+   "question": "What is the value of $(\\log a)^2 \\div \\log\\left(a^2\\right)$?",
+   "answer": "$\\dfrac{(\\log a)^2}{\\log a^2} = \\dfrac{(\\log a)^2}{2\\log a} = \\dfrac{\\log a}{2}$.",
+   "options": [
+    "$1$",
+    "$\\dfrac{\\log a}{2}$",
+    "$\\log a$",
+    "$2\\log a$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.9.3",
+    "11.1.2.8"
+   ],
+   "question": "Consider the function $f(x) = \\ln(x - 2) + \\sqrt{3 - x}$.\n\nWhat is the domain of the function?",
+   "answer": "$\\ln(x-2)$ requires $x - 2 > 0$, so $x > 2$. $\\sqrt{3-x}$ requires $3 - x \\ge 0$, so $x \\le 3$. The domain is $(2, 3]$.",
+   "options": [
+    "$(-\\infty, \\infty)$",
+    "$(0, \\infty)$",
+    "$(3, 2]$",
+    "$(2, 3]$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.6.1.6",
+    "11.6.1.4"
+   ],
+   "question": "The graph $y = \\dfrac{3}{x+1}$ is translated $4$ units right and dilated vertically by a factor of $\\dfrac12$.\n\nWhich of the following gives the equation of the new function?",
+   "answer": "Translating right: replace $x$ with $x - 4$, giving $y = \\dfrac{3}{x-3}$. A vertical dilation by $\\dfrac12$: replace $y$ with $2y$, giving $2y = \\dfrac{3}{x-3}$.",
+   "options": [
+    "$\\dfrac{y}{2} = \\dfrac{3}{x-3}$",
+    "$2y = \\dfrac{3}{x-4}$",
+    "$2y = \\dfrac{3}{x-3}$",
+    "$\\dfrac{y}{2} = \\dfrac{3}{x-4}$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.1.5",
+    "11.4.4.1"
+   ],
+   "question": "At a particular point on a curve, $\\dfrac{dy}{dx} > 0$ and $\\dfrac{d^2y}{dx^2} < 0$.\n\nThis means the curve is:",
+   "answer": "$\\dfrac{dy}{dx} > 0$ means the curve is increasing, and $\\dfrac{d^2y}{dx^2} < 0$ means it is concave down.",
+   "options": [
+    "decreasing and is concave down",
+    "decreasing and is concave up",
+    "increasing and is concave down",
+    "increasing and is concave up"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.3.12",
+    "12.6.3.10"
+   ],
+   "question": "The following table shows the results of tests (out of 100) in English and Science for all the students in Tilly's class.\n\n| Subject | Class mean | Class standard deviation | Tilly's mark | Tilly's $z$-score |\n|---|---|---|---|---|\n| English | 72 | 8 | | $-0.25$ |\n| Science | 75 | 6 | 72 | |\n\nWhich of the following statements is correct?",
+   "answer": "English mark: $72 + (-0.25)(8) = 70$. Science $z$-score: $\\dfrac{72 - 75}{6} = -0.5$. So her Science mark is higher ($72 > 70$) but her Science $z$-score is lower ($-0.5 < -0.25$).",
+   "options": [
+    "Tilly had a higher mark and a higher $z$-score in Science than in English.",
+    "Tilly had a higher mark but a lower $z$-score in Science than in English.",
+    "Tilly had a lower mark and a lower $z$-score in Science than in English.",
+    "Tilly had a lower mark and a higher $z$-score in Science than in English."
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.2",
+    "11.1.1.1"
+   ],
+   "question": "Which of the following is equal to $\\dfrac{4^n - 1}{2^n + 1}$?",
+   "answer": "$4^n - 1 = \\left(2^n\\right)^2 - 1 = \\left(2^n - 1\\right)\\left(2^n + 1\\right)$, so the fraction equals $2^n - 1$.",
+   "options": [
+    "$2^n + 1$",
+    "$2^n - 1$",
+    "$2^2$",
+    "$2$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.3.8",
+    "11.7.2.6"
+   ],
+   "question": "Let $A$ and $B$ be two independent events from a sample space.\n\nIf $P(A) = p$, $P(B) = p^2$ and $P(A) + P(B) = 1$, then $P(A' \\cup B)$ is equal to:",
+   "answer": "Since the events are independent, $P(A' \\cap B) = P(A')P(B) = (1-p)p^2$. Then\n$$P(A' \\cup B) = P(A') + P(B) - P(A' \\cap B) = (1-p) + p^2 - (p^2 - p^3) = 1 - p + p^3.$$",
+   "options": [
+    "$1 - p - p^2$",
+    "$p + p^3$",
+    "$1 - p + p^3$",
+    "$1 - p - p^2 + p^3$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.3.3.4"
+   ],
+   "question": "Let $y = e\\cos(3x)$. Find $\\dfrac{dy}{dx}$.",
+   "answer": "$e$ is a constant, so $\\dfrac{dy}{dx} = e \\times \\left(-3\\sin 3x\\right) = -3e\\sin(3x)$."
+  },
+  {
+   "ref": "Q11(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.2.3"
+   ],
+   "question": "Let $f(x) = \\log_e\\left(x^3 - 3x + 2\\right)$. Find $f'(3)$.",
+   "answer": "$$f'(x) = \\frac{3x^2 - 3}{x^3 - 3x + 2}$$\n$$f'(3) = \\frac{3(9) - 3}{27 - 9 + 2} = \\frac{24}{20} = \\frac65.$$"
+  },
+  {
+   "ref": "Q11(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.6.3"
+   ],
+   "question": "Find $\\displaystyle\\int \\frac{3x}{4 + 2x^2}\\,dx$.",
+   "answer": "The derivative of $4 + 2x^2$ is $4x$, so\n$$\\int \\frac{3x}{4+2x^2}\\,dx = \\frac34 \\int \\frac{4x}{4+2x^2}\\,dx = \\frac34 \\ln\\left(4 + 2x^2\\right) + C.$$"
+  },
+  {
+   "ref": "Q12(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.11.6"
+   ],
+   "question": "Solve $|2x - 1| = 3$, expressing your answer in simplest form.",
+   "answer": "Either $2x - 1 = 3$, giving $x = 2$, or $2x - 1 = -3$, giving $x = -1$.\n\nSo $x = 2$ or $x = -1$.\n\n*Note: the school's solution labels the two cases $x > 0$ and $x < 0$; the correct conditions are $x \\ge \\tfrac12$ and $x < \\tfrac12$ (the answers are unaffected).*"
+  },
+  {
+   "ref": "Q12(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.9",
+    "11.5.2.7"
+   ],
+   "question": "Solve $x^{\\ln 2} = 8$, expressing your answer in simplest form.",
+   "answer": "Here $x > 0$. Take natural logarithms of both sides:\n$$\\ln\\left(x^{\\ln 2}\\right) = \\ln 2^3$$\n$$(\\ln 2)(\\ln x) = 3\\ln 2$$\n$$\\ln x = 3$$\n$$x = e^3.$$"
+  },
+  {
+   "ref": "Q13",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.4.11",
+    "11.1.1.2"
+   ],
+   "question": "The function $P(x) = x^3 + bx^2 + cx + d$ has $x$-intercepts at $4$, $0$ and $-3$. Find $b$, $c$ and $d$.",
+   "answer": "The cubic is monic with zeros $4$, $0$ and $-3$, so\n$$P(x) = x(x-4)(x+3) = x\\left(x^2 - x - 12\\right) = x^3 - x^2 - 12x.$$\nHence $b = -1$, $c = -12$ and $d = 0$."
+  },
+  {
+   "ref": "Q14(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.1.3",
+    "11.1.1.6"
+   ],
+   "question": "The table below shows the probability distribution of a discrete random variable $X$.\n\n| $x$ | 0 | 2 | 4 | 5 | 8 | 9 |\n|---|---|---|---|---|---|---|\n| $P(X = x)$ | $k^2$ | 0.16 | 0.18 | 0.3 | $k$ | 0.12 |\n\nShow that $k = 0.2$.",
+   "answer": "The probabilities add to $1$:\n$$k^2 + k + 0.16 + 0.18 + 0.3 + 0.12 = 1$$\n$$k^2 + k - 0.24 = 0$$\n$$k = \\frac{-1 \\pm \\sqrt{1 + 0.96}}{2} = 0.2 \\text{ or } -1.2.$$\nSince $k$ is a probability, $k \\ge 0$, so $k = 0.2$."
+  },
+  {
+   "ref": "Q14(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.6.1.6",
+    "12.6.1.5"
+   ],
+   "question": "The table below shows the probability distribution of a discrete random variable $X$.\n\n| $x$ | 0 | 2 | 4 | 5 | 8 | 9 |\n|---|---|---|---|---|---|---|\n| $P(X = x)$ | $k^2$ | 0.16 | 0.18 | 0.3 | $k$ | 0.12 |\n\nGiven that $k = 0.2$, calculate $E(X)$.",
+   "answer": "$$E(X) = 0(0.04) + 2(0.16) + 4(0.18) + 5(0.3) + 8(0.2) + 9(0.12) = 5.22.$$"
+  },
+  {
+   "ref": "Q14(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.1.6"
+   ],
+   "question": "The table below shows the probability distribution of a discrete random variable $X$.\n\n| $x$ | 0 | 2 | 4 | 5 | 8 | 9 |\n|---|---|---|---|---|---|---|\n| $P(X = x)$ | $k^2$ | 0.16 | 0.18 | 0.3 | $k$ | 0.12 |\n\nGiven that $k = 0.2$, calculate $\\text{Var}(X)$.",
+   "answer": "First, $E(X) = 0(0.04) + 2(0.16) + 4(0.18) + 5(0.3) + 8(0.2) + 9(0.12) = 5.22$.\n\n$$E(X^2) = 0(0.04) + 4(0.16) + 16(0.18) + 25(0.3) + 64(0.2) + 81(0.12) = 33.54$$\n$$\\text{Var}(X) = E(X^2) - \\mu^2 = 33.54 - 5.22^2 = 6.2916 \\approx 6.29.$$"
+  },
+  {
+   "ref": "Q15(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.9.5"
+   ],
+   "question": "Consider the function $f(x) = \\dfrac{x}{x^2 + 1}$. Show that $f(x)$ is odd.",
+   "answer": "$$f(-x) = \\frac{-x}{(-x)^2 + 1} = -\\frac{x}{x^2+1} = -f(x).$$\nSince $f(-x) = -f(x)$ for all $x$, $f(x)$ is odd."
+  },
+  {
+   "ref": "Q15(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.4",
+    "11.4.3.9"
+   ],
+   "question": "Consider the function $f(x) = \\dfrac{x}{x^2 + 1}$. Find any stationary points and determine their nature.",
+   "answer": "By the quotient rule,\n$$f'(x) = \\frac{(x^2+1) - x(2x)}{(x^2+1)^2} = \\frac{1 - x^2}{(x^2+1)^2}.$$\nStationary points occur when $f'(x) = 0$: $1 - x^2 = 0$, so $x = \\pm 1$, giving $\\left(1, \\tfrac12\\right)$ and $\\left(-1, -\\tfrac12\\right)$.\n\n| $x$ | $-2$ | $-1$ | $0$ | $1$ | $2$ |\n|---|---|---|---|---|---|\n| $f'(x)$ | $-$ | $0$ | $+$ | $0$ | $-$ |\n\nSo $\\left(-1, -\\tfrac12\\right)$ is a local minimum and $\\left(1, \\tfrac12\\right)$ is a local maximum."
+  },
+  {
+   "ref": "Q15(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.9"
+   ],
+   "question": "Consider the function $f(x) = \\dfrac{x}{x^2 + 1}$, which is odd and has a local minimum at $\\left(-1, -\\tfrac12\\right)$ and a local maximum at $\\left(1, \\tfrac12\\right)$.\n\nSketch $y = f(x)$, showing intercepts, asymptotes and stationary points.",
+   "answer": "- The only intercept is at the origin, since $f(x) = 0$ only when $x = 0$.\n- As $x \\to \\pm\\infty$, $f(x) \\to 0$, so $y = 0$ is a horizontal asymptote (approached from above as $x \\to \\infty$ and from below as $x \\to -\\infty$).\n- There are no vertical asymptotes, since $x^2 + 1 \\ne 0$.\n- The graph has point symmetry about the origin.",
+   "answer_images": [
+    "assets/img/adv-2025-merewether/q15c-sol.png"
+   ]
+  },
+  {
+   "ref": "Q16",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "The graph of $y = x + \\dfrac{1}{x}$ is shown over part of its domain.\n\nUse two trapeziums of equal width to approximate the area between the curve, the $x$-axis and the lines $x = 1$ and $x = 3$.",
+   "answer": "The width is $h = 1$.\n\n| $x$ | 1 | 2 | 3 |\n|---|---|---|---|\n| $y$ | $2$ | $\\tfrac52$ | $\\tfrac{10}{3}$ |\n\n$$A \\approx \\frac12\\left(2 + 2 \\times \\frac52 + \\frac{10}{3}\\right) = \\frac12 \\times \\frac{31}{3} = \\frac{31}{6} = 5\\tfrac16 \\text{ units}^2.$$",
+   "images": [
+    "assets/img/adv-2025-merewether/q16.png"
+   ]
+  },
+  {
+   "ref": "Q17",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.5"
+   ],
+   "question": "The sum of the first $10$ terms of an arithmetic sequence is $160$. The sum of the first $20$ terms is $520$.\n\nWhat is the first term $a$ of the sequence?",
+   "answer": "Using $S_n = \\dfrac{n}{2}\\left(2a + (n-1)d\\right)$:\n$$S_{10} = 5(2a + 9d) = 160 \\Rightarrow 2a + 9d = 32$$\n$$S_{20} = 10(2a + 19d) = 520 \\Rightarrow 2a + 19d = 52$$\nSubtracting, $10d = 20$, so $d = 2$. Then $2a + 18 = 32$, so $a = 7$."
+  },
+  {
+   "ref": "Q18(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.1.2"
+   ],
+   "question": "A ship is sailing at $15$ km/h on a bearing of $160^\\circ$T. At 9:00 am the ship is at $P$, and the lighthouse, $L$, is due south of the ship. At 9:40 am the ship is at $Q$, and the lighthouse is on a bearing of $230^\\circ$T.\n\nShow that $\\angle PQL = 110^\\circ$.",
+   "answer": "The bearing of $P$ from $Q$ is the reverse of $160^\\circ$, which is $160^\\circ + 180^\\circ = 340^\\circ$. The bearing of $L$ from $Q$ is $230^\\circ$. So\n$$\\angle PQL = 340^\\circ - 230^\\circ = 110^\\circ.$$",
+   "images": [
+    "assets/img/adv-2025-merewether/q18.png"
+   ]
+  },
+  {
+   "ref": "Q18(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.2.10",
+    "11.2.1.2"
+   ],
+   "question": "A ship is sailing at $15$ km/h on a bearing of $160^\\circ$T. At 9:00 am the ship is at $P$, and the lighthouse, $L$, is due south of the ship. At 9:40 am the ship is at $Q$, and the lighthouse is on a bearing of $230^\\circ$T.\n\nGiven that $\\angle PQL = 110^\\circ$, show that the distance $PL$ is $12.3$ km (correct to 1 decimal place).",
+   "answer": "$PQ = 15 \\times \\dfrac{40}{60} = 10$ km.\n\n$\\angle QPL = 180^\\circ - 160^\\circ = 20^\\circ$, so $\\angle PLQ = 180^\\circ - 20^\\circ - 110^\\circ = 50^\\circ$.\n\nBy the sine rule,\n$$\\frac{PL}{\\sin 110^\\circ} = \\frac{10}{\\sin 50^\\circ}$$\n$$PL = \\frac{10\\sin 110^\\circ}{\\sin 50^\\circ} = 12.27 \\ldots \\approx 12.3 \\text{ km}.$$",
+   "images": [
+    "assets/img/adv-2025-merewether/q18.png"
+   ]
+  },
+  {
+   "ref": "Q18(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.1.2"
+   ],
+   "question": "A ship is sailing at $15$ km/h on a bearing of $160^\\circ$T. At 9:00 am the ship is at $P$, and the lighthouse, $L$, is due south of the ship. At 9:40 am the ship is at $Q$, and the lighthouse is on a bearing of $230^\\circ$T.\n\nGiven that the distance $PL$ is $12.3$ km (correct to 1 decimal place), find the time, correct to the nearest minute, at which the lighthouse will be due west of the ship. (The ship keeps the same course and speed.)",
+   "answer": "Let $R$ be the position of the ship when the lighthouse is due west of it. Then $LR$ runs east-west and $PL$ runs north-south, so $\\angle PLR = 90^\\circ$. Also $\\angle LPR = 20^\\circ$, and before rounding $PL = 12.27$ km.\n\n$$\\cos 20^\\circ = \\frac{PL}{PR} \\Rightarrow PR = \\frac{12.27}{\\cos 20^\\circ} \\approx 13.05 \\text{ km}.$$\n\nTime taken from $P$: $\\dfrac{13.05}{15} \\text{ h} \\approx 0.870 \\text{ h} \\approx 52$ minutes.\n\nThe lighthouse is due west of the ship at **9:52 am**.",
+   "images": [
+    "assets/img/adv-2025-merewether/q18.png"
+   ]
+  },
+  {
+   "ref": "Q19(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.1.9",
+    "11.7.2.5"
+   ],
+   "question": "A survey of all the Zoology students at a local university showed that $\\dfrac34$ of them had a pet cat, $\\dfrac38$ of them had a pet dog and $\\dfrac14$ had both a pet cat and a pet dog. $25$ students had either a pet cat or a pet dog but not both types of pet.\n\nShow that a total of $40$ Zoology students were surveyed.",
+   "answer": "From a Venn diagram:\n- cat only: $\\dfrac34 - \\dfrac14 = \\dfrac12$\n- dog only: $\\dfrac38 - \\dfrac14 = \\dfrac18$\n\nSo the fraction with exactly one type of pet is $\\dfrac12 + \\dfrac18 = \\dfrac58$. If $n$ students were surveyed, $\\dfrac58 n = 25$, so $n = 40$."
+  },
+  {
+   "ref": "Q19(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.7"
+   ],
+   "question": "A survey of all the Zoology students at a local university showed that $\\dfrac34$ of them had a pet cat, $\\dfrac38$ of them had a pet dog and $\\dfrac14$ had both a pet cat and a pet dog. $25$ students had either a pet cat or a pet dog but not both types of pet.\n\nGiven that $40$ students were surveyed, two of them are chosen at random. Find, in simplest fraction form, the probability that neither of these students has a pet dog.",
+   "answer": "The number without a dog is $\\dfrac58 \\times 40 = 25$. Choosing without replacement,\n$$P(\\text{neither has a dog}) = \\frac{25}{40} \\times \\frac{24}{39} = \\frac{5}{13}.$$"
+  },
+  {
+   "ref": "Q20",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.1.11",
+    "11.5.2.7"
+   ],
+   "question": "Show that $\\log_e(\\sec\\theta + \\tan\\theta) + \\log_e(\\sec\\theta - \\tan\\theta) = \\log_e(1)$ for $0 < \\theta < \\dfrac{\\pi}{2}$.",
+   "answer": "$$\\text{LHS} = \\log_e\\big[(\\sec\\theta + \\tan\\theta)(\\sec\\theta - \\tan\\theta)\\big]$$\n$$= \\log_e\\left(\\sec^2\\theta - \\tan^2\\theta\\right)$$\n$$= \\log_e 1 = \\text{RHS},$$\nsince $1 + \\tan^2\\theta = \\sec^2\\theta$."
+  },
+  {
+   "ref": "Q21",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.4",
+    "12.5.1.9"
+   ],
+   "question": "The following diagram shows the graph of $y = f'(x)$.\n\nSketch a possible graph of $y = f(x)$.",
+   "answer": "$f'(x) = 0$ at three points: $x = -a$, $x = 0$ and $x = a$.\n\n- At $x = -a$, $f'$ changes from negative to positive: local minimum.\n- At $x = 0$, $f'$ changes from positive to negative: local maximum.\n- At $x = a$, $f'$ changes from negative to positive: local minimum.\n\nSo $f$ has a W shape, with turning points directly above or below the $x$-intercepts of $f'$. The height of the graph is arbitrary (any vertical shift is acceptable).",
+   "images": [
+    "assets/img/adv-2025-merewether/q21.png"
+   ],
+   "answer_images": [
+    "assets/img/adv-2025-merewether/q21-sol.png"
+   ]
+  },
+  {
+   "ref": "Q22(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.3.2",
+    "12.2.3.8"
+   ],
+   "question": "A company offers a special deal for a machine lease: a business can lease the machine for an initial payment of \\$1200. Each year after that, the payment is reduced by $15\\%$ of the previous year's payment. The lease continues indefinitely.\n\nFind the cost of the lease in the 6th year.",
+   "answer": "The payments form a geometric sequence with $a = 1200$ and $r = 0.85$.\n$$T_6 = 1200 \\times 0.85^5 = \\$532.45.$$"
+  },
+  {
+   "ref": "Q22(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.3.7"
+   ],
+   "question": "A company offers a special deal for a machine lease: a business can lease the machine for an initial payment of \\$1200. Each year after that, the payment is reduced by $15\\%$ of the previous year's payment. The lease continues indefinitely.\n\nFind the total amount the company will receive from one lease.",
+   "answer": "The payments form a geometric series with $a = 1200$ and $r = 0.85$. Since $|r| < 1$,\n$$S_\\infty = \\frac{a}{1-r} = \\frac{1200}{1 - 0.85} = \\$8000.$$"
+  },
+  {
+   "ref": "Q23(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.4.7.1",
+    "12.4.8.1"
+   ],
+   "question": "Evaluate $\\displaystyle\\int_0^{\\frac{\\pi}{3}} \\sin x\\,dx$.",
+   "answer": "$$\\int_0^{\\frac{\\pi}{3}} \\sin x\\,dx = \\Big[-\\cos x\\Big]_0^{\\frac{\\pi}{3}} = -\\frac12 + 1 = \\frac12.$$"
+  },
+  {
+   "ref": "Q23(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.1",
+    "11.3.1.10"
+   ],
+   "question": "Using $\\displaystyle\\int_0^{\\frac{\\pi}{3}} \\sin x\\,dx = \\frac12$, or otherwise, find all values of $k$, where $0 < k < 2\\pi$, such that\n$$\\int_0^{\\frac{\\pi}{3}} \\sin x\\,dx = \\int_k^{\\frac{\\pi}{2}} \\cos x\\,dx.$$",
+   "answer": "$$\\int_k^{\\frac{\\pi}{2}} \\cos x\\,dx = \\Big[\\sin x\\Big]_k^{\\frac{\\pi}{2}} = 1 - \\sin k.$$\nSo $1 - \\sin k = \\dfrac12$, giving $\\sin k = \\dfrac12$. For $0 < k < 2\\pi$, $k = \\dfrac{\\pi}{6}$ or $\\dfrac{5\\pi}{6}$."
+  },
+  {
+   "ref": "Q24",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.2",
+    "12.3.1.4"
+   ],
+   "question": "Find, in gradient-intercept form, the equation of the tangent to the curve $y = \\sqrt{6x+4} + e^{\\frac12 x}$ at the point on the curve where $x = 0$.",
+   "answer": "$$y = (6x+4)^{\\frac12} + e^{\\frac12 x}$$\n$$y' = \\frac{3}{\\sqrt{6x+4}} + \\frac12 e^{\\frac12 x}$$\nAt $x = 0$: $y' = \\dfrac32 + \\dfrac12 = 2$ and $y = 2 + 1 = 3$.\n\nThe tangent is $y - 3 = 2(x - 0)$, that is $y = 2x + 3$."
+  },
+  {
+   "ref": "Q26(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.7",
+    "11.7.2.6"
+   ],
+   "question": "Two numbers are chosen without replacement from the numbers $1, 2, 3, 4, 5, 6, 7, 8, 9$.\n\nFind, in simplest form, the probability that the product of the two numbers chosen is even.",
+   "answer": "The product is odd only when both numbers are odd. There are $5$ odd numbers among the $9$, so\n$$P(\\text{product even}) = 1 - P(\\text{odd, odd}) = 1 - \\frac59 \\times \\frac48 = 1 - \\frac{5}{18} = \\frac{13}{18}.$$"
+  },
+  {
+   "ref": "Q26(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.3.4",
+    "11.7.3.2"
+   ],
+   "question": "Two numbers are chosen without replacement from the numbers $1, 2, 3, 4, 5, 6, 7, 8, 9$.\n\nGiven that the product of the two numbers chosen is even, find the probability that their sum is even, expressing your answer in simplest fraction form.",
+   "answer": "$P(\\text{product even}) = 1 - \\dfrac59 \\times \\dfrac48 = \\dfrac{13}{18}$.\n\nThe sum is even and the product is even only when both numbers are even:\n$$P(\\text{both even}) = \\frac49 \\times \\frac38 = \\frac16.$$\n\n$$P(\\text{sum even} \\mid \\text{product even}) = \\frac{1/6}{13/18} = \\frac{3}{13}.$$"
+  },
+  {
+   "ref": "Q27(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.3.5"
+   ],
+   "question": "Zenthralium is a rare radioactive substance that decays with a highly toxic residue. The rate of change is given by $\\dfrac{dM}{dt} = -kM$, where $k$ is a positive constant and $M$ is the mass present after $t$ years.\n\nShow that $M = M_0 e^{-kt}$ satisfies $\\dfrac{dM}{dt} = -kM$.",
+   "answer": "$$\\frac{dM}{dt} = M_0 \\times (-k)e^{-kt} = -k\\left(M_0 e^{-kt}\\right) = -kM.$$"
+  },
+  {
+   "ref": "Q27(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.8",
+    "11.5.2.5"
+   ],
+   "question": "Zenthralium is a rare radioactive substance that decays with a highly toxic residue. The rate of change is given by $\\dfrac{dM}{dt} = -kM$, where $k$ is a positive constant and $M$ is the mass present after $t$ years.\n\nThe mass is given by $M = M_0 e^{-kt}$. The half-life of Zenthralium is $29$ years, so it takes $29$ years for $100$ g to decay to $50$ g. Find the value of $k$, correct to 3 significant figures.",
+   "answer": "$$50 = 100e^{-29k}$$\n$$\\frac12 = e^{-29k}$$\n$$\\ln\\frac12 = -29k$$\n$$k = \\frac{\\ln 2}{29} \\approx 0.0239.$$"
+  },
+  {
+   "ref": "Q27(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "Zenthralium is a rare radioactive substance that decays with a highly toxic residue. The rate of change is given by $\\dfrac{dM}{dt} = -kM$, where $k$ is a positive constant and $M$ is the mass present after $t$ years.\n\nThe mass is given by $M = M_0 e^{-kt}$, where $k = \\dfrac{\\ln 2}{29} \\approx 0.0239$. A decaying bag of Zenthralium is found illegally dumped at a landfill site. It is weighed and its mass is $12$ kg. Calculate the original mass if it was dumped $10$ years ago. Give your answer correct to 2 decimal places.",
+   "answer": "$$12 = M_0 e^{-10k}$$\n$$M_0 = 12e^{10k} = 12e^{0.239} \\approx 15.24 \\text{ kg}.$$"
+  },
+  {
+   "ref": "Q28",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.3.13",
+    "12.6.3.10"
+   ],
+   "question": "A random variable is normally distributed with mean $0$ and standard deviation $1$. The table gives the probability that this random variable is less than $z$. These probabilities are represented by the shaded area in the diagram.\n\n| $z$-score | Probability |\n|---|---|\n| 0 | 0.5 |\n| 0.2 | 0.57926 |\n| 0.4 | 0.65542 |\n| 0.6 | 0.72575 |\n| 0.8 | 0.78814 |\n| 1 | 0.84134 |\n| 1.2 | 0.88493 |\n| 1.4 | 0.91924 |\n| 1.6 | 0.94520 |\n| 1.8 | 0.96407 |\n| 2 | 0.97725 |\n| 2.2 | 0.98610 |\n| 2.4 | 0.99180 |\n\nA study with $500$ participants found that the circumference of their heads was normally distributed with mean $56.0$ cm and standard deviation $1.5$ cm.\n\nBy calculating $z$-scores, find the number of participants whose head circumference was between $57.2$ cm and $58.4$ cm.",
+   "answer": "$$z_{57.2} = \\frac{57.2 - 56}{1.5} = 0.8, \\qquad z_{58.4} = \\frac{58.4 - 56}{1.5} = 1.6$$\n$$P(57.2 < X < 58.4) = 0.94520 - 0.78814 = 0.15706$$\n$$\\text{Number} = 500 \\times 0.15706 = 78.53 \\approx 79 \\text{ participants}.$$\n\n*Note: the school's solution gives 78; $78.53$ rounds to $79$.*",
+   "images": [
+    "assets/img/adv-2025-merewether/q28.png"
+   ]
+  },
+  {
+   "ref": "Q29(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.2.3"
+   ],
+   "question": "Tristan has a tin of paint in the shape of a cylinder. The cylinder has a radius of $r$ cm and a height of $h$ cm. The sum of the radius and height is $24$ cm.\n\nShow that the volume of the paint tin is given by $V = 24\\pi r^2 - \\pi r^3$.",
+   "answer": "$r + h = 24$, so $h = 24 - r$. Then\n$$V = \\pi r^2 h = \\pi r^2 (24 - r) = 24\\pi r^2 - \\pi r^3.$$"
+  },
+  {
+   "ref": "Q29(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.4",
+    "12.5.2.5"
+   ],
+   "question": "Tristan has a tin of paint in the shape of a cylinder. The cylinder has a radius of $r$ cm and a height of $h$ cm. The sum of the radius and height is $24$ cm.\n\nThe volume of the tin is $V = 24\\pi r^2 - \\pi r^3$ cm$^3$. Find the maximum capacity of the tin of paint in litres.",
+   "answer": "$$\\frac{dV}{dr} = 48\\pi r - 3\\pi r^2 = 3\\pi r(16 - r)$$\nStationary points occur when $\\dfrac{dV}{dr} = 0$. Since $0 < r < 24$, $r = 16$.\n\n$$\\frac{d^2V}{dr^2} = 48\\pi - 6\\pi r = -48\\pi < 0 \\text{ at } r = 16,$$\nso $r = 16$ gives a maximum.\n\n$$V = \\pi (16)^2 (8) = 2048\\pi \\text{ cm}^3$$\nSince $1000$ cm$^3 = 1$ L, the maximum capacity is $\\dfrac{2048\\pi}{1000} \\approx 6.43$ L."
+  },
+  {
+   "ref": "Q30(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.7",
+    "12.4.1.7"
+   ],
+   "question": "The probability density function below models the lifespan $W$, in years, of a certain brand of washing machine.\n\n$$f(w) = \\begin{cases} \\dfrac{k}{\\sqrt{9 + 2w}} & 0 \\le w \\le 8 \\\\ 0 & \\text{otherwise} \\end{cases}$$\n\nFind the value of $k$.",
+   "answer": "$$\\int_0^8 k(9+2w)^{-\\frac12}\\,dw = 1$$\n$$k\\Big[(9+2w)^{\\frac12}\\Big]_0^8 = 1$$\n$$k(5 - 3) = 1$$\n$$k = \\frac12.$$"
+  },
+  {
+   "ref": "Q30(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.9",
+    "12.6.2.3"
+   ],
+   "question": "The probability density function below models the lifespan $W$, in years, of a certain brand of washing machine.\n\n$$f(w) = \\begin{cases} \\dfrac{k}{\\sqrt{9 + 2w}} & 0 \\le w \\le 8 \\\\ 0 & \\text{otherwise} \\end{cases}$$\n\nGiven that $k = \\dfrac12$, find the equation of the cumulative distribution function.",
+   "answer": "For $0 \\le w \\le 8$:\n$$F(w) = \\int_0^w \\frac12 (9+2t)^{-\\frac12}\\,dt = \\frac12\\Big[\\sqrt{9+2t}\\Big]_0^w = \\frac{\\sqrt{9+2w} - 3}{2}.$$\n\nSo\n$$F(w) = \\begin{cases} 0 & w < 0 \\\\ \\dfrac{\\sqrt{9+2w} - 3}{2} & 0 \\le w \\le 8 \\\\ 1 & w > 8 \\end{cases}$$"
+  },
+  {
+   "ref": "Q30(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.2.11"
+   ],
+   "question": "The probability density function below models the lifespan $W$, in years, of a certain brand of washing machine.\n\n$$f(w) = \\begin{cases} \\dfrac{k}{\\sqrt{9 + 2w}} & 0 \\le w \\le 8 \\\\ 0 & \\text{otherwise} \\end{cases}$$\n\nThe cumulative distribution function is $F(w) = \\dfrac{\\sqrt{9+2w} - 3}{2}$ for $0 \\le w \\le 8$. Find the median lifespan of this brand of washing machine.",
+   "answer": "The median $m$ satisfies $F(m) = \\dfrac12$:\n$$\\frac{\\sqrt{9+2m} - 3}{2} = \\frac12$$\n$$\\sqrt{9+2m} = 4$$\n$$9 + 2m = 16$$\n$$m = \\frac72.$$\nThe median lifespan is $3.5$ years."
+  },
+  {
+   "ref": "Q31(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.2.1"
+   ],
+   "question": "The depth of water (in metres) in a lagoon in the coastal town of Schoolies is given by\n$$D = 8 + 2\\cos\\left(\\frac{4\\pi t}{25}\\right) \\quad \\text{for } 0 \\le t \\le 25,$$\nwhere $t$ is the time in hours after 12 noon.\n\nWhat is the depth of water at 12 noon?",
+   "answer": "At $t = 0$: $D = 8 + 2\\cos 0 = 10$ metres."
+  },
+  {
+   "ref": "Q31(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.1.2.1",
+    "12.1.1.3"
+   ],
+   "question": "The depth of water (in metres) in a lagoon in the coastal town of Schoolies is given by\n$$D = 8 + 2\\cos\\left(\\frac{4\\pi t}{25}\\right) \\quad \\text{for } 0 \\le t \\le 25,$$\nwhere $t$ is the time in hours after 12 noon.\n\nWhat is the first time after 12 midnight that the water level will be at a depth of $7$ m?",
+   "answer": "$$8 + 2\\cos\\left(\\frac{4\\pi t}{25}\\right) = 7 \\Rightarrow \\cos\\left(\\frac{4\\pi t}{25}\\right) = -\\frac12$$\n$$\\frac{4\\pi t}{25} = \\frac{2\\pi}{3}, \\frac{4\\pi}{3}, \\frac{8\\pi}{3}, \\frac{10\\pi}{3}, \\ldots$$\n$$t = \\frac{25}{6}, \\frac{25}{3}, \\frac{50}{3}, \\frac{125}{6}, \\ldots$$\nMidnight is $t = 12$, so the first solution after midnight is $t = \\dfrac{50}{3}$, which is $16$ hours $40$ minutes after 12 noon. This is **4:40 am** (the next day).\n\n*Note: the school's solution states 4:40 pm; 16 h 40 min after 12 noon is 4:40 am.*"
+  },
+  {
+   "ref": "Q31(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.2",
+    "12.1.2.1"
+   ],
+   "question": "The depth of water (in metres) in a lagoon in the coastal town of Schoolies is given by\n$$D = 8 + 2\\cos\\left(\\frac{4\\pi t}{25}\\right) \\quad \\text{for } 0 \\le t \\le 25,$$\nwhere $t$ is the time in hours after 12 noon.\n\nSketch the graph of $D$ for $0 \\le t \\le 25$, showing the maximum and minimum depths of the lagoon during this time.",
+   "answer": "The period is $\\dfrac{2\\pi}{4\\pi/25} = 12.5$ hours, the centre is $D = 8$ and the amplitude is $2$.\n\n- Maximum depth $10$ m at $t = 0,\\ 12.5,\\ 25$.\n- Minimum depth $6$ m at $t = 6.25,\\ 18.75$.\n\nThe graph shows two full cycles.",
+   "answer_images": [
+    "assets/img/adv-2025-merewether/q31c-sol.png"
+   ]
+  },
+  {
+   "ref": "Q32(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.10",
+    "12.4.5.2"
+   ],
+   "question": "A particle is moving along the $x$-axis such that at time $t$ seconds its displacement from the origin is $x$ metres. The acceleration of the particle is given by $a = \\dfrac{8}{e^{2t}} + \\dfrac{3}{e^t}$. Initially its velocity is $-6$ m/s and its displacement is $5$ m.\n\nFind the equation for the displacement $x$ of the particle in terms of $t$.",
+   "answer": "$$\\ddot{x} = 8e^{-2t} + 3e^{-t}$$\n$$\\dot{x} = -4e^{-2t} - 3e^{-t} + C_1$$\nWhen $t = 0$, $\\dot{x} = -6$: $-6 = -4 - 3 + C_1$, so $C_1 = 1$.\n$$\\dot{x} = -4e^{-2t} - 3e^{-t} + 1$$\n$$x = 2e^{-2t} + 3e^{-t} + t + C_2$$\nWhen $t = 0$, $x = 5$: $5 = 2 + 3 + C_2$, so $C_2 = 0$.\n$$x = 2e^{-2t} + 3e^{-t} + t.$$"
+  },
+  {
+   "ref": "Q32(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.10",
+    "11.5.2.5"
+   ],
+   "question": "A particle is moving along the $x$-axis such that at time $t$ seconds its displacement from the origin is $x$ metres. The acceleration of the particle is given by $a = \\dfrac{8}{e^{2t}} + \\dfrac{3}{e^t}$. Initially its velocity is $-6$ m/s and its displacement is $5$ m.\n\nIts velocity and displacement at time $t$ are $v = -4e^{-2t} - 3e^{-t} + 1$ and $x = 2e^{-2t} + 3e^{-t} + t$. At what time and where does the particle come to rest?",
+   "answer": "At rest, $v = 0$:\n$$-4e^{-2t} - 3e^{-t} + 1 = 0.$$\nMultiply by $e^{2t}$:\n$$e^{2t} - 3e^t - 4 = 0$$\n$$(e^t - 4)(e^t + 1) = 0.$$\nSince $e^t > 0$, $e^t = 4$, so $t = \\ln 4 \\approx 1.39$ seconds.\n\n$$x = \\frac{2}{16} + \\frac34 + \\ln 4 = \\frac78 + \\ln 4 \\approx 2.26 \\text{ m}.$$"
+  },
+  {
+   "ref": "Q33(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.6.1.7",
+    "11.1.4.9"
+   ],
+   "question": "A circle centred at $A(0, 1)$ with radius $1$ unit intersects the parabola $y = 2x^2$ at the origin $O$ and at the point $B$ in the first quadrant. The line $l$ passes through $O$ and $B$, as shown in the diagram.\n\nShow that the coordinates of $B$ are $\\left(\\dfrac{\\sqrt3}{2}, \\dfrac32\\right)$.",
+   "answer": "The circle is $x^2 + (y-1)^2 = 1$. On the parabola, $x^2 = \\dfrac{y}{2}$. Substituting,\n$$\\frac{y}{2} + y^2 - 2y + 1 = 1$$\n$$y^2 - \\frac32 y = 0$$\n$$y\\left(y - \\frac32\\right) = 0.$$\nAt $B$, $y \\ne 0$, so $y = \\dfrac32$. Then $x^2 = \\dfrac34$ and, since $x > 0$, $x = \\dfrac{\\sqrt3}{2}$. So $B$ is $\\left(\\dfrac{\\sqrt3}{2}, \\dfrac32\\right)$.",
+   "images": [
+    "assets/img/adv-2025-merewether/q33.png"
+   ]
+  },
+  {
+   "ref": "Q33(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.4.3.7"
+   ],
+   "question": "A circle centred at $A(0, 1)$ with radius $1$ unit intersects the parabola $y = 2x^2$ at the origin $O$ and at the point $B$ in the first quadrant. The line $l$ passes through $O$ and $B$, as shown in the diagram. The point $B$ is $B\\left(\\dfrac{\\sqrt3}{2}, \\dfrac32\\right)$.\n\nFind the angle $OB$ makes with the positive $x$-axis.",
+   "answer": "$$m_{OB} = \\frac{3/2}{\\sqrt3/2} = \\sqrt3.$$\nSo $\\tan\\alpha = \\sqrt3$ and $\\alpha = \\dfrac{\\pi}{3}$.",
+   "images": [
+    "assets/img/adv-2025-merewether/q33.png"
+   ]
+  },
+  {
+   "ref": "Q33(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.3.4"
+   ],
+   "question": "A circle centred at $A(0, 1)$ with radius $1$ unit intersects the parabola $y = 2x^2$ at the origin $O$ and at the point $B$ in the first quadrant. The line $l$ passes through $O$ and $B$, as shown in the diagram. The point $B$ is $B\\left(\\dfrac{\\sqrt3}{2}, \\dfrac32\\right)$, and $OB$ makes an angle of $\\dfrac{\\pi}{3}$ with the positive $x$-axis.\n\nShow that $\\angle OAB = \\dfrac{2\\pi}{3}$.",
+   "answer": "$OA$ lies along the $y$-axis, so $\\angle AOB = \\dfrac{\\pi}{2} - \\dfrac{\\pi}{3} = \\dfrac{\\pi}{6}$.\n\n$AO = AB = 1$ (radii), so $\\triangle OAB$ is isosceles and $\\angle ABO = \\angle AOB = \\dfrac{\\pi}{6}$.\n\n$$\\angle OAB = \\pi - \\frac{\\pi}{6} - \\frac{\\pi}{6} = \\frac{2\\pi}{3}.$$\n\n*Note: the school's solution labels the first angle $\\angle OAB = \\tfrac{\\pi}{6}$; the angle equal to $\\tfrac{\\pi}{6}$ is $\\angle AOB$.*",
+   "images": [
+    "assets/img/adv-2025-merewether/q33.png"
+   ]
+  },
+  {
+   "ref": "Q33(d)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.3.8",
+    "12.4.8.1"
+   ],
+   "question": "A circle centred at $A(0, 1)$ with radius $1$ unit intersects the parabola $y = 2x^2$ at the origin $O$ and at the point $B$ in the first quadrant. The line $l$ passes through $O$ and $B$, as shown in the diagram. The point $B$ is $B\\left(\\dfrac{\\sqrt3}{2}, \\dfrac32\\right)$ and $\\angle OAB = \\dfrac{2\\pi}{3}$.\n\nFind the shaded area bounded by the circle and the parabola in the first quadrant, as shown in the diagram.",
+   "answer": "**Segment of the circle cut off by chord $OB$:**\n$$A_1 = \\frac12 r^2 (\\theta - \\sin\\theta) = \\frac12\\left(\\frac{2\\pi}{3} - \\sin\\frac{2\\pi}{3}\\right) = \\frac{\\pi}{3} - \\frac{\\sqrt3}{4}.$$\n\n**Area between the line $y = \\sqrt3 x$ and the parabola $y = 2x^2$:**\n$$A_2 = \\int_0^{\\frac{\\sqrt3}{2}} \\left(\\sqrt3 x - 2x^2\\right)dx = \\left[\\frac{\\sqrt3}{2}x^2 - \\frac23 x^3\\right]_0^{\\frac{\\sqrt3}{2}} = \\frac{3\\sqrt3}{8} - \\frac{\\sqrt3}{4} = \\frac{\\sqrt3}{8}.$$\n\n**Shaded area:**\n$$A_1 - A_2 = \\left(\\frac{\\pi}{3} - \\frac{\\sqrt3}{4}\\right) - \\frac{\\sqrt3}{8} = \\frac{\\pi}{3} - \\frac{3\\sqrt3}{8} \\approx 0.40 \\text{ units}^2.$$",
+   "images": [
+    "assets/img/adv-2025-merewether/q33.png"
+   ]
+  }
+ ]
+}
