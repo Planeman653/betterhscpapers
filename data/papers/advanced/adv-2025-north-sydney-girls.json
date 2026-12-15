@@ -1,0 +1,757 @@
+{
+ "id": "adv-2025-north-sydney-girls",
+ "course": "advanced",
+ "school": "North Sydney Girls",
+ "year": 2025,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "North Sydney Girls 2025 w. sol"
+ },
+ "indexed": "2026-12-16",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q1",
+   "reason": "Not in 2024 syllabus: skewness of a distribution (identifying a negatively skewed distribution)."
+  },
+  {
+   "ref": "Q4",
+   "reason": "Not in 2024 syllabus: box plots and comparing datasets."
+  },
+  {
+   "ref": "Q13",
+   "reason": "Not in 2024 syllabus: bivariate data (scatterplots, Pearson's correlation coefficient and least-squares regression line)."
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.7"
+   ],
+   "question": "For what values of $k$ does $x^2-kx+4=0$ have two distinct real roots?",
+   "answer": "Two distinct real roots need $\\Delta>0$: $k^2-16>0\\Rightarrow(k-4)(k+4)>0$, so $k<-4$ or $k>4$.",
+   "options": [
+    "$k>4$",
+    "$k\\ge4$",
+    "$k<-4,\\ k>4$",
+    "$k\\le-4,\\ k\\ge4$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.9",
+    "12.5.3.10"
+   ],
+   "question": "A particle is moving along the $x$-axis. The displacement of the particle at time $t$ seconds is $x$ metres. At a certain time, the velocity is $-3\\ \\text{ms}^{-1}$ and the acceleration is $2\\ \\text{ms}^{-2}$.\n\nWhich statement describes the motion of the particle at that time?",
+   "answer": "Negative velocity means the particle is moving left. Velocity and acceleration have opposite signs, so the speed is decreasing.",
+   "options": [
+    "The particle is moving to the right with increasing speed.",
+    "The particle is moving to the left with decreasing speed.",
+    "The particle is moving to the right with decreasing speed.",
+    "The particle is moving to the left with increasing speed."
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.6.1.8",
+    "11.6.1.1"
+   ],
+   "question": "The equation of a circle is $x^2+y^2-8x+6y+9=0$. The circle is then reflected in the $x$-axis.\n\nWhat is the equation of the resulting circle?",
+   "answer": "Completing the squares: $(x-4)^2+(y+3)^2=16+9-9=16$, with centre $(4,-3)$ and radius 4.\n\nReflecting in the $x$-axis changes the centre to $(4,3)$: $(x-4)^2+(y-3)^2=16$.",
+   "options": [
+    "$(x-4)^2+(y+3)^2=16$",
+    "$(x+4)^2+(y-3)^2=16$",
+    "$(x+4)^2+(y+3)^2=16$",
+    "$(x-4)^2+(y-3)^2=16$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.5.3"
+   ],
+   "question": "Which of the following is an expression for $\\displaystyle\\int\\left(\\frac15\\right)^x dx$?",
+   "answer": "$$\\int\\left(\\tfrac15\\right)^xdx=\\frac{\\left(\\frac15\\right)^x}{\\ln\\frac15}=\\frac{5^{-x}}{-\\ln5}=\\frac{-1}{\\ln5\\cdot5^x}+C$$",
+   "options": [
+    "$\\dfrac{1}{\\ln5\\cdot5^x}+C$",
+    "$\\dfrac{-1}{\\ln5\\cdot5^x}+C$",
+    "$\\dfrac{-1}{\\ln\\frac15\\cdot\\left(\\frac15\\right)^x}+C$",
+    "$\\dfrac15\\ln x+C$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.9.5",
+    "11.1.9.7"
+   ],
+   "question": "Given that $f(x)$ is an even function and $g(x)$ is an odd function, which of the following statements is true?",
+   "answer": "$f(g(-x))=f(-g(x))=f(g(x))$ since $f$ is even, so $f(g(x))$ is even.\n\n(A: $f(-x)g(-x)=-f(x)g(x)$ is odd. B is neither in general. D: $g(f(-x))=g(f(x))$ is even.)",
+   "options": [
+    "$f(x)\\times g(x)$ is an even function",
+    "$f(x)+g(x)$ is an odd function",
+    "$f(g(x))$ is an even function",
+    "$g(f(x))$ is an odd function."
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.10"
+   ],
+   "question": "If $b>1$ and $a=\\log_{12}b$, which expression is equal to $\\dfrac1a$?",
+   "answer": "By the change of base rule, $\\log_{12}b=\\dfrac{\\log_bb}{\\log_b12}=\\dfrac1{\\log_b12}$.\n\nSo $a=\\dfrac1{\\log_b12}$ and $\\dfrac1a=\\log_b12$.",
+   "options": [
+    "$-\\log_{12}b$",
+    "$\\log_b12$",
+    "$-\\log_{12}\\dfrac1b$",
+    "$\\dfrac{1}{\\log_b12}$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.6.1.2",
+    "11.6.1.4"
+   ],
+   "question": "The curve $y=\\ln x$ is translated to the left by $\\pi$ units and then dilated horizontally by a scale factor of 3. What is the equation that describes this new curve?",
+   "answer": "Translating left by $\\pi$: $y=\\ln(x+\\pi)$.\n\nDilating horizontally by a factor of 3 replaces $x$ by $\\dfrac x3$: $y=\\ln\\left(\\dfrac x3+\\pi\\right)$.",
+   "options": [
+    "$y=\\ln\\left(\\dfrac x3+\\pi\\right)$",
+    "$y=\\ln\\left(\\dfrac x3-\\pi\\right)$",
+    "$y=\\ln(3x+\\pi)$",
+    "$y=\\ln\\left(\\dfrac{x+\\pi}3\\right)$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.2.6",
+    "11.7.3.5"
+   ],
+   "question": "Let $A$ and $B$ be two independent events from a sample space. If $P(A)=p$ and $P(B)=p^2$, then which of the following is an expression for $P(\\overline A\\cup B)$?",
+   "answer": "$P(\\overline A\\cup B)=P(\\overline A)+P(B)-P(\\overline A\\cap B)$. Since $A$ and $B$ are independent, so are $\\overline A$ and $B$, so $P(\\overline A\\cap B)=(1-p)p^2$.\n\n$$=(1-p)+p^2-(1-p)p^2=1-p+p^2-p^2+p^3=1-p+p^3$$",
+   "options": [
+    "$1-p+p^2$",
+    "$p^2-p^3$",
+    "$1-p+p^3$",
+    "$p-p^3$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q11",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.11.6"
+   ],
+   "question": "Solve the equation $|2x-1|=3$.",
+   "answer": "$2x-1=3\\Rightarrow x=2$, or $2x-1=-3\\Rightarrow x=-1$.\n\n$x=2$ or $x=-1$."
+  },
+  {
+   "ref": "Q12(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.3.2"
+   ],
+   "question": "For a geometric series the third term ($T_3$) is 20 and the sixth term ($T_6$) is $-160$.\n\nFind the common ratio and the first term.",
+   "answer": "$ar^2=20$ and $ar^5=-160$.\n\nDividing: $r^3=\\dfrac{-160}{20}=-8$, so $r=-2$.\n\nThen $a(-2)^2=20\\Rightarrow a=5$."
+  },
+  {
+   "ref": "Q12(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.5",
+    "12.2.3.2"
+   ],
+   "question": "For a geometric series the third term ($T_3$) is 20 and the sixth term ($T_6$) is $-160$. The common ratio is $-2$ and the first term is $5$.\n\nFind the sum of the terms from $T_{10}$ to $T_{20}$ inclusive.",
+   "answer": "There are $20-10+1=11$ terms, with first term $T_{10}=5(-2)^9=-2560$ and $r=-2$.\n\n$$S_{11}=\\frac{-2560\\left[(-2)^{11}-1\\right]}{-2-1}=\\frac{-2560(-2049)}{-3}=-1\\,748\\,480$$"
+  },
+  {
+   "ref": "Q14",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.4.5",
+    "12.4.1.8"
+   ],
+   "question": "Find $\\displaystyle\\int\\frac{x}{\\sqrt{x^2+1}}\\,dx$.",
+   "answer": "$$\\int\\frac{x}{\\sqrt{x^2+1}}dx=\\frac12\\int2x(x^2+1)^{-1/2}dx=\\frac12\\cdot\\frac{(x^2+1)^{1/2}}{\\frac12}+C=\\sqrt{x^2+1}+C$$"
+  },
+  {
+   "ref": "Q15",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.1.3"
+   ],
+   "question": "In the rectangular prism shown, $AD=7$ cm, $AE=8$ cm and $EF=6$ cm. Point $M$ is the midpoint of $CD$.\n\nFind $\\angle AEM$, to the nearest degree.",
+   "answer": "$DM=\\frac12\\times6=3$ cm.\n\nIn $\\triangle ADM$ (right angle at $D$): $AM^2=7^2+3^2=58$, so $AM=\\sqrt{58}$.\n\nIn $\\triangle AEM$ (right angle at $A$, since $AE$ is vertical): $\\tan\\angle AEM=\\dfrac{\\sqrt{58}}{8}$, so $\\angle AEM=43.59\\ldots^\\circ\\approx44^\\circ$.",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q15.png"
+   ],
+   "course": "extension1"
+  },
+  {
+   "ref": "Q16(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.1.5",
+    "12.6.1.6",
+    "12.6.1.9"
+   ],
+   "question": "A courier company tracks the delivery times (in days) for packages sent across the country. Packages arrive in 1 to 5 days. During a morning system check, the data analyst found that some of the delivery time probabilities were missing due to a database error.\n\nThe partial probability distribution is shown below.\n\n| Delivery time $X$ (days) | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|\n| $P(X=x)$ | 0.1 | $a$ | $b$ | 0.2 | 0.2 |\n\nThe analyst recalls that the expected value for the delivery time is 3.2 days.\n\nBy first forming two equations, calculate the missing probabilities $a$ and $b$.",
+   "answer": "The probabilities sum to 1: $0.1+a+b+0.2+0.2=1\\Rightarrow a+b=0.5$ ... (1)\n\nExpected value: $1(0.1)+2a+3b+4(0.2)+5(0.2)=3.2\\Rightarrow2a+3b=1.3$ ... (2)\n\nFrom (1) $a=0.5-b$; in (2): $1-2b+3b=1.3\\Rightarrow b=0.3$, so $a=0.2$."
+  },
+  {
+   "ref": "Q16(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.1.6"
+   ],
+   "question": "The corrected probability distribution for the delivery time $X$ (days) is\n\n| $x$ | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|\n| $P(X=x)$ | 0.1 | 0.2 | 0.3 | 0.2 | 0.2 |\n\nThe expected value is 3.2 days. Calculate the variance of the delivery time.",
+   "answer": "$E(X^2)=1(0.1)+4(0.2)+9(0.3)+16(0.2)+25(0.2)=0.1+0.8+2.7+3.2+5=11.8$.\n\n$$\\text{Var}(X)=E(X^2)-\\mu^2=11.8-3.2^2=1.56$$"
+  },
+  {
+   "ref": "Q17",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.3.5",
+    "11.4.3.10"
+   ],
+   "question": "Find the equation of the normal to the curve $y=\\left(x+\\dfrac2x\\right)^2$ when $x=2$.",
+   "answer": "$y'=2\\left(x+\\dfrac2x\\right)\\left(1-\\dfrac2{x^2}\\right)$ (chain rule).\n\nWhen $x=2$: $y=(2+1)^2=9$ and $y'=2(3)\\left(1-\\frac12\\right)=3$.\n\nThe normal has gradient $-\\frac13$: $y-9=-\\frac13(x-2)$, i.e.\n$$x+3y-29=0$$"
+  },
+  {
+   "ref": "Q18(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.3.9"
+   ],
+   "question": "The velocity $v\\ \\text{ms}^{-1}$ of a moving particle is given after $t$ seconds by $v=8t-16$.\n\nWhat is the acceleration of the particle?",
+   "answer": "$a=\\dfrac{dv}{dt}=8\\ \\text{ms}^{-2}$."
+  },
+  {
+   "ref": "Q18(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.3.10"
+   ],
+   "question": "The velocity $v\\ \\text{ms}^{-1}$ of a moving particle is given after $t$ seconds by $v=8t-16$.\n\nDetermine when the particle is at rest.",
+   "answer": "At rest $v=0$: $8t-16=0\\Rightarrow t=2$ seconds."
+  },
+  {
+   "ref": "Q18(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.10",
+    "12.4.8.8"
+   ],
+   "question": "The velocity $v\\ \\text{ms}^{-1}$ of a moving particle is given after $t$ seconds by $v=8t-16$.\n\nHow far does the particle travel in the first 5 seconds?",
+   "answer": "The velocity is negative for $0\\le t<2$ and positive for $2<t\\le5$, so find the two areas separately:\n\n$$\\text{distance}=\\left|\\int_0^2(8t-16)\\,dt\\right|+\\int_2^5(8t-16)\\,dt=\\tfrac12(2)(16)+\\tfrac12(3)(24)=16+36=52\\text{ m}$$"
+  },
+  {
+   "ref": "Q19(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "A helicopter leaves Underwood ($U$) and flies 70 km on a bearing of $055^\\circ$ to Vacy ($V$). It then flies 82 km on a bearing of $150^\\circ$ to Woodville ($W$). The diagram below illustrates the journey.\n\nIt then plans to fly directly to Underwood. Calculate, to the nearest km, the distance that it will fly.",
+   "answer": "The bearing of $U$ from $V$ is $055^\\circ+180^\\circ=235^\\circ$ and the bearing of $W$ from $V$ is $150^\\circ$, so $\\angle UVW=235^\\circ-150^\\circ=85^\\circ$.\n\nCosine rule: $$UW^2=70^2+82^2-2(70)(82)\\cos85^\\circ=10\\,623.45\\ldots$$ $$UW=103.07\\ldots\\approx103\\text{ km}$$",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q19.png"
+   ]
+  },
+  {
+   "ref": "Q19(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "A helicopter leaves Underwood ($U$) and flies 70 km on a bearing of $055^\\circ$ to Vacy ($V$). It then flies 82 km on a bearing of $150^\\circ$ to Woodville ($W$). The diagram below illustrates the journey. The distance $UW$ is 103 km.\n\nDetermine the bearing (from Woodville) on which it should fly to return to Underwood. Give your answer to the nearest degree.",
+   "answer": "Let $\\theta=\\angle UWV$. Cosine rule:\n$$\\cos\\theta=\\frac{103^2+82^2-70^2}{2(103)(82)}=0.736\\ldots\\Rightarrow\\theta=42.6^\\circ\\approx43^\\circ$$\n\nThe bearing of $V$ from $W$ is $150^\\circ+180^\\circ=330^\\circ=360^\\circ-30^\\circ$, so the bearing of $U$ from $W$ is $360^\\circ-30^\\circ-43^\\circ=287^\\circ\\text{T}$.",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q19.png"
+   ]
+  },
+  {
+   "ref": "Q20",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.7.4",
+    "11.1.7.3"
+   ],
+   "question": "It is given that a quantity $y$ varies inversely with the square of $x$. When $x=4$, $y=10$.\n\nFind the value of $y$ when $x=5$.",
+   "answer": "$y=\\dfrac k{x^2}$. When $x=4$: $10=\\dfrac k{16}\\Rightarrow k=160$.\n\nWhen $x=5$: $y=\\dfrac{160}{25}=6.4$."
+  },
+  {
+   "ref": "Q21(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.1.12",
+    "11.3.1.5"
+   ],
+   "question": "Show that $\\dfrac{\\sec^23x}{\\tan3x}=\\sec3x\\csc3x$.",
+   "answer": "$$\\text{LHS}=\\frac{1}{\\cos^23x}\\times\\frac{\\cos3x}{\\sin3x}=\\frac1{\\cos3x}\\times\\frac1{\\sin3x}=\\sec3x\\csc3x=\\text{RHS}$$"
+  },
+  {
+   "ref": "Q21(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.6.3",
+    "12.4.7.2"
+   ],
+   "question": "Using $\\dfrac{\\sec^23x}{\\tan3x}=\\sec3x\\csc3x$, hence find $\\displaystyle\\int\\sec3x\\csc3x\\,dx$.",
+   "answer": "$$\\int\\sec3x\\csc3x\\,dx=\\int\\frac{\\sec^23x}{\\tan3x}dx=\\frac13\\int\\frac{3\\sec^23x}{\\tan3x}dx=\\frac13\\ln|\\tan3x|+C$$\n\n(the numerator is the derivative of the denominator $\\tan3x$)."
+  },
+  {
+   "ref": "Q22(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.9",
+    "11.5.1.5"
+   ],
+   "question": "The populations of two towns Melbtown and Brisbay are given by $P_M=1200e^{0.04t}$ and $P_B=1500e^{0.025t}$ respectively, where $t$ is the number of years elapsed since January 2010.\n\nIn which year will the population of Melbtown exceed 1500?",
+   "answer": "$1200e^{0.04t}>1500\\Rightarrow e^{0.04t}>\\frac54\\Rightarrow0.04t>\\ln\\frac54$\n\n$t>5.57\\ldots$ years after January 2010, so the population exceeds 1500 in **2015**."
+  },
+  {
+   "ref": "Q22(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.1.1",
+    "12.5.3.8"
+   ],
+   "question": "The populations of two towns Melbtown and Brisbay are given by $P_M=1200e^{0.04t}$ and $P_B=1500e^{0.025t}$ respectively, where $t$ is the number of years elapsed since January 2010.\n\nIn which year will the rate of growth of the population in Melbtown be double the rate of growth of Brisbay?",
+   "answer": "$\\dfrac{dP_M}{dt}=48e^{0.04t}$ and $\\dfrac{dP_B}{dt}=37.5e^{0.025t}$.\n\nSet $48e^{0.04t}=2(37.5e^{0.025t})=75e^{0.025t}$:\n$$e^{0.015t}=\\frac{75}{48}=1.5625\\Rightarrow t=\\frac{\\ln1.5625}{0.015}=29.75\\ldots$$\n\nThis is during the year **2039**."
+  },
+  {
+   "ref": "Q23",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.2",
+    "12.1.2.1"
+   ],
+   "question": "Ben sketched the curve below to model a tidal experiment in his Science class. Ben knows the curve is in the form $y=k\\cos(ax+b)$ where $k>0$, $a>0$ and $0\\le b\\le\\pi$.\n\nBy finding $k$, $a$ and $b$, write the equation for Ben's tidal experiment.",
+   "answer": "The graph has 3 complete cycles over $[0,2\\pi]$, so the period is $\\dfrac{2\\pi}3=\\dfrac{2\\pi}a$ and $a=3$.\n\nThe amplitude is 2, so $k=2$.\n\nAt $x=0$, $y=-2$: $-2=2\\cos b\\Rightarrow\\cos b=-1\\Rightarrow b=\\pi$.\n\n$$y=2\\cos(3x+\\pi)$$",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q23.png"
+   ]
+  },
+  {
+   "ref": "Q24(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.2.6",
+    "12.6.2.7"
+   ],
+   "question": "Liz is having a rare book restored at Binding Repairs. She drops the book off in the morning and is told that the book will be ready for pickup sometime between 1 pm and 5 pm that day.\n\nLet the random variable $B$ represent the time after noon (12 pm) that Liz's book is ready for collection. The probability density function for $B$ is shown in the graph below: $f(b)=0.2$ for $1\\le b\\le4$, rising in a straight line to $f(5)=k$, and 0 otherwise.\n\nThe probability of a book being ready for collection between 2 pm and 3 pm is 0.2.\n\nDetermine the value of $k$.",
+   "answer": "The total area under the PDF is 1: a rectangle $3\\times0.2$ plus a trapezium of width 1.\n$$3(0.2)+\\tfrac12(1)(0.2+k)=1\\Rightarrow0.2+k=0.8\\Rightarrow k=0.6$$",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q24.png"
+   ]
+  },
+  {
+   "ref": "Q24(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.2.5"
+   ],
+   "question": "Liz is having a rare book restored at Binding Repairs. She drops the book off in the morning and is told that the book will be ready for pickup sometime between 1 pm and 5 pm that day.\n\nLet the random variable $B$ represent the time after noon (12 pm) that Liz's book is ready for collection. The probability density function for $B$ is shown in the graph below: $f(b)=0.2$ for $1\\le b\\le4$, rising in a straight line to $f(5)=k$, and 0 otherwise.\n\nThe probability of a book being ready for collection between 2 pm and 3 pm is 0.2. ($k=0.6$.)\n\nAn incomplete expression for the probability density function of $B$ is given below. Find the expression to fill in the box.\n$$f(b)=\\begin{cases}0.2,&1\\le b<4\\\\ \\boxed{\\ \\ ?\\ \\ },&4\\le b\\le5\\\\ 0,&\\text{otherwise}\\end{cases}$$",
+   "answer": "On $[4,5]$ the line goes from $(4,0.2)$ to $(5,0.6)$, with gradient $0.4$:\n$$f(b)=0.2+0.4(b-4)=0.4b-1.4$$",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q24.png"
+   ]
+  },
+  {
+   "ref": "Q24(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.2.11"
+   ],
+   "question": "Liz is having a rare book restored at Binding Repairs. She drops the book off in the morning and is told that the book will be ready for pickup sometime between 1 pm and 5 pm that day.\n\nLet the random variable $B$ represent the time after noon (12 pm) that Liz's book is ready for collection. The probability density function for $B$ is shown in the graph below: $f(b)=0.2$ for $1\\le b\\le4$, rising in a straight line to $f(5)=k$, and 0 otherwise.\n\nThe probability of a book being ready for collection between 2 pm and 3 pm is 0.2.\n\nDetermine the median time that Liz's book will be ready for collection.",
+   "answer": "The area up to $b=4$ is $0.6>0.5$, so the median lies in $[1,4]$ where the density is constant: $0.2(m-1)=0.5\\Rightarrow m=3.5$.\n\nThe median time is $3.5$ hours after noon, i.e. **3:30 pm**.",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q24.png"
+   ]
+  },
+  {
+   "ref": "Q24(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.2.3"
+   ],
+   "question": "Andrew is also having a book restored, but he uses a different company called Folio Fixers. He drops his book off in the morning and is told that his book will be ready for collection sometime between 1 pm and 5 pm that day.\n\nLet the random variable $A$ represent the time after noon (12 pm) that Andrew's book is ready for collection. The cumulative distribution function for $A$ is given by\n$$P(A\\le a)=\\begin{cases}0,&a<1\\\\ \\dfrac{10a-a^2-9}{16},&1\\le a\\le5\\\\ 1,&a>5\\end{cases}$$\n\nDetermine the probability that Andrew's book will be ready to collect by 4 pm.",
+   "answer": "$$P(A\\le4)=\\frac{10(4)-4^2-9}{16}=\\frac{15}{16}$$"
+  },
+  {
+   "ref": "Q24(e)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.3.7",
+    "12.6.2.3"
+   ],
+   "question": "Andrew is also having a book restored, but he uses a different company called Folio Fixers. He drops his book off in the morning and is told that his book will be ready for collection sometime between 1 pm and 5 pm that day.\n\nLet the random variable $A$ represent the time after noon (12 pm) that Andrew's book is ready for collection. The cumulative distribution function for $A$ is given by\n$$P(A\\le a)=\\begin{cases}0,&a<1\\\\ \\dfrac{10a-a^2-9}{16},&1\\le a\\le5\\\\ 1,&a>5\\end{cases}$$\n\nDetermine the probability that Andrew's book will be ready to collect by 3 pm given that it is ready to collect by 4 pm.",
+   "answer": "$$P(A\\le3\\mid A\\le4)=\\frac{P(A\\le3)}{P(A\\le4)}=\\frac{\\frac{30-9-9}{16}}{\\frac{15}{16}}=\\frac{12}{16}\\times\\frac{16}{15}=\\frac{12}{15}=0.8$$"
+  },
+  {
+   "ref": "Q25(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.9.7",
+    "11.1.9.3"
+   ],
+   "question": "The graphs of functions $f(x)$ and $g(x)$ are shown below.\n\n- $f(x)$: straight line segments from $(-4,3)$ to $(-1,0)$ and from $(-1,0)$ to $(2,3)$ (the domain is $-4\\le x\\le2$ and the range is $0\\le y\\le3$).\n- $g(x)$: $g(x)=3$ for $-3\\le x\\le1$, then a line from the open point $(1,2)$ to the closed point $(3,0)$.\n\nState the domain of $f(g(x))$.",
+   "answer": "$f(g(x))$ needs $g(x)$ to lie in the domain of $f$, $-4\\le g(x)\\le2$.\n\n$g(x)=3$ for $-3\\le x\\le1$ is outside this, while for $1<x\\le3$, $0\\le g(x)<2$ is inside it.\n\nDomain of $f(g(x))$: $1<x\\le3$.",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q25.png"
+   ]
+  },
+  {
+   "ref": "Q25(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.6.1.1",
+    "11.6.1.6"
+   ],
+   "question": "The graphs of functions $f(x)$ and $g(x)$ are shown below.\n\n- $f(x)$: straight line segments from $(-4,3)$ to $(-1,0)$ and from $(-1,0)$ to $(2,3)$ (the domain is $-4\\le x\\le2$ and the range is $0\\le y\\le3$).\n- $g(x)$: $g(x)=3$ for $-3\\le x\\le1$, then a line from the open point $(1,2)$ to the closed point $(3,0)$.\n\nSketch $h(x)=g(-x)-1$ on a set of axes.",
+   "answer": "Reflect $g$ in the $y$-axis ($x\\to-x$) and then shift down 1.\n\n- The horizontal piece ($g=3$ on $-3\\le x\\le1$) becomes $y=3-1=2$ for $-1\\le x\\le3$ (closed ends).\n- The sloping piece becomes the segment from the closed point $(-3,-1)$ to the open point $(-1,1)$.",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q25.png"
+   ],
+   "answer_images": [
+    "assets/img/adv-2025-north-sydney-girls/q25-ans.png"
+   ]
+  },
+  {
+   "ref": "Q25(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.9.8"
+   ],
+   "question": "The graphs of functions $f(x)$ and $g(x)$ are shown below.\n\n- $f(x)$: straight line segments from $(-4,3)$ to $(-1,0)$ and from $(-1,0)$ to $(2,3)$ (the domain is $-4\\le x\\le2$ and the range is $0\\le y\\le3$).\n- $g(x)$: $g(x)=3$ for $-3\\le x\\le1$, then a line from the open point $(1,2)$ to the closed point $(3,0)$. The function $h(x)=g(-x)-1$ has the graph shown in part (b).\n\nHence solve $f(h(x))=0$.",
+   "answer": "$f(u)=0$ only when $u=-1$, so we need $h(x)=-1$.\n\nFrom the graph of $h$, $h(x)=-1$ only at $x=-3$.",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q25.png"
+   ]
+  },
+  {
+   "ref": "Q26(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.3.6",
+    "11.1.9.2"
+   ],
+   "question": "The diagram shows a sector with radius $r$ and angle $\\theta$ where $\\dfrac\\pi2<\\theta\\le\\pi$. The arc length is $\\dfrac{10\\pi}3$.\n\nFind the range of possible values for $r$, expressing your answer in interval notation.",
+   "answer": "$r\\theta=\\dfrac{10\\pi}3\\Rightarrow r=\\dfrac{10\\pi}{3\\theta}$, which decreases as $\\theta$ increases.\n\nWhen $\\theta=\\pi$: $r=\\dfrac{10}3$ (included). As $\\theta\\to\\dfrac\\pi2$: $r\\to\\dfrac{20}3$ (not included).\n\n$$r\\in\\left[\\frac{10}3,\\ \\frac{20}3\\right)$$",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q26.png"
+   ]
+  },
+  {
+   "ref": "Q26(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.3.7"
+   ],
+   "question": "The diagram shows a sector with radius $r$ and angle $\\theta$ where $\\dfrac\\pi2<\\theta\\le\\pi$. The arc length is $\\dfrac{10\\pi}3$.\n\nCalculate the area of the sector when $r=4$.",
+   "answer": "$$A=\\tfrac12r(r\\theta)=\\tfrac12(4)\\left(\\frac{10\\pi}3\\right)=\\frac{20\\pi}3\\ \\text{units}^2$$",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q26.png"
+   ]
+  },
+  {
+   "ref": "Q27(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.1"
+   ],
+   "question": "The numbers $4e^{-k}$, $5$, $4e^{k}$ are consecutive terms in an arithmetic sequence.\n\nShow that $2e^k-5+2e^{-k}=0$.",
+   "answer": "In an arithmetic sequence $T_3-T_2=T_2-T_1$:\n$$4e^k-5=5-4e^{-k}\\Rightarrow4e^k-10+4e^{-k}=0\\Rightarrow2e^k-5+2e^{-k}=0$$"
+  },
+  {
+   "ref": "Q27(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.9",
+    "11.1.1.6"
+   ],
+   "question": "The numbers $4e^{-k}$, $5$, $4e^{k}$ are consecutive terms in an arithmetic sequence. It is given that $2e^k-5+2e^{-k}=0$.\n\nHence find in exact form any possible values of $k$.",
+   "answer": "Multiply by $e^k$: $2e^{2k}-5e^k+2=0$. Let $u=e^k$: $2u^2-5u+2=0\\Rightarrow(2u-1)(u-2)=0$, so $u=\\frac12$ or $u=2$.\n\n$e^k=\\frac12\\Rightarrow k=\\ln\\frac12=-\\ln2$; $e^k=2\\Rightarrow k=\\ln2$.\n\n$$k=\\pm\\ln2$$"
+  },
+  {
+   "ref": "Q28(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.4"
+   ],
+   "question": "The graph of the gradient function $y=f'(x)$ is given below. Specific $x$-values $a$, $b$, $c$ and $d$ are as indicated in the diagram. (On the graph, $f'(x)>0$ except at $x=a$ where $f'(a)=0$ is a minimum; $f'$ has a local maximum at $x=b$, crosses the $x$-axis downward at $x=c$, has a local minimum at $x=d$ (below the axis), and then rises towards the $x$-axis from below as $x\\to\\infty$.)\n\nJustify why $f(x)$ has a maximum stationary point at $x=c$.",
+   "answer": "At $x=c$, $f'(c)=0$ (stationary point), and $f'(x)$ changes from positive (just before $c$) to negative (just after $c$), so $f$ changes from increasing to decreasing: a local maximum.",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q28.png"
+   ]
+  },
+  {
+   "ref": "Q28(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.5",
+    "12.5.1.7"
+   ],
+   "question": "The graph of the gradient function $y=f'(x)$ is given below. Specific $x$-values $a$, $b$, $c$ and $d$ are as indicated in the diagram. (On the graph, $f'(x)>0$ except at $x=a$ where $f'(a)=0$ is a minimum; $f'$ has a local maximum at $x=b$, crosses the $x$-axis downward at $x=c$, has a local minimum at $x=d$ (below the axis), and then rises towards the $x$-axis from below as $x\\to\\infty$.)\n\nFor what value(s) of $x$ is the graph of $y=f(x)$ concave up?",
+   "answer": "$f$ is concave up where $f''(x)>0$, i.e. where $f'(x)$ is increasing.\n\n$f'$ is increasing for $a<x<b$ and for $x>d$.",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q28.png"
+   ]
+  },
+  {
+   "ref": "Q28(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.1.10",
+    "12.5.1.9"
+   ],
+   "question": "The graph of the gradient function $y=f'(x)$ is given below. Specific $x$-values $a$, $b$, $c$ and $d$ are as indicated in the diagram. (On the graph, $f'(x)>0$ except at $x=a$ where $f'(a)=0$ is a minimum; $f'$ has a local maximum at $x=b$, crosses the $x$-axis downward at $x=c$, has a local minimum at $x=d$ (below the axis), and then rises towards the $x$-axis from below as $x\\to\\infty$.)\n\nDraw a possible graph of $y=f(x)$ showing all important features.",
+   "answer": "Features to show:\n\n- $x=a$: $f'(a)=0$ with $f'>0$ either side, so a stationary point of inflection (horizontal tangent), the graph increasing through it.\n- $a<x<b$: concave up (increasing gradient), and $x=b$ is a point of inflection (maximum gradient).\n- $x=c$: local maximum.\n- $x=d$: point of inflection (most negative gradient); the graph is concave up after $d$.\n- As $x\\to\\infty$, $f'\\to0^-$ so the graph keeps decreasing, flattening out towards a horizontal asymptote.",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q28.png"
+   ],
+   "answer_images": [
+    "assets/img/adv-2025-north-sydney-girls/q28-ans.png"
+   ]
+  },
+  {
+   "ref": "Q29(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.1.2"
+   ],
+   "question": "The diagram shows a rectangle $PQRS$ drawn in a sector $OAB$ of a circle with radius 6. $OR=x$, $QR=2x$ and $RS=y$. All units are in metres. ($P$ is on the arc, so $OP=6$.)\n\nShow that $(x+y)^2=36-4x^2$.",
+   "answer": "In right triangle $OPS$: $OS=x+y$, $PS=2x$, $OP=6$.\n\nPythagoras: $(x+y)^2+(2x)^2=6^2\\Rightarrow(x+y)^2=36-4x^2$.",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q29.png"
+   ]
+  },
+  {
+   "ref": "Q29(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.3"
+   ],
+   "question": "The diagram shows a rectangle $PQRS$ drawn in a sector $OAB$ of a circle with radius 6. $OR=x$, $QR=2x$ and $RS=y$. All units are in metres. ($P$ is on the arc, so $OP=6$.)\n\nShow that the perimeter, $L$, of the rectangle is given by $L=2x+2\\sqrt{36-4x^2}$.",
+   "answer": "$$L=2(2x)+2y=4x+2y=2x+2(x+y)$$\nSince $x+y>0$, $x+y=\\sqrt{36-4x^2}$, so\n$$L=2x+2\\sqrt{36-4x^2}$$",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q29.png"
+   ]
+  },
+  {
+   "ref": "Q29(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.4",
+    "12.5.2.5"
+   ],
+   "question": "The diagram shows a rectangle $PQRS$ drawn in a sector $OAB$ of a circle with radius 6. $OR=x$, $QR=2x$ and $RS=y$. All units are in metres. ($P$ is on the arc, so $OP=6$.) The perimeter is $L=2x+2\\sqrt{36-4x^2}$.\n\nFind the value of $x$ which gives the maximum perimeter of the rectangle.",
+   "answer": "$$\\frac{dL}{dx}=2+2\\cdot\\frac12(36-4x^2)^{-1/2}(-8x)=2-\\frac{8x}{\\sqrt{36-4x^2}}$$\n\nSet $\\dfrac{dL}{dx}=0$: $8x=2\\sqrt{36-4x^2}\\Rightarrow4x=\\sqrt{36-4x^2}\\Rightarrow16x^2=36-4x^2\\Rightarrow x^2=\\dfrac95$, so $x=\\dfrac3{\\sqrt5}$ ($x>0$).\n\nTest: at $x=1$, $\\dfrac{dL}{dx}\\approx0.58>0$; at $x=2$, $\\dfrac{dL}{dx}\\approx-1.57<0$. So $L$ has a maximum at $x=\\dfrac3{\\sqrt5}$ m.",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q29.png"
+   ]
+  },
+  {
+   "ref": "Q30(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.4",
+    "12.3.4.1"
+   ],
+   "question": "Let $g(t)$ be a function defined for all $t\\ge0$. The gradient function is given by $g'(t)=\\dfrac{33}{10}te^{-kt}$, where $k$ is a positive constant. The diagram shows a sketch of $g'(t)$ against $t$, with the area under it from $t=0$ to $t=12$ shaded and divided into four strips at $t=3,6,9,12$. It is given that $g'(t)$ attains its greatest value at $t=7.5$ and $g(0)=0$.\n\nShow that $k=\\dfrac2{15}$.",
+   "answer": "$g''(t)=\\dfrac{33}{10}\\left(e^{-kt}-kte^{-kt}\\right)=\\dfrac{33}{10}e^{-kt}(1-kt)$ (product rule).\n\nThe maximum of $g'$ at $t=7.5$ means $g''(7.5)=0$: $\\dfrac{33}{10}e^{-7.5k}(1-7.5k)=0$. Since $e^{-7.5k}\\neq0$, $1-7.5k=0$, so $k=\\dfrac1{7.5}=\\dfrac2{15}$.",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q30.png"
+   ]
+  },
+  {
+   "ref": "Q30(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "Let $g(t)$ be a function defined for all $t\\ge0$. The gradient function is given by $g'(t)=\\dfrac{33}{10}te^{-kt}$, where $k$ is a positive constant. The diagram shows a sketch of $g'(t)$ against $t$, with the area under it from $t=0$ to $t=12$ shaded and divided into four strips at $t=3,6,9,12$. It is given that $g'(t)$ attains its greatest value at $t=7.5$ and $g(0)=0$. ($k=\\frac2{15}$.)\n\nUse the trapezoidal rule with four sub-intervals to estimate the shaded area in the diagram.",
+   "answer": "With $h=3$:\n\n| $t$ | 0 | 3 | 6 | 9 | 12 |\n|---|---|---|---|---|---|\n| $g'(t)$ | 0 | 6.636 | 8.897 | 8.945 | 7.995 |\n\n$$A\\approx\\frac32\\left[0+7.995+2(6.636+8.897+8.945)\\right]=\\frac32(56.95\\ldots)\\approx85.43\\text{ units}^2$$",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q30.png"
+   ]
+  },
+  {
+   "ref": "Q30(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.1",
+    "12.4.2.1"
+   ],
+   "question": "Let $g(t)$ be a function defined for all $t\\ge0$. The gradient function is given by $g'(t)=\\dfrac{33}{10}te^{-kt}$, where $k$ is a positive constant. The diagram shows a sketch of $g'(t)$ against $t$, with the area under it from $t=0$ to $t=12$ shaded and divided into four strips at $t=3,6,9,12$. It is given that $g'(t)$ attains its greatest value at $t=7.5$ and $g(0)=0$.\n\nExplain why your answer to (b) is an estimate for $g(12)$.",
+   "answer": "The shaded area approximates $\\displaystyle\\int_0^{12}g'(t)\\,dt=g(12)-g(0)=g(12)$ because $g(0)=0$. So 85.43 is an estimate for $g(12)$.",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q30.png"
+   ]
+  },
+  {
+   "ref": "Q31(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.10.3",
+    "11.1.10.4"
+   ],
+   "question": "A new luxury hotel in Byron Bay is being designed to feature a wave-shaped window that stretches across the main lobby wall. The height $h(x)$ of the top edge of the window above ground level, in metres, is described by the piecewise function\n$$h(x)=\\begin{cases}a\\left(1-(x-1)^2\\right),&0\\le x\\le1\\\\ 2\\cos(x-1)+2,&1<x\\le d\\end{cases}$$\nwhere $a$ and $d$ are constants and $x$ is the horizontal distance from the leftmost point of the window (which is at ground level). The graph of $y=h(x)$ rises from $(0,0)$ to a maximum and falls back to ground level at $x=d$.\n\nDetermine the value of $a$ in the function $h(x)$.",
+   "answer": "The graph is continuous at $x=1$, so the two pieces agree there:\n$$a\\left(1-0\\right)=2\\cos0+2=4\\Rightarrow a=4$$",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q31.png"
+   ]
+  },
+  {
+   "ref": "Q31(b)",
+   "kind": "written",
+   "marks": 5,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.8.5",
+    "12.4.8.13",
+    "12.4.7.2"
+   ],
+   "question": "A new luxury hotel in Byron Bay is being designed to feature a wave-shaped window that stretches across the main lobby wall. The height $h(x)$ of the top edge of the window above ground level, in metres, is described by the piecewise function\n$$h(x)=\\begin{cases}a\\left(1-(x-1)^2\\right),&0\\le x\\le1\\\\ 2\\cos(x-1)+2,&1<x\\le d\\end{cases}$$\nwhere $a$ and $d$ are constants and $x$ is the horizontal distance from the leftmost point of the window (which is at ground level). The graph of $y=h(x)$ rises from $(0,0)$ to a maximum and falls back to ground level at $x=d$. (Here $a=4$.)\n\nBy first showing that the length of the bottom edge of the window $d$ is $(\\pi+1)$ metres, determine the area of the window.",
+   "answer": "The window reaches ground level at $x=d$: $2\\cos(d-1)+2=0\\Rightarrow\\cos(d-1)=-1\\Rightarrow d-1=\\pi$, so $d=\\pi+1$.\n\nArea $=\\displaystyle\\int_0^14\\left(1-(x-1)^2\\right)dx+\\int_1^{\\pi+1}\\left(2\\cos(x-1)+2\\right)dx$\n\n$$=4\\left[x-\\frac{(x-1)^3}{3}\\right]_0^1+\\Big[2\\sin(x-1)+2x\\Big]_1^{\\pi+1}=4\\left(1-\\tfrac13\\right)+\\left[(0+2\\pi+2)-(0+2)\\right]=\\frac83+2\\pi\\ \\text{m}^2$$",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q31.png"
+   ]
+  },
+  {
+   "ref": "Q31(c)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.3.4.2",
+    "12.3.3.4"
+   ],
+   "question": "A new luxury hotel in Byron Bay is being designed to feature a wave-shaped window that stretches across the main lobby wall. The height $h(x)$ of the top edge of the window above ground level, in metres, is described by the piecewise function\n$$h(x)=\\begin{cases}a\\left(1-(x-1)^2\\right),&0\\le x\\le1\\\\ 2\\cos(x-1)+2,&1<x\\le d\\end{cases}$$\nwhere $a$ and $d$ are constants and $x$ is the horizontal distance from the leftmost point of the window (which is at ground level). The graph of $y=h(x)$ rises from $(0,0)$ to a maximum and falls back to ground level at $x=d$. (Here $a=4$ and $d=\\pi+1$.)\n\nThe top edge of the wall, shown as the line $AB$ in the diagram, is to just touch the window at point $C$. The wall is $1.39$ m higher at point $A$ (above the leftmost point of the window) than at point $B$ (above $x=d$). How high is point $C$ above the ground?",
+   "answer": "The line $AB$ has gradient $m=\\dfrac{-1.39}{\\pi+1}$.\n\nAt the point of contact $C$ the tangent to the window has this gradient. On $1<x\\le d$: $h'(x)=-2\\sin(x-1)$.\n\n$$-2\\sin(x-1)=\\frac{-1.39}{\\pi+1}\\Rightarrow\\sin(x-1)=\\frac{1.39}{2(\\pi+1)}=0.1678\\ldots$$\n\nSo $x-1=0.1686\\ldots$ (the other solution, $x-1=\\pi-0.1686$, lies where the window is concave up, where the line would cut the curve rather than touch it from above), giving $x=1.1686\\ldots$\n\n$$h(1.1686\\ldots)=2\\cos(0.1686\\ldots)+2=3.97\\ldots$$\n\nPoint $C$ is about $3.97$ m above the ground.",
+   "images": [
+    "assets/img/adv-2025-north-sydney-girls/q31c.png"
+   ]
+  }
+ ]
+}
