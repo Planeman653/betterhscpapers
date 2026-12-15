@@ -1,0 +1,922 @@
+{
+ "id": "std2-2023-merewether",
+ "course": "standard2",
+ "school": "Merewether",
+ "year": 2023,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5318",
+  "title": "Merewether 2023 w. sol"
+ },
+ "indexed": "2026-12-16",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q14",
+   "reason": "Flawed question: the network has 14 paths from K to P, which is not one of the options (the school's key of 12 is incorrect)."
+  },
+  {
+   "ref": "Q24(b)",
+   "reason": "Not in 2024 syllabus: upper and lower bounds (limits of accuracy) of a measurement."
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.1.1"
+   ],
+   "question": "What is the value of $\\sqrt{\\dfrac{\\pi^3}{2}}$ correct to 2 decimal places?",
+   "answer": "$\\pi^3=31.006\\ldots$, so $\\dfrac{\\pi^3}{2}=15.503\\ldots$ and $\\sqrt{15.503}=3.937\\ldots\\approx3.94$.",
+   "options": [
+    "2.77",
+    "2.78",
+    "3.93",
+    "3.94"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.1.2"
+   ],
+   "question": "Which of the following measurements is the same as $1.5\\ \\text{km}^2$?",
+   "answer": "$1\\ \\text{km}^2=(1000\\ \\text{m})^2=10^6\\ \\text{m}^2$, so $1.5\\ \\text{km}^2=1.5\\times10^6\\ \\text{m}^2$. (Option A is $2.25\\ \\text{km}^2$; $1\\ \\text{km}^2=10^{10}\\ \\text{cm}^2=10^{12}\\ \\text{mm}^2$.)",
+   "options": [
+    "$1.5\\ \\text{km}\\times1.5\\ \\text{km}$",
+    "$1.5\\times10^{6}\\ \\text{m}^2$",
+    "$1.5\\times10^{9}\\ \\text{cm}^2$",
+    "$1.5\\times10^{11}\\ \\text{mm}^2$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.6"
+   ],
+   "question": "Using two applications of the Trapezoidal rule, find an estimate for the area of the irregular shape shown below. (Each square on the grid is one square unit.)",
+   "answer": "Use the heights at $x=0,2,4$: $2$, $4$ and $3$, with strip width $h=2$.\n\n$$A\\approx\\frac22(2+4)+\\frac22(4+3)=6+7=13$$",
+   "options": [
+    "13.0 square units",
+    "14.0 square units",
+    "15.0 square units",
+    "16.0 square units"
+   ],
+   "correct": "A",
+   "images": [
+    "assets/img/std2-2023-merewether/q3.png"
+   ]
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.1.3"
+   ],
+   "question": "A company pays employees a weekly retainer of \\$200 plus 12% commission on sales over \\$3500. Calculate Charlie's fortnightly pay if his sales are \\$8000 over the past fortnight.",
+   "answer": "Retainer for two weeks: $2\\times200=\\$400$.\n\nCommission: $0.12\\times(8000-3500)=0.12\\times4500=\\$540$.\n\nPay $=400+540=\\$940$.",
+   "options": [
+    "\\$740",
+    "\\$940",
+    "\\$1060",
+    "\\$1360"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.8.7.2",
+    "11.8.6.2"
+   ],
+   "question": "The parallel box plots below are used to compare the time taken to complete a set of tennis (to the nearest minute), by two players over their last 40 games.\n\nWhich is NOT a true statement about the two sets of data?",
+   "answer": "Reading the box plots: Raphael has minimum 19, $Q_1=20$, median 25, $Q_3=29$, maximum 33; Novac has minimum 20, $Q_1=22$, median 26, $Q_3=31$, maximum 33.\n\n- A: both IQRs are $9$ (true).\n- B: $26>25$ (true).\n- C: Raphael's minimum 19 is lower (true).\n- D: the upper quartiles are 29 and 31, so they are different. This is the false statement.",
+   "options": [
+    "They have the same interquartile range.",
+    "Novac has a higher median.",
+    "Raphael had the fastest set.",
+    "They both have the same upper quartile."
+   ],
+   "correct": "D",
+   "images": [
+    "assets/img/std2-2023-merewether/q5.png"
+   ]
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.2.2"
+   ],
+   "question": "After 6 years of use a washing machine has depreciated to the value of \\$8000, using the declining balance method of depreciation. If the annual rate of depreciation was 12.5%, how much was the machine worth when purchased new?",
+   "answer": "$S=V_0(1-r)^n$, so $8000=V_0(0.875)^6$.\n\n$$V_0=\\frac{8000}{0.875^6}=\\$17\\,826$$",
+   "options": [
+    "\\$12\\,000",
+    "\\$17\\,826",
+    "\\$18\\,348",
+    "\\$19\\,235"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.8"
+   ],
+   "question": "On a business trip, Frankie plans to travel 1500 km on highways and 350 km in city traffic. His car has estimated fuel consumption rates of 7.34 L/100 km on highways and 10.46 L/100 km in city traffic.\n\nCalculate the amount of fuel he could expect to use on the trip.",
+   "answer": "Highway: $15\\times7.34=110.1$ L. City: $3.5\\times10.46=36.61$ L.\n\nTotal $=110.1+36.61=146.71\\approx146.7$ L.",
+   "options": [
+    "146.7 L",
+    "164.7 L",
+    "237.8 L",
+    "329.3 L"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.8.5.1",
+    "11.8.6.2"
+   ],
+   "question": "This set of data is arranged in order from smallest to largest.\n\n$$5,\\ 6,\\ 11,\\ x,\\ 13,\\ 18,\\ 25$$\n\nThe range is six less than twice the value of $x$. Which one of the following is true?",
+   "answer": "Range $=25-5=20=2x-6$, so $x=13$.\n\nThe ordered data are $5,6,11,13,13,18,25$. The median (4th value) is 13.\n\nLower half $5,6,11$ has median $Q_1=6$; upper half $13,18,25$ has median $Q_3=18$. IQR $=18-6=12$.",
+   "options": [
+    "The median is 12 and the interquartile range is 7.",
+    "The median is 12 and the interquartile range is 12.",
+    "The median is 13 and the interquartile range is 7.",
+    "The median is 13 and the interquartile range is 12."
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.4",
+    "12.8.1.2"
+   ],
+   "question": "Which of the following graphs has the largest positive correlation coefficient value?",
+   "answer": "Positive correlation needs the points to rise left to right (C or D). C has the points much closer to a straight line than D, so it has the strongest positive correlation (closest to $+1$). A has zero correlation and B is negative.",
+   "options": [
+    "Graph A (horizontal line of points)",
+    "Graph B (points falling steeply in a line)",
+    "Graph C (points rising in a fairly tight line)",
+    "Graph D (points rising with a wide scatter)"
+   ],
+   "correct": "C",
+   "images": [
+    "assets/img/std2-2023-merewether/q9.png"
+   ]
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.2",
+    "11.2.1.3"
+   ],
+   "question": "When two lines $L_1$ and $L_2$ are graphed, the simultaneous solution to the equations is shown on the graph below.\n\nWhich pair of equations could identify the two lines?",
+   "answer": "The lines must cross at $(2,3)$, with one line of positive gradient and one of negative gradient, both steep.\n\nOption A: $y=2x-1$ gives $2(2)-1=3$ and $y=-2x+7$ gives $-2(2)+7=3$, so both pass through $(2,3)$ and the gradients are $+2$ and $-2$. The other options do not pass through $(2,3)$ with these gradients.",
+   "options": [
+    "$y=2x-1$ and $y=-2x+7$",
+    "$y=-2x-5$ and $y=x-1$",
+    "$y=x-2$ and $y=-4x-9$",
+    "$y=3$ and $y=2x+7$"
+   ],
+   "correct": "A",
+   "images": [
+    "assets/img/std2-2023-merewether/q10.png"
+   ]
+  },
+  {
+   "ref": "Q11",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.2.4"
+   ],
+   "question": "Sophia is planning to take a holiday 6 months from now, and there are four options that she is considering.\n\n| Holiday | Estimated Cost |\n|---|---|\n| Kakadu Adventure | \\$3000 |\n| NZ Ski Trip | \\$6000 |\n| European Summer | \\$9000 |\n| Everest Base Camp | \\$12\\,000 |\n\nShe earns \\$75\\,000 per annum after tax and other deductions. With her weekly spending at \\$900 per week and bills costing her \\$1300 per month, she is able to save the rest for her holiday. What is the most expensive holiday she can afford?",
+   "answer": "Over 6 months (26 weeks):\n\n- Income: $75\\,000\\div2=\\$37\\,500$.\n- Spending: $26\\times900=\\$23\\,400$.\n- Bills: $6\\times1300=\\$7800$.\n\nSavings $=37\\,500-23\\,400-7800=\\$6300$, which covers the NZ Ski Trip (\\$6000) but not the European Summer.",
+   "options": [
+    "Kakadu Adventure",
+    "NZ Ski Trip",
+    "European Summer",
+    "Everest Base Camp"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q12",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.2.3"
+   ],
+   "question": "The approval rating of a politician falls dramatically after an election. The rate of decrease can be modelled by the equation $R=a\\times b^{-t}$, where $R$ is the percentage approval rating, $t$ is the time in months since the election and $a$ and $b$ are positive constants.\n\nThe graph below shows the relationship.\n\nWhich equation could be used to model the graph shown?",
+   "answer": "At $t=0$ the graph starts at $R=48$, so $a=48$. At $t=1$, $R=24$ and at $t=2$, $R=12$: the rating halves each month, so $b=2$.\n\n$$R=48\\times2^{-t}$$",
+   "options": [
+    "$R=2\\times48^{-t}$",
+    "$R=24\\times2^{-t}$",
+    "$R=48\\times2^{-t}$",
+    "$R=48\\times4^{-t}$"
+   ],
+   "correct": "C",
+   "images": [
+    "assets/img/std2-2023-merewether/q12.png"
+   ]
+  },
+  {
+   "ref": "Q13",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.10.1.1",
+    "12.10.2.1"
+   ],
+   "question": "The following image depicts the normal distribution charts for two different groups.\n\nWhich of the following statements would best describe the data?",
+   "answer": "The two curves have the same shape and height (same spread, so the same standard deviation) but are centred at different values (0 and 2), so the means differ.",
+   "options": [
+    "Both groups had the same mean but a different standard deviation.",
+    "Both groups had the same mean and same standard deviation.",
+    "Both groups had different means but the same standard deviation.",
+    "Both groups had different means and a different standard deviation."
+   ],
+   "correct": "C",
+   "images": [
+    "assets/img/std2-2023-merewether/q13.png"
+   ]
+  },
+  {
+   "ref": "Q15",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.10.3.1",
+    "12.10.2.5"
+   ],
+   "question": "The speeds (in km/h) which are recorded on a radar device approaching a section of roadwork are normally distributed, with a mean of 58 and a standard deviation of 4.\n\nThe speed limit for the section is 60 km/h and 2400 vehicles passed the radar in one day.\n\nHow many vehicles were travelling at 2 km/h above the speed limit or more?",
+   "answer": "$2$ km/h above the limit is $62$ km/h, so $z=\\dfrac{62-58}{4}=1$.\n\nBy the empirical rule, $68\\%$ lie within $z=\\pm1$, so $\\dfrac{100-68}{2}=16\\%$ have $z\\ge1$.\n\n$0.16\\times2400=384$ vehicles.",
+   "options": [
+    "60 vehicles",
+    "384 vehicles",
+    "768 vehicles",
+    "1632 vehicles"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q16",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.9"
+   ],
+   "question": "A formula relating $A$ and $t$ is: $A=\\dfrac{24}{\\sqrt{t+1}}$.\n\nRewrite the formula with $t$ as the subject.",
+   "answer": "$$\\sqrt{t+1}=\\frac{24}{A}$$\n$$t+1=\\left(\\frac{24}{A}\\right)^2$$\n$$t=\\left(\\frac{24}{A}\\right)^2-1$$"
+  },
+  {
+   "ref": "Q17(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.8.4.7",
+    "11.8.5.1"
+   ],
+   "question": "Two teams entered a 3-point shooting contest. The points were recorded for each participant and the results are displayed in the back-to-back stem-and-leaf plot below:\n\n| Team A (leaves) | Stem | Team B (leaves) |\n|---:|:---:|:---|\n| 8 6 5 | 0 | 6 |\n| 6 5 5 4 | 1 | 3 7 9 9 |\n| 9 7 2 0 | 2 | 3 5 5 8 |\n| 3 1 | 3 | 4 6 7 |\n\nWhat was the difference between the two teams' median scores?",
+   "answer": "Team A has 13 scores; the median is the 7th: $16$.\n\nTeam B has 12 scores; the median is the mean of the 6th and 7th, $23$ and $25$: $24$.\n\nDifference $=24-16=8$."
+  },
+  {
+   "ref": "Q17(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.8.5.4",
+    "11.8.5.5"
+   ],
+   "question": "Two teams entered a 3-point shooting contest. The points were recorded for each participant and the results are displayed in the back-to-back stem-and-leaf plot below:\n\n| Team A (leaves) | Stem | Team B (leaves) |\n|---:|:---:|:---|\n| 8 6 5 | 0 | 6 |\n| 6 5 5 4 | 1 | 3 7 9 9 |\n| 9 7 2 0 | 2 | 3 5 5 8 |\n| 3 1 | 3 | 4 6 7 |\n\nTeam B has a standard deviation of 9.00. Calculate the standard deviation for Team A and explain what this means in terms of statistical comparison.",
+   "answer": "Team A scores: $5,6,8,14,15,15,16,20,22,27,29,31,33$.\n\nUsing the calculator's population standard deviation ($\\sigma_x$, as for Team B's 9.00): $\\sigma\\approx9.04$.\n\nThe two standard deviations are almost identical (9.04 against 9.00), so the scores of the two teams are spread out by about the same amount; Team A is marginally less consistent. The teams differ in their centres (medians 16 and 24), not in their spread."
+  },
+  {
+   "ref": "Q18(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.4"
+   ],
+   "question": "A graduate has a starting gross salary of \\$75\\,000 per annum. The person is offered a 2.5% annual increase as part of their employment contract. Calculate the gross salary the person will receive at the end of their 5th year of employment.",
+   "answer": "Taking five annual increases:\n\n$$75\\,000(1.025)^5=\\$84\\,855.62$$\n\n(The school's solution applies the increase five times.)"
+  },
+  {
+   "ref": "Q18(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.1.1"
+   ],
+   "question": "A graduate has a starting gross salary of \\$75\\,000 and, after 5 years of 2.5% annual increases, a salary of \\$84\\,855.62. What is the percentage increase overall from the starting gross salary to the salary in 5 years' time, to one decimal place?",
+   "answer": "$$\\frac{84\\,855.62-75\\,000}{75\\,000}\\times100=13.1\\%$$"
+  },
+  {
+   "ref": "Q19(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.9.1.6"
+   ],
+   "question": "A bag contains 3 red, 4 blue and 3 green marbles. Two marbles are selected from the bag without replacement.\n\nComplete the probability tree for the second stage branches.",
+   "answer": "After a red first: $R=\\frac29$, $B=\\frac49$, $G=\\frac39=\\frac13$.\n\nAfter a blue first: $R=\\frac39=\\frac13$, $B=\\frac39=\\frac13$, $G=\\frac39=\\frac13$.\n\nAfter a green first: $R=\\frac39=\\frac13$, $B=\\frac49$, $G=\\frac29$.",
+   "images": [
+    "assets/img/std2-2023-merewether/q19.png"
+   ]
+  },
+  {
+   "ref": "Q19(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.9.1.6",
+    "12.9.1.7"
+   ],
+   "question": "A bag contains 3 red, 4 blue and 3 green marbles. Two marbles are selected from the bag without replacement.\n\nCalculate the probability of selecting marbles of the same colour.",
+   "answer": "$$P(RR)+P(BB)+P(GG)=\\frac3{10}\\times\\frac29+\\frac4{10}\\times\\frac39+\\frac3{10}\\times\\frac29=\\frac{6+12+6}{90}=\\frac{24}{90}=\\frac4{15}\\approx26.7\\%$$",
+   "images": [
+    "assets/img/std2-2023-merewether/q19.png"
+   ]
+  },
+  {
+   "ref": "Q20(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.10.2.3"
+   ],
+   "question": "The table below shows the percentage of scores which lie between $z=0$ and $z=a$, where $a$ is a positive value, for a normal distribution. The table can also be used for scores to the left of $z=0$, as the distribution is symmetrical.\n\n| $z$-score | 0 | 0.1 | 0.2 | 0.3 | 0.4 | 0.5 | 0.6 | 0.7 | 0.8 | 0.9 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| % | 0.00 | 3.98 | 7.93 | 11.79 | 15.54 | 19.15 | 22.57 | 25.80 | 28.81 | 31.59 |\n\nA particular normal distribution has a mean of 30 and a standard deviation of 5. Convert a score of 33.5 from this distribution to a $z$-score.",
+   "answer": "$$z=\\frac{33.5-30}{5}=0.7$$"
+  },
+  {
+   "ref": "Q20(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.10.3.3",
+    "12.10.3.1"
+   ],
+   "question": "The table below shows the percentage of scores which lie between $z=0$ and $z=a$, where $a$ is a positive value, for a normal distribution. The table can also be used for scores to the left of $z=0$, as the distribution is symmetrical.\n\n| $z$-score | 0 | 0.1 | 0.2 | 0.3 | 0.4 | 0.5 | 0.6 | 0.7 | 0.8 | 0.9 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| % | 0.00 | 3.98 | 7.93 | 11.79 | 15.54 | 19.15 | 22.57 | 25.80 | 28.81 | 31.59 |\n\nA particular normal distribution has a mean of 30 and a standard deviation of 5. Calculate the percentage of scores in the distribution that will lie between 28 and 33.5.",
+   "answer": "$z(28)=\\dfrac{28-30}{5}=-0.4$ and $z(33.5)=0.7$.\n\nBy symmetry, the percentage from $z=-0.4$ to $0$ is the same as from $0$ to $0.4$: $15.54\\%$. From $0$ to $0.7$: $25.80\\%$.\n\nTotal $=15.54+25.80=41.34\\%$."
+  },
+  {
+   "ref": "Q21(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.5",
+    "12.4.1.8"
+   ],
+   "question": "A helicopter leaves Underwood ($U$) and flies 70 km on a bearing of $055^\\circ$ to Vanna Beach ($V$). It then flies 82 km on a bearing of $150^\\circ$ to Weston ($W$). The diagram below illustrates the journey.\n\nIt plans to fly directly back to Underwood. Calculate the distance, to the nearest km, that it will fly.",
+   "answer": "The bearing from $V$ back to $U$ is $055^\\circ+180^\\circ=235^\\circ$, so $\\angle UVW=235^\\circ-150^\\circ=85^\\circ$.\n\nCosine rule: $$UW^2=70^2+82^2-2(70)(82)\\cos85^\\circ=10\\,624\\ldots$$ $$UW\\approx103\\text{ km}$$",
+   "images": [
+    "assets/img/std2-2023-merewether/q21.png"
+   ]
+  },
+  {
+   "ref": "Q21(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.4",
+    "12.4.1.8"
+   ],
+   "question": "A helicopter leaves Underwood ($U$) and flies 70 km on a bearing of $055^\\circ$ to Vanna Beach ($V$). It then flies 82 km on a bearing of $150^\\circ$ to Weston ($W$). The diagram below illustrates the journey. The distance $UW$ is $103$ km and $\\angle UVW=85^\\circ$.\n\nDetermine the bearing, to the nearest degree, on which it should fly from Weston to return to Underwood.",
+   "answer": "Let $\\theta=\\angle UWV$. Sine rule: $\\sin\\theta=\\dfrac{70\\sin85^\\circ}{103}=0.677\\ldots$, so $\\theta\\approx42.6^\\circ$ ($42^\\circ36'$).\n\nThe bearing of $V$ from $W$ is $150^\\circ+180^\\circ=330^\\circ$, which is $30^\\circ$ west of north. $U$ lies a further $\\theta$ to the west of this direction, so the bearing is $360^\\circ-(30^\\circ+42.6^\\circ)=287.4^\\circ$.\n\nBearing $\\approx287^\\circ$.",
+   "images": [
+    "assets/img/std2-2023-merewether/q21.png"
+   ]
+  },
+  {
+   "ref": "Q22(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.4",
+    "11.5.2.5",
+    "11.5.1.3"
+   ],
+   "question": "A cannon ball is made out of steel and has a diameter of 17 cm.\n\nFind the volume of the sphere in cubic metres.",
+   "answer": "$r=8.5\\text{ cm}=0.085$ m.\n\n$$V=\\frac43\\pi(0.085)^3=0.002572\\ldots\\approx0.00257\\text{ m}^3$$"
+  },
+  {
+   "ref": "Q22(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.1.6"
+   ],
+   "question": "A cannon ball is made out of steel and has a diameter of 17 cm. The volume of the sphere is $0.002572\\ldots\\ \\text{m}^3$.\n\nIt is known that the mass of the steel used is $7.85$ tonnes/m$^3$. Find the mass of the ball to the nearest gram.",
+   "answer": "$7.85$ tonnes $=7.85\\times10^6$ g, so the mass is\n\n$$0.0025724\\ldots\\times7.85\\times10^6=20\\,194\\text{ g}$$\n\n(Answers within about 2 g of this were accepted, depending on rounding.)"
+  },
+  {
+   "ref": "Q23(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.2.2",
+    "11.7.2.3"
+   ],
+   "question": "Cables are to connect the 10 junction points ($A$–$J$) in a warehouse, shown in the diagram, where the distances between the junctions are in metres.\n\nDraw a minimum spanning tree and determine the length of cable required to join all the junction points in the most efficient manner.",
+   "answer": "Kruskal's algorithm (shortest edges first, avoiding cycles): $CD=8$, $IH=12$, $DE=14$, $HG=14$, $BC=15$, $AJ=16$, $CI=16$, $GF=16$ (the other 16 m edge, $DH$, would form a cycle), $AB=21$.\n\nThat is 9 edges for 10 junctions:\n\n$$8+12+14+14+15+16+16+16+21=132\\text{ m}$$\n\nThe tree shown is one valid answer (using $DH$ instead of $CI$ gives another tree of the same length).",
+   "images": [
+    "assets/img/std2-2023-merewether/q23.png"
+   ],
+   "answer_images": [
+    "assets/img/std2-2023-merewether/q23-ans.png"
+   ]
+  },
+  {
+   "ref": "Q23(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.1"
+   ],
+   "question": "Cables are to connect the 10 junction points ($A$–$J$) in a warehouse, shown in the diagram, where the distances between the junctions are in metres. A further 5 junction points are added to a new design layout for the warehouse.\n\nState the number of edges that would form a spanning tree on this new network diagram.",
+   "answer": "The new network has $10+5=15$ vertices. A spanning tree has one fewer edge than vertices, so it has $15-1=14$ edges.\n\n(The school's solution was written as $9+5=14$, which reaches the same number.)",
+   "images": [
+    "assets/img/std2-2023-merewether/q23.png"
+   ]
+  },
+  {
+   "ref": "Q24(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.4",
+    "11.5.1.2"
+   ],
+   "question": "A cube is measured to have a side length of 18 cm, using a ruler that has markings every 10 mm.\n\nThe cube is to be painted on the outside surface everywhere, except for the bottom face. Given that 1 L of paint will cover $12\\ \\text{m}^2$, how many cubes can be painted in this way with 5 L of paint?",
+   "answer": "Five faces are painted: $5\\times0.18^2=0.162\\ \\text{m}^2$ per cube.\n\n5 L covers $5\\times12=60\\ \\text{m}^2$.\n\n$$\\frac{60}{0.162}=370.4\\ldots$$\n\nSo $370$ cubes can be painted."
+  },
+  {
+   "ref": "Q25",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.6.2.5",
+    "11.6.2.6"
+   ],
+   "question": "Sam is currently living in Sydney and wants to stream the Wallabies Rugby World Cup game which is being played in France on Saturday the 9th September at 18:00.\n\nFrance is located at UTC +1 and Sydney is UTC +10. France is subject to daylight savings time, but Sydney is not.\n\nAt what time and date in Sydney should Sam begin streaming the match?",
+   "answer": "France is on daylight saving in September, so it is on UTC $+2$.\n\nSydney is $10-2=8$ hours ahead of France.\n\n$18{:}00+8\\text{ h}=02{:}00$ on **Sunday 10th September**."
+  },
+  {
+   "ref": "Q26(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.3.1",
+    "11.1.1.10"
+   ],
+   "question": "Blair plans to build a fence against an existing wall to enclose a new area for her vegetable garden, as seen in the diagram below, using the 20 metres of wire fencing she has already purchased. The two sides perpendicular to the wall have length $x$ and the side parallel to the wall has length $y$.\n\nWrite $y$ in terms of $x$. Hence show that the area can be expressed as $A=20x-2x^2$.",
+   "answer": "The fence has two sides of length $x$ and one of length $y$: $2x+y=20$, so $y=20-2x$.\n\n$$A=xy=x(20-2x)=20x-2x^2$$",
+   "images": [
+    "assets/img/std2-2023-merewether/q26a.png"
+   ]
+  },
+  {
+   "ref": "Q26(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.3.6"
+   ],
+   "question": "Blair plans to build a fence against an existing wall to enclose a new area for her vegetable garden, as seen in the diagram below, using the 20 metres of wire fencing she has already purchased. The two sides perpendicular to the wall have length $x$ and the side parallel to the wall has length $y$. The graph of $A=20x-2x^2$ is shown below.\n\nUse the graph to determine the value(s) of $x$ that would give the enclosure an area of $32\\ \\text{m}^2$ and give the dimensions of the enclosure in each case.",
+   "answer": "Read across from $A=32$ to the curve: it meets the curve at $x=2$ and $x=8$.\n\n- $x=2$: $y=20-2(2)=16$, so the enclosure is 2 m by 16 m.\n- $x=8$: $y=20-2(8)=4$, so the enclosure is 8 m by 4 m.",
+   "images": [
+    "assets/img/std2-2023-merewether/q26b.png"
+   ],
+   "answer_images": [
+    "assets/img/std2-2023-merewether/q26-ans.png"
+   ]
+  },
+  {
+   "ref": "Q26(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.3.5",
+    "12.1.3.7"
+   ],
+   "question": "Blair plans to build a fence against an existing wall to enclose a new area for her vegetable garden, as seen in the diagram below, using the 20 metres of wire fencing she has already purchased. The two sides perpendicular to the wall have length $x$ and the side parallel to the wall has length $y$. The graph of $A=20x-2x^2$ is a parabola with maximum point at $x=5$, $A=50$.\n\nDetermine the dimensions that will achieve the maximum possible area for the garden bed.",
+   "answer": "The maximum is at the vertex, $x=5$ (halfway between the $x$-intercepts $0$ and $10$).\n\n$y=20-2(5)=10$.\n\nThe dimensions are $x=5$ m by $y=10$ m (area $50\\ \\text{m}^2$).",
+   "images": [
+    "assets/img/std2-2023-merewether/q26b.png"
+   ]
+  },
+  {
+   "ref": "Q27(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.1.4",
+    "12.2.1.6"
+   ],
+   "question": "Marnus wishes to invest \\$4000 over a period of 5 years. He has researched investment accounts and needs to make a decision between the two final choices.\n\n- ACA bank pays compound interest of 4.9% p.a. compounded annually.\n- BMG bank pays compound interest of 4.7% p.a. compounded monthly.\n\nHow much extra will he earn over the 5 years by choosing the better option?",
+   "answer": "ACA: $4000(1.049)^5=\\$5080.86$.\n\nBMG: $4000\\left(1+\\dfrac{0.047}{12}\\right)^{60}=\\$5057.31$.\n\nACA is better, by $5080.86-5057.31=\\$23.55$."
+  },
+  {
+   "ref": "Q27(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.1.4"
+   ],
+   "question": "Marnus wishes to invest \\$4000 over a period of 5 years.\n\nFind the interest rate percentage, correct to 3 decimal places, that will see Marnus's investment grow to \\$6000 over the 5 years if compounding annually.",
+   "answer": "$$6000=4000(1+r)^5\\Rightarrow(1+r)^5=\\frac64=1.5$$\n$$1+r=\\sqrt[5]{1.5}=1.08447\\ldots$$\n$$r=8.447\\%\\text{ p.a.}$$"
+  },
+  {
+   "ref": "Q28(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.8.2.4"
+   ],
+   "question": "The tail lengths (cm) and weights (kg) of 10 animals of the same species are measured and recorded in the scatterplot below.\n\nDescribe the strength and correlation of the two variables.",
+   "answer": "The points rise from left to right and lie close to a line: a **strong positive** correlation.",
+   "images": [
+    "assets/img/std2-2023-merewether/q28.png"
+   ]
+  },
+  {
+   "ref": "Q28(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.2",
+    "12.8.2.9"
+   ],
+   "question": "The tail lengths (cm) and weights (kg) of 10 animals of the same species are measured and recorded in the scatterplot below.\n\nUsing the graph provided, apply a line of best fit and use the line to state the tail length of an animal weighing 5 kg.",
+   "answer": "Draw a line of best fit through the middle of the points. Reading across from a weight of 5 kg to the line and then down to the axis gives a tail length of about $64.5$ cm (answers within about $\\pm0.5$ cm are accepted, depending on the line drawn).",
+   "images": [
+    "assets/img/std2-2023-merewether/q28.png"
+   ],
+   "answer_images": [
+    "assets/img/std2-2023-merewether/q28-ans.png"
+   ]
+  },
+  {
+   "ref": "Q28(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.8.2.9",
+    "11.2.1.7"
+   ],
+   "question": "The tail lengths (cm) and weights (kg) of 10 animals of the same species are measured and recorded in the scatterplot below. The data have tail lengths from 61 cm to 71 cm.\n\nExplain why this model could not be used to predict the weights of animals whose tail length is 40 cm.",
+   "answer": "A tail length of 40 cm is far outside the range of the data (about 61–71 cm), so predicting from it is **extrapolation**, which is unreliable. Extending the line to 40 cm would also give a negative weight, which is impossible.",
+   "images": [
+    "assets/img/std2-2023-merewether/q28.png"
+   ]
+  },
+  {
+   "ref": "Q29",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.5",
+    "12.1.1.6"
+   ],
+   "question": "Wriggle Jiggle Ltd are a company that produce fidget spinners.\n\nThe cost (\\$$C$) of producing $n$ fidget spinners is given by the equation $C=4n+2000$.\n\nThe fidget spinners are then sold to retailers at \\$8 each.\n\nDraw lines representing the cost equation ($C$) and revenue equation ($R$) on the axes below and use the graph to find the break-even point.",
+   "answer": "Revenue: $R=8n$. Plot two points on each line, for example $C$: $(0,2000)$ and $(1000,6000)$; $R$: $(0,0)$ and $(1000,8000)$.\n\nThe lines cross where $8n=4n+2000$, i.e. $n=500$, at \\$4000.\n\nBreak-even point: **500 units** (cost = revenue = \\$4000).",
+   "images": [
+    "assets/img/std2-2023-merewether/q29.png"
+   ],
+   "answer_images": [
+    "assets/img/std2-2023-merewether/q29-ans.png"
+   ]
+  },
+  {
+   "ref": "Q30(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.1.4"
+   ],
+   "question": "The table below gives the future value of an annuity of \\$1 per period for various periods and interest rates.\n\n| Number of periods | 0.25% | 0.30% | 0.35% | 0.40% | 0.45% | 0.50% | 0.55% | 0.60% |\n|---|---|---|---|---|---|---|---|---|\n| 53 | 56.5961 | 57.3530 | 58.1230 | 58.9063 | 59.7033 | 60.5141 | 61.3391 | 62.1785 |\n| 54 | 57.7376 | 58.5250 | 59.3264 | 60.1419 | 60.9719 | 61.8167 | 62.6765 | 63.5516 |\n| 55 | 58.8819 | 59.7006 | 60.5340 | 61.3825 | 62.2463 | 63.1258 | 64.0212 | 64.9329 |\n| 56 | 60.0291 | 60.8797 | 61.7459 | 62.6280 | 63.5264 | 64.4414 | 65.3733 | 66.3225 |\n| 57 | 61.1792 | 62.0624 | 62.9620 | 63.8786 | 64.8123 | 65.7636 | 66.7329 | 67.7204 |\n| 58 | 62.3322 | 63.2485 | 64.1824 | 65.1341 | 66.1040 | 67.0924 | 68.0999 | 69.1267 |\n| 59 | 63.4880 | 64.4383 | 65.4070 | 66.3946 | 67.4014 | 68.4279 | 69.4744 | 70.5415 |\n| 60 | 64.6467 | 65.6316 | 66.6359 | 67.6602 | 68.7047 | 69.7700 | 70.8565 | 71.9647 |\n| 61 | 65.8083 | 66.8285 | 67.8692 | 68.9308 | 70.0139 | 71.1189 | 72.2463 | 73.3965 |\n| 62 | 66.9729 | 68.0290 | 69.1067 | 70.2065 | 71.3290 | 72.4745 | 73.6436 | 74.8369 |\n| 63 | 68.1403 | 69.2331 | 70.3486 | 71.4874 | 72.6499 | 73.8368 | 75.0487 | 76.2859 |\n| 64 | 69.3106 | 70.4408 | 71.5948 | 72.7733 | 73.9769 | 75.2060 | 76.4614 | 77.7436 |\n| 65 | 70.4839 | 71.6521 | 72.8454 | 74.0644 | 75.3098 | 76.5821 | 77.8820 | 79.2101 |\n| 66 | 71.6601 | 72.8670 | 74.1004 | 75.3607 | 76.6487 | 77.9650 | 79.3103 | 80.6854 |\n\nTerry invests \\$350 into an annuity which pays 3% p.a. compounded monthly. What will be the value of the annuity after 5 years?",
+   "answer": "Monthly rate $=\\dfrac{3\\%}{12}=0.25\\%$; periods $=5\\times12=60$.\n\nTable factor (0.25%, 60 periods) $=64.6467$.\n\n$$FV=350\\times64.6467=\\$22\\,626.35$$"
+  },
+  {
+   "ref": "Q30(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.1.5"
+   ],
+   "question": "The table below gives the future value of an annuity of \\$1 per period for various periods and interest rates.\n\n| Number of periods | 0.25% | 0.30% | 0.35% | 0.40% | 0.45% | 0.50% | 0.55% | 0.60% |\n|---|---|---|---|---|---|---|---|---|\n| 53 | 56.5961 | 57.3530 | 58.1230 | 58.9063 | 59.7033 | 60.5141 | 61.3391 | 62.1785 |\n| 54 | 57.7376 | 58.5250 | 59.3264 | 60.1419 | 60.9719 | 61.8167 | 62.6765 | 63.5516 |\n| 55 | 58.8819 | 59.7006 | 60.5340 | 61.3825 | 62.2463 | 63.1258 | 64.0212 | 64.9329 |\n| 56 | 60.0291 | 60.8797 | 61.7459 | 62.6280 | 63.5264 | 64.4414 | 65.3733 | 66.3225 |\n| 57 | 61.1792 | 62.0624 | 62.9620 | 63.8786 | 64.8123 | 65.7636 | 66.7329 | 67.7204 |\n| 58 | 62.3322 | 63.2485 | 64.1824 | 65.1341 | 66.1040 | 67.0924 | 68.0999 | 69.1267 |\n| 59 | 63.4880 | 64.4383 | 65.4070 | 66.3946 | 67.4014 | 68.4279 | 69.4744 | 70.5415 |\n| 60 | 64.6467 | 65.6316 | 66.6359 | 67.6602 | 68.7047 | 69.7700 | 70.8565 | 71.9647 |\n| 61 | 65.8083 | 66.8285 | 67.8692 | 68.9308 | 70.0139 | 71.1189 | 72.2463 | 73.3965 |\n| 62 | 66.9729 | 68.0290 | 69.1067 | 70.2065 | 71.3290 | 72.4745 | 73.6436 | 74.8369 |\n| 63 | 68.1403 | 69.2331 | 70.3486 | 71.4874 | 72.6499 | 73.8368 | 75.0487 | 76.2859 |\n| 64 | 69.3106 | 70.4408 | 71.5948 | 72.7733 | 73.9769 | 75.2060 | 76.4614 | 77.7436 |\n| 65 | 70.4839 | 71.6521 | 72.8454 | 74.0644 | 75.3098 | 76.5821 | 77.8820 | 79.2101 |\n| 66 | 71.6601 | 72.8670 | 74.1004 | 75.3607 | 76.6487 | 77.9650 | 79.3103 | 80.6854 |\n\nTerry's annuity is worth \\$22\\,626.35 after 5 years. Pam has been offered an attractive interest rate of 6% p.a. If she wants to achieve the same total amount as Terry after the same time, what amount should she invest per month?",
+   "answer": "Taking Pam's rate as $\\dfrac{6\\%}{12}=0.5\\%$ per month (monthly contributions, 60 periods), the table factor is $69.7700$.\n\n$$\\text{contribution}=\\frac{22\\,626.35}{69.77}=\\$324.30$$\n\n(The question says \"compounding annually\" but monthly contributions, and the school's solution, use the 0.5% per month factor.)"
+  },
+  {
+   "ref": "Q31(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.2.3"
+   ],
+   "question": "The number ($N$) of non-native plants growing on an island is modelled by the equation $N=2015(1.025)^t$, where $t$ is the number of years since 2015 when the plants were first observed.\n\nWhat is the annual percentage rate of increase in the number of non-native plants using this model?",
+   "answer": "The growth factor is $1.025$, so the rate of increase is $2.5\\%$ per year."
+  },
+  {
+   "ref": "Q31(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.2.3"
+   ],
+   "question": "The number ($N$) of non-native plants growing on an island is modelled by the equation $N=2015(1.025)^t$, where $t$ is the number of years since 2015 when the plants were first observed.\n\nAssuming the rate of increase remains the same as it is currently, in what year will the number of plants exceed 4000?",
+   "answer": "Solve $2015(1.025)^t>4000$ (e.g. by trial or on a graphing calculator).\n\n$t=27$: $N=3925$; $t=28$: $N=4023$.\n\nSo $t=28$, and the year is $2015+28=2043$."
+  },
+  {
+   "ref": "Q32",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.4.4",
+    "12.1.4.5"
+   ],
+   "question": "When a constant force is applied to an object, the acceleration of the object varies inversely with its mass. When a certain constant force acts upon an object with mass 6 kg, the acceleration of the object is 11 m/s$^2$. When the same force acts upon another object, its acceleration is 2 m/s$^2$. What is the mass (kg) of the object?",
+   "answer": "Inverse variation: $A=\\dfrac km$.\n\n$11=\\dfrac k6\\Rightarrow k=66$.\n\n$2=\\dfrac{66}{m}\\Rightarrow m=33$ kg."
+  },
+  {
+   "ref": "Q33(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.3.3",
+    "12.2.3.2"
+   ],
+   "question": "Jelena borrows \\$24\\,000 through a reducing balance loan. Interest is calculated monthly (with each month considered as $\\frac1{12}$ of a year). Repayments of \\$800.00 are deducted each month after the interest is added.\n\nJelena uses the spreadsheet below to show the progress of the loan.\n\n| | A | B | C | D | E |\n|---|---|---|---|---|---|\n| 1 | $N$ | $P$ | $I$ | $P+I$ | $P+I-R$ |\n| 2 | 1 | \\$24,000.00 | \\$160.00 | \\$24,160.00 | \\$23,360.00 |\n| 3 | 2 | \\$23,360.00 | \\$155.73 | \\$23,515.73 | \\$22,715.73 |\n| 4 | 3 | \\$22,715.73 | \\$151.44 | \\$22,867.17 | \\$22,067.17 |\n| 5 | 4 | \\$22,067.17 | \\$147.11 | \\$22,214.29 | \\$21,414.29 |\n| 6 | 5 | | | | $X$ |\n\nWhat is the annual percentage interest rate?",
+   "answer": "In the first month the interest is \\$160 on \\$24\\,000.\n\nMonthly rate $=\\dfrac{160}{24\\,000}=0.00667=\\dfrac{2}{3}\\%$, so the annual rate is $0.00667\\times12=0.08=8\\%$ p.a."
+  },
+  {
+   "ref": "Q33(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.3.3",
+    "12.2.3.2"
+   ],
+   "question": "Jelena borrows \\$24\\,000 through a reducing balance loan. Interest is calculated monthly (with each month considered as $\\frac1{12}$ of a year). Repayments of \\$800.00 are deducted each month after the interest is added.\n\nJelena uses the spreadsheet below to show the progress of the loan.\n\n| | A | B | C | D | E |\n|---|---|---|---|---|---|\n| 1 | $N$ | $P$ | $I$ | $P+I$ | $P+I-R$ |\n| 2 | 1 | \\$24,000.00 | \\$160.00 | \\$24,160.00 | \\$23,360.00 |\n| 3 | 2 | \\$23,360.00 | \\$155.73 | \\$23,515.73 | \\$22,715.73 |\n| 4 | 3 | \\$22,715.73 | \\$151.44 | \\$22,867.17 | \\$22,067.17 |\n| 5 | 4 | \\$22,067.17 | \\$147.11 | \\$22,214.29 | \\$21,414.29 |\n| 6 | 5 | | | | $X$ |\n\nThe annual interest rate is 8%. Complete the next row to find the amount $X$, which would appear in cell E6.",
+   "answer": "Row 6: $P=\\$21\\,414.29$.\n\n$I=21\\,414.29\\times\\dfrac{0.08}{12}=\\$142.76$.\n\n$P+I=\\$21\\,557.05$.\n\n$X=21\\,557.05-800=\\$20\\,757.05$."
+  },
+  {
+   "ref": "Q34(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.1.3",
+    "12.7.1.6"
+   ],
+   "question": "The network diagram shows the activities to be completed to finish a project and the time (minutes) needed for each activity.\n\nComplete forward and backward scans on the diagram above and state the minimum time needed to complete the project.",
+   "answer": "The completed scans are shown in the diagram (each circle: EST on the left, LST on the right).\n\nThe finish circle shows 23, so the minimum time to complete the project is **23 minutes**.",
+   "images": [
+    "assets/img/std2-2023-merewether/q34.png"
+   ],
+   "answer_images": [
+    "assets/img/std2-2023-merewether/q34-ans.png"
+   ]
+  },
+  {
+   "ref": "Q34(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.5"
+   ],
+   "question": "The network diagram shows the activities to be completed to finish a project and the time (minutes) needed for each activity.\n\nState the critical path for this project.",
+   "answer": "The critical path joins the activities whose EST and LST are equal at both ends: $A-D-J-L$ ($3+7+3+10=23$ minutes).",
+   "images": [
+    "assets/img/std2-2023-merewether/q34.png"
+   ]
+  },
+  {
+   "ref": "Q34(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.1.4"
+   ],
+   "question": "The network diagram shows the activities to be completed to finish a project and the time (minutes) needed for each activity.\n\nWhat is the float time of activity $I$?",
+   "answer": "Activity $I$ runs from the circle with EST 9, LST 11 to the circle with 13, 13.\n\nFloat $=13-9-2=2$ minutes.",
+   "images": [
+    "assets/img/std2-2023-merewether/q34.png"
+   ]
+  },
+  {
+   "ref": "Q35(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.1.1"
+   ],
+   "question": "The size (in degrees, $d$) of each interior angle of a polygon with $n$ sides is given by the formula $d=\\dfrac{90(2n-4)}{n}$.\n\nUse this formula to show that the size of each interior angle of a regular hexagon is $120^\\circ$.",
+   "answer": "For a hexagon $n=6$:\n\n$$d=\\frac{90(2\\times6-4)}{6}=\\frac{90\\times8}{6}=120^\\circ$$"
+  },
+  {
+   "ref": "Q35(b)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.5",
+    "12.4.1.7",
+    "11.5.2.1"
+   ],
+   "question": "A regular hexagon of side length 7.5 cm is shown below. Each interior angle is $120^\\circ$.\n\nThe hexagon has been divided into two triangles $AEF$ and $BCD$ and a rectangle $ABDE$ as shown.\n\nShow that the area of the hexagon is approximately $146\\ \\text{cm}^2$.",
+   "answer": "In triangle $AEF$: $AF=FE=7.5$ and $\\angle AFE=120^\\circ$.\n\nCosine rule: $AE^2=7.5^2+7.5^2-2(7.5)(7.5)\\cos120^\\circ$, so $AE=12.99\\ldots$ cm.\n\nTwo triangles: $2\\times\\frac12(7.5)(7.5)\\sin120^\\circ=48.71\\ \\text{cm}^2$.\n\nRectangle $ABDE$: $7.5\\times12.99=97.43\\ \\text{cm}^2$.\n\nTotal $=48.71+97.43=146.1\\approx146\\ \\text{cm}^2$.",
+   "images": [
+    "assets/img/std2-2023-merewether/q35.png"
+   ]
+  },
+  {
+   "ref": "Q36(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.6"
+   ],
+   "question": "Consider the data below about Advanced Mathematics and English results for a Year 12 examination scored by 10 students in their HSC Trial Exams. The raw score of the examination was out of 100.\n\n| Adv. Maths ($x$) | 40 | 60 | 70 | 45 | 80 | 75 | 30 | 50 | 65 | 60 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| English ($y$) | 70 | 40 | 38 | 55 | 40 | 50 | 85 | 45 | 45 | 65 |\n\nCalculate Pearson's correlation coefficient to 3 decimal places.",
+   "answer": "Using the statistics mode of a calculator: $r=-0.777$."
+  },
+  {
+   "ref": "Q36(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.8.2.7",
+    "12.8.2.9"
+   ],
+   "question": "Consider the data below about Advanced Mathematics and English results for a Year 12 examination scored by 10 students in their HSC Trial Exams. The raw score of the examination was out of 100.\n\n| Adv. Maths ($x$) | 40 | 60 | 70 | 45 | 80 | 75 | 30 | 50 | 65 | 60 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| English ($y$) | 70 | 40 | 38 | 55 | 40 | 50 | 85 | 45 | 45 | 65 |\n\nDetermine the equation of the regression line and use it to predict the Advanced Mathematics score of a student who scores 60 out of 100 in English.",
+   "answer": "The least-squares line of $y$ on $x$ is $y=96.50-0.75x$.\n\nSubstitute $y=60$: $60=96.5-0.75x$, so $0.75x=36.5$ and $x\\approx48.6$ (the school's method).\n\nNote: strictly, to predict $x$ from $y$ one should regress $x$ on $y$, which gives $x=100.37-0.804y$ and a prediction of about $52$; the school's answer is $48.6$."
+  },
+  {
+   "ref": "Q36(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.8.2.9",
+    "11.2.1.6"
+   ],
+   "question": "Consider the data below about Advanced Mathematics and English results for a Year 12 examination scored by 10 students in their HSC Trial Exams. The raw score of the examination was out of 100.\n\n| Adv. Maths ($x$) | 40 | 60 | 70 | 45 | 80 | 75 | 30 | 50 | 65 | 60 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| English ($y$) | 70 | 40 | 38 | 55 | 40 | 50 | 85 | 45 | 45 | 65 |\n\nWould it be appropriate to estimate the English score of a student who scored 85 in the Mathematics Advanced Examination?",
+   "answer": "A Mathematics score of 85 lies just outside the range of the data (30 to 80), so the estimate is an extrapolation and less reliable. However, $r=-0.777$ shows a fairly strong negative relationship and 85 is close to the data range, so a cautious estimate is reasonable; the school's answer was that it is appropriate, with the extrapolation noted."
+  },
+  {
+   "ref": "Q37(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.1"
+   ],
+   "question": "A sector $OAB$ of radius 9 cm with centre angle $35^\\circ$ is to be cut off as shown in the shaded area $ABCD$. $C$ and $D$ are $4.5$ cm from $O$ along $OA$ and $OB$.\n\nCalculate the area of the shaded region, correct to one decimal place.",
+   "answer": "Area $=$ large sector $-$ small sector:\n\n$$\\frac{35}{360}\\pi(9)^2-\\frac{35}{360}\\pi(4.5)^2=24.74-6.19=18.55\\ldots\\approx18.6\\ \\text{cm}^2$$",
+   "images": [
+    "assets/img/std2-2023-merewether/q37.png"
+   ]
+  },
+  {
+   "ref": "Q37(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.1"
+   ],
+   "question": "A sector $OAB$ of radius 9 cm with centre angle $35^\\circ$ is to be cut off as shown in the shaded area $ABCD$. $C$ and $D$ are $4.5$ cm from $O$ along $OA$ and $OB$.\n\nCalculate the perimeter of the shaded region, correct to 4 significant figures.",
+   "answer": "Straight edges $AC$ and $BD$: $2\\times(9-4.5)=9$ cm.\n\nArc $AB$: $\\frac{35}{360}\\times2\\pi\\times9=5.498$ cm. Arc $CD$: $\\frac{35}{360}\\times2\\pi\\times4.5=2.749$ cm.\n\nPerimeter $=9+5.498+2.749=17.25$ cm.",
+   "images": [
+    "assets/img/std2-2023-merewether/q37.png"
+   ]
+  },
+  {
+   "ref": "Q38(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.10.2.3",
+    "12.10.2.4"
+   ],
+   "question": "Lachie and Emily are enrolled in different schools but are doing the same courses in English and Mathematics. When they complete their Trial HSC Exams, they compare their results. All of the exam results were normally distributed.\n\n| | English result | Mathematics result |\n|---|---|---|\n| Lachie (Bradman College) | 68 | Forgotten |\n| Emily (Waugh High School) | 68 | 79 |\n\n| School | Mean English | SD English | Mean Mathematics | SD Mathematics |\n|---|---|---|---|---|\n| Bradman College | 68 | 8 | 62 | 9 |\n| Waugh High School | 74 | 6 | 64 | 5 |\n\nLachie did not remember his maths mark but did remember being told he had a $z$-score of $+2$ on the Mathematics exam. Calculate Lachie's raw maths mark and determine who performed best on their Mathematics exam, compared to their school cohort.",
+   "answer": "Lachie: $2=\\dfrac{x-62}{9}\\Rightarrow x=80$.\n\nEmily: $z=\\dfrac{79-64}{5}=3$.\n\nEmily's $z$-score (3) is higher than Lachie's (2), so Emily performed better relative to her school cohort (she was in the top $0.15\\%$ of her cohort)."
+  },
+  {
+   "ref": "Q38(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.10.3.1",
+    "12.10.2.5"
+   ],
+   "question": "Lachie and Emily are enrolled in different schools but are doing the same courses in English and Mathematics. When they complete their Trial HSC Exams, they compare their results. All of the exam results were normally distributed.\n\n| | English result | Mathematics result |\n|---|---|---|\n| Lachie (Bradman College) | 68 | Forgotten |\n| Emily (Waugh High School) | 68 | 79 |\n\n| School | Mean English | SD English | Mean Mathematics | SD Mathematics |\n|---|---|---|---|---|\n| Bradman College | 68 | 8 | 62 | 9 |\n| Waugh High School | 74 | 6 | 64 | 5 |\n\nDetermine the percentage of students that performed better than Emily in the English exam.",
+   "answer": "$z=\\dfrac{68-74}{6}=-1$.\n\nStudents with a higher mark than Emily have $z>-1$. By the empirical rule, $68\\%$ lie within one standard deviation of the mean, so $34\\%$ lie between $z=-1$ and $0$ and $50\\%$ lie above $0$.\n\n$34+50=84\\%$ of students scored higher than Emily in English.\n\n(Reading the question literally, \"performed better than Emily\" is $z>-1$; the school's answer is $84\\%$.)"
+  },
+  {
+   "ref": "Q39",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.3.5",
+    "12.2.3.2"
+   ],
+   "question": "A loan of \\$450\\,000 is taken out over 25 years at a reducible interest rate of 6% p.a. charged monthly. Repayments $R$ are paid monthly.\n\nUsing the table of present value interest factors below and the recurrence relation $A_{n+1}=A_n(1+r)-R$, calculate how much interest has been charged on the loan after the second repayment.\n\n| Period | 0.5% | 1% | 2% | 4% | 6% |\n|---|---|---|---|---|---|\n| 12 | 12.8548 | 11.2552 | 10.5751 | 9.3851 | 8.3842 |\n| 25 | 23.8654 | 22.0232 | 19.5235 | 15.6221 | 12.7834 |\n| 36 | 32.8710 | 30.1075 | 25.4888 | 18.9083 | 14.6210 |\n| 48 | 42.5803 | 37.9740 | 30.6731 | 21.1951 | 15.6500 |\n| 60 | 51.7256 | 44.9550 | 34.7609 | 22.6235 | 16.1614 |\n| 120 | 90.0735 | 69.7005 | 45.3554 | 24.7741 | 16.6514 |\n| 240 | 139.5808 | 90.8194 | 49.5686 | 24.9980 | 16.6667 |\n| 248 | 141.9441 | 91.5219 | 49.6318 | 24.9985 | 16.6667 |\n| 300 | 155.2069 | 94.9466 | 49.8685 | 24.9998 | 16.6667 |\n| 360 | 166.7916 | 97.2183 | 49.9599 | 25.000 | 16.6667 |",
+   "answer": "Monthly rate $=\\dfrac{6\\%}{12}=0.5\\%$; periods $=25\\times12=300$. Table factor $=155.2069$.\n\n$$R=\\frac{450\\,000}{155.2069}=\\$2899.36$$\n\nAfter 1st repayment: $A_1=450\\,000(1.005)-2899.36=\\$449\\,350.64$.\n\nAfter 2nd repayment: $A_2=449\\,350.64(1.005)-2899.36=\\$448\\,698.03$.\n\nInterest after two repayments $=2R-(450\\,000-A_2)=2(2899.36)-1301.97=\\$4496.75$.\n\n(Check: $450\\,000\\times0.005+449\\,350.64\\times0.005=2250+2246.75=\\$4496.75$.)"
+  },
+  {
+   "ref": "Q40",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.5.2.2",
+    "12.4.1.1"
+   ],
+   "question": "Triangle $ABC$ is similar to triangle $BDC$. $AB=12$ cm, $BC=16$ cm and $\\angle ABC$ and $\\angle BDC$ are both right angles.\n\nWhat is the ratio of $AD:DC$?",
+   "answer": "Pythagoras in $\\triangle ABC$: $AC=\\sqrt{12^2+16^2}=20$ cm.\n\nSimilar triangles ($\\triangle ABC\\sim\\triangle BDC$, matching sides): $\\dfrac{CD}{BC}=\\dfrac{BC}{AC}$, so $CD=\\dfrac{16\\times16}{20}=12.8$ cm.\n\n$AD=20-12.8=7.2$ cm.\n\n$$AD:DC=7.2:12.8=9:16$$",
+   "images": [
+    "assets/img/std2-2023-merewether/q40.png"
+   ]
+  }
+ ]
+}
