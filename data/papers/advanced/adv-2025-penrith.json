@@ -1,0 +1,692 @@
+{
+ "id": "adv-2025-penrith",
+ "course": "advanced",
+ "school": "Penrith",
+ "year": 2025,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "Penrith 2025 w. sol"
+ },
+ "indexed": "2026-12-17",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q3",
+   "reason": "Pearson's correlation coefficient and scatter plots (bivariate data) are not in the 2024 Mathematics Advanced syllabus."
+  },
+  {
+   "ref": "Q6",
+   "reason": "Pareto charts are not in the 2024 Mathematics Advanced syllabus."
+  },
+  {
+   "ref": "Q19(a)",
+   "reason": "Only asks to add the given information to a printed diagram."
+  },
+  {
+   "ref": "Q22",
+   "reason": "Least-squares regression lines (bivariate data) and extrapolation from them are not in the 2024 Mathematics Advanced syllabus."
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.6.1.6",
+    "11.6.1.10"
+   ],
+   "question": "The parabola $g(x)=2(x-1)(x-3)$ is transformed into a concave up parabola with vertex at the origin. Which of the following transformations could have achieved this?",
+   "answer": "Completing the square: $g(x)=2(x-2)^2-2$, a concave up parabola with vertex $(2,-2)$. To move the vertex to the origin we shift 2 units left and 2 units up, so **A**. (B and C reflect the parabola so it opens downwards; D also gives a concave up parabola but its vertex would end up at $(4,1)$, not the origin.)",
+   "options": [
+    "Horizontal translation of 2 units to the left followed by a vertical translation of 2 units up",
+    "Reflection in the $x$ axis followed by a translation 1 unit to the left",
+    "Translation of 3 units to the right followed by a reflection in the $x$ axis",
+    "Vertical dilation by a factor of $-\\tfrac12$ followed by a horizontal translation of 2 units to the right"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.5.1.1"
+   ],
+   "question": "Which of the following best represents the graph of $y=10(3^x)$?",
+   "answer": "The graph is an increasing exponential with $y$-intercept $10\\cdot 3^0=10$ and the $x$-axis as a horizontal asymptote as $x\\to-\\infty$. Only graph C has $y$-intercept 10 (**C**).",
+   "options": [
+    "![Graph A](assets/img/adv-2025-penrith/q2a.png)",
+    "![Graph B](assets/img/adv-2025-penrith/q2b.png)",
+    "![Graph C](assets/img/adv-2025-penrith/q2c.png)",
+    "![Graph D](assets/img/adv-2025-penrith/q2d.png)"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.3.4",
+    "11.7.2.7"
+   ],
+   "question": "A bag contains 3 white and 4 black stones. Two stones are drawn from the bag one after the other, without replacement. If it is known that at least one of the stones is white, what is the probability that the two stones are different colours?",
+   "answer": "$P(WW)=\\frac37\\cdot\\frac26=\\frac17$, $P(WB)=\\frac37\\cdot\\frac46=\\frac27$, $P(BW)=\\frac47\\cdot\\frac36=\\frac27$. So $P(\\text{at least one white})=\\frac17+\\frac27+\\frac27=\\frac57$ and $P(\\text{different colours})=\\frac27+\\frac27=\\frac47$. Hence $P=\\dfrac{4/7}{5/7}=\\dfrac45$ (**C**).",
+   "options": [
+    "$\\dfrac12$",
+    "$\\dfrac13$",
+    "$\\dfrac45$",
+    "$\\dfrac67$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.10",
+    "11.5.2.7"
+   ],
+   "question": "Which of the following is equivalent to $\\log_b\\sqrt{c}$?",
+   "answer": "$\\log_b\\sqrt c=\\tfrac12\\log_b c=\\dfrac{1}{2\\log_c b}=\\dfrac{1}{\\log_c b^2}$ using $\\log_b c=\\dfrac1{\\log_c b}$ and $2\\log_c b=\\log_c b^2$ (**C**).",
+   "options": [
+    "$\\dfrac{2}{\\log_c b}$",
+    "$\\dfrac{\\log_c b}{2}$",
+    "$\\dfrac{1}{\\log_c b^2}$",
+    "$\\dfrac{1}{\\log_c\\sqrt{b}}$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.2",
+    "12.5.2.4"
+   ],
+   "question": "Consider the function $y=8x^3-15x^2+5$ with domain $x\\in[-1,2]$. Which of the following is true for the function?",
+   "answer": "$y'=24x^2-30x=6x(4x-5)=0\\Rightarrow x=0$ or $x=\\tfrac54$ (both in the domain). Compare the stationary values and the endpoints: $y(-1)=-18$, $y(0)=5$, $y(\\tfrac54)=-\\tfrac{45}{16}$, $y(2)=9$. The global minimum is $-18$ (at the endpoint $x=-1$) and the global maximum is $9$ (at $x=2$), so **D**.",
+   "options": [
+    "The maximum value of the function is 0 and the minimum value is $\\dfrac54$",
+    "The minimum value is $\\dfrac54$ and the maximum value is 0",
+    "The minimum value is $-\\dfrac{45}{16}$ and the maximum value is 5",
+    "The minimum value is $-18$ and the maximum value is 9"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.2.4"
+   ],
+   "question": "The following table gives the contribution per period for an annuity with a future value of \\$1 at different interest rates and different time periods.\n\n| Number of periods | 0.25% | 0.5% | 0.75% | 1% | 1.25% | 1.5% |\n|---|---|---|---|---|---|---|\n| 6 | 0.1656 | 0.1646 | 0.1636 | 0.1625 | 0.1615 | 0.1605 |\n| 12 | 0.0822 | 0.0811 | 0.0800 | 0.0788 | 0.0778 | 0.0767 |\n| 18 | 0.0544 | 0.0532 | 0.0521 | 0.0510 | 0.0499 | 0.0488 |\n| 24 | 0.0405 | 0.0393 | 0.0382 | 0.0371 | 0.0360 | 0.0349 |\n| 30 | 0.0321 | 0.0310 | 0.0298 | 0.0287 | 0.0277 | 0.0266 |\n| 36 | 0.0266 | 0.0254 | 0.0243 | 0.0232 | 0.0222 | 0.0212 |\n\n(Interest rates are per period.) Gi-hun wants to have \\$48 000 in 6 years' time to pay for his university fees. He plans to make contributions every 3 months into an account with an interest rate of 3% p.a. How much will Gi-hun need to deposit each quarter?",
+   "answer": "Quarterly contributions over 6 years: $6\\times4=24$ periods, at $3\\%\\div4=0.75\\%$ per period. The table gives $0.0382$ per \\$1 of future value, so each deposit is $48\\,000\\times0.0382=\\$1\\,833.60$ (**A**).",
+   "options": [
+    "\\$1 833.60",
+    "\\$7 852.80",
+    "\\$7 900.80",
+    "\\$1 886.40"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.1.5",
+    "12.5.1.4"
+   ],
+   "question": "The graph of $y=f(x)$ is shown, with the points $x=b$ (a local maximum), $x=c$ (a point of inflection) and $x=d$ (a local minimum) marked on the $x$-axis. At which value of $x$ is $f''(x)>f'(x)>f(x)$?",
+   "answer": "At $x=d$ there is a local minimum below the $x$-axis, so $f'(d)=0$, $f''(d)>0$ (concave up) and $f(d)<0$. Hence $f''(d)>f'(d)>f(d)$. At $x=b$, $f'=0$ but $f''<0$; at $x=c$, $f''=0$ and $f'<0$; at $x=0$, $f'>0$ and $f<0$ with $f''<0$ (the curve is concave down there), which fails. So **D**.",
+   "options": [
+    "$0$",
+    "$b$",
+    "$c$",
+    "$d$"
+   ],
+   "correct": "D",
+   "images": [
+    "assets/img/adv-2025-penrith/q9.png"
+   ]
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.5",
+    "12.2.2.4"
+   ],
+   "question": "The formula for the $n$th term of a series is $T_n=400n-2^n$. What is the sum of the first 10 terms?",
+   "answer": "$\\displaystyle\\sum_{n=1}^{10}400n=400\\times55=22\\,000$ (arithmetic series) and $\\displaystyle\\sum_{n=1}^{10}2^n=\\frac{2(2^{10}-1)}{2-1}=2046$ (geometric series). The sum is $22\\,000-2046=19\\,954$ (**D**).",
+   "options": [
+    "$2\\,976$",
+    "$407\\,154$",
+    "$-135\\,718$",
+    "$19\\,954$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q11",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.6.1",
+    "12.4.8.1"
+   ],
+   "question": "Evaluate $$\\int_2^4\\frac{2x^2-1}{x}\\,dx$$",
+   "answer": "$$\\int_2^4\\left(2x-\\frac1x\\right)dx=\\Big[x^2-\\ln|x|\\Big]_2^4=(16-\\ln4)-(4-\\ln2)=12-2\\ln2+\\ln2=12-\\ln2.$$"
+  },
+  {
+   "ref": "Q12(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.1.12",
+    "11.3.1.11"
+   ],
+   "question": "Show that $$\\frac1{1-\\sin x}+\\frac1{1+\\sin x}=2\\sec^2x.$$",
+   "answer": "$$\\text{LHS}=\\frac{(1+\\sin x)+(1-\\sin x)}{(1-\\sin x)(1+\\sin x)}=\\frac{2}{1-\\sin^2x}=\\frac{2}{\\cos^2x}=2\\sec^2x=\\text{RHS}.$$"
+  },
+  {
+   "ref": "Q12(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.1.10",
+    "11.3.1.12"
+   ],
+   "question": "Given that $\\dfrac1{1-\\sin x}+\\dfrac1{1+\\sin x}=2\\sec^2x$, solve $$\\frac1{1-\\sin x}+\\frac1{1+\\sin x}=8,\\qquad 0^\\circ\\le x\\le360^\\circ.$$",
+   "answer": "Using the identity, $2\\sec^2x=8\\Rightarrow\\sec^2x=4\\Rightarrow\\cos^2x=\\tfrac14\\Rightarrow\\cos x=\\pm\\tfrac12$. The related angle is $60^\\circ$, and $\\cos x$ takes both signs, so $x=60^\\circ,\\ 120^\\circ,\\ 240^\\circ,\\ 300^\\circ$."
+  },
+  {
+   "ref": "Q13",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.4",
+    "12.2.2.2"
+   ],
+   "question": "Find the sum of the terms in the arithmetic series $$71+64+57+\\cdots+(-48).$$",
+   "answer": "$a=71$, $d=64-71=-7$. Find the number of terms: $T_n=71+(n-1)(-7)=-48\\Rightarrow 78-7n=-48\\Rightarrow n=18$. Then $S_{18}=\\dfrac{18}{2}\\big(71+(-48)\\big)=9\\times23=207$."
+  },
+  {
+   "ref": "Q14(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.1.3"
+   ],
+   "question": "The table below shows the probability distribution of a discrete random variable $X$.\n\n| $x$ | 0 | 1 | 2 | 3 |\n|---|---|---|---|---|\n| $P(X=x)$ | 0.22 | 0.66 | $-0.1k$ | $k^2$ |\n\nExplain why the value of $k$ is only $-0.3$.",
+   "answer": "The probabilities sum to 1: $0.22+0.66-0.1k+k^2=1\\Rightarrow k^2-0.1k-0.12=0\\Rightarrow(k-0.4)(k+0.3)=0$, so $k=0.4$ or $k=-0.3$. But $P(X=2)=-0.1k$ must be non-negative, so $k\\le0$. Hence $k=-0.3$ only."
+  },
+  {
+   "ref": "Q14(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.6.1.6"
+   ],
+   "question": "The table below shows the probability distribution of a discrete random variable $X$.\n\n| $x$ | 0 | 1 | 2 | 3 |\n|---|---|---|---|---|\n| $P(X=x)$ | 0.22 | 0.66 | $-0.1k$ | $k^2$ |\n\nGiven that $k=-0.3$, find the expected value $E(X)$.",
+   "answer": "With $k=-0.3$: $P(X=2)=0.03$ and $P(X=3)=0.09$. $E(X)=0(0.22)+1(0.66)+2(0.03)+3(0.09)=0.99$."
+  },
+  {
+   "ref": "Q14(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.1.6",
+    "12.6.1.9"
+   ],
+   "question": "The table below shows the probability distribution of a discrete random variable $X$.\n\n| $x$ | 0 | 1 | 2 | 3 |\n|---|---|---|---|---|\n| $P(X=x)$ | 0.22 | 0.66 | $-0.1k$ | $k^2$ |\n\nGiven that $k=-0.3$ (so $P(X=2)=0.03$ and $P(X=3)=0.09$) and $E(X)=0.99$, find the standard deviation of $X$, correct to one decimal place.",
+   "answer": "$E(X^2)=0^2(0.22)+1^2(0.66)+2^2(0.03)+3^2(0.09)=0.66+0.12+0.81=1.59$. $\\mathrm{Var}(X)=E(X^2)-[E(X)]^2=1.59-0.99^2=0.6099$. Standard deviation $=\\sqrt{0.6099}=0.78\\ldots\\approx0.8$."
+  },
+  {
+   "ref": "Q15(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.3.10"
+   ],
+   "question": "A particle moves along the $x$-axis with displacement $x=\\dfrac{32}{(t+1)^2}+t-12$ at time $t$ seconds.\n\nWhere is the particle initially?",
+   "answer": "At $t=0$: $x=\\dfrac{32}{1^2}+0-12=20$. The particle is initially 20 units to the right of the origin."
+  },
+  {
+   "ref": "Q15(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.9",
+    "12.5.3.10"
+   ],
+   "question": "A particle moves along the $x$-axis with displacement $x=\\dfrac{32}{(t+1)^2}+t-12$ at time $t$ seconds.\n\nShow that the particle comes to rest when $t=3$.",
+   "answer": "$v=\\dfrac{dx}{dt}=-64(t+1)^{-3}+1=1-\\dfrac{64}{(t+1)^3}$. At rest, $v=0$: $(t+1)^3=64\\Rightarrow t+1=4\\Rightarrow t=3$. (Alternatively, substitute $t=3$: $v=1-\\frac{64}{64}=0$.)"
+  },
+  {
+   "ref": "Q15(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.10",
+    "11.4.5.2"
+   ],
+   "question": "A particle moves along the $x$-axis with displacement $x=\\dfrac{32}{(t+1)^2}+t-12$ at time $t$ seconds. The particle comes to rest at $t=3$.\n\nFind the total distance the particle travels in the first 5 seconds. Answer correct to one decimal place.",
+   "answer": "The particle changes direction at $t=3$ (check: $a=\\dfrac{192}{(t+1)^4}>0$ there, so it then moves to the right). Positions: $x(0)=20$, $x(3)=\\dfrac{32}{16}+3-12=-7$, $x(5)=\\dfrac{32}{36}+5-12=-\\dfrac{55}{9}$. For $0\\le t\\le3$ it moves left from 20 to $-7$: distance $27$. For $3\\le t\\le5$ it moves right from $-7$ to $-\\frac{55}{9}$: distance $7-\\frac{55}9=\\frac89$. Total distance $=27+\\dfrac89\\approx27.9$ units."
+  },
+  {
+   "ref": "Q16(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.1"
+   ],
+   "question": "Elsa borrows \\$720 000 from the Bank of Arendelle at an interest rate of 6% per annum, compounded monthly. She makes a monthly repayment of \\$$M$. Let the amount of money owing directly after her $n$th repayment be $A_n$.\n\nShow that after her second repayment Elsa owes $$A_2=720\\,000(1.005)^2-M(1.005+1).$$",
+   "answer": "The monthly rate is $\\frac{6\\%}{12}=0.005$. $A_1=720\\,000(1.005)-M$. $A_2=A_1(1.005)-M=\\big(720\\,000(1.005)-M\\big)(1.005)-M=720\\,000(1.005)^2-M(1.005+1)$."
+  },
+  {
+   "ref": "Q16(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.1.3"
+   ],
+   "question": "Elsa borrows \\$720 000 from the Bank of Arendelle at an interest rate of 6% per annum, compounded monthly. She makes a monthly repayment of \\$$M$. Let the amount of money owing directly after her $n$th repayment be $A_n$. After $n$ repayments, $A_n=720\\,000(1.005)^n-M\\big(1.005^{\\,n-1}+\\cdots+1.005+1\\big)$.\n\nIf Elsa wants to repay the loan over 30 years, find the value of her monthly repayment $M$ to the nearest cent.",
+   "answer": "30 years is $360$ repayments, and the loan is repaid when $A_{360}=0$. Using the sum of a geometric series, $0=720\\,000(1.005)^{360}-M\\left(\\dfrac{1.005^{360}-1}{0.005}\\right)$, so $$M=\\frac{720\\,000(1.005)^{360}(0.005)}{1.005^{360}-1}=\\$4316.76.$$"
+  },
+  {
+   "ref": "Q16(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.7.1.3",
+    "12.7.1.2"
+   ],
+   "question": "Elsa borrows \\$720 000 from the Bank of Arendelle at an interest rate of 6% per annum, compounded monthly. She makes a monthly repayment of \\$$M$. Let the amount of money owing directly after her $n$th repayment be $A_n$. After $n$ repayments, $A_n=720\\,000(1.005)^n-M\\left(\\dfrac{1.005^{n}-1}{0.005}\\right)$. If she repays over 30 years, she makes 360 repayments.\n\nElsa instead decides to repay \\$4500 per month. How many months faster will she repay her loan? Answer to the nearest month.",
+   "answer": "Solve $A_n=0$ with $M=4500$: $0=720\\,000(1.005)^n-900\\,000(1.005^n-1)\\Rightarrow180\\,000(1.005)^n=900\\,000\\Rightarrow1.005^n=5$. So $n=\\dfrac{\\ln5}{\\ln1.005}=322.69\\ldots\\approx323$ months. She repays $360-323=37$ months faster."
+  },
+  {
+   "ref": "Q17(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.1",
+    "11.4.3.8"
+   ],
+   "question": "Differentiate $x^2\\ln x$.",
+   "answer": "By the product rule, $\\dfrac{d}{dx}(x^2\\ln x)=x^2\\cdot\\dfrac1x+2x\\ln x=x+2x\\ln x$."
+  },
+  {
+   "ref": "Q17(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.8.1",
+    "12.4.4.4"
+   ],
+   "question": "Given that $\\dfrac{d}{dx}(x^2\\ln x)=x+2x\\ln x$, evaluate $$\\int_1^e x\\ln x\\,dx.$$",
+   "answer": "Rearranging, $2x\\ln x=\\dfrac{d}{dx}(x^2\\ln x)-x$, so $x\\ln x=\\tfrac12\\left[\\dfrac{d}{dx}(x^2\\ln x)-x\\right]$. Then $$\\int_1^e x\\ln x\\,dx=\\frac12\\Big[x^2\\ln x-\\frac{x^2}{2}\\Big]_1^e=\\frac12\\left[\\Big(e^2-\\frac{e^2}{2}\\Big)-\\Big(0-\\frac12\\Big)\\right]=\\frac12\\left(\\frac{e^2}{2}+\\frac12\\right)=\\frac{e^2+1}{4}.$$"
+  },
+  {
+   "ref": "Q18(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.1.9",
+    "11.7.2.4"
+   ],
+   "question": "A group of 40 adults were surveyed as to whether they paid a subscription fee to watch sport or television series online. The following answers were given: 12 adults pay only for sport; 6 adults pay for both; 8 adults pay for neither.\n\nBy drawing a Venn diagram, find the probability that an adult surveyed pays for television shows.",
+   "answer": "Draw a rectangle (all 40 adults) containing two overlapping circles, Sport and TV. Let $x$ be the number paying for TV only. Then $x+6+12+8=40\\Rightarrow x=14$, so the regions are: Sport only 12, both 6, TV only 14, neither 8 (outside the circles). The number paying for TV is $14+6=20$, so $P(\\text{TV})=\\dfrac{20}{40}=\\dfrac12$."
+  },
+  {
+   "ref": "Q18(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.3.4"
+   ],
+   "question": "A group of 40 adults were surveyed as to whether they paid a subscription fee to watch sport or television series online. The following answers were given: 12 adults pay only for sport; 6 adults pay for both; 8 adults pay for neither. (So 14 pay only for television series.)\n\nAn adult is chosen at random. If it is known that they pay for television series, what is the probability that they also pay for sport?",
+   "answer": "$P(\\text{Sport}\\mid\\text{TV})=\\dfrac{6}{20}=\\dfrac{3}{10}$."
+  },
+  {
+   "ref": "Q18(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.7.2.7",
+    "11.7.3.4"
+   ],
+   "question": "A group of 40 adults were surveyed as to whether they paid a subscription fee to watch sport or television series online. The following answers were given: 12 adults pay only for sport; 6 adults pay for both; 8 adults pay for neither. (So 14 pay only for television series.)\n\nTwo adults are chosen at random from the 40 surveyed (without replacement). What is the probability that they both pay for the same type of subscription, that is, both TV only, both sport only, or both pay for both? Do not count two adults who pay for neither.",
+   "answer": "$P(\\text{both TV only})=\\frac{14}{40}\\cdot\\frac{13}{39}=\\frac{182}{1560}$, $P(\\text{both sport only})=\\frac{12}{40}\\cdot\\frac{11}{39}=\\frac{132}{1560}$, $P(\\text{both pay for both})=\\frac{6}{40}\\cdot\\frac5{39}=\\frac{30}{1560}$. Total $=\\dfrac{182+132+30}{1560}=\\dfrac{344}{1560}=\\dfrac{43}{195}$. (The 8 adults paying for neither still count in the 40 chosen from.)"
+  },
+  {
+   "ref": "Q19(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "An expedition leaves camp $A$ and walks 10 km on a bearing of $050^\\circ$T to camp $B$. They then walk 8 km on a bearing of $200^\\circ$T until they reach camp $C$.\n\nHow far, to the nearest km, do they need to walk from camp $C$ to camp $A$?",
+   "answer": "At $B$, the bearing of $A$ from $B$ is $050^\\circ+180^\\circ=230^\\circ$, and the bearing of $C$ from $B$ is $200^\\circ$, so $\\angle ABC=230^\\circ-200^\\circ=30^\\circ$. (Equivalently, co-interior angles give $\\angle ABN_2=130^\\circ$ and $\\angle ABC=360^\\circ-200^\\circ-130^\\circ=30^\\circ$.) By the cosine rule, $AC^2=10^2+8^2-2(10)(8)\\cos30^\\circ=164-80\\sqrt3$, so $AC=\\sqrt{164-80\\sqrt3}\\approx5.04\\approx5$ km."
+  },
+  {
+   "ref": "Q19(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "An expedition leaves camp $A$ and walks 10 km on a bearing of $050^\\circ$T to camp $B$. They then walk 8 km on a bearing of $200^\\circ$T until they reach camp $C$. The distance from $C$ to $A$ is $AC=\\sqrt{164-80\\sqrt3}\\approx5.04$ km.\n\nBy using the cosine rule to first find $\\angle ACB$, find the bearing they need to walk on from camp $C$ to reach camp $A$.",
+   "answer": "$\\cos\\angle ACB=\\dfrac{AC^2+8^2-10^2}{2(AC)(8)}=\\dfrac{(164-80\\sqrt3)-36}{16\\sqrt{164-80\\sqrt3}}\\Rightarrow\\angle ACB\\approx97.52^\\circ$. The bearing of $B$ from $C$ is $200^\\circ-180^\\circ=020^\\circ$. $A$ lies anticlockwise from $CB$ (to the west of the line $CB$), so the bearing of $A$ from $C$ is $360^\\circ-(97.52^\\circ-20^\\circ)=380^\\circ-97.52^\\circ\\approx282.5^\\circ\\text{T}$ ($282^\\circ29'$T). (Using the rounded value $AC=5$ gives $\\angle ACB\\approx97.9^\\circ$ and a bearing of about $282^\\circ$T, which was also accepted.)"
+  },
+  {
+   "ref": "Q20(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.11.6"
+   ],
+   "question": "Solve $|x|=\\dfrac12x+3$.",
+   "answer": "Case $x\\ge0$: $x=\\frac12x+3\\Rightarrow x=6$. Case $x<0$: $-x=\\frac12x+3\\Rightarrow-\\frac32x=3\\Rightarrow x=-2$. Both satisfy the equation (check: $|6|=6=3+3$, $|-2|=2=-1+3$). So $x=-2$ or $x=6$."
+  },
+  {
+   "ref": "Q20(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.11.5",
+    "11.1.11.4"
+   ],
+   "question": "On a set of axes draw a neat sketch showing the graphs of $y=|x|$ and $y=\\dfrac12x+3$. Show the $x$ and $y$ intercepts and any points of intersection.",
+   "answer": "$y=|x|$ is a V-shape with vertex at the origin. $y=\\frac12x+3$ is a line with $y$-intercept $3$ and $x$-intercept $-6$. The graphs intersect at $(-2,2)$ and $(6,6)$ (from part (a)). The line must be extended far enough to cross both arms of the V.",
+   "answer_images": [
+    "assets/img/adv-2025-penrith/q20b-ans.png"
+   ]
+  },
+  {
+   "ref": "Q20(c)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.4.8.6",
+    "12.4.8.8"
+   ],
+   "question": "An area between $y=|x|$ and $y=\\dfrac12x+3$ is bounded by $x=-2$ and $x=k$, where $k>0$. Find the value of $k$ such that the area is 10 square units.",
+   "answer": "The line is above $y=|x|$ for $-2<x<6$ (they intersect at $x=-2$ and $x=6$), so $k<6$ is needed for the region to lie between the graphs. For $-2\\le x\\le0$ (where $|x|=-x$): $\\int_{-2}^0\\left(\\tfrac32x+3\\right)dx=\\Big[\\tfrac34x^2+3x\\Big]_{-2}^0=0-(3-6)=3$ (or the area of a triangle $\\tfrac12\\times3\\times2=3$). The area from $0$ to $k$ must be $10-3=7$: $\\int_0^k\\left(3-\\tfrac12x\\right)dx=3k-\\tfrac14k^2=7\\Rightarrow k^2-12k+28=0\\Rightarrow(k-6)^2=8\\Rightarrow k=6\\pm2\\sqrt2.$ Since $k<6$ (the total area up to $x=6$ is $3+9=12>10$), $k=6-2\\sqrt2\\approx3.17$ only."
+  },
+  {
+   "ref": "Q21(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.2.1"
+   ],
+   "question": "The water depth $d$ metres in Penrith harbour $t$ hours after the first low tide of the day can be modelled by $d=5.2-0.8\\cos\\!\\left(\\dfrac{4\\pi}{25}t\\right)$.\n\nWhat is the depth of the water at low tide?",
+   "answer": "At the first low tide, $t=0$: $d=5.2-0.8\\cos0=5.2-0.8=4.4$ m."
+  },
+  {
+   "ref": "Q21(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.2.1",
+    "12.1.1.3"
+   ],
+   "question": "The water depth $d$ metres in Penrith harbour $t$ hours after the first low tide of the day can be modelled by $d=5.2-0.8\\cos\\!\\left(\\dfrac{4\\pi}{25}t\\right)$.\n\nIf the first low tide of the day occurred at 6 am, at what time does the next low tide occur?",
+   "answer": "The period is $\\dfrac{2\\pi}{4\\pi/25}=\\dfrac{25}{2}=12.5$ hours, so the next low tide is $12.5$ hours after 6 am, at 6:30 pm. (Alternatively, solve $\\cos\\frac{4\\pi}{25}t=1$ for the next solution: $\\frac{4\\pi}{25}t=2\\pi\\Rightarrow t=12.5$.)"
+  },
+  {
+   "ref": "Q21(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.2",
+    "12.1.2.1"
+   ],
+   "question": "The water depth $d$ metres in Penrith harbour $t$ hours after the first low tide of the day can be modelled by $d=5.2-0.8\\cos\\!\\left(\\dfrac{4\\pi}{25}t\\right)$.\n\nDraw a neat sketch of the depth of the water in the harbour from the first low tide until the second low tide of the day.",
+   "answer": "One full period of an inverted cosine curve with centre line $d=5.2$ and amplitude $0.8$: it starts at the minimum $(0,4.4)$, rises to the maximum $(\\tfrac{25}{4},6)$ at $t=6.25$ and returns to the minimum $(\\tfrac{25}{2},4.4)$ at $t=12.5$.",
+   "answer_images": [
+    "assets/img/adv-2025-penrith/q21c-ans.png"
+   ]
+  },
+  {
+   "ref": "Q23",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.6.1.6",
+    "11.1.9.5",
+    "11.6.1.10"
+   ],
+   "question": "The part of the graph of the odd function $y=f(x)$ where $x\\ge0$ is shown. The graph of $y=f(x)$ passes through $A(2,1)$, $B(4,-6)$ and $C(6,-4)$; it has a vertical asymptote at $x=3$ and a horizontal asymptote at $y=-3$ (as $x\\to\\infty$). The function $h$ is defined as $h(x)=f\\!\\left(\\dfrac x2\\right)+2$, with $f(x)$ defined for $-\\infty\\le x\\le\\infty$. Draw the complete graph of $y=h(x)$ on the same axes over its entire domain, clearly showing the new locations of the points $A$, $B$ and $C$ as well as any asymptotes.",
+   "answer": "$h(x)=f(x/2)+2$ is a horizontal dilation by factor 2 (from the $y$-axis) followed by a translation 2 units up. So $(x,y)\\to(2x,y+2)$: $A(2,1)\\to A'(4,3)$, $B(4,-6)\\to B'(8,-4)$, $C(6,-4)\\to C'(12,-2)$. Asymptotes: $x=3\\to x=6$ and $y=-3\\to y=-1$. Since $f$ is odd, its graph has point symmetry about the origin, so the graph of $h$ for $x<0$ is the image of the right-hand part under a half turn about $(0,2)$ (as $f(0)=0$ gives $h(0)=2$): $(-4,1)$, $(-8,8)$, $(-12,6)$, with asymptotes $x=-6$ and $y=5$.",
+   "images": [
+    "assets/img/adv-2025-penrith/q23.png"
+   ],
+   "answer_images": [
+    "assets/img/adv-2025-penrith/q23-ans.png"
+   ]
+  },
+  {
+   "ref": "Q24(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.5.2.5",
+    "11.5.2.1"
+   ],
+   "question": "The diagram shows part of the graph of $y=\\ln x$. The rectangle has its base on the $x$-axis from $x=0$ to $x=e^2$, and its top edge on the line $y=a$, where the curve meets the top edge at $x=e^2$. Region $B$ lies below the curve (between the curve and the $x$-axis, from $x=1$ to $x=e^2$) and region $A$ is the rest of the rectangle (above the curve).\n\nFind the value of $a$.",
+   "answer": "The curve passes through $(e^2,a)$, so $a=\\ln e^2=2$.",
+   "images": [
+    "assets/img/adv-2025-penrith/q24.png"
+   ]
+  },
+  {
+   "ref": "Q24(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.11",
+    "12.4.8.7"
+   ],
+   "question": "The diagram shows part of the graph of $y=\\ln x$. The rectangle has its base on the $x$-axis from $x=0$ to $x=e^2$, and its top edge on the line $y=a$, where the curve meets the top edge at $x=e^2$. Region $B$ lies below the curve (between the curve and the $x$-axis, from $x=1$ to $x=e^2$) and region $A$ is the rest of the rectangle (above the curve). ($a=2$.)\n\nBrian uses the trapezoidal rule with 3 function values to estimate the area $B$. He approximates all of the values used in his working to 2 decimal places where necessary. What is his estimate for the area of $B$?",
+   "answer": "Three function values on $[1,e^2]$ give two trapezoids of width $h=\\dfrac{e^2-1}{2}$, at $x=1,\\ \\dfrac{e^2+1}{2},\\ e^2$: $y=0,\\ \\ln\\!\\dfrac{e^2+1}{2}\\approx1.43,\\ 2$. $$B\\approx\\frac h2\\big[0+2(1.43)+2\\big]=\\frac{e^2-1}{4}(4.86)\\approx7.77.$$ (The paper's answer 7.77 uses the unrounded values; with $1.43$ and $e^2\\approx7.39$ throughout the result is about 7.76, so allow $\\approx7.77$.)",
+   "images": [
+    "assets/img/adv-2025-penrith/q24.png"
+   ]
+  },
+  {
+   "ref": "Q24(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.7",
+    "12.4.8.6"
+   ],
+   "question": "The diagram shows part of the graph of $y=\\ln x$. The rectangle has its base on the $x$-axis from $x=0$ to $x=e^2$, and its top edge on the line $y=a$, where the curve meets the top edge at $x=e^2$. Region $B$ lies below the curve (between the curve and the $x$-axis, from $x=1$ to $x=e^2$) and region $A$ is the rest of the rectangle (above the curve).\n\nAneeka evaluates the area $A$ by using an integral against the $y$-axis. What exact value does she get for the area $A$?",
+   "answer": "The curve is $x=e^y$, and $A$ is the region between the curve and the $y$-axis for $0\\le y\\le2$: $$A=\\int_0^2e^y\\,dy=\\Big[e^y\\Big]_0^2=e^2-1.$$",
+   "images": [
+    "assets/img/adv-2025-penrith/q24.png"
+   ]
+  },
+  {
+   "ref": "Q24(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.8.7",
+    "12.4.8.11"
+   ],
+   "question": "The diagram shows part of the graph of $y=\\ln x$. The rectangle has its base on the $x$-axis from $x=0$ to $x=e^2$, and its top edge on the line $y=a$, where the curve meets the top edge at $x=e^2$. Region $B$ lies below the curve (between the curve and the $x$-axis, from $x=1$ to $x=e^2$) and region $A$ is the rest of the rectangle (above the curve). Aneeka finds $A=e^2-1$ and Brian estimates $B\\approx7.77$.\n\nBrian considers the area $A+B$ and uses his estimate of the area $B$ and Aneeka's answer for $A$ to find an approximation for the value of $e$. What is his approximation to 2 decimal places?",
+   "answer": "$A+B$ is the area of the rectangle, which is $e^2\\times2=2e^2$. So $2e^2\\approx(e^2-1)+7.77\\Rightarrow e^2\\approx6.77\\Rightarrow e\\approx\\sqrt{6.77}\\approx2.60$.",
+   "images": [
+    "assets/img/adv-2025-penrith/q24.png"
+   ]
+  },
+  {
+   "ref": "Q24(e)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "The diagram shows part of the graph of $y=\\ln x$. The rectangle has its base on the $x$-axis from $x=0$ to $x=e^2$, and its top edge on the line $y=a$, where the curve meets the top edge at $x=e^2$. Region $B$ lies below the curve (between the curve and the $x$-axis, from $x=1$ to $x=e^2$) and region $A$ is the rest of the rectangle (above the curve). Brian estimates the area $B$ using the trapezoidal rule and uses it to approximate $e$ (he gets $e\\approx2.60$).\n\nWhy is Brian's approximate value for $e$ an underestimate?",
+   "answer": "The graph of $y=\\ln x$ is concave down, so each trapezoid lies below the curve and the trapezoidal rule underestimates $B$. Since $e^2=B-1$ (from $2e^2=(e^2-1)+B$), an underestimate of $B$ gives an underestimate of $e^2$ and hence of $e$.",
+   "images": [
+    "assets/img/adv-2025-penrith/q24.png"
+   ]
+  },
+  {
+   "ref": "Q25(a)",
+   "kind": "written",
+   "marks": 6,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.1.9",
+    "12.5.1.8"
+   ],
+   "question": "Draw a neat sketch of $y=x^3-6x^2+9x-3$ showing the $y$-intercept, all turning points and all points of inflexion. You need to determine the nature of any stationary points that you find. You do not need to find the $x$-intercepts.",
+   "answer": "$y$-intercept: $x=0\\Rightarrow y=-3$. $y'=3x^2-12x+9=3(x-1)(x-3)=0\\Rightarrow x=1,3$, giving $(1,1)$ and $(3,-3)$. $y''=6x-12$: at $x=1$, $y''=-6<0$ so $(1,1)$ is a local maximum; at $x=3$, $y''=6>0$ so $(3,-3)$ is a local minimum. Possible inflexion: $y''=0\\Rightarrow x=2$, $y=-1$. Concavity changes from negative ($y''(1)=-6$) to positive ($y''(3)=6$), so $(2,-1)$ is a point of inflexion. The cubic has a positive leading coefficient: it rises from the bottom left through $(0,-3)$, peaks at $(1,1)$, passes through $(2,-1)$, has a minimum at $(3,-3)$ and rises to the top right.",
+   "answer_images": [
+    "assets/img/adv-2025-penrith/q25a-ans.png"
+   ]
+  },
+  {
+   "ref": "Q25(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.9",
+    "11.1.4.8"
+   ],
+   "question": "The graph of $y=x^3-6x^2+9x-3$ has a local maximum at $(1,1)$ and a local minimum at $(3,-3)$. For what values of $k$ does $x^3-6x^2+9x-3=k$ have 3 solutions?",
+   "answer": "Solutions correspond to intersections of the curve with the horizontal line $y=k$. There are 3 intersections exactly when the line lies strictly between the local minimum and local maximum values: $-3<k<1$. (At $k=-3$ or $k=1$ there are only two solutions.)"
+  },
+  {
+   "ref": "Q26(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.2",
+    "12.3.3.2"
+   ],
+   "question": "The tangent to $y=\\tan x$ at the point where $x=c$, $c\\in\\left(0,\\dfrac\\pi2\\right)$, is drawn on the diagram. The value $c$ is chosen so that the $y$-intercept of the tangent is $-c$.\n\nShow that the equation of the tangent is $$y=x\\sec^2c-c\\sec^2c+\\tan c.$$",
+   "answer": "$y=\\tan x\\Rightarrow y'=\\sec^2x$. At $x=c$: $y=\\tan c$ and the gradient is $\\sec^2c$. The tangent is $y-\\tan c=\\sec^2c\\,(x-c)$, so $y=x\\sec^2c-c\\sec^2c+\\tan c$.",
+   "images": [
+    "assets/img/adv-2025-penrith/q26.png"
+   ]
+  },
+  {
+   "ref": "Q26(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.3.4.2",
+    "11.3.1.11"
+   ],
+   "question": "The tangent to $y=\\tan x$ at the point where $x=c$, $c\\in\\left(0,\\dfrac\\pi2\\right)$, has equation $y=x\\sec^2c-c\\sec^2c+\\tan c$. The value $c$ is chosen so that the $y$-intercept of the tangent is $-c$.\n\nShow that the gradient of this tangent can be simplified to $\\dfrac{c^2+1}{c^2}$.",
+   "answer": "The tangent passes through $(0,-c)$: $-c=-c\\sec^2c+\\tan c=-c(1+\\tan^2c)+\\tan c\\Rightarrow c\\tan^2c-\\tan c=0\\Rightarrow\\tan c\\,(c\\tan c-1)=0$. Since $c\\in(0,\\frac\\pi2)$, $\\tan c\\ne0$, so $\\tan c=\\dfrac1c$. The gradient is $\\sec^2c=1+\\tan^2c=1+\\dfrac1{c^2}=\\dfrac{c^2+1}{c^2}$. (Alternative: the gradient is also $\\dfrac{\\tan c-(-c)}{c-0}=\\dfrac{\\tan c+c}{c}=\\dfrac{\\frac1c+c}{c}=\\dfrac{1+c^2}{c^2}$.)",
+   "images": [
+    "assets/img/adv-2025-penrith/q26.png"
+   ]
+  },
+  {
+   "ref": "Q27(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.1.4",
+    "12.5.3.1"
+   ],
+   "question": "The population $P$ of bin chickens on the main oval $t$ days after school starts for the year is $$P(t)=200-\\frac{44}{1+10e^{-0.2t}}.$$\n\nShow that the rate of growth of the size of the population is $$P'(t)=\\frac{-88e^{-0.2t}}{\\left(1+10e^{-0.2t}\\right)^2}.$$",
+   "answer": "$P(t)=200-44\\left(1+10e^{-0.2t}\\right)^{-1}$. By the chain rule, $P'(t)=-44\\cdot(-1)\\left(1+10e^{-0.2t}\\right)^{-2}\\cdot\\left(10\\cdot(-0.2)e^{-0.2t}\\right)=44\\cdot\\dfrac{-2e^{-0.2t}}{\\left(1+10e^{-0.2t}\\right)^2}=\\dfrac{-88e^{-0.2t}}{\\left(1+10e^{-0.2t}\\right)^2}.$"
+  },
+  {
+   "ref": "Q27(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.1",
+    "12.5.3.8"
+   ],
+   "question": "The population $P$ of bin chickens on the main oval $t$ days after school starts for the year is $$P(t)=200-\\frac{44}{1+10e^{-0.2t}}.$$ (For $t\\ge0$, $P'(t)=\\dfrac{-88e^{-0.2t}}{(1+10e^{-0.2t})^2}$.)\n\nFind the range of $P(t)$ by considering the value of $P$ as $t\\to\\infty$.",
+   "answer": "$P'(t)<0$ for all $t$, so $P$ is decreasing and its maximum is at $t=0$: $P(0)=200-\\dfrac{44}{11}=196$. As $t\\to\\infty$, $e^{-0.2t}\\to0$, so $P\\to200-44=156$, which is never reached. Range: $156<P(t)\\le196$."
+  },
+  {
+   "ref": "Q27(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.3.1",
+    "12.3.1.4"
+   ],
+   "question": "The population $P$ of bin chickens on the main oval $t$ days after school starts for the year is $$P(t)=200-\\frac{44}{1+10e^{-0.2t}}.$$ (Here $P'(t)=\\dfrac{-88e^{-0.2t}}{(1+10e^{-0.2t})^2}$.)\n\nShow that the rate of change of the population can be written as $$P'(t)=\\frac1{220}(P-156)(P-200).$$",
+   "answer": "Let $u=\\dfrac1{1+10e^{-0.2t}}$, so $P=200-44u$. Then $10e^{-0.2t}=\\dfrac1u-1=\\dfrac{1-u}{u}$, so $e^{-0.2t}=\\dfrac{1-u}{10u}$ and $$P'(t)=-88e^{-0.2t}u^2=-88\\cdot\\frac{1-u}{10u}\\cdot u^2=-8.8\\,u(1-u).$$ Now $P-200=-44u$ and $P-156=44-44u=44(1-u)$, so $\\dfrac1{220}(P-156)(P-200)=\\dfrac{44(1-u)\\cdot(-44u)}{220}=-8.8u(1-u)=P'(t)$."
+  },
+  {
+   "ref": "Q27(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.3.1",
+    "12.5.1.4"
+   ],
+   "question": "The population $P$ of bin chickens on the main oval $t$ days after school starts for the year is $$P(t)=200-\\frac{44}{1+10e^{-0.2t}}.$$ (Here $P'(t)=\\dfrac1{220}(P-156)(P-200)$, and $156<P\\le196$.)\n\nHence find the population of bin chickens when the population is decreasing at its fastest rate.",
+   "answer": "$P'=\\frac1{220}(P-156)(P-200)$ is a concave up quadratic in $P$ with zeros at $P=156$ and $P=200$, so its minimum (the most negative rate of change, i.e. the fastest decrease) occurs at the midpoint $P=\\dfrac{156+200}2=178$. The population is decreasing at its fastest rate when there are 178 bin chickens (this lies in the range $156<P\\le196$)."
+  }
+ ]
+}
