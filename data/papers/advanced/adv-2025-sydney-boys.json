@@ -1,0 +1,793 @@
+{
+ "id": "adv-2025-sydney-boys",
+ "course": "advanced",
+ "school": "Sydney Boys",
+ "year": 2025,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "Sydney Boys 2025 w. sol"
+ },
+ "indexed": "2026-12-17",
+ "answers": "worked",
+ "dropped": [],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.2.6",
+    "11.3.1.5"
+   ],
+   "question": "Which of the following is the same as $\\operatorname{cosec}(\\pi+\\theta)$?",
+   "answer": "$\\pi+\\theta$ lies in the third quadrant (for acute $\\theta$), where $\\sin$ is negative, and $\\sin(\\pi+\\theta)=-\\sin\\theta$. Since $\\operatorname{cosec}$ is the reciprocal of $\\sin$, $\\operatorname{cosec}(\\pi+\\theta)=\\dfrac{1}{\\sin(\\pi+\\theta)}=\\dfrac{-1}{\\sin\\theta}$ (**A**).",
+   "options": [
+    "$\\dfrac{-1}{\\sin\\theta}$",
+    "$\\dfrac{-1}{\\cos\\theta}$",
+    "$\\dfrac{1}{\\cos\\theta}$",
+    "$\\dfrac{1}{\\sin\\theta}$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.3.3",
+    "11.4.3.4"
+   ],
+   "question": "Given that $f(x)=\\dfrac{4x^5-8x}{x^3}$, what is the value of $f'(2)$?",
+   "answer": "Simplify first: $f(x)=4x^2-8x^{-2}$. Then $f'(x)=8x+16x^{-3}$, so $f'(2)=8(2)+16\\cdot2^{-3}=16+2=18$ (**D**).",
+   "options": [
+    "2",
+    "8",
+    "12",
+    "18"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.6.1.4",
+    "11.6.1.1"
+   ],
+   "question": "The point $A(4,2)$ lies on the graph of $y=f(x)$. What are the coordinates of the point $A'$, the image point of $A$ on the graph of $y=g(x)$, if $g(x)=-f\\!\\left(\\dfrac{x}{2}\\right)$?",
+   "answer": "$g(x)=-f(x/2)$ is $y=f(x)$ dilated horizontally by a factor of 2 (so $x$-coordinates double) and reflected in the $x$-axis (so $y$-coordinates change sign). $(4,2)\\to(8,-2)$ (**D**). Check: $g(8)=-f(4)=-2$.",
+   "options": [
+    "$(4,-2)$",
+    "$(-4,2)$",
+    "$(-8,2)$",
+    "$(8,-2)$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.8.6",
+    "12.4.8.4"
+   ],
+   "question": "A graph of the function $y=f(x)$ for $0\\le x\\le3$ is shown. The graph meets the $y$-axis at $(0,-4)$ and has greatest value $6$ at $x=3$. The region marked $A$ lies below the $x$-axis between the curve and the axes.\n\nIt is given that:\n\n- Area $A$ is equal to $3\\ \\text{units}^2$\n- $\\displaystyle\\int_0^3 f(x)\\,dx=4$\n\nWhat is the area that the graph of $y=f(x)$ makes with the $y$-axis, that is, the area of the region between the curve and the $y$-axis for $-4\\le y\\le6$?",
+   "answer": "Let $x=b$ be the $x$-intercept. $\\displaystyle\\int_0^3 f\\,dx=\\int_0^b f\\,dx+\\int_b^3 f\\,dx$, so $4=-3+\\displaystyle\\int_b^3 f\\,dx$ and the area under the curve above the $x$-axis is $\\displaystyle\\int_b^3 f\\,dx=7$. The rectangle $0\\le x\\le3,\\ 0\\le y\\le6$ has area $18$, so the part of it to the left of the curve (between the curve and the $y$-axis) has area $18-7=11$. Adding the region $A$ (between the curve and the $y$-axis below the $x$-axis): $11+3=14$ (**C**).",
+   "options": [
+    "4",
+    "10",
+    "14",
+    "20"
+   ],
+   "correct": "C",
+   "images": [
+    "assets/img/adv-2025-sydney-boys/q4.png"
+   ]
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.9",
+    "12.3.1.4"
+   ],
+   "question": "The position, $x$ metres, of a particle moving in a straight line from a fixed origin $O$ at time $t$ seconds is given by $x=e^{(k-1)t}$, where $k>1$. What is the acceleration of the particle when $x=k+1$?",
+   "answer": "$v=\\dot x=(k-1)e^{(k-1)t}$ and $a=\\ddot x=(k-1)^2e^{(k-1)t}=(k-1)^2x$. When $x=k+1$: $a=(k-1)^2(k+1)=(k-1)(k^2-1)$ (**C**).",
+   "options": [
+    "$k^2-1$",
+    "$(k^2-1)(k+1)$",
+    "$(k^2-1)(k-1)$",
+    "$(k-1)^2$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.8",
+    "12.5.3.4"
+   ],
+   "question": "The population, $P$, of an agricultural pest can be modelled by the equation $P=P_0e^{-0.32t}$, where $t$ is the time, in days, since the use of a new insecticide is introduced. The graph of $P$ against $t$ is shown; it passes through the point $(15,4150)$.\n\nAt what rate is the population of pests decreasing after 15 days?",
+   "answer": "$\\dfrac{dP}{dt}=-0.32P_0e^{-0.32t}=-0.32P$. At $t=15$, $P=4150$, so $\\dfrac{dP}{dt}=-0.32\\times4150=-1328$. The population is decreasing at 1328 pests/day (**B**).",
+   "options": [
+    "277 pests/day",
+    "1328 pests/day",
+    "1500 pests/day",
+    "12 696 pests/day"
+   ],
+   "correct": "B",
+   "images": [
+    "assets/img/adv-2025-sydney-boys/q6.png"
+   ]
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.1.9.5",
+    "11.1.9.6"
+   ],
+   "question": "Let $f(x)$ be a continuous odd function. Given that $f(x-a)$ is an even function, which of the following must be true?",
+   "answer": "Let $g(x)=f(x-a)$, which is even, so $g(-x)=g(x)$: $f(-x-a)=f(x-a)$. Since $f$ is odd, $f(-x-a)=f(-(x+a))=-f(x+a)$. Hence $-f(x+a)=f(x-a)$, that is $f(x-a)+f(x+a)=0$ (**B**).",
+   "options": [
+    "$f(x-a)=f(a-x)$",
+    "$f(x-a)+f(x+a)=0$",
+    "$f(0)>0$",
+    "None of the above"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.5.3",
+    "11.4.5.2"
+   ],
+   "question": "A body is thrown vertically upwards. Which one of the following graphs correctly represents the velocity-time graph (taking upwards as positive)?",
+   "answer": "Once thrown, the body moves under constant gravitational acceleration, so $v$ decreases linearly: it starts positive (moving up), reaches $v=0$ at the highest point, and then becomes negative as the body falls, with its speed increasing. The velocity changes sign and does not jump, so the graph is a single straight line with negative gradient crossing the $t$-axis (**D**). (A and C plot speed or jump in velocity; B has velocity starting at zero.)",
+   "options": [
+    "![Graph A](assets/img/adv-2025-sydney-boys/q8a.png)",
+    "![Graph B](assets/img/adv-2025-sydney-boys/q8b.png)",
+    "![Graph C](assets/img/adv-2025-sydney-boys/q8c.png)",
+    "![Graph D](assets/img/adv-2025-sydney-boys/q8d.png)"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.2",
+    "12.3.2.1"
+   ],
+   "question": "The line $y=mx+c$ is a tangent to the graph $y=\\ln x$ at the point where $x=a$, as shown in the diagram (where $1<a<e$).\n\nWhich of the following statements is true?",
+   "answer": "$y'=\\dfrac1x$, so the gradient of the tangent at $x=a$ is $m=\\dfrac1a$. As $1<a<e$, $\\dfrac1e<m<1$, leaving A or C. The tangent at $x=a$ is $y-\\ln a=\\dfrac1a(x-a)$, so $c=\\ln a-1$. With $1<a<e$ we have $0<\\ln a<1$, so $-1<c<0$ (**A**).",
+   "options": [
+    "$\\dfrac1e<m<1$ and $-1<c<0$",
+    "$1<m<e$ and $-1<c<0$",
+    "$\\dfrac1e<m<1$ and $0<c<1$",
+    "$1<m<e$ and $0<c<1$"
+   ],
+   "correct": "A",
+   "images": [
+    "assets/img/adv-2025-sydney-boys/q9.png"
+   ]
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.1.1.3",
+    "11.5.2.11"
+   ],
+   "question": "The graphs of $y=4\\sin\\!\\left(\\dfrac\\pi4x\\right)$ and $y=\\ln x$ are shown on the number plane below. How many solutions exist to the equation $4\\sin\\!\\left(\\dfrac\\pi4x\\right)=\\ln x$ in the domain $0\\le x\\le50$?",
+   "answer": "The sine curve has period $\\dfrac{2\\pi}{\\pi/4}=8$ and amplitude 4. At $x=50$, $4\\sin\\!\\left(\\dfrac{50\\pi}{4}\\right)=4$, and $\\ln50\\approx3.9<4$. From $x=8$ to $x=48$ there are 5 complete cycles, and in each the sine curve (which is above $\\ln x$ for part of the cycle and below it otherwise) meets $\\ln x$ twice: 10 solutions. From $x=0$ to $x=8$ there is only one intersection (near $x\\approx3$), and from $x=48$ to $x=50$ there is one more (the sine curve is rising to $4>\\ln 50$). Total: $10+1+1=12$ (**C**).",
+   "options": [
+    "10",
+    "11",
+    "12",
+    "13"
+   ],
+   "correct": "C",
+   "images": [
+    "assets/img/adv-2025-sydney-boys/q10.png"
+   ]
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.6.1",
+    "11.1.3.6"
+   ],
+   "question": "Jayme has \\$100. He starts to save \\$25 each week to buy a new racing bike. His savings can be modelled by $S=100+25t$, where $S$ is the dollars saved and $t$ is the time in weeks from when he started saving the money.\n\nDraw the graph of this model for $0\\le t\\le50$ (a grid with $S$ from 0 to 2000 and $t$ from 0 to 50 is suitable) and label it as Jayme's savings.",
+   "answer": "$S=100+25t$ is a straight line with $S$-intercept $100$ and gradient $25$. For example, $(0,100)$ and $(40,1100)$ lie on it (at $t=50$, $S=1350$). Draw the line through these points for $0\\le t\\le50$ and label it Jayme's savings.",
+   "answer_images": [
+    "assets/img/adv-2025-sydney-boys/q11a-ans.png"
+   ]
+  },
+  {
+   "ref": "Q11(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.6.3",
+    "11.1.3.4"
+   ],
+   "question": "Jayme has \\$100. He starts to save \\$25 each week to buy a new racing bike. His savings can be modelled by $S=100+25t$, where $S$ is the dollars saved and $t$ is the time in weeks from when he started saving the money.\n\nJorge, Jayme's brother, wanted to start saving 8 weeks after Jayme began saving. He initially had no money but saves \\$40 each week.\n\nFind the value of $t$ when the two brothers have the same money.",
+   "answer": "Jorge starts saving at $t=8$ with \\$0, so his savings are $S=40(t-8)$. Equal savings: $40(t-8)=100+25t\\Rightarrow 40t-320=100+25t\\Rightarrow 15t=420\\Rightarrow t=28$. The brothers have the same money (\\$800) when $t=28$ weeks (this is where the two lines intersect on the graph).",
+   "answer_images": [
+    "assets/img/adv-2025-sydney-boys/q11b-ans.png"
+   ]
+  },
+  {
+   "ref": "Q11(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.6.3",
+    "11.1.6.1"
+   ],
+   "question": "Jayme has \\$100. He starts to save \\$25 each week to buy a new racing bike. His savings can be modelled by $S=100+25t$, where $S$ is the dollars saved and $t$ is the time in weeks from when he started saving the money. Jorge starts saving 8 weeks after Jayme began, with no money initially, and saves \\$40 each week, so his savings are $S=40(t-8)$.\n\nFind the value of $t$ when Jorge's savings is \\$300 more than Jayme's savings.",
+   "answer": "$40(t-8)-(100+25t)=300\\Rightarrow 40t-320-100-25t=300\\Rightarrow 15t=720\\Rightarrow t=48$. So $t=48$ weeks."
+  },
+  {
+   "ref": "Q12",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.2.9",
+    "11.2.2.10"
+   ],
+   "question": "Triangle $ABC$ has $\\angle A=38^\\circ$, $BC=16$ cm and $AC=18$ cm. Find $\\angle B$, where $\\angle B$ is obtuse, to the nearest minute.",
+   "answer": "Sine rule: $\\dfrac{\\sin B}{AC}=\\dfrac{\\sin A}{BC}$, so $\\sin B=\\dfrac{18\\sin38^\\circ}{16}\\approx0.6926$. The acute solution is $43^\\circ50'$ (precisely $43^\\circ50.3'$), but $B$ is obtuse, so $B=180^\\circ-43.8378^\\circ=136.162^\\circ\\ldots$ Hence $\\angle B\\approx136^\\circ10'$."
+  },
+  {
+   "ref": "Q13",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.2.3",
+    "12.3.3.4"
+   ],
+   "question": "If $f(x)=\\ln(\\cos x)$, find the value of $f'\\!\\left(\\dfrac\\pi4\\right)$.",
+   "answer": "$f'(x)=\\dfrac{-\\sin x}{\\cos x}=-\\tan x$. Then $f'\\!\\left(\\dfrac\\pi4\\right)=-\\tan\\dfrac\\pi4=-1$."
+  },
+  {
+   "ref": "Q14",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.3.8",
+    "12.3.1.1"
+   ],
+   "question": "Find $\\dfrac{d}{dx}\\left(\\sqrt{x}\\,e^{x}\\right)$.",
+   "answer": "Product rule with $u=x^{1/2}$, $v=e^x$: $u'=\\dfrac1{2\\sqrt x}$, $v'=e^x$. $$\\frac{d}{dx}\\left(\\sqrt x\\,e^x\\right)=\\sqrt x\\,e^x+\\frac{e^x}{2\\sqrt x}=\\frac{e^x(2x+1)}{2\\sqrt x}.$$"
+  },
+  {
+   "ref": "Q15",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.4.6.3"
+   ],
+   "question": "Find a primitive function $y$ given that $\\dfrac{dy}{dx}=\\dfrac{2x}{3x^2+1}$.",
+   "answer": "The numerator is a multiple of the derivative of the denominator ($\\frac{d}{dx}(3x^2+1)=6x$): $$y=\\frac13\\int\\frac{6x}{3x^2+1}\\,dx=\\frac13\\ln\\left(3x^2+1\\right)+C.$$ (Absolute value signs are not needed as $3x^2+1>0$.)"
+  },
+  {
+   "ref": "Q16",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.5.3",
+    "11.1.1.1"
+   ],
+   "question": "Evaluate $\\displaystyle\\int\\frac{6}{3^x}\\,dx$.",
+   "answer": "$\\displaystyle\\int 6\\cdot3^{-x}\\,dx=6\\cdot\\frac{3^{-x}}{-\\ln3}+C=-\\frac{6}{3^x\\ln3}+C.$"
+  },
+  {
+   "ref": "Q17",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.7.2",
+    "12.4.8.1"
+   ],
+   "question": "Find the exact value of $\\displaystyle\\int_{1/3}^{1/2}\\sec^2\\!\\left(\\frac{\\pi x}{2}\\right)dx$.",
+   "answer": "$$\\int_{1/3}^{1/2}\\sec^2\\!\\left(\\frac{\\pi x}{2}\\right)dx=\\frac2\\pi\\Big[\\tan\\frac{\\pi x}{2}\\Big]_{1/3}^{1/2}=\\frac2\\pi\\left(\\tan\\frac\\pi4-\\tan\\frac\\pi6\\right)=\\frac2\\pi\\left(1-\\frac1{\\sqrt3}\\right)=\\frac{6-2\\sqrt3}{3\\pi}=\\frac{2\\left(3-\\sqrt3\\right)}{3\\pi}.$$"
+  },
+  {
+   "ref": "Q18",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.4.9"
+   ],
+   "question": "Solve the simultaneous equations $$x+2y=12,\\qquad 5x+y^2=39.$$",
+   "answer": "From the first equation $x=12-2y$. Substituting: $5(12-2y)+y^2=39\\Rightarrow y^2-10y+21=0\\Rightarrow(y-7)(y-3)=0$, so $y=7$ or $y=3$. When $y=7$: $x=12-14=-2$. When $y=3$: $x=12-6=6$. The solutions are $(x,y)=(-2,7)$ and $(6,3)$."
+  },
+  {
+   "ref": "Q19(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.7.2",
+    "11.1.7.3"
+   ],
+   "question": "The wavelength, $\\lambda$ metres, of a musical tone is inversely proportional to its frequency, $f$ vibrations per second. The frequency of middle C is approximately 260 vibrations per second and its wavelength is approximately 1.32 m.\n\nWrite an equation to represent this, in the form $\\lambda=g(f)$.",
+   "answer": "Inverse proportion: $\\lambda=\\dfrac kf$. Using $\\lambda=1.32$ when $f=260$: $k=1.32\\times260=343.2$. So $\\lambda=\\dfrac{343.2}{f}$."
+  },
+  {
+   "ref": "Q19(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.7.4",
+    "11.1.7.3"
+   ],
+   "question": "The wavelength, $\\lambda$ metres, of a musical tone is inversely proportional to its frequency, $f$ vibrations per second. The frequency of middle C is approximately 260 vibrations per second and its wavelength is approximately 1.32 m. This is modelled by $\\lambda=\\dfrac{343.2}{f}$.\n\nHence, find the frequency, in vibrations per second, of a sound wave with wavelength 0.8 m.",
+   "answer": "$0.8=\\dfrac{343.2}{f}\\Rightarrow f=\\dfrac{343.2}{0.8}=429$ vibrations per second."
+  },
+  {
+   "ref": "Q20",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.11.6",
+    "11.1.11.5"
+   ],
+   "question": "The graph of $y=|2x-5|$ is shown. By using it, solve $|2x-5|\\le13$.",
+   "answer": "Draw the line $y=13$. The graph of $y=|2x-5|$ is on or below this line between the two intersection points, which occur where $2x-5=13$ ($x=9$) and $2x-5=-13$ ($x=-4$). So $-4\\le x\\le9$.",
+   "images": [
+    "assets/img/adv-2025-sydney-boys/q20.png"
+   ]
+  },
+  {
+   "ref": "Q21(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.2.2"
+   ],
+   "question": "Consider the arithmetic series $S_n=-18+(-15)+(-12)+\\cdots+u_n$.\n\nWhat is the value of $u_7$?",
+   "answer": "$a=-18$, $d=3$. $u_7=a+6d=-18+6(3)=0$."
+  },
+  {
+   "ref": "Q21(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.2.5"
+   ],
+   "question": "Consider the arithmetic series $S_n=-18+(-15)+(-12)+\\cdots+u_n$.\n\nWhat is the value of $S_7$?",
+   "answer": "$S_7=\\dfrac72\\left[2(-18)+6(3)\\right]=\\dfrac72(-18)=-63$. (Check: $S_7=\\frac72(a+u_7)=\\frac72(-18+0)=-63$.)"
+  },
+  {
+   "ref": "Q21(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.2.5"
+   ],
+   "question": "Consider the arithmetic series $S_n=-18+(-15)+(-12)+\\cdots+u_n$.\n\nFor what value of $n$ is $S_n=0$?",
+   "answer": "$S_n=\\dfrac n2\\left[2(-18)+(n-1)3\\right]=\\dfrac n2(3n-39)=0$. Since $n\\ne0$, $3n-39=0\\Rightarrow n=13$."
+  },
+  {
+   "ref": "Q22(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.3.7",
+    "11.1.3.4"
+   ],
+   "question": "The points $A(-4,3)$, $B(5,6)$, $C(3,-1)$ and $D(0,-2)$ are shown on the diagram (not drawn to scale). The point $E$ lies on $AB$, such that $ED\\perp AB$.\n\nShow that $AB\\parallel DC$.",
+   "answer": "$m_{AB}=\\dfrac{6-3}{5-(-4)}=\\dfrac39=\\dfrac13$ and $m_{DC}=\\dfrac{-1-(-2)}{3-0}=\\dfrac13$. The gradients are equal, so $AB\\parallel DC$ (lines with equal gradients are parallel).",
+   "images": [
+    "assets/img/adv-2025-sydney-boys/q22.png"
+   ]
+  },
+  {
+   "ref": "Q22(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.3.4",
+    "11.1.3.2"
+   ],
+   "question": "The points $A(-4,3)$ and $B(5,6)$ lie on the line $AB$. Show that the equation of $AB$ is $x-3y+13=0$.",
+   "answer": "$m_{AB}=\\dfrac{6-3}{5+4}=\\dfrac13$. Using $A(-4,3)$: $y-3=\\frac13(x+4)\\Rightarrow 3y-9=x+4\\Rightarrow x-3y+13=0$. (Check with $B(5,6)$: $5-18+13=0$.)"
+  },
+  {
+   "ref": "Q22(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.3.7",
+    "11.1.3.3"
+   ],
+   "question": "The points $A(-4,3)$, $B(5,6)$, $C(3,-1)$ and $D(0,-2)$ are shown on the diagram (not drawn to scale). The point $E$ lies on $AB$, such that $ED\\perp AB$. The line $AB$ has equation $x-3y+13=0$ (gradient $\\frac13$) and $D$ is the point $(0,-2)$.\n\nFind the equation of $ED$.",
+   "answer": "$ED\\perp AB$, so $m_{ED}=-\\dfrac{1}{1/3}=-3$. Through $D(0,-2)$: $y+2=-3(x-0)\\Rightarrow y=-3x-2$, or $3x+y+2=0$.",
+   "images": [
+    "assets/img/adv-2025-sydney-boys/q22.png"
+   ]
+  },
+  {
+   "ref": "Q23(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.3.3",
+    "11.4.3.5"
+   ],
+   "question": "A curve has equation $y=x^3-kx^2+1$, where $k$ is a real constant. When $x=2$, the gradient of the curve is 6.\n\nShow that $k=1.5$.",
+   "answer": "$\\dfrac{dy}{dx}=3x^2-2kx$. At $x=2$: $3(4)-4k=6\\Rightarrow 4k=6\\Rightarrow k=1.5$."
+  },
+  {
+   "ref": "Q23(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.8",
+    "11.4.4.5",
+    "12.5.1.4"
+   ],
+   "question": "A curve has equation $y=x^3-1.5x^2+1$.\n\nFind the coordinates of the two stationary points, and determine their nature.",
+   "answer": "$y'=3x^2-3x=3x(x-1)=0\\Rightarrow x=0$ or $x=1$. When $x=0$, $y=1$; when $x=1$, $y=1-1.5+1=0.5$. So the stationary points are $(0,1)$ and $(1,0.5)$. $y''=6x-3$: at $x=0$, $y''=-3<0$, so $(0,1)$ is a local maximum; at $x=1$, $y''=3>0$, so $(1,\\tfrac12)$ is a local minimum."
+  },
+  {
+   "ref": "Q23(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.9",
+    "11.1.4.11"
+   ],
+   "question": "Sketch the curve $y=x^3-1.5x^2+1$, indicating its stationary points (a local maximum at $(0,1)$ and a local minimum at $\\left(1,\\tfrac12\\right)$) and the $y$-intercept.",
+   "answer": "The $y$-intercept is $(0,1)$, which is also the local maximum. The local minimum is at $\\left(1,\\tfrac12\\right)$. As the leading coefficient is positive, the curve comes up from the bottom left, reaches the local maximum $(0,1)$, falls to the local minimum $\\left(1,\\tfrac12\\right)$ and then rises to the top right. (The point of inflexion, where $y''=6x-3=0$, is at $\\left(\\tfrac12,\\tfrac34\\right)$; it was not required.)",
+   "answer_images": [
+    "assets/img/adv-2025-sydney-boys/q23c-ans.png"
+   ]
+  },
+  {
+   "ref": "Q24",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.4.5",
+    "12.4.1.8"
+   ],
+   "question": "Find $\\displaystyle\\int\\frac{x}{\\sqrt{3x^2+5}}\\,dx$.",
+   "answer": "Since $\\frac{d}{dx}(3x^2+5)=6x$: $$\\int x(3x^2+5)^{-1/2}dx=\\frac16\\int6x(3x^2+5)^{-1/2}dx=\\frac16\\cdot\\frac{(3x^2+5)^{1/2}}{1/2}+C=\\frac13\\sqrt{3x^2+5}+C.$$"
+  },
+  {
+   "ref": "Q25",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.10",
+    "12.4.2.6"
+   ],
+   "question": "The velocity-time graph of a particle moving along an east-west line with velocity $v$ m/s at $t$ seconds, starting 20 metres west of the origin, is shown. (Take east as positive, so the particle starts at $x=-20$.)\n\nHow far, in metres, is the particle from the origin 150 seconds later?",
+   "answer": "From $t=0$ to $t=100$ the line has gradient $\\dfrac{-20-40}{100}=-0.6$, so $v=40-0.6t$, which is $0$ when $t=66\\tfrac23$. Change in displacement $=\\displaystyle\\int_0^{150}v\\,dt$ = (area above the axis) $-$ (area below the axis): $$\\tfrac12(66\\tfrac23)(40)-\\tfrac12\\left(150-66\\tfrac23\\right)(20)=1333\\tfrac13-833\\tfrac13=500\\text{ m}.$$ The particle started 20 m west of the origin, so its position is $-20+500=480$ m, i.e. it is 480 m (east) from the origin.\n\nNote: the paper's working shows the second triangle as $8333\\tfrac13$, which is a typographical slip for $833\\tfrac13$; its totals ($500$ and $480$) are correct.",
+   "images": [
+    "assets/img/adv-2025-sydney-boys/q25.png"
+   ]
+  },
+  {
+   "ref": "Q26",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.1",
+    "12.3.2.3"
+   ],
+   "question": "Find $\\dfrac{d}{dx}\\left[\\ln\\left(e^x\\sin x\\right)\\right]$.",
+   "answer": "Using log laws: $\\ln(e^x\\sin x)=x+\\ln(\\sin x)$, so $$\\frac{d}{dx}\\left[x+\\ln\\sin x\\right]=1+\\frac{\\cos x}{\\sin x}=1+\\cot x.$$ (Alternatively, $\\dfrac{d}{dx}\\ln u=\\dfrac{u'}{u}$ with $u=e^x\\sin x$, $u'=e^x(\\sin x+\\cos x)$, giving $\\dfrac{\\sin x+\\cos x}{\\sin x}=1+\\cot x$.)"
+  },
+  {
+   "ref": "Q27",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.6.3",
+    "12.4.1.8"
+   ],
+   "question": "Find $\\displaystyle\\int\\left(\\cot2x+\\frac{1}{x\\sqrt x}\\right)dx$.",
+   "answer": "$\\cot2x=\\dfrac{\\cos2x}{\\sin2x}$ and $\\dfrac1{x\\sqrt x}=x^{-3/2}$. Since $\\frac{d}{dx}(\\sin2x)=2\\cos2x$: $$\\int\\frac{\\cos2x}{\\sin2x}dx=\\frac12\\int\\frac{2\\cos2x}{\\sin2x}dx=\\frac12\\ln|\\sin2x|,\\qquad\\int x^{-3/2}dx=\\frac{x^{-1/2}}{-1/2}=-\\frac{2}{\\sqrt x}.$$ So the integral is $\\dfrac12\\ln|\\sin2x|-\\dfrac2{\\sqrt x}+C$."
+  },
+  {
+   "ref": "Q28",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.5"
+   ],
+   "question": "An arithmetic sequence has first term 5 and a common difference of $d$. The sum of the first 20 terms is 4 times the sum of the first 10 terms. Find the value of $d$.",
+   "answer": "$S_{20}=\\dfrac{20}2(10+19d)$ and $S_{10}=\\dfrac{10}2(10+9d)$. $S_{20}=4S_{10}$: $10(10+19d)=20(10+9d)\\Rightarrow10+19d=20+18d\\Rightarrow d=10$."
+  },
+  {
+   "ref": "Q29",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.6.3",
+    "12.4.1.8"
+   ],
+   "question": "Find $\\displaystyle\\int\\frac{16-8x}{3x^2-12x+1}\\,dx$.",
+   "answer": "The derivative of the denominator is $6x-12$, and $16-8x=-\\dfrac43(6x-12)$. So $$\\int\\frac{16-8x}{3x^2-12x+1}dx=-\\frac43\\int\\frac{6x-12}{3x^2-12x+1}dx=-\\frac43\\ln\\left|3x^2-12x+1\\right|+C.$$"
+  },
+  {
+   "ref": "Q30",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.3.7",
+    "12.2.3.2"
+   ],
+   "question": "The sum of an infinite geometric series, with positive terms, is 3. The sum of the cubes of its terms is $\\dfrac{27}{19}$. What is the common ratio of the original series?",
+   "answer": "Let the first term be $a$ and the common ratio $r$ ($|r|<1$, and $r>0$ as the terms are positive). $S_\\infty=\\dfrac a{1-r}=3\\Rightarrow a=3(1-r)$. The cubes $a^3,a^3r^3,\\ldots$ form a geometric series with first term $a^3$ and ratio $r^3$, so $\\dfrac{a^3}{1-r^3}=\\dfrac{27}{19}$. Substituting: $$\\frac{27(1-r)^3}{1-r^3}=\\frac{27}{19}\\Rightarrow\\frac{(1-r)^3}{(1-r)(1+r+r^2)}=\\frac1{19}\\Rightarrow19(1-r)^2=1+r+r^2.$$ Then $19-38r+19r^2=1+r+r^2\\Rightarrow18r^2-39r+18=0\\Rightarrow6r^2-13r+6=0\\Rightarrow(3r-2)(2r-3)=0$, so $r=\\dfrac23$ or $\\dfrac32$. As $|r|<1$ (the series converges), $r=\\dfrac23$."
+  },
+  {
+   "ref": "Q31",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.8.1",
+    "12.4.4.5",
+    "11.3.1.12"
+   ],
+   "question": "Evaluate $\\displaystyle\\int_0^{\\pi/2}\\sqrt{\\sin x-\\sin^3x}\\,dx$.",
+   "answer": "$\\sin x-\\sin^3x=\\sin x(1-\\sin^2x)=\\sin x\\cos^2x$, and $\\cos x\\ge0$ on $\\left[0,\\frac\\pi2\\right]$, so $\\sqrt{\\sin x\\cos^2x}=\\cos x\\,(\\sin x)^{1/2}$. Then $$\\int_0^{\\pi/2}\\cos x(\\sin x)^{1/2}dx=\\left[\\frac23(\\sin x)^{3/2}\\right]_0^{\\pi/2}=\\frac23(1-0)=\\frac23.$$"
+  },
+  {
+   "ref": "Q32(a)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.8.13",
+    "12.4.8.6"
+   ],
+   "question": "A partially filled shampoo bottle has a uniform parabolic cross-section: the cross-section (shown) is the region under $y=20-\\dfrac45x^2$ above the $x$-axis, with $x$ and $y$ measured in centimetres. The width of the bottle perpendicular to the parabolic cross-section is 4 cm.\n\nShow that the volume $V$ of shampoo in the bottle, if it is partially filled to a height of 10 cm, is $$\\frac{1600-400\\sqrt2}{3}\\ \\text{cm}^3.$$",
+   "answer": "**Method 1 (integrate with respect to $y$).** $y=20-\\frac45x^2\\Rightarrow x=\\pm\\dfrac{\\sqrt{100-5y}}{2}$. The cross-sectional area of shampoo (for $0\\le y\\le10$) is $$A=2\\int_0^{10}\\frac{\\sqrt{100-5y}}{2}\\,dy=\\int_0^{10}\\sqrt{100-5y}\\,dy=\\left[-\\frac2{15}(100-5y)^{3/2}\\right]_0^{10}=-\\frac2{15}\\left(50^{3/2}-100^{3/2}\\right)=\\frac{400}3-\\frac{100\\sqrt2}{3}\\ \\text{cm}^2,$$ using $50^{3/2}=250\\sqrt2$ and $100^{3/2}=1000$. **Method 2 (integrate with respect to $x$).** The curve meets $y=10$ where $20-\\frac45x^2=10\\Rightarrow x=\\pm\\frac{5\\sqrt2}2$. The shampoo cross-section is $A=\\displaystyle\\int_{-5}^{5}\\left(20-\\tfrac45x^2\\right)dx-\\int_{-5\\sqrt2/2}^{5\\sqrt2/2}\\left(20-\\tfrac45x^2-10\\right)dx$ (the whole bottle minus the empty cap above $y=10$), which also gives $A=\\dfrac{400}3-\\dfrac{100\\sqrt2}3$.\n\nThe volume is area $\\times$ width: $$V=4A=4\\left(\\frac{400-100\\sqrt2}{3}\\right)=\\frac{1600-400\\sqrt2}{3}\\ \\text{cm}^3.$$",
+   "images": [
+    "assets/img/adv-2025-sydney-boys/q32a.png"
+   ]
+  },
+  {
+   "ref": "Q32(b)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.4.8.13",
+    "12.4.8.6"
+   ],
+   "question": "A shampoo bottle has a uniform parabolic cross-section with width 4 cm perpendicular to the cross-section. The volume of shampoo in it is $V=\\dfrac{1600-400\\sqrt2}{3}\\ \\text{cm}^3$. The bottle is turned upside down and the entire volume of the shampoo is allowed to settle, as shown; the bottle's cross-section is the region above the parabola $y=\\dfrac45x^2$ up to $y=20$ (with $x$ and $y$ in centimetres), and the shampoo reaches height $h$ above the vertex.\n\nShow that the shampoo level $h$ is given by $$\\left(40\\sqrt5-10\\sqrt{10}\\right)^{2/3}\\ \\text{cm}.$$",
+   "answer": "The cross-sectional area of the shampoo is $A=\\dfrac V4=\\dfrac{400-100\\sqrt2}{3}$ (the same as before, since the width is still 4 cm). With the bottle inverted, $y=\\frac45x^2\\Rightarrow x=\\pm\\dfrac{\\sqrt{5y}}2$, so the cross-section of shampoo up to height $h$ has area $$A=2\\int_0^h\\frac{\\sqrt{5y}}{2}\\,dy=\\sqrt5\\int_0^hy^{1/2}dy=\\sqrt5\\cdot\\frac23h^{3/2}=\\frac{2\\sqrt5}3h^{3/2}.$$ Equating the two expressions for the area: $$\\frac{2\\sqrt5}3h^{3/2}=\\frac{400-100\\sqrt2}3\\Rightarrow h^{3/2}=\\frac{400-100\\sqrt2}{2\\sqrt5}=\\frac{200-50\\sqrt2}{\\sqrt5}=40\\sqrt5-10\\sqrt{10}.$$ Hence $h=\\left(40\\sqrt5-10\\sqrt{10}\\right)^{2/3}\\ \\text{cm}$ ($\\approx14.95$ cm).",
+   "images": [
+    "assets/img/adv-2025-sydney-boys/q32b.png"
+   ]
+  },
+  {
+   "ref": "Q33",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.7.2.4",
+    "12.7.2.2"
+   ],
+   "question": "The table below shows the future value of an annuity with a contribution of \\$1 at the end of each period.\n\n| Period | 0.75% | 1.00% | 1.50% | 2.00% | 2.50% | 3.00% |\n|---|---|---|---|---|---|---|\n| 1 | 1.00000 | 1.00000 | 1.00000 | 1.00000 | 1.00000 | 1.00000 |\n| 2 | 2.00750 | 2.01000 | 2.01500 | 2.02000 | 2.02500 | 2.03000 |\n| 3 | 3.02256 | 3.03010 | 3.04523 | 3.06040 | 3.07563 | 3.09090 |\n| 4 | 4.04523 | 4.06040 | 4.09090 | 4.12161 | 4.15252 | 4.18363 |\n| 5 | 5.07556 | 5.10101 | 5.15227 | 5.20404 | 5.25633 | 5.30914 |\n| 6 | 6.11363 | 6.15202 | 6.22955 | 6.30812 | 6.38774 | 6.46841 |\n| 7 | 7.15948 | 7.21354 | 7.32299 | 7.43428 | 7.54743 | 7.66246 |\n| 8 | 8.21318 | 8.28567 | 8.43284 | 8.58297 | 8.73612 | 8.89234 |\n\nKevin opened an account and deposited \\$15 000 at the end of each year for 6 years. At the end of the 7th year, he deposited \\$20 000 in the same account and continued to deposit \\$20 000 at the end of each year until the end of the 10th year. He made no more deposits after the end of the 10th year. The money in his account was earning interest at 2.5% per annum compounded annually.\n\nHow much money will Kevin have in his account at the end of 15 years?",
+   "answer": "**First six deposits.** The future value of \\$1 per period for 6 periods at 2.5% is $6.38774$ (table), so after 6 years the balance is $6.38774\\times15\\,000=\\$95\\,816.10$. This then earns interest for the remaining $15-6=9$ years: $95\\,816.10\\times1.025^9$.\n\n**Later four deposits** (end of years 7, 8, 9, 10 inclusive, so 4 periods): the future value of \\$1 per period for 4 periods at 2.5% is $4.15252$, so at the end of year 10 these are worth $4.15252\\times20\\,000$, and they then earn interest for $15-10=5$ years: $4.15252\\times20\\,000\\times1.025^5$.\n\n$$\\text{Balance}=6.38774\\times15\\,000\\times1.025^9+4.15252\\times20\\,000\\times1.025^5\\approx\\$213\\,625.08.$$ (Doing it in stages and rounding to the cent each time gives \\$95\\,816.10, then \\$188\\,813.45 at the end of year 10, then \\$213\\,625.09 at the end of year 15; the answers differ only by rounding.)\n\nNote: the paper's main working ends with \\$215\\,974.18, which differs from its own expression (that evaluates to \\$213\\,625.08, in agreement with the paper's staged alternative \\$213\\,625.09)."
+  },
+  {
+   "ref": "Q34(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.2.1",
+    "12.1.1.2"
+   ],
+   "question": "The height of a car on a slow Ferris wheel in Funpark can be modelled by the formula $h_1(t)=a\\sin\\!\\left(\\dfrac{\\pi}{24}(t-c)\\right)+11$, where $t$ is the time in seconds and $0\\le t\\le48$. The height of the car at $t=0$ is 1 m, it reaches a maximum height of 21 m when $t=24$, and then it decreases back to 1 m at $t=48$. The graph of $h_1(t)$ is shown.\n\nWhat are the values of $a$ and $c$?",
+   "answer": "The height oscillates between 1 and 21, so the amplitude is $a=\\dfrac{21-1}2=10$ (and the centre line is $h=11$, as given). The graph has its centre line crossing (rising) at $t=12$, so the sine curve is shifted 12 units right: $c=12$. Check: $h_1(0)=10\\sin\\left(-\\frac\\pi2\\right)+11=1$ and $h_1(24)=10\\sin\\frac\\pi2+11=21$.\n\n(If $a=-10$ were chosen then $c=36$ would be needed; also $c$ is only determined up to adding a multiple of 48.)",
+   "images": [
+    "assets/img/adv-2025-sydney-boys/q34a.png"
+   ]
+  },
+  {
+   "ref": "Q34(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.1.2.1",
+    "12.1.1.3"
+   ],
+   "question": "The height of a car on a slow Ferris wheel in Funpark is modelled by $h_1(t)=10\\sin\\!\\left(\\dfrac{\\pi}{24}(t-12)\\right)+11$, where $t$ is the time in seconds and $0\\le t\\le48$ (its graph is shown). In Funpark there is a faster Ferris wheel. The height of a car on this wheel can be modelled by $$h_2(t)=12\\sin\\!\\left(\\dfrac{\\pi}{8}(t-4)\\right)+13.$$\n\nBy drawing the graph of $h_2(t)$ on the graph of $h_1(t)$, find the values of the time $t$ in $0\\le t\\le48$ at which the height of both cars is decreasing.",
+   "answer": "$h_2$ has centre line $h=13$, amplitude 12 (so heights between 1 and 25), period $\\dfrac{2\\pi}{\\pi/8}=16$ and is shifted 4 right, so it starts at its minimum of 1 at $t=0$, has maxima at $t=8,24,40$ and minima at $t=16,32,48$. The slow car's height $h_1$ is decreasing for $24<t<48$ (after its maximum at $t=24$). The fast car's height is decreasing for $8<t<16$, $24<t<32$ and $40<t<48$. Both are decreasing when $$24<t<32\\quad\\text{or}\\quad40<t<48.$$ (At the turning points the heights are neither increasing nor decreasing, so the endpoints are excluded.)",
+   "images": [
+    "assets/img/adv-2025-sydney-boys/q34a.png"
+   ],
+   "answer_images": [
+    "assets/img/adv-2025-sydney-boys/q34b-ans.png"
+   ]
+  },
+  {
+   "ref": "Q34(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.3.1",
+    "12.3.3.4"
+   ],
+   "question": "The height of a car on a slow Ferris wheel is modelled by $h_1(t)=10\\sin\\!\\left(\\dfrac{\\pi}{24}(t-12)\\right)+11$ and the height of a car on a faster Ferris wheel by $h_2(t)=12\\sin\\!\\left(\\dfrac{\\pi}{8}(t-4)\\right)+13$, where $t$ is the time in seconds and $0\\le t\\le48$ (heights in metres).\n\nFind the rate of change of the height of the car on the slower Ferris wheel when the car on the faster Ferris wheel reaches its minimum height for the first time after its initial starting point.",
+   "answer": "$h_2$ has period 16 and its minimum height (1 m) occurs at $t=0$, so it next reaches its minimum at $t=16$ (it has a minimum at $t=16$ since $\\sin\\frac{\\pi}{8}(16-4)=\\sin\\frac{3\\pi}2=-1$). For the slow wheel, $$h_1'(t)=\\frac\\pi{24}\\cdot10\\cos\\!\\left(\\frac\\pi{24}(t-12)\\right),$$ so $$h_1'(16)=\\frac{10\\pi}{24}\\cos\\frac\\pi6=\\frac{10\\pi}{24}\\cdot\\frac{\\sqrt3}2=\\frac{5\\sqrt3\\,\\pi}{24}\\approx1.13\\ \\text{m/s}$$ (the car on the slow wheel is rising at this rate)."
+  },
+  {
+   "ref": "Q35(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.3.4.1",
+    "12.3.1.4"
+   ],
+   "question": "Find $\\dfrac{d}{dx}\\left(xe^{-x}\\right)$.",
+   "answer": "Product rule: $\\dfrac{d}{dx}\\left(xe^{-x}\\right)=1\\cdot e^{-x}+x\\cdot(-e^{-x})=e^{-x}-xe^{-x}$."
+  },
+  {
+   "ref": "Q35(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.8",
+    "12.4.5.5"
+   ],
+   "question": "Given that $\\dfrac{d}{dx}\\left(xe^{-x}\\right)=e^{-x}-xe^{-x}$, find $\\displaystyle\\int xe^{-x}\\,dx$.",
+   "answer": "Rearranging, $xe^{-x}=e^{-x}-\\dfrac{d}{dx}\\left(xe^{-x}\\right)$. Integrating both sides: $$\\int xe^{-x}dx=\\int e^{-x}dx-xe^{-x}=-e^{-x}-xe^{-x}+C.$$ (Check: $\\frac{d}{dx}\\left(-e^{-x}-xe^{-x}\\right)=e^{-x}-e^{-x}+xe^{-x}=xe^{-x}$.)"
+  },
+  {
+   "ref": "Q35(c)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.8.13",
+    "12.4.8.1",
+    "12.4.8.5"
+   ],
+   "question": "The diagram shows the shaded region bounded by the curve $y=xe^{-x}$ and the line $y=\\dfrac xe$. You may use the result $\\displaystyle\\int xe^{-x}\\,dx=-e^{-x}-xe^{-x}+C$.\n\nFind the exact area of the shaded region.",
+   "answer": "**Intersections:** $\\dfrac xe=xe^{-x}\\Rightarrow x\\left(e^{-1}-e^{-x}\\right)=0\\Rightarrow x=0$ or $e^{-x}=e^{-1}$, i.e. $x=1$. In between, the curve $y=xe^{-x}$ is above the line (as in the diagram), so $$\\text{Area}=\\int_0^1\\left(xe^{-x}-\\frac xe\\right)dx=\\left[-e^{-x}-xe^{-x}-\\frac{x^2}{2e}\\right]_0^1$$ $$=\\left(-e^{-1}-e^{-1}-\\frac1{2e}\\right)-(-1-0-0)=1-\\frac2e-\\frac1{2e}=1-\\frac5{2e}\\ \\text{units}^2\\ (\\approx0.080).$$",
+   "images": [
+    "assets/img/adv-2025-sydney-boys/q35c.png"
+   ]
+  },
+  {
+   "ref": "Q36(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.6",
+    "12.6.2.7"
+   ],
+   "question": "A continuous random variable has the probability density function $f(x)$ given by $$f(x)=\\begin{cases}\\dfrac{kx}{5-x^2}, & 0\\le x\\le2\\\\[2mm] 0, & \\text{for all other values of }x\\end{cases}$$ where $k$ is a positive constant.\n\nShow that the value of $k$ is $\\dfrac{2}{\\ln5}$.",
+   "answer": "For a PDF, $\\displaystyle\\int_0^2f(x)\\,dx=1$. $$\\int_0^2\\frac{kx}{5-x^2}dx=-\\frac k2\\int_0^2\\frac{-2x}{5-x^2}dx=-\\frac k2\\Big[\\ln\\left(5-x^2\\right)\\Big]_0^2=-\\frac k2\\left(\\ln1-\\ln5\\right)=\\frac k2\\ln5.$$ Setting this equal to 1 gives $k=\\dfrac{2}{\\ln5}$."
+  },
+  {
+   "ref": "Q36(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.9"
+   ],
+   "question": "A continuous random variable has the probability density function $f(x)$ given by $$f(x)=\\begin{cases}\\dfrac{kx}{5-x^2}, & 0\\le x\\le2\\\\[2mm] 0, & \\text{for all other values of }x\\end{cases}$$ where $k$ is a positive constant. It is known that $k=\\dfrac2{\\ln5}$.\n\nFind the cumulative distribution function, $F(x)$.",
+   "answer": "For $0\\le x\\le2$: $$F(x)=\\int_0^x\\frac{2}{\\ln5}\\cdot\\frac{t}{5-t^2}dt=-\\frac1{\\ln5}\\Big[\\ln\\left(5-t^2\\right)\\Big]_0^x=-\\frac{1}{\\ln5}\\left(\\ln(5-x^2)-\\ln5\\right)=1-\\frac{\\ln\\left(5-x^2\\right)}{\\ln5}.$$ Therefore $$F(x)=\\begin{cases}0,&x<0\\\\[1mm]1-\\dfrac{\\ln\\left(5-x^2\\right)}{\\ln5},&0\\le x\\le2\\\\[2mm]1,&x>2.\\end{cases}$$"
+  },
+  {
+   "ref": "Q36(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.11",
+    "12.6.2.9"
+   ],
+   "question": "A continuous random variable has the probability density function $f(x)$ given by $$f(x)=\\begin{cases}\\dfrac{kx}{5-x^2}, & 0\\le x\\le2\\\\[2mm] 0, & \\text{for all other values of }x\\end{cases}$$ where $k$ is a positive constant. The cumulative distribution function is $F(x)=1-\\dfrac{\\ln(5-x^2)}{\\ln5}$ for $0\\le x\\le2$ (and $k=\\dfrac{2}{\\ln5}$).\n\nHence, or otherwise, show that the median of $X$ is $\\sqrt{5-\\sqrt5}$.",
+   "answer": "The median $m$ satisfies $F(m)=\\dfrac12$ with $0\\le m\\le2$: $$1-\\frac{\\ln(5-m^2)}{\\ln5}=\\frac12\\Rightarrow\\ln(5-m^2)=\\frac12\\ln5=\\ln\\sqrt5\\Rightarrow5-m^2=\\sqrt5\\Rightarrow m^2=5-\\sqrt5.$$ Since $m\\ge0$, $m=\\sqrt{5-\\sqrt5}$ ($\\approx1.66$, which lies in $[0,2]$)."
+  },
+  {
+   "ref": "Q37",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.6.2.8",
+    "12.6.2.12"
+   ],
+   "question": "A continuous random variable $X$ has a cumulative distribution function given by $$F(x)=\\frac1{16}x^2\\left(5-2\\sqrt x\\right)\\quad\\text{for }0\\le x\\le4.$$ Find the (exact) mode of $X$.",
+   "answer": "The PDF is $f(x)=F'(x)$. $F(x)=\\frac1{16}\\left(5x^2-2x^{5/2}\\right)$, so $$f(x)=\\frac1{16}\\left(10x-5x^{3/2}\\right),\\qquad f'(x)=\\frac1{16}\\left(10-\\frac{15}{2}x^{1/2}\\right).$$ The mode is the value of $x$ where the PDF is greatest. $f'(x)=0\\Rightarrow\\sqrt x=\\dfrac{10}{7.5}=\\dfrac43\\Rightarrow x=\\dfrac{16}9$. Also $f''(x)=-\\dfrac{15}{64}x^{-1/2}<0$, so this is a maximum of $f$. Check the endpoints: $f(0)=0$ and $f(4)=\\frac1{16}(40-40)=0$, so $f\\left(\\frac{16}{9}\\right)>0$ is the global maximum. The mode is $x=\\dfrac{16}{9}$. (Setting $F'(x)=0$ would instead locate the minimum of the CDF, not the mode.)"
+  },
+  {
+   "ref": "Q38(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.2",
+    "11.1.4.7"
+   ],
+   "question": "Find the value of $\\mu$ such that $$n(n+1)(n+2)(n+3)=(n^2+\\mu n)(n^2+\\mu n+2).$$",
+   "answer": "Pair the factors: $n(n+3)\\cdot(n+1)(n+2)=(n^2+3n)(n^2+3n+2)$. Comparing with the given form, $\\mu=3$."
+  },
+  {
+   "ref": "Q38(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.1.1.2",
+    "11.1.4.7"
+   ],
+   "question": "Using the identity $n(n+1)(n+2)(n+3)=(n^2+3n)(n^2+3n+2)$, which holds for all $n$, deduce that $2022\\times2023\\times2024\\times2025+1$ is a perfect square.",
+   "answer": "Let $n=2022$ and $k=n^2+3n$ (an integer). Then $$2022\\times2023\\times2024\\times2025+1=k(k+2)+1=k^2+2k+1=(k+1)^2=\\left(n^2+3n+1\\right)^2,$$ the square of an integer. So it is a perfect square. (Numerically $n^2+3n+1=2022^2+3\\cdot2022+1=4\\,094\\,551$.)"
+  }
+ ]
+}
