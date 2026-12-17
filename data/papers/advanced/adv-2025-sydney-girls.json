@@ -1,0 +1,721 @@
+{
+ "id": "adv-2025-sydney-girls",
+ "course": "advanced",
+ "school": "Sydney Girls",
+ "year": 2025,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "Sydney Girls 2025 w. sol"
+ },
+ "indexed": "2026-12-18",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q6",
+   "reason": "Not in 2024 syllabus: limits involving trigonometric functions (lim sin x / x)"
+  },
+  {
+   "ref": "Q32",
+   "reason": "Not in 2024 syllabus: bivariate data (correlation and least-squares regression)"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.8.4",
+    "11.1.2.7"
+   ],
+   "question": "Which one of the following relations is a *many-to-one* relation?",
+   "options": [
+    "$y = 9x + 2$",
+    "$x^2 + y^2 = 1$",
+    "$y = \\sqrt{4 - x^2}$",
+    "$x = 4y^2$"
+   ],
+   "correct": "C",
+   "answer": "(A) is a line: one-to-one. (B) is a circle: many-to-many. (C) is a semicircle: each $x$ gives one $y$, but $x$ and $-x$ give the same $y$, so it is many-to-one. (D) is a sideways parabola: one $x$ gives two values of $y$, so it is one-to-many. **(C)**"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.7.2.6",
+    "11.7.3.5"
+   ],
+   "question": "If $A$ and $B$ are two independent events such that $P(A) = 0.5$ and $P(B) = 0.4$, what is the value of $P(A \\cup B)$?",
+   "options": [
+    "0.6",
+    "0.7",
+    "0.8",
+    "0.9"
+   ],
+   "correct": "B",
+   "answer": "For independent events $P(A \\cap B) = 0.5 \\times 0.4 = 0.2$, so $P(A \\cup B) = 0.5 + 0.4 - 0.2 = 0.7$. **(B)**"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.2"
+   ],
+   "question": "Given that $f(x) = |x - 3| + 1$ for all real $x$. Which one of the following is true about the function $f(x)$?",
+   "options": [
+    "$f(x)$ is differentiable everywhere.",
+    "$f(x)$ is differentiable at $x = 3$ and $x = 4$.",
+    "$f(x)$ is differentiable at $x = 3$, but not at $x = 4$.",
+    "$f(x)$ is differentiable at $x = 4$, but not at $x = 3$."
+   ],
+   "correct": "D",
+   "answer": "The graph of $y = |x-3| + 1$ has a sharp corner (vertex) at $x = 3$, so it is not differentiable there. At $x = 4$ the graph is a straight line of gradient 1, so it is differentiable. **(D)**"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.1.2"
+   ],
+   "question": "A man stands at point $A$ looking at the top of two poles. Pole 1 (at $B$) has a height of 8 metres and an angle of elevation of $37^\\circ$ from point $A$. Pole 2 (at $C$) has a height of 25 metres and an angle of elevation of $61^\\circ$ from point $A$. The points $A$, $B$, $C$ are on level ground in a straight line.\n\nFind the expression for distance $BC$.",
+   "options": [
+    "$8\\tan 37^\\circ - 25\\tan 61^\\circ$",
+    "$25\\tan 61^\\circ - 8\\tan 37^\\circ$",
+    "$8\\cot 37^\\circ - 25\\cot 61^\\circ$",
+    "$25\\cot 61^\\circ - 8\\cot 37^\\circ$"
+   ],
+   "correct": "D",
+   "answer": "$\\tan 61^\\circ = \\dfrac{25}{AC}$ so $AC = \\dfrac{25}{\\tan 61^\\circ} = 25\\cot 61^\\circ$, and $AB = \\dfrac{8}{\\tan 37^\\circ} = 8\\cot 37^\\circ$.\n\n$BC = AC - AB = 25\\cot 61^\\circ - 8\\cot 37^\\circ$. **(D)**",
+   "images": [
+    "assets/img/adv-2025-sydney-girls/q04.png"
+   ]
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.5"
+   ],
+   "question": "The graph of the function $f(x)$ is shown in the diagram. For which of the following values of $x$ is $f'(x)$ positive and increasing?",
+   "options": [
+    "$a$",
+    "$c$",
+    "$d$",
+    "$e$"
+   ],
+   "correct": "D",
+   "answer": "$f'(x)$ positive means $f$ is increasing; $f'(x)$ increasing means $f''(x) > 0$, so the graph is concave up. At $x = e$ the graph is rising and concave up. (At $a$ the graph is decreasing; at $c$ it is rising but concave down; at $d$ it is decreasing.) **(D)**",
+   "images": [
+    "assets/img/adv-2025-sydney-girls/q05.png"
+   ]
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.8.4",
+    "12.4.8.1"
+   ],
+   "question": "A part of the graph of $h(x) = 3x^2 - 6$ is shown below, where $a > 0$. The area of the region marked $A$ is the same as the area of the region marked $B$.\n\nThe exact value of $a$ is",
+   "options": [
+    "$3\\sqrt{3}$",
+    "$6$",
+    "$\\sqrt{6}$",
+    "$3$"
+   ],
+   "correct": "C",
+   "answer": "Region $A$ lies below the $x$-axis from $x = 0$ to $x = \\sqrt{2}$ and region $B$ lies above it from $x = \\sqrt 2$ to $x = a$. Equal areas means the signed integral from $0$ to $a$ is zero:\n\n$$\\int_0^a (3x^2 - 6)\\,dx = \\left[x^3 - 6x\\right]_0^a = a^3 - 6a = 0 \\Rightarrow a(a^2 - 6) = 0$$\n\nSince $a > 0$, $a = \\sqrt{6}$. **(C)**",
+   "images": [
+    "assets/img/adv-2025-sydney-girls/q07.png"
+   ]
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.3.10",
+    "11.4.3.5"
+   ],
+   "question": "Let $h(x) = f(g(x))$, with $f(-1) = 3$, $f'(-1) = 5$, $g(4) = -1$ and $g'(4) = 3$. What is the equation of the tangent to the graph of $y = h(x)$ at $x = 4$?",
+   "options": [
+    "$y = 5x + 8$",
+    "$y = 15x - 57$",
+    "$y = 5x - 17$",
+    "$y = 15x - 63$"
+   ],
+   "correct": "B",
+   "answer": "$h(4) = f(g(4)) = f(-1) = 3$, so the point is $(4, 3)$.\n\n$h'(x) = f'(g(x))\\,g'(x)$, so $h'(4) = f'(-1) \\times g'(4) = 5 \\times 3 = 15$.\n\n$y - 3 = 15(x - 4)$, so $y = 15x - 57$. **(B)**"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.9"
+   ],
+   "question": "The expression $\\dfrac{1}{\\log_a(b)} + \\dfrac{1}{\\log_b(c)} + \\dfrac{1}{\\log_c(a)}$ is equal to",
+   "options": [
+    "$\\log_a(b) + \\log_c(b) + \\log_a(c)$",
+    "$\\log_b(c) + \\log_c(a) + \\log_a(b)$",
+    "$-\\log_a(b) - \\log_b(c) - \\log_c(a)$",
+    "$\\log_b(a) + \\log_c(b) + \\log_a(c)$"
+   ],
+   "correct": "D",
+   "answer": "By the change of base formula, $\\log_a b = \\dfrac{\\log_b b}{\\log_b a} = \\dfrac{1}{\\log_b a}$, so $\\dfrac{1}{\\log_a b} = \\log_b a$.\n\nSimilarly $\\dfrac{1}{\\log_b c} = \\log_c b$ and $\\dfrac{1}{\\log_c a} = \\log_a c$.\n\nThe sum is $\\log_b a + \\log_c b + \\log_a c$. **(D)**"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.1.3.7",
+    "11.1.3.5"
+   ],
+   "question": "The straight line with equation $y = ax + 3$, where $a > 1$, is perpendicular to the line with equation $y = bx + 2$. The lines cut the $x$-axis at the points $L$ and $M$ respectively. The length of $LM$ is 5 units.\n\nWhat is the value of $a + b$, given that $a > 1$?",
+   "options": [
+    "$-\\dfrac{13}{6}$",
+    "$\\dfrac{13}{6}$",
+    "$-\\dfrac{5}{6}$",
+    "$\\dfrac{5}{6}$"
+   ],
+   "correct": "D",
+   "answer": "Perpendicular lines: $ab = -1$, so $a = -\\dfrac{1}{b}$ (and $b < 0$ since $a > 1 > 0$).\n\n$L = \\left(-\\dfrac{3}{a}, 0\\right)$ and $M = \\left(-\\dfrac{2}{b}, 0\\right)$. Using $a = -\\dfrac1b$: $-\\dfrac{3}{a} = 3b$, so $L = (3b, 0)$ and $M = \\left(-\\dfrac{2}{b}, 0\\right)$.\n\nSince $b<0$, $-\\dfrac{2}{b} > 0 > 3b$, so $LM = -\\dfrac{2}{b} - 3b = 5$, giving $-2 - 3b^2 = 5b$, i.e. $3b^2 + 5b + 2 = 0$, so $(3b + 2)(b + 1) = 0$ and $b = -\\dfrac23$ or $b = -1$.\n\nThen $a = \\dfrac32$ or $a = 1$. Since $a > 1$: $a = \\dfrac32$, $b = -\\dfrac23$ and $a + b = \\dfrac{5}{6}$. **(D)**"
+  },
+  {
+   "ref": "Q11",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.4.2.8"
+   ],
+   "question": "Find $\\displaystyle\\lim_{x \\to 4} \\dfrac{x^2 - 7x + 12}{x - 4}$.",
+   "answer": "$\\displaystyle\\lim_{x\\to4}\\dfrac{(x-3)(x-4)}{x-4} = \\lim_{x \\to 4}(x - 3) = 1$."
+  },
+  {
+   "ref": "Q12",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.1",
+    "12.3.1.4"
+   ],
+   "question": "Differentiate with respect to $x$: $y = \\dfrac{e^{2x}}{x + 5}$.",
+   "answer": "Quotient rule with $u = e^{2x}$, $v = x + 5$: $u' = 2e^{2x}$, $v' = 1$.\n\n$$\\dfrac{dy}{dx} = \\dfrac{vu' - uv'}{v^2} = \\dfrac{2e^{2x}(x+5) - e^{2x}}{(x+5)^2} = \\dfrac{e^{2x}(2x + 9)}{(x+5)^2}$$"
+  },
+  {
+   "ref": "Q13(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.6.1.3"
+   ],
+   "question": "A bag contains red and purple marbles, with at least three of each colour. Three marbles are drawn from the bag, without replacement. The number of purple marbles drawn is given by the random variable $X$. The following table shows a probability distribution for $X$.\n\n| $x$ | 0 | 1 | 2 | 3 |\n|---|---|---|---|---|\n| $P(X = x)$ | $a$ | $\\dfrac{1}{10}$ | $\\dfrac{1}{3}$ | $\\dfrac{3}{10}$ |\n\nFind the probability of drawing three red marbles.",
+   "answer": "Three red marbles means no purple marbles, so the probability is $P(X = 0) = a$.\n\nThe probabilities sum to 1: $a = 1 - \\left(\\dfrac{1}{10} + \\dfrac{1}{3} + \\dfrac{3}{10}\\right) = 1 - \\dfrac{11}{15} = \\dfrac{4}{15}$."
+  },
+  {
+   "ref": "Q13(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.1.5"
+   ],
+   "question": "The number of purple marbles $X$ in a draw of three marbles has the probability distribution\n\n| $x$ | 0 | 1 | 2 | 3 |\n|---|---|---|---|---|\n| $P(X = x)$ | $\\dfrac{4}{15}$ | $\\dfrac{1}{10}$ | $\\dfrac{1}{3}$ | $\\dfrac{3}{10}$ |\n\nFind the expected value of $X$.",
+   "answer": "$E(X) = \\sum x\\,P(X = x) = 0 + 1\\cdot\\dfrac{1}{10} + 2\\cdot\\dfrac{1}{3} + 3\\cdot\\dfrac{3}{10} = \\dfrac{1}{10} + \\dfrac{2}{3} + \\dfrac{9}{10} = \\dfrac{5}{3}$."
+  },
+  {
+   "ref": "Q14",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.11.6",
+    "11.1.11.5"
+   ],
+   "question": "Solve: $|3x - 2| \\ge 5$.",
+   "answer": "$3x - 2 \\ge 5$ or $3x - 2 \\le -5$.\n\n$3x \\ge 7$ gives $x \\ge \\dfrac{7}{3}$; $3x \\le -3$ gives $x \\le -1$.\n\nSolution: $x \\le -1$ or $x \\ge \\dfrac{7}{3}$."
+  },
+  {
+   "ref": "Q15",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.9"
+   ],
+   "question": "Solve for $x$: $\\log(3x + 6) = \\log 3 + 1$.",
+   "answer": "Taking $\\log$ as $\\log_{10}$: $\\log(3x + 6) - \\log 3 = 1$, so $\\log\\dfrac{3x + 6}{3} = \\log(x + 2) = 1$.\n\nHence $x + 2 = 10$ and $x = 8$.\n\n(If $\\log$ is read as the natural logarithm, $x + 2 = e$ and $x = e - 2 \\approx 0.72$; the school accepted both interpretations.)"
+  },
+  {
+   "ref": "Q16",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.3.7",
+    "11.1.3.4"
+   ],
+   "question": "The points $P(1, -2)$ and $Q(7, 1)$ lie on the circumference of a circle. Show that the centre of the circle lies on the line $4x + 2y = 15$.",
+   "answer": "Let the centre be $(a, b)$. It is equidistant from $P$ and $Q$:\n\n$$(1 - a)^2 + (-2 - b)^2 = (7 - a)^2 + (1 - b)^2$$\n\n$$a^2 - 2a + b^2 + 4b + 5 = a^2 - 14a + b^2 - 2b + 50$$\n\n$$12a + 6b = 45 \\quad\\Rightarrow\\quad 4a + 2b = 15$$\n\nSo the centre $(a, b)$ satisfies $4x + 2y = 15$.\n\n(Alternatively the centre lies on the perpendicular bisector of $PQ$: the midpoint is $\\left(4, -\\tfrac12\\right)$ and the gradient of $PQ$ is $\\tfrac12$, so the bisector has gradient $-2$: $y + \\tfrac12 = -2(x - 4)$, i.e. $4x + 2y = 15$.)"
+  },
+  {
+   "ref": "Q17(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.2"
+   ],
+   "question": "Consider the arithmetic progression $-7, 2, 11, 20, \\ldots, 713$. Find the number of terms.",
+   "answer": "$a = -7$, $d = 9$, so $T_n = -7 + (n-1)9 = 9n - 16$.\n\n$9n - 16 = 713 \\Rightarrow 9n = 729 \\Rightarrow n = 81$ terms."
+  },
+  {
+   "ref": "Q17(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.2.4"
+   ],
+   "question": "The arithmetic progression $-7, 2, 11, 20, \\ldots, 713$ has 81 terms. Find the sum of its terms.",
+   "answer": "$S_{81} = \\dfrac{81}{2}(-7 + 713) = \\dfrac{81}{2} \\times 706 = 28\\,593$."
+  },
+  {
+   "ref": "Q18",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.7.1",
+    "11.3.1.11"
+   ],
+   "question": "Evaluate $\\displaystyle\\int 2\\tan^2 x\\,dx$.",
+   "answer": "Using $\\tan^2 x = \\sec^2 x - 1$:\n\n$$\\int 2\\tan^2 x\\,dx = 2\\int(\\sec^2 x - 1)\\,dx = 2\\tan x - 2x + C$$"
+  },
+  {
+   "ref": "Q19",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.3.7",
+    "11.2.3.8"
+   ],
+   "question": "The diagram shows a sector $EOG$ of a circle, with centre $O$ and radius $r$ cm. The line $GF$ is a tangent to the circle at $G$. Point $E$ is the midpoint of $OF$.\n\nFind the expression for the exact area of the shaded region.",
+   "answer": "$OG = OE = r$ (radii) and $OE = EF$ ($E$ is the midpoint of $OF$), so $OF = 2r$.\n\nSince $GF$ is a tangent, $\\angle OGF = 90^\\circ$, so $GF = \\sqrt{(2r)^2 - r^2} = \\sqrt{3}\\,r$ and $\\cos\\angle GOE = \\dfrac{r}{2r} = \\dfrac12$, so $\\angle GOE = 60^\\circ = \\dfrac{\\pi}{3}$.\n\nArea of triangle $OGF = \\dfrac12 \\times r \\times \\sqrt{3}\\,r = \\dfrac{\\sqrt{3}}{2}r^2$.\n\nArea of sector $OGE = \\dfrac12 r^2\\cdot\\dfrac{\\pi}{3} = \\dfrac{\\pi r^2}{6}$.\n\nShaded area $= \\dfrac{\\sqrt{3}}{2}r^2 - \\dfrac{\\pi}{6}r^2 = \\dfrac{(3\\sqrt{3} - \\pi)r^2}{6}$ cm$^2$.",
+   "images": [
+    "assets/img/adv-2025-sydney-girls/q19.png"
+   ]
+  },
+  {
+   "ref": "Q20",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "Find an approximation for $\\displaystyle\\int_2^6 \\dfrac{1}{\\sqrt{3x - 5}}\\,dx$ correct to 2 decimal places, using 3 applications of the trapezoidal rule.",
+   "answer": "Three strips, so $h = \\dfrac{6 - 2}{3} = \\dfrac{4}{3}$, with $x = 2, \\dfrac{10}{3}, \\dfrac{14}{3}, 6$ and $f(x) = \\dfrac{1}{\\sqrt{3x-5}}$:\n\n$f(2) = 1$, $f\\left(\\tfrac{10}{3}\\right) = \\dfrac{1}{\\sqrt5}$, $f\\left(\\tfrac{14}{3}\\right) = \\dfrac13$, $f(6) = \\dfrac{1}{\\sqrt{13}}$.\n\n$$\\int_2^6 f(x)\\,dx \\approx \\dfrac{h}{2}\\left[f(2) + f(6) + 2\\left(f\\left(\\tfrac{10}{3}\\right) + f\\left(\\tfrac{14}{3}\\right)\\right)\\right] = \\dfrac{2}{3}\\left[1 + \\dfrac{1}{\\sqrt{13}} + 2\\left(\\dfrac{1}{\\sqrt5} + \\dfrac13\\right)\\right] \\approx 1.89$$"
+  },
+  {
+   "ref": "Q21(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.9.8"
+   ],
+   "question": "Consider the functions $f(x) = x + 1$ and $g(x) = \\dfrac{1}{\\sqrt{3x - 5}}$. Find the rule for the composite function $g(f(x))$.",
+   "answer": "$g(f(x)) = g(x+1) = \\dfrac{1}{\\sqrt{3(x+1) - 5}} = \\dfrac{1}{\\sqrt{3x - 2}}$."
+  },
+  {
+   "ref": "Q21(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.9.3"
+   ],
+   "question": "Consider the composite function $g(f(x)) = \\dfrac{1}{\\sqrt{3x - 2}}$. Find its domain.",
+   "answer": "The expression under the square root must be positive (it is also in the denominator, so it cannot be zero): $3x - 2 > 0$, so $x > \\dfrac23$.\n\nDomain: $\\left(\\dfrac{2}{3}, \\infty\\right)$."
+  },
+  {
+   "ref": "Q22(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.3.10"
+   ],
+   "question": "The time from Amber getting out of bed until her arrival at her office is normally distributed with a mean of 43 minutes and a standard deviation of 7 minutes. Amber's arrival at her office is classified as being late if it occurs after 9:20 am.\n\nIf Amber gets out of bed at 8:16 am, find the $z$-score for the number of minutes she has to get to the office.",
+   "answer": "From 8:16 am to 9:20 am is 64 minutes.\n\n$z = \\dfrac{64 - 43}{7} = 3$."
+  },
+  {
+   "ref": "Q22(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.3.6"
+   ],
+   "question": "The time from Amber getting out of bed until her arrival at her office is normally distributed with a mean of 43 minutes and a standard deviation of 7 minutes. Amber is late if she arrives after 9:20 am. She gets out of bed at 8:16 am, so she is late if her journey takes more than 64 minutes, which is 3 standard deviations above the mean ($z = 3$).\n\nFind the probability that she will arrive late using the Empirical Rule.",
+   "answer": "By the empirical rule, about 99.7% of values lie within 3 standard deviations of the mean, so $P(Z > 3) = \\dfrac{1 - 0.997}{2} = 0.0015 = 0.15\\%$ (only the upper tail is late)."
+  },
+  {
+   "ref": "Q23",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.5"
+   ],
+   "question": "Given that $f(x) = -2x^3 + k^3x^2$, where $k$ is a positive constant, find the complete set of values of $x$ for which the graph of $f(x)$ is concave up, using interval notation.",
+   "answer": "$f'(x) = -6x^2 + 2k^3x$ and $f''(x) = -12x + 2k^3$.\n\nConcave up when $f''(x) > 0$: $-12x + 2k^3 > 0 \\Rightarrow x < \\dfrac{k^3}{6}$.\n\nThe set of values is $\\left(-\\infty, \\dfrac{k^3}{6}\\right)$."
+  },
+  {
+   "ref": "Q24(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "A ship departs from point $A$ and sails 12 kilometres on a bearing of $156^\\circ$ to reach point $B$. It then changes direction and sails 16 kilometres on a bearing of $123^\\circ$ to reach point $C$.\n\nFind the distance $AC$, correct to the nearest kilometre.",
+   "answer": "The bearing of $A$ from $B$ is $156^\\circ + 180^\\circ = 336^\\circ$, so the angle between $BA$ and $BC$ is $\\angle ABC = 360^\\circ - (336^\\circ - 123^\\circ) = 147^\\circ$ (equivalently, co-interior angles: $24^\\circ + 123^\\circ$).\n\nCosine rule: $AC^2 = 12^2 + 16^2 - 2(12)(16)\\cos 147^\\circ \\approx 722.1$, so $AC \\approx 26.9 \\approx 27$ km."
+  },
+  {
+   "ref": "Q24(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "A ship departs from point $A$ and sails 12 kilometres on a bearing of $156^\\circ$ to reach point $B$. It then sails 16 kilometres on a bearing of $123^\\circ$ to reach point $C$. Here $\\angle ABC = 147^\\circ$ and $AC \\approx 26.87$ km.\n\nFind the true bearing that the ship should follow to return directly to point $A$ from point $C$. Give your answer correct to the nearest degree.",
+   "answer": "Sine rule in triangle $ABC$ for $\\angle ACB = \\alpha$: $\\dfrac{\\sin\\alpha}{12} = \\dfrac{\\sin 147^\\circ}{26.87}$, so $\\alpha \\approx 14.0^\\circ$.\n\nThe bearing of $B$ from $C$ is $123^\\circ + 180^\\circ = 303^\\circ$. Point $A$ lies on the clockwise side of $CB$ by $\\angle ACB \\approx 14.0^\\circ$, so the bearing of $A$ from $C$ is $303^\\circ + 14.0^\\circ \\approx 317^\\circ$.\n\n(Check: $AC$ makes an angle of $57^\\circ - 14.0^\\circ = 43.0^\\circ$ with north at $C$, towards the west, and $360^\\circ - 43^\\circ = 317^\\circ$.)\n\nThe ship should follow a bearing of **$317^\\circ$**."
+  },
+  {
+   "ref": "Q25",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.1",
+    "12.4.1.8"
+   ],
+   "question": "Evaluate $\\displaystyle\\int_1^{\\sqrt3}\\left(\\dfrac{x^3}{6} + \\dfrac{1}{3x^2}\\right)dx$, giving your answer in the form $a + b\\sqrt{3}$, where $a$ and $b$ are constants to be determined.",
+   "answer": "$$\\int_1^{\\sqrt3}\\left(\\dfrac{x^3}{6} + \\dfrac{1}{3}x^{-2}\\right)dx = \\left[\\dfrac{x^4}{24} - \\dfrac{1}{3x}\\right]_1^{\\sqrt3}$$\n\nAt $x = \\sqrt3$: $\\dfrac{9}{24} - \\dfrac{1}{3\\sqrt3} = \\dfrac{3}{8} - \\dfrac{\\sqrt3}{9}$. At $x = 1$: $\\dfrac{1}{24} - \\dfrac13 = -\\dfrac{7}{24}$.\n\n$$\\left(\\dfrac38 - \\dfrac{\\sqrt3}{9}\\right) + \\dfrac{7}{24} = \\dfrac{16}{24} - \\dfrac{\\sqrt3}{9} = \\dfrac23 - \\dfrac19\\sqrt3$$\n\nSo $a = \\dfrac23$ and $b = -\\dfrac19$."
+  },
+  {
+   "ref": "Q26",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.1.13"
+   ],
+   "question": "Solve the equation $3\\sin^2 x + 1 = 4\\cos x$ for $x \\in [-\\pi, \\pi]$. Give your answer correct to three decimal places.",
+   "answer": "Use $\\sin^2 x = 1 - \\cos^2 x$: $3(1 - \\cos^2 x) + 1 = 4\\cos x$, so $3\\cos^2 x + 4\\cos x - 4 = 0$.\n\n$(3\\cos x - 2)(\\cos x + 2) = 0$, so $\\cos x = \\dfrac23$ (since $\\cos x = -2$ is impossible).\n\nIn $[-\\pi, \\pi]$: $x = \\pm\\cos^{-1}\\left(\\dfrac23\\right) = \\pm 0.841$.\n\n*(The paper's second line shows $-3$ instead of $-4$ as the constant term, but its factorisation and answer are correct.)*"
+  },
+  {
+   "ref": "Q27(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.2.4"
+   ],
+   "question": "The table below shows the future values of an annuity of \\$1 for different rates of interest and different numbers of compounding periods. The contribution is made at the end of each time period.\n\nKelly opens an annuity account and makes contributions of \\$3500 at the end of each quarter over a period of 18 months at an interest rate of 8% per annum, compounding quarterly. Find the total amount in Kelly's account after 18 months.",
+   "answer": "The rate is $\\dfrac{8\\%}{4} = 2\\%$ per quarter and 18 months is 6 quarters. The table factor (2%, 6 periods) is $6.3081$.\n\n$\\text{FV} = 3500 \\times 6.3081 = \\$22\\,078.35$.",
+   "images": [
+    "assets/img/adv-2025-sydney-girls/q27.png"
+   ]
+  },
+  {
+   "ref": "Q27(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.7.2.4"
+   ],
+   "question": "The table below shows the future values of an annuity of \\$1 for different rates of interest and different numbers of compounding periods. The contribution is made at the end of each time period.\n\nJulie deposits \\$10 000 into a savings account at the end of each year for 9 years. For the first 4 years, the interest rate is 3% per annum, compounding annually. From the 5th year, the interest rate increases to 5% per annum, compounding annually. Find the amount of money in Julie's account at the end of nine years.",
+   "answer": "**End of year 4** (3%, 4 periods, factor $4.1836$): $10\\,000 \\times 4.1836 = \\$41\\,836$.\n\n**Years 5 to 9** (5%): this balance grows for 5 more years, and 5 further deposits are made (5%, 5 periods, factor $5.5256$):\n\n$$41\\,836(1.05)^5 + 10\\,000 \\times 5.5256 = 53\\,394.52 + 55\\,256 = \\$108\\,650.52$$",
+   "images": [
+    "assets/img/adv-2025-sydney-girls/q27.png"
+   ]
+  },
+  {
+   "ref": "Q28(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.3.13",
+    "12.6.3.10"
+   ],
+   "question": "The mass of a certain species of fish caught at sea is normally distributed with mean 5.73 kg and variance 2.56 kg$^2$. (The table of the standard normal distribution, $\\Phi(z) = P(Z \\le z)$, is shown below.)\n\nFind the probability that a randomly selected fish caught at sea has a mass less than 5.9 kg.",
+   "answer": "$\\sigma = \\sqrt{2.56} = 1.6$ kg.\n\n$P(X < 5.9) = P\\left(Z < \\dfrac{5.9 - 5.73}{1.6}\\right) = P(Z < 0.10625) \\approx P(Z < 0.11) = 0.5438$ (from the table).",
+   "images": [
+    "assets/img/adv-2025-sydney-girls/q28tab.png"
+   ]
+  },
+  {
+   "ref": "Q28(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.3.13",
+    "12.6.3.10"
+   ],
+   "question": "The mass of a certain species of fish caught at sea is normally distributed with mean 5.73 kg and variance 2.56 kg$^2$. (The table of the standard normal distribution, $\\Phi(z) = P(Z \\le z)$, is shown below.)\n\nFind the probability that a randomly selected fish caught at sea has a mass between 5.5 and 8.5 kg.",
+   "answer": "$\\sigma = 1.6$. For 8.5: $z = \\dfrac{8.5 - 5.73}{1.6} \\approx 1.73$. For 5.5: $z = \\dfrac{5.5 - 5.73}{1.6} \\approx -0.14$.\n\n$P(5.5 < X < 8.5) = P(Z < 1.73) - P(Z < -0.14) = P(Z<1.73) - (1 - P(Z < 0.14)) = 0.95818 - (1 - 0.55567) = 0.51385 \\approx 0.514$.\n\n(With a calculator and unrounded $z$-scores the answer is about 0.515.)",
+   "images": [
+    "assets/img/adv-2025-sydney-girls/q28tab.png"
+   ]
+  },
+  {
+   "ref": "Q29",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.8.6",
+    "12.4.8.13"
+   ],
+   "question": "The curve $y = 2\\sqrt{x - 1}$ is shown below. Find the shaded area (bounded by the $y$-axis, the $x$-axis, the line $y = 6$ and the curve; the curve passes through $(1, 0)$ and $(10, 6)$).",
+   "answer": "The curve meets the $x$-axis at $x = 1$ and passes through $(10, 6)$. The rectangle $0 \\le x \\le 10$, $0 \\le y \\le 6$ has area $60$.\n\nThe shaded area is the rectangle minus the area under the curve (from $x=1$ to $x=10$):\n\n$$A = 60 - \\int_1^{10} 2\\sqrt{x - 1}\\,dx = 60 - 2\\left[\\dfrac23(x - 1)^{3/2}\\right]_1^{10} = 60 - \\dfrac43(27) = 60 - 36 = 24 \\text{ u}^2$$\n\n*Alternative:* $x = \\dfrac{y^2}{4} + 1$, so $A = \\displaystyle\\int_0^6\\left(\\dfrac{y^2}{4} + 1\\right)dy = \\left[\\dfrac{y^3}{12} + y\\right]_0^6 = 18 + 6 = 24$ u$^2$.",
+   "images": [
+    "assets/img/adv-2025-sydney-girls/q29.png"
+   ]
+  },
+  {
+   "ref": "Q30",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.3.7",
+    "12.2.3.6"
+   ],
+   "question": "Consider the geometric series $7 + 14e^{-2} + 28e^{-4} + 56e^{-6} + \\cdots$. Justify whether this series has a limiting sum or not.",
+   "answer": "$a = 7$ and the common ratio is $r = \\dfrac{14e^{-2}}{7} = 2e^{-2} = \\dfrac{2}{e^2} \\approx 0.27$.\n\nA geometric series has a limiting sum if $-1 < r < 1$. Since $e^2 > 2$ (about $7.39$), $0 < r < 1$, so the series **has** a limiting sum, $S_\\infty = \\dfrac{7}{1 - 2e^{-2}}$."
+  },
+  {
+   "ref": "Q31(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.6",
+    "12.6.2.7"
+   ],
+   "question": "The continuous random variable $X$ has probability density function $f(x)$, where\n\n$$f(x) = \\begin{cases} k(4x^2 - x^3), & 0 < x < 2 \\\\ 0, & \\text{otherwise} \\end{cases}$$\n\nShow that $k = \\dfrac{3}{20}$.",
+   "answer": "For a probability density function, $\\displaystyle\\int_{-\\infty}^{\\infty} f(x)\\,dx = 1$:\n\n$$k\\int_0^2 (4x^2 - x^3)\\,dx = k\\left[\\dfrac{4x^3}{3} - \\dfrac{x^4}{4}\\right]_0^2 = k\\left(\\dfrac{32}{3} - 4\\right) = \\dfrac{20k}{3} = 1$$\n\nSo $k = \\dfrac{3}{20}$."
+  },
+  {
+   "ref": "Q31(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.7"
+   ],
+   "question": "The continuous random variable $X$ has probability density function $f(x) = \\dfrac{3}{20}(4x^2 - x^3)$ for $0 < x < 2$ and $f(x) = 0$ otherwise.\n\nFind $P\\left(\\dfrac12 < X < 1\\right)$. Give your answer correct to 3 significant figures.",
+   "answer": "$$P\\left(\\tfrac12 < X < 1\\right) = \\dfrac{3}{20}\\int_{1/2}^{1}(4x^2 - x^3)\\,dx = \\dfrac{3}{20}\\left[\\dfrac{4x^3}{3} - \\dfrac{x^4}{4}\\right]_{1/2}^{1}$$\n\n$$= \\dfrac{3}{20}\\left[\\left(\\dfrac43 - \\dfrac14\\right) - \\left(\\dfrac16 - \\dfrac1{64}\\right)\\right] = \\dfrac{179}{1280} \\approx 0.140$$"
+  },
+  {
+   "ref": "Q33(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.1"
+   ],
+   "question": "Given that $f(x) = 5x\\cos(5x)$, find $f'(x)$.",
+   "answer": "Product rule: $f'(x) = 5\\cos(5x) + 5x \\cdot(-5\\sin(5x)) = 5\\cos(5x) - 25x\\sin(5x)$."
+  },
+  {
+   "ref": "Q33(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.1.8",
+    "12.4.7.2"
+   ],
+   "question": "Given that $f(x) = 5x\\cos(5x)$ has derivative $f'(x) = 5\\cos(5x) - 25x\\sin(5x)$, hence find the antiderivative of $x\\sin(5x)$.",
+   "answer": "Rearranging: $25x\\sin(5x) = 5\\cos(5x) - f'(x)$, so $x\\sin(5x) = \\dfrac{1}{25}\\left(5\\cos(5x) - f'(x)\\right)$.\n\n$$\\int x\\sin(5x)\\,dx = \\dfrac{1}{25}\\int\\left(5\\cos(5x) - f'(x)\\right)dx = \\dfrac{1}{25}\\left(\\sin(5x) - f(x)\\right) + C = \\dfrac{\\sin(5x) - 5x\\cos(5x)}{25} + C$$"
+  },
+  {
+   "ref": "Q34(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.3.4",
+    "11.7.2.7"
+   ],
+   "question": "Each morning Emily drinks coffee or tea. If she drinks coffee on one morning, the probability she drinks tea the next morning is 0.6, and if she drinks tea on one morning, the probability she drinks coffee the next morning is 0.3. Suppose she drinks tea on one Sunday morning.\n\nFind the probability that she drinks coffee on each of the next three mornings after Sunday.",
+   "answer": "If she drinks tea, the probability of coffee next is 0.3; if she drinks coffee, the probability of coffee next is $1 - 0.6 = 0.4$.\n\n$P(CCC \\mid T) = 0.3 \\times 0.4 \\times 0.4 = 0.048$."
+  },
+  {
+   "ref": "Q34(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.7.3.4",
+    "11.7.2.7"
+   ],
+   "question": "Each morning Emily drinks coffee or tea. If she drinks coffee on one morning, the probability she drinks tea the next morning is 0.6, and if she drinks tea on one morning, the probability she drinks coffee the next morning is 0.3. Suppose she drinks tea on one Sunday morning.\n\nFind the probability that she drinks coffee on at least two of the next three mornings after Sunday.",
+   "answer": "Probabilities: $T \\to C$: 0.3, $T \\to T$: 0.7, $C \\to C$: 0.4, $C \\to T$: 0.6. Starting from tea:\n\n- $CCC$: $0.3 \\times 0.4 \\times 0.4 = 0.048$\n- $CCT$: $0.3 \\times 0.4 \\times 0.6 = 0.072$\n- $CTC$: $0.3 \\times 0.6 \\times 0.3 = 0.054$\n- $TCC$: $0.7 \\times 0.3 \\times 0.4 = 0.084$\n\n$P(\\text{at least 2 coffees}) = 0.048 + 0.072 + 0.054 + 0.084 = 0.258$."
+  },
+  {
+   "ref": "Q35",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.8.5",
+    "12.4.8.13"
+   ],
+   "question": "The diagram shows graphs of the functions $f(x) = e^x - 5$ and $g(x) = -e^{2x} + 4$.\n\nFind the exact area enclosed by the curves, the line $x = -\\ln 6$ and the line $x = \\ln 2$.",
+   "answer": "On $[-\\ln 6, \\ln 2]$ the curve $g$ lies above $f$, so\n\n$$A = \\int_{-\\ln 6}^{\\ln 2}\\left(g(x) - f(x)\\right)dx = \\int_{-\\ln 6}^{\\ln 2}\\left(-e^{2x} - e^x + 9\\right)dx = \\left[-\\dfrac{e^{2x}}{2} - e^x + 9x\\right]_{-\\ln 6}^{\\ln 2}$$\n\nAt $x = \\ln 2$: $-\\dfrac{4}{2} - 2 + 9\\ln 2 = -4 + 9\\ln 2$.\n\nAt $x = -\\ln 6$: $-\\dfrac{1}{72} - \\dfrac16 - 9\\ln 6 = -\\dfrac{13}{72} - 9\\ln 6$.\n\n$$A = 9\\ln 2 + 9\\ln 6 - 4 + \\dfrac{13}{72} = 9\\ln 12 - \\dfrac{275}{72}$$",
+   "images": [
+    "assets/img/adv-2025-sydney-girls/q35.png"
+   ]
+  },
+  {
+   "ref": "Q36(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.10",
+    "12.4.1.9"
+   ],
+   "question": "A particle moves along a line with velocity $v(t) = 6\\cos\\left(2t + \\dfrac{\\pi}{3}\\right)$, where time $t$ is measured in seconds. The displacement at $t = 0$ is 2 metres.\n\nFind the displacement function $s(t)$.",
+   "answer": "$s(t) = \\int 6\\cos\\left(2t + \\tfrac{\\pi}{3}\\right)dt = 3\\sin\\left(2t + \\tfrac{\\pi}{3}\\right) + C$.\n\n$s(0) = 2$: $3\\sin\\dfrac{\\pi}{3} + C = 2$, so $C = 2 - \\dfrac{3\\sqrt3}{2}$.\n\n$$s(t) = 3\\sin\\left(2t + \\dfrac{\\pi}{3}\\right) + 2 - \\dfrac{3\\sqrt3}{2}$$"
+  },
+  {
+   "ref": "Q36(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.9"
+   ],
+   "question": "A particle moves along a line with velocity $v(t) = 6\\cos\\left(2t + \\dfrac{\\pi}{3}\\right)$, where time $t$ is measured in seconds.\n\nFind the acceleration function $a(t)$.",
+   "answer": "$a(t) = \\dfrac{dv}{dt} = -12\\sin\\left(2t + \\dfrac{\\pi}{3}\\right)$."
+  },
+  {
+   "ref": "Q36(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.10"
+   ],
+   "question": "A particle moves along a line with velocity $v(t) = 6\\cos\\left(2t + \\dfrac{\\pi}{3}\\right)$, where time $t$ is measured in seconds. The acceleration is $a(t) = -12\\sin\\left(2t + \\dfrac{\\pi}{3}\\right)$.\n\nFind the time at which the particle changes direction within the interval $0 < t < 1$.",
+   "answer": "The particle changes direction when $v = 0$ and $v$ changes sign.\n\n$\\cos\\left(2t + \\tfrac{\\pi}{3}\\right) = 0 \\Rightarrow 2t + \\dfrac{\\pi}{3} = \\dfrac{\\pi}{2}$ (the next solution, $\\dfrac{3\\pi}{2}$, gives $t = \\dfrac{7\\pi}{12} \\approx 1.83 > 1$), so $t = \\dfrac{\\pi}{12}$ s ($\\approx 0.26$).\n\nTest: $a\\left(\\tfrac{\\pi}{12}\\right) = -12\\sin\\dfrac{\\pi}{2} = -12 \\neq 0$, so $v$ changes sign (from positive to negative) and the particle changes direction at $t = \\dfrac{\\pi}{12}$ seconds."
+  },
+  {
+   "ref": "Q37(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.1.4",
+    "12.3.4.1"
+   ],
+   "question": "For the function $y = (4x - 1)e^{-\\frac{x}{2}}$, find any stationary points and determine their nature.",
+   "answer": "$$y' = 4e^{-x/2} - \\dfrac12(4x - 1)e^{-x/2} = e^{-x/2}\\left(\\dfrac{9}{2} - 2x\\right)$$\n\nSince $e^{-x/2} \\neq 0$, $y' = 0$ gives $x = \\dfrac94$, and $y = 8e^{-9/8}$, so the stationary point is $\\left(\\dfrac94, 8e^{-9/8}\\right)$.\n\nNature (first derivative test): at $x = 2$, $y' = \\dfrac{1}{2e} > 0$; at $x = 3$, $y' = -\\dfrac{3}{2}e^{-3/2} < 0$. The gradient changes from positive to negative, so it is a **local maximum**."
+  },
+  {
+   "ref": "Q37(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.1.9"
+   ],
+   "question": "For the function $f(x) = (4x - 1)e^{-\\frac{x}{2}}$, the only stationary point is a local maximum at $\\left(\\dfrac94, 8e^{-9/8}\\right)$.\n\nUsing this, sketch the graph of $y = f(x)$, showing all key features.",
+   "answer": "Key features:\n\n- $y$-intercept: $f(0) = -1$. $x$-intercept: $4x - 1 = 0$, so $x = \\dfrac14$.\n- Local (and global) maximum at $\\left(\\dfrac94, 8e^{-9/8}\\right) \\approx (2.25, 2.60)$.\n- As $x \\to \\infty$, $f(x) \\to 0^+$ (the $x$-axis is a horizontal asymptote); as $x \\to -\\infty$, $f(x) \\to -\\infty$.",
+   "answer_images": [
+    "assets/img/adv-2025-sydney-girls/q37_ans.png"
+   ]
+  },
+  {
+   "ref": "Q38(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.3.8",
+    "12.2.3.5"
+   ],
+   "question": "A lake contains an initial population of 500 000 fish at the beginning of 2025. Each year, the fish population increases by 7% due to natural reproduction. After this increase, a fishing company catches fish from the lake. In 2025, 2000 fish are caught. In each subsequent year, the number of fish caught increases by 9% compared to the previous year.\n\nLet $F_n$ be the number of fish remaining in the lake after the $n$th year's catch. Show that\n$$F_3 = 500\\,000 \\times 1.07^3 - 2000\\times\\left(1.07^2 + 1.07\\times 1.09 + 1.09^2\\right)$$",
+   "answer": "The catch in year $n$ is $2000(1.09)^{n-1}$.\n\n$F_1 = 500\\,000(1.07) - 2000$\n\n$F_2 = F_1(1.07) - 2000(1.09) = 500\\,000(1.07)^2 - 2000(1.07) - 2000(1.09)$\n\n$F_3 = F_2(1.07) - 2000(1.09)^2 = 500\\,000(1.07)^3 - 2000(1.07)^2 - 2000(1.09)(1.07) - 2000(1.09)^2$\n\n$$F_3 = 500\\,000\\times1.07^3 - 2000\\left(1.07^2 + 1.07\\times1.09 + 1.09^2\\right)$$"
+  },
+  {
+   "ref": "Q38(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.2.3.8",
+    "12.2.3.5"
+   ],
+   "question": "A lake contains an initial population of 500 000 fish at the beginning of 2025. Each year, the fish population increases by 7% and then a fishing company catches fish. In 2025, 2000 fish are caught and in each subsequent year the number caught increases by 9%. Let $F_n$ be the number of fish remaining after the $n$th year's catch, where\n$$F_3 = 500\\,000\\times1.07^3 - 2000\\left(1.07^2 + 1.07\\times1.09 + 1.09^2\\right).$$\n\nIf the fishing was allowed to continue at this rate, find the year in which there will be no fish in the lake.",
+   "answer": "Following the pattern, $F_n = 500\\,000(1.07)^n - 2000\\left[1.07^{n-1} + 1.07^{n-2}(1.09) + \\cdots + 1.09^{n-1}\\right]$.\n\nThe bracket is a geometric series with first term $1.07^{n-1}$, ratio $\\dfrac{1.09}{1.07}$ and $n$ terms:\n\n$$1.07^{n-1}\\cdot\\dfrac{\\left(\\frac{1.09}{1.07}\\right)^n - 1}{\\frac{1.09}{1.07} - 1} = \\dfrac{1.09^n - 1.07^n}{0.02}$$\n\nSo $F_n = 500\\,000(1.07)^n - 100\\,000\\left(1.09^n - 1.07^n\\right)$.\n\nSet $F_n = 0$: $5(1.07)^n = 1.09^n - 1.07^n$, so $6(1.07)^n = 1.09^n$, i.e. $\\left(\\dfrac{1.09}{1.07}\\right)^n = 6$.\n\n$$n = \\dfrac{\\ln 6}{\\ln\\frac{1.09}{1.07}} \\approx 96.75$$\n\nThe population is gone during the 97th year's catch ($F_{96} > 0$, $F_{97} < 0$). Year 1 is 2025, so the 97th year is **2121**."
+  },
+  {
+   "ref": "Q39(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.3"
+   ],
+   "question": "A water trough is to be made from a 21 m long strip of tin by bending up by the angle $\\theta$ with a 7 m strip at each side, as shown in the diagram (the base is 7 m wide, and each side is 7 m).\n\nShow that the cross-sectional area is given by $A = 49(\\sin\\theta + \\sin\\theta\\cos\\theta)$.",
+   "answer": "The cross-section is a trapezoid with parallel sides $a = 7$ (the base) and $b = 7 + 2x$, where each slanted side of length 7 makes an angle $\\theta$ with the horizontal.\n\nHeight $h = 7\\sin\\theta$ and horizontal offset $x = 7\\cos\\theta$.\n\n$$A = \\dfrac12 h(a + b) = \\dfrac12(7\\sin\\theta)(14 + 14\\cos\\theta) = 49\\sin\\theta(1 + \\cos\\theta) = 49(\\sin\\theta + \\sin\\theta\\cos\\theta)$$",
+   "images": [
+    "assets/img/adv-2025-sydney-girls/q39.png"
+   ]
+  },
+  {
+   "ref": "Q39(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.2.4",
+    "12.5.2.5"
+   ],
+   "question": "A water trough has cross-sectional area $A = 49(\\sin\\theta + \\sin\\theta\\cos\\theta)$, where $\\theta$ is the angle (in radians, $0 < \\theta < \\dfrac{\\pi}{2}$) at which the 7 m side strips are bent up.\n\nHence find the size of angle $\\theta$ that would maximise the cross-sectional area of the trough.",
+   "answer": "$$\\dfrac{dA}{d\\theta} = 49\\left(\\cos\\theta + \\cos^2\\theta - \\sin^2\\theta\\right)$$\n\n$\\dfrac{dA}{d\\theta} = 0$: $\\cos\\theta + \\cos^2\\theta - (1 - \\cos^2\\theta) = 0 \\Rightarrow 2\\cos^2\\theta + \\cos\\theta - 1 = 0 \\Rightarrow (2\\cos\\theta - 1)(\\cos\\theta + 1) = 0$.\n\nSo $\\cos\\theta = \\dfrac12$ or $\\cos\\theta = -1$. Since $\\theta$ is acute, $\\cos\\theta = \\dfrac12$ and $\\theta = \\dfrac{\\pi}{3}$.\n\nSecond derivative: $\\dfrac{d^2A}{d\\theta^2} = 49(-\\sin\\theta - 4\\sin\\theta\\cos\\theta)$; at $\\theta = \\dfrac{\\pi}{3}$ it equals $49\\left(-\\dfrac{\\sqrt3}{2} - \\sqrt3\\right) = -\\dfrac{147\\sqrt3}{2} < 0$, so this is a maximum.\n\n(At the ends, $A(0) = 0$ and $A\\left(\\tfrac{\\pi}{2}\\right) = 49$, less than $A\\left(\\tfrac{\\pi}{3}\\right) = 49\\cdot\\dfrac{\\sqrt3}{2}\\cdot\\dfrac32 \\approx 63.6$.)\n\nThe cross-sectional area (and hence volume) is greatest when $\\theta = \\dfrac{\\pi}{3}$ ($60^\\circ$)."
+  }
+ ]
+}
