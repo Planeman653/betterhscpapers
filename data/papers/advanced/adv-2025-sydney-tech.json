@@ -1,0 +1,675 @@
+{
+ "id": "adv-2025-sydney-tech",
+ "course": "advanced",
+ "school": "Sydney Tech",
+ "year": 2025,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "Sydney Tech 2025 w. sol"
+ },
+ "indexed": "2026-12-18",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q4",
+   "reason": "Not in 2024 syllabus: bivariate data (scatterplot / Pearson's correlation coefficient)"
+  },
+  {
+   "ref": "Q18(i)",
+   "reason": "Only asks to complete a printed diagram"
+  },
+  {
+   "ref": "Q28(i)",
+   "reason": "Only asks to sketch the graph on a printed grid (part ii is kept, self-contained)"
+  },
+  {
+   "ref": "Q32",
+   "reason": "Not in 2024 syllabus: box plots (comparing box-and-whisker plots)"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.5"
+   ],
+   "question": "The mass of an object is graphed against the velocity of its motion.\n\nWhich of the following shows $\\dfrac{dm}{dv} > 0$ and $\\dfrac{d^2m}{dv^2} < 0$?",
+   "options": [
+    "![Graph A](assets/img/adv-2025-sydney-tech/q01a.png)",
+    "![Graph B](assets/img/adv-2025-sydney-tech/q01b.png)",
+    "![Graph C](assets/img/adv-2025-sydney-tech/q01c.png)",
+    "![Graph D](assets/img/adv-2025-sydney-tech/q01d.png)"
+   ],
+   "correct": "B",
+   "answer": "$\\dfrac{dm}{dv} > 0$ means $m$ is increasing, and $\\dfrac{d^2m}{dv^2} < 0$ means the graph is concave down (gradient decreasing). Graph B is increasing and concave down. A is decreasing, C is increasing and concave up, D is decreasing (a line). **(B)**"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.6.1.2"
+   ],
+   "question": "Consider the graph of $y = 2x - 5$.\n\nWhat is the equation of the graph after it has been translated 4 units to the left?",
+   "options": [
+    "$y = 2x + 1$",
+    "$y = 2x - 1$",
+    "$y = 2x - 13$",
+    "$y = 2x + 3$"
+   ],
+   "correct": "D",
+   "answer": "Translating 4 units left replaces $x$ by $x + 4$: $y = 2(x + 4) - 5 = 2x + 3$. **(D)**"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.6"
+   ],
+   "question": "The solutions to $(2x - 1)(x + 2) = 18$ are:",
+   "options": [
+    "$x = \\dfrac{1}{2},\\ x = -2$",
+    "$x = -\\dfrac{1}{2},\\ x = 2$",
+    "$x = \\dfrac{5}{2},\\ x = -4$",
+    "$x = -\\dfrac{5}{2},\\ x = 4$"
+   ],
+   "correct": "C",
+   "answer": "Expanding: $2x^2 + 3x - 2 = 18$, so $2x^2 + 3x - 20 = 0$, i.e. $(2x - 5)(x + 4) = 0$. Hence $x = \\dfrac{5}{2}$ or $x = -4$. **(C)**\n\n(Options A and B are traps from solving each factor $= 18$ separately or from the factors $= 0$.)"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.8",
+    "11.5.2.5"
+   ],
+   "question": "The population of a country town is given by the equation $P = 30000e^{-0.06t}$, where $t$ is taken in years from 2025. The time taken for the population to reach a critical 25% of its current population is closest to:",
+   "options": [
+    "5 years",
+    "23 years",
+    "233 years",
+    "29 553 years"
+   ],
+   "correct": "B",
+   "answer": "The current population is $30\\,000$, so we need $0.25 \\times 30\\,000 = 7500$:\n\n$$30000e^{-0.06t} = 7500 \\Rightarrow e^{-0.06t} = \\tfrac{1}{4} \\Rightarrow -0.06t = -\\ln 4 \\Rightarrow t = \\dfrac{\\ln 4}{0.06} \\approx 23.1 \\text{ years}$$ **(B)**"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.7"
+   ],
+   "question": "Twelve students sit in a lecture theatre, with exactly twelve seats. Five in the front row and seven in the second row. Two students are chosen at random from the group to go and present to the rest of the class. What is the probability that they are from different rows?",
+   "options": [
+    "$\\dfrac{35}{132}$",
+    "$\\dfrac{35}{66}$",
+    "$\\dfrac{35}{144}$",
+    "$\\dfrac{35}{72}$"
+   ],
+   "correct": "B",
+   "answer": "$P = \\dfrac{5}{12}\\cdot\\dfrac{7}{11} + \\dfrac{7}{12}\\cdot\\dfrac{5}{11} = \\dfrac{70}{132} = \\dfrac{35}{66}$. (Alternatively $\\dfrac{5 \\times 7}{\\binom{12}{2}} = \\dfrac{35}{66}$.) **(B)**"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.1.1"
+   ],
+   "question": "For the function defined by the rule $f(x) = 2x^3 - 8x + 6$, the average rate of change of $f(x)$ with respect to $x$ on the interval $[1, 3]$ is",
+   "options": [
+    "24",
+    "18",
+    "$-2$",
+    "46"
+   ],
+   "correct": "B",
+   "answer": "$f(1) = 2 - 8 + 6 = 0$ and $f(3) = 54 - 24 + 6 = 36$.\n\n$$\\dfrac{f(3) - f(1)}{3 - 1} = \\dfrac{36}{2} = 18$$ **(B)**"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.3.8",
+    "12.5.1.3"
+   ],
+   "question": "A function is written as $y = 4xf(x)$. The derivative of its gradient function is:",
+   "options": [
+    "$y' = 4f'(x)$",
+    "$y' = 4xf'(x) + 4f'(x)$",
+    "$y'' = 4xf''(x) + 8f'(x)$",
+    "$y'' = 0$"
+   ],
+   "correct": "C",
+   "answer": "By the product rule, $y' = 4f(x) + 4xf'(x)$ (the gradient function). Differentiating again: $y'' = 4f'(x) + 4f'(x) + 4xf''(x) = 4xf''(x) + 8f'(x)$. **(C)**"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.8",
+    "12.4.8.9"
+   ],
+   "question": "If $\\displaystyle\\int_4^6 f(x)\\,dx = -5$ and $\\displaystyle\\int_4^{10} f(x)\\,dx = 3$, then $\\displaystyle\\int_6^{10} [2f(x) + 1]\\,dx$ is equal to:",
+   "options": [
+    "20",
+    "17",
+    "8",
+    "0"
+   ],
+   "correct": "A",
+   "answer": "$\\displaystyle\\int_6^{10} f(x)\\,dx = 3 - (-5) = 8$, so $\\displaystyle\\int_6^{10}[2f(x) + 1]\\,dx = 2(8) + (10 - 6) = 16 + 4 = 20$. **(A)**"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.2.10",
+    "11.2.1.2"
+   ],
+   "question": "A vertical tower $TC$ is 40 metres high. The point $A$ is due east of the base of the tower $C$, with an angle of elevation to the top of the tower $T$ of $45^\\circ$. A second point $B$ is on a different bearing from the point $C$, as shown in the diagram, and has an angle of elevation to the top of the tower of $30^\\circ$. The points $A$ and $B$ are 100 m apart.\n\nThe bearing from $C$ to $B$, correct to the nearest degree, is:",
+   "options": [
+    "$131^\\circ$",
+    "$162^\\circ$",
+    "$221^\\circ$",
+    "$311^\\circ$"
+   ],
+   "correct": "C",
+   "answer": "$CA = 40$ (angle of elevation $45^\\circ$, so $CA = CT$) and $CB = \\dfrac{40}{\\tan 30^\\circ} = 40\\sqrt{3} \\approx 69.28$.\n\nCosine rule in $\\triangle ACB$: $\\cos\\angle ACB = \\dfrac{40^2 + (40\\sqrt{3})^2 - 100^2}{2(40)(40\\sqrt{3})} = \\dfrac{-3600}{5542.6} \\approx -0.6495$, so $\\angle ACB \\approx 130.5^\\circ \\approx 131^\\circ$.\n\n$A$ is due east ($090^\\circ$) and $B$ is on the other side, to the south-west in the diagram, so the bearing of $B$ is $90^\\circ + 131^\\circ = 221^\\circ$. **(C)**",
+   "images": [
+    "assets/img/adv-2025-sydney-tech/q10.png"
+   ]
+  },
+  {
+   "ref": "Q11",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.1.6"
+   ],
+   "question": "Solve the equation $12 - 2x = \\dfrac{3x}{5}$.",
+   "answer": "$60 - 10x = 3x$, so $60 = 13x$ and $x = \\dfrac{60}{13}$."
+  },
+  {
+   "ref": "Q12",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.4.3.3",
+    "12.5.1.3"
+   ],
+   "question": "Find the first and second derivative of the function with equation $y = 4\\sqrt{x}$.",
+   "answer": "$y = 4x^{1/2}$\n\n$y' = 2x^{-1/2} = \\dfrac{2}{\\sqrt{x}}$\n\n$y'' = -x^{-3/2} = -\\dfrac{1}{x\\sqrt{x}}$"
+  },
+  {
+   "ref": "Q13",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.9.7",
+    "11.1.9.3"
+   ],
+   "question": "Consider the functions $f(x) = \\dfrac{3}{x + 1}$ and $g(x) = 1 - x$.\n\nLet $h(x) = f\\big(g(x)\\big)$.\n\nFind the domain and range of $y = h(x)$.",
+   "answer": "$h(x) = f(1 - x) = \\dfrac{3}{(1 - x) + 1} = \\dfrac{3}{2 - x}$.\n\nThe denominator cannot be zero, so the domain is all real $x$ with $x \\ne 2$.\n\n$\\dfrac{3}{2 - x}$ can take any non-zero value but never 0, so the range is all real $y$ with $y \\ne 0$."
+  },
+  {
+   "ref": "Q14",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.3.5",
+    "11.4.3.10"
+   ],
+   "question": "Find the equation of the normal to the curve $y = (2x^2 - x + 1)^5$ at the point $(0, 1)$.",
+   "answer": "$y' = 5(2x^2 - x + 1)^4(4x - 1)$. At $x = 0$: $y' = 5(1)^4(-1) = -5$.\n\nThe normal has gradient $\\dfrac{1}{5}$: $y - 1 = \\dfrac{1}{5}(x - 0)$, i.e.\n\n$$x - 5y + 5 = 0 \\quad (y = \\tfrac{1}{5}x + 1)$$"
+  },
+  {
+   "ref": "Q15",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.11.6"
+   ],
+   "question": "Solve the equation $|2x - 7| = 9$.",
+   "answer": "$2x - 7 = 9 \\Rightarrow x = 8$, or $2x - 7 = -9 \\Rightarrow x = -1$."
+  },
+  {
+   "ref": "Q16(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.7.2",
+    "12.4.8.1"
+   ],
+   "question": "Evaluate $\\displaystyle\\int_{\\pi/3}^{\\pi/2} 2\\sin 3x\\,dx$.",
+   "answer": "$$\\int_{\\pi/3}^{\\pi/2} 2\\sin 3x\\,dx = \\left[-\\dfrac{2}{3}\\cos 3x\\right]_{\\pi/3}^{\\pi/2} = -\\dfrac{2}{3}\\left[\\cos\\dfrac{3\\pi}{2} - \\cos\\pi\\right] = -\\dfrac{2}{3}[0 - (-1)] = -\\dfrac{2}{3}$$"
+  },
+  {
+   "ref": "Q16(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.5.3",
+    "12.4.8.1"
+   ],
+   "question": "Evaluate $\\displaystyle\\int_0^2 10^{2x}\\,dx$.",
+   "answer": "$$\\int_0^2 10^{2x}\\,dx = \\left[\\dfrac{10^{2x}}{2\\ln 10}\\right]_0^2 = \\dfrac{10^4 - 10^0}{2\\ln 10} = \\dfrac{9999}{2\\ln 10}$$"
+  },
+  {
+   "ref": "Q17(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.1.5",
+    "12.6.1.9"
+   ],
+   "question": "The discrete random variable $X$ has the probability distribution given in the table below.\n\n| $x$ | 4 | 5 | 6 | 7 | 8 |\n|---|---|---|---|---|---|\n| $P(X = x)$ | 0.2 | $A$ | 0.3 | $B$ | 0.3 |\n\nFind the values of $A$ and $B$ given the expected value of the distribution is 6.3.",
+   "answer": "The probabilities sum to 1: $0.2 + A + 0.3 + B + 0.3 = 1$, so $A + B = 0.2$. $\\quad$ (1)\n\n$E(X) = 4(0.2) + 5A + 6(0.3) + 7B + 8(0.3) = 6.3$, so $5A + 7B = 1.3$. $\\quad$ (2)\n\nFrom (1) $\\times 7$: $7A + 7B = 1.4$. Subtracting (2): $2A = 0.1$, so $A = 0.05$ and $B = 0.15$."
+  },
+  {
+   "ref": "Q17(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.1.7",
+    "12.6.1.9"
+   ],
+   "question": "The discrete random variable $X$ has the probability distribution\n\n| $x$ | 4 | 5 | 6 | 7 | 8 |\n|---|---|---|---|---|---|\n| $P(X = x)$ | 0.2 | 0.05 | 0.3 | 0.15 | 0.3 |\n\nand expected value $6.3$. Using the formula $\\text{Var}(X) = E(X^2) - \\mu^2$, show that the standard deviation of the distribution is $\\sqrt{2.11}$.",
+   "answer": "$E(X^2) = 16(0.2) + 25(0.05) + 36(0.3) + 49(0.15) + 64(0.3) = 3.2 + 1.25 + 10.8 + 7.35 + 19.2 = 41.8$.\n\n$\\text{Var}(X) = 41.8 - 6.3^2 = 41.8 - 39.69 = 2.11$, so the standard deviation is $\\sqrt{2.11}$."
+  },
+  {
+   "ref": "Q18",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.2.10",
+    "11.2.1.2"
+   ],
+   "question": "A marine ship leaves port $O$ and travels 120 km on a bearing of $057^\\circ$ to a research buoy to collect a sample of water after an oil spill 4 months previously. It then travels a further 150 km to another research buoy on a bearing of $165^\\circ$ to collect another sample, before returning to port.\n\nFind the distance the ship travels, and on what bearing, from the second sample site back to port $O$. (Give the distance in km correct to 1 decimal place and the bearing to the nearest degree.)",
+   "answer": "Let $B_1$ be the first buoy and $B_2$ the second. At $B_1$ the interior angle of triangle $OB_1B_2$ is the angle between the directions back to $O$ ($237^\\circ$) and on to $B_2$ ($165^\\circ$): $237^\\circ - 165^\\circ = 72^\\circ$.\n\nCosine rule: $d^2 = 120^2 + 150^2 - 2(120)(150)\\cos 72^\\circ \\Rightarrow d \\approx 160.5$ km.\n\nSine rule for the angle $\\alpha$ at $B_2$: $\\dfrac{\\sin\\alpha}{120} = \\dfrac{\\sin 72^\\circ}{160.547} \\Rightarrow \\alpha \\approx 45.3^\\circ$.\n\nThe reverse of the bearing $165^\\circ$ is $345^\\circ$ (the direction from $B_2$ back towards $B_1$). Turning $\\alpha = 45.3^\\circ$ towards $O$ gives $345^\\circ - 45.3^\\circ \\approx 300^\\circ$.\n\nThe ship travels about 160.5 km on a bearing of $300^\\circ$T."
+  },
+  {
+   "ref": "Q19",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.1.10"
+   ],
+   "question": "Solve $3\\tan(\\pi x) = \\sqrt{3}$ for $0 \\le x \\le 2$.",
+   "answer": "$\\tan(\\pi x) = \\dfrac{\\sqrt{3}}{3} = \\dfrac{1}{\\sqrt{3}}$, so $\\pi x = \\dfrac{\\pi}{6},\\ \\dfrac{7\\pi}{6}$ (the range of $\\pi x$ is $0 \\le \\pi x \\le 2\\pi$).\n\n$$x = \\dfrac{1}{6},\\ \\dfrac{7}{6}$$"
+  },
+  {
+   "ref": "Q20(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.2.3"
+   ],
+   "question": "Differentiate $\\ln\\left(\\sqrt{2x - 1}\\right)$.",
+   "answer": "$\\ln\\sqrt{2x - 1} = \\dfrac{1}{2}\\ln(2x - 1)$, so $y' = \\dfrac{1}{2}\\cdot\\dfrac{2}{2x - 1} = \\dfrac{1}{2x - 1}$."
+  },
+  {
+   "ref": "Q20(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.1.4",
+    "11.5.2.6"
+   ],
+   "question": "Differentiate $e^{\\ln x^2} + e^{-x} + 3$.",
+   "answer": "Since $e^{\\ln x^2} = x^2$, $y = x^2 + e^{-x} + 3$ and $y' = 2x - e^{-x}$."
+  },
+  {
+   "ref": "Q20(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.2.2"
+   ],
+   "question": "Differentiate $\\log_5(3x - 5)$.",
+   "answer": "$y = \\dfrac{\\ln(3x - 5)}{\\ln 5}$, so $y' = \\dfrac{3}{(\\ln 5)(3x - 5)}$."
+  },
+  {
+   "ref": "Q21(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.4.1.7"
+   ],
+   "question": "Find $\\displaystyle\\int (4x + 7)^5\\,dx$.",
+   "answer": "$$\\dfrac{(4x + 7)^6}{4 \\times 6} + C = \\dfrac{1}{24}(4x + 7)^6 + C$$"
+  },
+  {
+   "ref": "Q21(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.6.3"
+   ],
+   "question": "Find $\\displaystyle\\int \\dfrac{2x}{3x^2 + 1}\\,dx$.",
+   "answer": "Since $\\dfrac{d}{dx}(3x^2 + 1) = 6x$:\n\n$$\\int \\dfrac{2x}{3x^2 + 1}\\,dx = \\dfrac{1}{3}\\int\\dfrac{6x}{3x^2 + 1}\\,dx = \\dfrac{1}{3}\\ln(3x^2 + 1) + C$$ (the absolute value is not needed as $3x^2 + 1 > 0$)."
+  },
+  {
+   "ref": "Q21(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.1.11",
+    "12.4.7.1"
+   ],
+   "question": "Find $\\displaystyle\\int \\left(2 + 2\\tan^2 x\\right)dx$.",
+   "answer": "$2 + 2\\tan^2 x = 2(1 + \\tan^2 x) = 2\\sec^2 x$, so the integral is $2\\tan x + C$."
+  },
+  {
+   "ref": "Q22",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.3.7",
+    "11.1.3.3"
+   ],
+   "question": "Find the equation of the line through the midpoint of the interval from $A(3, 2)$ to $B(-7, 8)$ perpendicular to the line $\\dfrac{x}{6} + \\dfrac{y}{2} = 1$.",
+   "answer": "Midpoint $= \\left(\\dfrac{3 + (-7)}{2},\\ \\dfrac{2 + 8}{2}\\right) = (-2, 5)$.\n\nThe line $\\dfrac{x}{6} + \\dfrac{y}{2} = 1$ is $x + 3y = 6$, with gradient $-\\dfrac{1}{3}$. The perpendicular gradient is 3.\n\n$y - 5 = 3(x + 2)$, so $y = 3x + 11$."
+  },
+  {
+   "ref": "Q23(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.3.8",
+    "11.2.1.2"
+   ],
+   "question": "In the diagram $APB$ is an arc of a circle with centre $O$ and radius 8 cm, such that the chord $AB$ bisects the line $OP$ at right angles.\n\nShow that the angle $AOB$ is $\\dfrac{2\\pi}{3}$.",
+   "answer": "Let $M$ be the midpoint of $OP$, on $AB$, so $OM = 4$ and $\\angle OMA = 90^\\circ$. In right triangle $OMA$, $\\cos\\angle AOM = \\dfrac{OM}{OA} = \\dfrac{4}{8} = \\dfrac{1}{2}$, so $\\angle AOM = \\dfrac{\\pi}{3}$.\n\nBy symmetry $\\angle MOB = \\angle AOM$, so $\\angle AOB = 2 \\times \\dfrac{\\pi}{3} = \\dfrac{2\\pi}{3}$.",
+   "images": [
+    "assets/img/adv-2025-sydney-tech/q23.png"
+   ]
+  },
+  {
+   "ref": "Q23(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.3.7",
+    "11.2.3.8"
+   ],
+   "question": "In the diagram $APB$ is an arc of a circle with centre $O$ and radius 8 cm, such that the chord $AB$ bisects the line $OP$ at right angles. The angle $AOB$ is $\\dfrac{2\\pi}{3}$. The shaded region consists of the two segments between the arc and the chords $AP$ and $PB$.\n\nFind the shaded area in simplest exact form.",
+   "answer": "Since $\\angle AOP = \\angle POB = \\dfrac{\\pi}{3}$, the two segments are congruent. Each is a sector minus a triangle:\n\n$$\\text{segment} = \\dfrac{1}{2}(8)^2\\dfrac{\\pi}{3} - \\dfrac{1}{2}(8)(8)\\sin\\dfrac{\\pi}{3} = \\dfrac{32\\pi}{3} - 16\\sqrt{3}$$\n\n$$\\text{Shaded area} = 2\\left(\\dfrac{32\\pi}{3} - 16\\sqrt{3}\\right) = \\dfrac{64\\pi}{3} - 32\\sqrt{3} \\text{ cm}^2$$",
+   "images": [
+    "assets/img/adv-2025-sydney-tech/q23.png"
+   ]
+  },
+  {
+   "ref": "Q24(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.3.7",
+    "11.7.2.6"
+   ],
+   "question": "$A$ and $B$ are two events such that $P(A) = 0.25$, $P(B) = 0.3$ and $P(A|B) = 0.7$.\n\nFind $P(A \\cup B)$.",
+   "answer": "$P(A|B) = \\dfrac{P(A \\cap B)}{P(B)} \\Rightarrow 0.7 = \\dfrac{P(A \\cap B)}{0.3} \\Rightarrow P(A \\cap B) = 0.21$.\n\n$P(A \\cup B) = 0.25 + 0.3 - 0.21 = 0.34$."
+  },
+  {
+   "ref": "Q24(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.6"
+   ],
+   "question": "$A$ and $B$ are two events such that $P(A) = 0.25$, $P(B) = 0.3$ and $P(A \\cup B) = 0.34$.\n\nFind in simplest form $P(\\text{not } A \\text{ and not } B)$.",
+   "answer": "$P(\\overline{A} \\cap \\overline{B}) = 1 - P(A \\cup B) = 1 - 0.34 = 0.66$."
+  },
+  {
+   "ref": "Q25",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.1.4"
+   ],
+   "question": "Find the values of $a$ and $b$ if $\\left(2\\sqrt{3} + 3\\right)^2 + \\dfrac{1}{2 - \\sqrt{3}} = a + b\\sqrt{3}$.",
+   "answer": "$(2\\sqrt{3} + 3)^2 = 12 + 12\\sqrt{3} + 9 = 21 + 12\\sqrt{3}$.\n\n$\\dfrac{1}{2 - \\sqrt{3}} \\times \\dfrac{2 + \\sqrt{3}}{2 + \\sqrt{3}} = \\dfrac{2 + \\sqrt{3}}{4 - 3} = 2 + \\sqrt{3}$.\n\nSum $= 23 + 13\\sqrt{3}$, so $a = 23$ and $b = 13$."
+  },
+  {
+   "ref": "Q26(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.4.9",
+    "11.1.11.5"
+   ],
+   "question": "The curves $y = \\dfrac{5}{4}|x - 8|$ and $y = \\dfrac{1}{12}(3x - 6)(14 - x)$ intersect at two points $A$ and $B$ as shown in the diagram.\n\nShow that the point $A$ has coordinates $(4, 5)$ and hence write down the coordinates of point $B$.",
+   "answer": "At $x = 4$: $y = \\dfrac{5}{4}|4 - 8| = 5$ and $y = \\dfrac{1}{12}(12 - 6)(14 - 4) = \\dfrac{1}{12}(6)(10) = 5$. Both curves give $y = 5$, so they meet at $A(4, 5)$.\n\nThe V-shaped graph is symmetric about $x = 8$, and the parabola has its axis of symmetry at $x = \\dfrac{2 + 14}{2} = 8$ as well, so $B$ is the reflection of $A$ in $x = 8$: $B = (12, 5)$.",
+   "images": [
+    "assets/img/adv-2025-sydney-tech/q26.png"
+   ]
+  },
+  {
+   "ref": "Q26(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.8.5",
+    "12.4.8.6"
+   ],
+   "question": "The curves $y = \\dfrac{5}{4}|x - 8|$ and $y = \\dfrac{1}{12}(3x - 6)(14 - x)$ intersect at $A(4, 5)$ and $B(12, 5)$ as shown in the diagram.\n\nCalculate the shaded area between the two curves.",
+   "answer": "Between $x = 4$ and $x = 12$ the parabola lies above the V.\n\nArea under the V from 4 to 12 (two triangles, each with base 4 and height 5): $2 \\times \\dfrac{1}{2}(4)(5) = 20$.\n\nArea under the parabola: $\\dfrac{1}{12}\\displaystyle\\int_4^{12}(-3x^2 + 48x - 84)\\,dx = \\dfrac{1}{12}\\left[-x^3 + 24x^2 - 84x\\right]_4^{12} = \\dfrac{1}{12}\\big[720 - (-16)\\big] = \\dfrac{736}{12} = 61\\dfrac{1}{3}$.\n\nShaded area $= 61\\dfrac{1}{3} - 20 = 41\\dfrac{1}{3}$ square units.",
+   "images": [
+    "assets/img/adv-2025-sydney-tech/q26.png"
+   ]
+  },
+  {
+   "ref": "Q27(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.3.14",
+    "12.6.3.9"
+   ],
+   "question": "The population of a town is normally distributed. A large country town takes a census as to the age of its population. The mean age of the town is 54 and 2.5% of the population are aged over 66.\n\nWhat is the standard deviation for the age of the town?",
+   "answer": "2.5% above a value corresponds to $z = 2$ (empirical rule: 95% within two standard deviations). So $54 + 2\\sigma = 66$, $2\\sigma = 12$ and $\\sigma = 6$."
+  },
+  {
+   "ref": "Q27(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.3.6"
+   ],
+   "question": "The ages of the population of a town are normally distributed with mean 54 and standard deviation 6.\n\nWhat is the probability that a person in the town is aged between 48 and 66?",
+   "answer": "$z = \\dfrac{48 - 54}{6} = -1$ and $z = \\dfrac{66 - 54}{6} = 2$.\n\n$P(-1 \\le Z \\le 2) = 34\\% + 47.5\\% = 81.5\\%$ (0.815)."
+  },
+  {
+   "ref": "Q27(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.6.3.13",
+    "12.6.3.15"
+   ],
+   "question": "The ages of the population of a town are normally distributed with mean 54 and standard deviation 6.\n\nUsing the standard normal ($z$-score) table, find the probability that a resident of the town is aged between 40 and 45.",
+   "answer": "$z = \\dfrac{40 - 54}{6} = -2.33$ and $z = \\dfrac{45 - 54}{6} = -1.5$.\n\nFrom the table, $P(Z \\le -2.33) = 1 - 0.9901 = 0.0099$ and $P(Z \\le -1.5) = 1 - 0.9332 = 0.0668$.\n\n$P(40 \\le X \\le 45) = 0.0668 - 0.0099 = 0.0569$ (about 5.7%)."
+  },
+  {
+   "ref": "Q28",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.1.1.3",
+    "11.3.1.10"
+   ],
+   "question": "An indoor surf pool models the movement of its waves according to the rule $h = 30 - 20\\cos\\left(\\dfrac{\\pi}{36}t\\right)$, where $h$ is the height of the wave above the pool floor, in centimetres, and $t$ is the time measured in seconds, from 12 noon ($0 \\le t \\le 72$). The wave is lowest at $t = 0$ and rises to its maximum at $t = 36$.\n\nA surfer arrives at the pool at noon and wants to enter the pool as the wave is increasing yet have the wave height at least 30 cm to feel safe.\n\nHow many seconds must he wait for the conditions to be ideal?",
+   "answer": "Set $h = 30$: $30 = 30 - 20\\cos\\left(\\dfrac{\\pi}{36}t\\right)$, so $\\cos\\left(\\dfrac{\\pi t}{36}\\right) = 0$ and $\\dfrac{\\pi t}{36} = \\dfrac{\\pi}{2},\\ \\dfrac{3\\pi}{2}$.\n\nThe wave is increasing for $0 < t < 36$ (it falls after the maximum at $t = 36$), so we need the first solution: $\\dfrac{\\pi t}{36} = \\dfrac{\\pi}{2}$, giving $t = 18$ s.\n\nHe must wait 18 seconds."
+  },
+  {
+   "ref": "Q29(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.6",
+    "12.6.2.7"
+   ],
+   "question": "At an airport, luggage is weighed at check-in to ensure that it meets the airline's strict requirements.\n\nThe mass of each piece of luggage, in kilograms, is modelled by a continuous random variable $X$ whose probability density function is\n\n$$f(x) = \\begin{cases} kx^2(30 - x), & 0 \\le x \\le 30 \\\\ 0, & \\text{elsewhere} \\end{cases}$$\n\nFind the value of $k$.",
+   "answer": "The total area under a PDF is 1: $k\\displaystyle\\int_0^{30}(30x^2 - x^3)\\,dx = 1$.\n\n$k\\left[10x^3 - \\dfrac{x^4}{4}\\right]_0^{30} = k\\left(270\\,000 - 202\\,500\\right) = 67\\,500k = 1$, so $k = \\dfrac{1}{67\\,500}$."
+  },
+  {
+   "ref": "Q29(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.9",
+    "12.6.2.7"
+   ],
+   "question": "The mass $X$ kg of a piece of luggage has probability density function $f(x) = \\dfrac{x^2(30 - x)}{67\\,500}$ for $0 \\le x \\le 30$ (and 0 elsewhere).\n\nAn airline allows each passenger one piece of luggage free of charge if it weighs 23 kg or less and refuses to carry a bag if the single bag weighs more than 30 kg.\n\nWhat is the probability that a passenger will not have to pay for excess luggage?",
+   "answer": "$$P(X \\le 23) = \\dfrac{1}{67\\,500}\\int_0^{23}(30x^2 - x^3)\\,dx = \\dfrac{1}{67\\,500}\\left[10x^3 - \\dfrac{x^4}{4}\\right]_0^{23} = \\dfrac{10(23)^3 - \\frac{1}{4}(23)^4}{67\\,500} \\approx 0.766$$"
+  },
+  {
+   "ref": "Q29(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.6.2.9",
+    "12.6.2.7"
+   ],
+   "question": "The mass $X$ kg of a piece of luggage has probability density function $f(x) = \\dfrac{x^2(30 - x)}{67\\,500}$ for $0 \\le x \\le 30$ (and 0 elsewhere).\n\nThe airline allows each passenger one piece of luggage free of charge if it weighs 23 kg or less, and refuses to carry a bag if the single bag weighs more than 30 kg. They charge \\$40 excess fee for every kilogram, or part thereof, a bag is over the 23 kg.\n\nWhat is the probability that a passenger will need to pay \\$200, or more, in excess luggage fees? (Give your answer correct to 4 significant figures.)",
+   "answer": "\\$200 is the fee for 5 kg or part thereof over 23 kg, so the bag must be more than $23 + 4 = 27$ kg (and at most 30 kg).\n\n$$P(27 < X \\le 30) = \\dfrac{1}{67\\,500}\\left[10x^3 - \\dfrac{x^4}{4}\\right]_{27}^{30} = \\dfrac{67\\,500 - 63\\,969.75}{67\\,500} \\approx 0.05230$$"
+  },
+  {
+   "ref": "Q30(i)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.1.4",
+    "12.5.1.7",
+    "12.5.1.9"
+   ],
+   "question": "Sketch the curve $f(x) = 2x^3 - 3x^2 - 12x + 10$ by first finding the coordinates of all the stationary points, checking their nature, and finding the point of inflection.",
+   "answer": "$f'(x) = 6x^2 - 6x - 12 = 6(x - 2)(x + 1) = 0 \\Rightarrow x = 2$ or $x = -1$.\n\n$f(2) = 16 - 12 - 24 + 10 = -10$ and $f(-1) = -2 - 3 + 12 + 10 = 17$.\n\nNature: $f'(x)$ changes from positive to negative through $x = -1$ and from negative to positive through $x = 2$ (or use $f''(x) = 12x - 6$: $f''(-1) = -18 < 0$, $f''(2) = 18 > 0$). So $(-1, 17)$ is a local maximum and $(2, -10)$ is a local minimum.\n\nInflection: $f''(x) = 12x - 6 = 0 \\Rightarrow x = \\dfrac{1}{2}$, with $f\\left(\\dfrac{1}{2}\\right) = \\dfrac{1}{4} - \\dfrac{3}{4} - 6 + 10 = \\dfrac{7}{2}$. The concavity changes there ($f''(0) = -6 < 0$, $f''(1) = 6 > 0$), so $\\left(\\dfrac{1}{2}, \\dfrac{7}{2}\\right)$ is a point of inflection. The $y$-intercept is 10.\n\nSketch: a cubic with positive leading coefficient rising from the bottom left through the local maximum $(-1, 17)$, falling through $(0, 10)$ and the inflection $\\left(\\tfrac{1}{2}, \\tfrac{7}{2}\\right)$ to the local minimum $(2, -10)$, then rising."
+  },
+  {
+   "ref": "Q30(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.6.1.6",
+    "12.5.2.4"
+   ],
+   "question": "Let $f(x) = 2x^3 - 3x^2 - 12x + 10$, which has a local maximum at $(-1, 17)$ and a local minimum at $(2, -10)$.\n\nA new curve with equation $g(x) = 10 - f(x + 2)$ is to be drawn. What is the minimum value of this curve in the domain $-5 \\le x \\le 1$?",
+   "answer": "$g(x) = -f(x + 2) + 10$ is a translation of $f$ 2 units left, a reflection in the $x$-axis, then a translation up 10. The minimum of $g$ comes from the maximum of $f(x + 2)$, i.e. the maximum of $f$ over $-3 \\le x + 2 \\le 3$.\n\nOver $[-3, 3]$: $f(-3) = -35$, $f(-1) = 17$, $f(3) = 1$, so the maximum is $f(-1) = 17$ (turning point $(-1, 17)$ is inside the interval).\n\nMinimum value of $g = 10 - 17 = -7$ (at $x = -3$, where the point $(-1, 17)$ moves to $(-3, -7)$)."
+  },
+  {
+   "ref": "Q31",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "Use the trapezoidal rule with three function values to evaluate the integral $\\displaystyle\\int_0^1 3e^x\\sin x\\,dx$. Answer to 3 significant figures.",
+   "answer": "Use $x = 0,\\ 0.5,\\ 1$ (so $h = 0.5$) with $f(x) = 3e^x\\sin x$ (radians):\n\n| $x$ | 0 | 0.5 | 1 |\n|---|---|---|---|\n| $f(x)$ | 0 | $3e^{0.5}\\sin 0.5 \\approx 2.3714$ | $3e\\sin 1 \\approx 6.8624$ |\n\n$$\\int_0^1 f(x)\\,dx \\approx \\dfrac{1 - 0}{2(2)}\\big[0 + 6.8624 + 2(2.3714)\\big] = \\dfrac{11.605}{4} \\approx 2.90$$"
+  },
+  {
+   "ref": "Q33",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.9",
+    "12.4.1.9"
+   ],
+   "question": "A particle moves along the $x$-axis with the acceleration at time $t$ equal to $a = 12(t + 3)^2$.\n\nIf the particle is initially at rest at the origin, find the position of the particle after one second of motion.",
+   "answer": "$v = \\int 12(t + 3)^2\\,dt = 4(t + 3)^3 + C$. At $t = 0$, $v = 0$: $0 = 4(27) + C$, so $C = -108$ and $v = 4(t + 3)^3 - 108$.\n\n$x = \\int\\left[4(t + 3)^3 - 108\\right]dt = (t + 3)^4 - 108t + C_2$. At $t = 0$, $x = 0$: $0 = 81 + C_2$, so $C_2 = -81$.\n\n$x = (t + 3)^4 - 108t - 81$. At $t = 1$: $x = 256 - 108 - 81 = 67$."
+  },
+  {
+   "ref": "Q34",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.6.1.9",
+    "11.7.2.7"
+   ],
+   "question": "A die is loaded such that in a roll of a single die the chance of rolling a 1 is $\\dfrac{x}{4}$, the chance of rolling a 2 is $\\dfrac{1}{4}$ and the chance of rolling a 6 is $\\dfrac{1}{4}(1 - x)$. The chance of rolling the other numbers (3, 4 or 5) remain one in 6.\n\nTwo such dice are rolled together and the numbers on the uppermost faces are added to obtain a total score for the roll.\n\nThe probability of the total score of the two dice being 7 can be expressed as $y = f(x)$.\n\nFind the probability of rolling a 1 in a single roll of a die if the probability of a total of 7 with two dice is $\\dfrac{5}{36}$.",
+   "answer": "A total of 7 occurs for $(1,6), (6,1), (2,5), (5,2), (3,4), (4,3)$:\n\n$$f(x) = 2\\cdot\\dfrac{x}{4}\\cdot\\dfrac{1}{4}(1 - x) + 2\\cdot\\dfrac{1}{4}\\cdot\\dfrac{1}{6} + 2\\cdot\\dfrac{1}{6}\\cdot\\dfrac{1}{6} = \\dfrac{x(1 - x)}{8} + \\dfrac{1}{12} + \\dfrac{1}{18} = \\dfrac{x(1 - x)}{8} + \\dfrac{5}{36}$$\n\nSetting $f(x) = \\dfrac{5}{36}$ gives $\\dfrac{x(1 - x)}{8} = 0$, so $x = 0$ or $x = 1$.\n\nIf $x = 0$ then a 1 could never be rolled, which contradicts the die having a chance of rolling a 1, so $x = 1$ and $P(1) = \\dfrac{x}{4} = \\dfrac{1}{4}$.\n\n*(The school's solution rejects $x = 0$ on the grounds that a 1 must be possible. Strictly, $x = 0$ gives a valid distribution with $P(1) = 0$; the intended answer is $\\tfrac{1}{4}$.)*"
+  },
+  {
+   "ref": "Q35(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.3",
+    "11.2.1.2"
+   ],
+   "question": "A drain is made by folding up a rectangular sheet of metal, with cross-sectional length of 6 m, to form a cross-sectional area in the shape of an isosceles trapezium, as shown in the diagram. The base and the two equal slanted sides are each 2 m long, and each slanted side makes an angle $\\theta$ with the horizontal (as marked).\n\nShow that the area of the trapezoidal cross section of the drain can be expressed as $A = \\sin\\theta\\,(4 + 4\\cos\\theta)$, where $\\theta$ is the angle in radians that the metal sheet is bent to form the drain.",
+   "answer": "Each slanted side (length 2 m) rises a height $2\\sin\\theta$ and extends horizontally $2\\cos\\theta$ beyond the base.\n\nThe parallel sides are the base, 2 m, and the top, $2 + 2(2\\cos\\theta) = 2 + 4\\cos\\theta$. The height is $2\\sin\\theta$.\n\n$$A = \\dfrac{1}{2}h(a + b) = \\dfrac{1}{2}(2\\sin\\theta)\\big(2 + 2 + 4\\cos\\theta\\big) = \\sin\\theta\\,(4 + 4\\cos\\theta)$$",
+   "images": [
+    "assets/img/adv-2025-sydney-tech/q35.png"
+   ]
+  },
+  {
+   "ref": "Q35(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.4",
+    "12.5.2.5"
+   ],
+   "question": "The cross-sectional area of a drain is $A = \\sin\\theta\\,(4 + 4\\cos\\theta)$ square metres, where $0 < \\theta < \\dfrac{\\pi}{2}$ is the angle in radians that the metal sheet is bent to form the drain.\n\nFind the angle $\\theta$ that maximises the cross-sectional area.",
+   "answer": "$A = 4\\sin\\theta + 4\\sin\\theta\\cos\\theta$.\n\n$\\dfrac{dA}{d\\theta} = 4\\cos\\theta + 4\\left(\\cos^2\\theta - \\sin^2\\theta\\right) = 4\\cos\\theta + 4\\cos^2\\theta - 4(1 - \\cos^2\\theta) = 8\\cos^2\\theta + 4\\cos\\theta - 4$.\n\nSetting $\\dfrac{dA}{d\\theta} = 0$: $4(2\\cos^2\\theta + \\cos\\theta - 1) = 0 \\Rightarrow (2\\cos\\theta - 1)(\\cos\\theta + 1) = 0$, so $\\cos\\theta = \\dfrac{1}{2}$ or $\\cos\\theta = -1$.\n\nFor $0 < \\theta < \\dfrac{\\pi}{2}$ only $\\cos\\theta = \\dfrac{1}{2}$ is valid, so $\\theta = \\dfrac{\\pi}{3}$.\n\nTest: $\\dfrac{d^2A}{d\\theta^2} = -16\\cos\\theta\\sin\\theta - 4\\sin\\theta$. At $\\theta = \\dfrac{\\pi}{3}$ this is $-16\\left(\\tfrac{1}{2}\\right)\\left(\\tfrac{\\sqrt{3}}{2}\\right) - 4\\left(\\tfrac{\\sqrt{3}}{2}\\right) = -4\\sqrt{3} - 2\\sqrt{3} = -6\\sqrt{3} < 0$, so it is a maximum.\n\nThe area is maximised when $\\theta = \\dfrac{\\pi}{3}$ (60°).\n\n*Note: the school's working simplifies this second derivative to $-2\\sqrt{3}$ (an arithmetic slip; the correct value is $-6\\sqrt{3}$); the sign, and so the conclusion, is unchanged.*"
+  }
+ ]
+}
