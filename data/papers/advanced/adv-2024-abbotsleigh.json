@@ -1,0 +1,858 @@
+{
+ "id": "adv-2024-abbotsleigh",
+ "course": "advanced",
+ "school": "Abbotsleigh",
+ "year": 2024,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "Abbotsleigh 2024 w. sol"
+ },
+ "indexed": "2026-12-22",
+ "answers": "worked",
+ "dropped": [],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.3.7",
+    "11.2.3.8"
+   ],
+   "question": "In the figure, $OAB$ and $OCD$ are sectors with centre $O$. The area of the shaded region is $99\\pi$ cm². If $\\angle AOB=\\dfrac{3\\pi}{4}$ radians and $AC=6$ cm, what is the length of $OA$?",
+   "options": [
+    "16 cm",
+    "19 cm",
+    "24 cm",
+    "25 cm"
+   ],
+   "correct": "B",
+   "images": [
+    "assets/img/adv-2024-abbotsleigh/q1.png"
+   ],
+   "answer": "Let $OA=r$. Then $\\dfrac12(r+6)^2\\cdot\\dfrac{3\\pi}{4}-\\dfrac12 r^2\\cdot\\dfrac{3\\pi}{4}=99\\pi$, so $(r+6)^2-r^2=264$, i.e. $12r+36=264$ and $r=19$ cm.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.4.11",
+    "11.4.4.1"
+   ],
+   "question": "Characteristics of the cubic function $f(x)$ are given.\n\n- $(x+4)$ is a factor of $f(x)$.\n- $x=2$ is a repeated root of $f(x)$.\n- $f'(-2)=0$.\n- $f'(x)>0$ where the graph with equation $y=f(x)$ crosses the $y$-axis.\n\nWhich of the following could be the graph of $y=f(x)$?",
+   "options": [
+    "![Graph A](assets/img/adv-2024-abbotsleigh/q2a.png)",
+    "![Graph B](assets/img/adv-2024-abbotsleigh/q2b.png)",
+    "![Graph C](assets/img/adv-2024-abbotsleigh/q2c.png)",
+    "![Graph D](assets/img/adv-2024-abbotsleigh/q2d.png)"
+   ],
+   "correct": "D",
+   "images": [],
+   "answer": "The graph must cross the $x$-axis at $-4$, touch it at $x=2$, have a stationary point at $x=-2$ and be increasing at its $y$-intercept. Only graph D does all of these (A is decreasing at the $y$-intercept).",
+   "answer_images": []
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "Using the trapezoidal rule with four intervals, what is the approximate area under the curve $y=\\sqrt{3x+4}$ between $x=0$ and $x=4$?",
+   "options": [
+    "$3+\\sqrt7+\\sqrt{10}+\\sqrt{13}$",
+    "$3+2\\left(\\sqrt7+\\sqrt{10}+\\sqrt{13}\\right)$",
+    "$6+2\\left(\\sqrt7+\\sqrt{10}+\\sqrt{13}\\right)$",
+    "$6+\\sqrt7+\\sqrt{10}+\\sqrt{13}$"
+   ],
+   "correct": "A",
+   "images": [],
+   "answer": "With $h=1$ the ordinates are $2,\\sqrt7,\\sqrt{10},\\sqrt{13},4$, so $A\\approx\\dfrac12\\left(2+4+2(\\sqrt7+\\sqrt{10}+\\sqrt{13})\\right)=3+\\sqrt7+\\sqrt{10}+\\sqrt{13}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.4.8.6"
+   ],
+   "question": "The region enclosed by $y=e^x+1$ and $y=x+3$ is shaded in the diagram. The curves intersect where $x=a$ and $x=b$. Which integral represents the area of the shaded region?",
+   "options": [
+    "$\\displaystyle\\int_a^b\\left(e^x-x+4\\right)dx$",
+    "$\\displaystyle\\int_a^b\\left(x+4-e^x\\right)dx$",
+    "$\\displaystyle\\int_a^b\\left(e^x-x-2\\right)dx$",
+    "$\\displaystyle\\int_a^b\\left(x+2-e^x\\right)dx$"
+   ],
+   "correct": "D",
+   "images": [
+    "assets/img/adv-2024-abbotsleigh/q4.png"
+   ],
+   "answer": "The line is above the curve, so $A=\\displaystyle\\int_a^b\\left[(x+3)-(e^x+1)\\right]dx=\\int_a^b\\left(x+2-e^x\\right)dx$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.2.3"
+   ],
+   "question": "Differentiate the function $f(x)=\\ln\\left(\\sqrt[3]{x^3+3}\\right)$ to find $f'(x)$.",
+   "options": [
+    "$f'(x)=\\dfrac{3x^2}{x^3+3}$",
+    "$f'(x)=\\dfrac{3x^2}{\\sqrt[3]{x^3+3}}$",
+    "$f'(x)=\\dfrac{x^2}{x^3+3}$",
+    "$f'(x)=3x^2\\left(\\sqrt[3]{x^3+3}\\right)$"
+   ],
+   "correct": "C",
+   "images": [],
+   "answer": "$f(x)=\\dfrac13\\ln(x^3+3)$, so $f'(x)=\\dfrac13\\cdot\\dfrac{3x^2}{x^3+3}=\\dfrac{x^2}{x^3+3}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.1.2",
+    "11.2.3.5"
+   ],
+   "question": "The graph of $y=f(x)$ is shown in the domain $[-2\\pi,2\\pi]$. Which of the following functions represents $f(x)$?",
+   "options": [
+    "$y=3\\sin 2x$",
+    "$y=3\\cos 2x$",
+    "$y=3\\sin x$",
+    "$y=3\\cos x$"
+   ],
+   "correct": "A",
+   "images": [
+    "assets/img/adv-2024-abbotsleigh/q6.png"
+   ],
+   "answer": "The amplitude is $3$, the period is $\\pi$ (so $n=2$) and the graph passes through the origin, increasing: $y=3\\sin 2x$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.11.5",
+    "11.1.4.11"
+   ],
+   "question": "The graph of $y=x(x-2)(x+2)$ is shown. How many solutions does the equation $x(x-2)(x+2)=\\left|\\dfrac{x+1}{2}\\right|$ have?",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "correct": "B",
+   "images": [
+    "assets/img/adv-2024-abbotsleigh/q7.png"
+   ],
+   "answer": "Draw $y=\\left|\\dfrac{x+1}{2}\\right|$ (vertex $(-1,0)$, gradients $\\pm\\dfrac12$) on the same axes. It cuts the cubic twice between $x=-2$ and $x=0$, and once for $x>2$, giving $3$ solutions.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.7.2.7"
+   ],
+   "question": "The partially completed probability tree diagram shows the voting intentions of shareholders in an election for Chairperson and Deputy-chairperson of the board of directors of a large ASX listed company. Based on these voting intentions, what is the probability that Olivia is elected Chairperson, with either Rachel or Sophie as Deputy-chairperson?",
+   "options": [
+    "0.22",
+    "0.26",
+    "0.33",
+    "0.48"
+   ],
+   "correct": "A",
+   "images": [
+    "assets/img/adv-2024-abbotsleigh/q8.png"
+   ],
+   "answer": "$P(\\text{Olivia})=1-0.60=0.40$ and $P(\\text{Rachel})=1-0.35-0.45=0.20$. So the probability is $0.4(0.2+0.35)=0.22$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.3.13",
+    "12.6.3.10"
+   ],
+   "question": "Data on the time in minutes it takes for students at a school to travel to school is normally distributed with a mean of $37$ minutes and a standard deviation of $11$ minutes. Using the $z$-score table, which gives $P(Z<z)$, what is the approximate 90th percentile for the data?",
+   "options": [
+    "47 minutes",
+    "49 minutes",
+    "51 minutes",
+    "53 minutes"
+   ],
+   "correct": "C",
+   "images": [
+    "assets/img/adv-2024-abbotsleigh/q9.png"
+   ],
+   "answer": "From the table $P(Z<1.28)\\approx0.9$. So $x=\\mu+z\\sigma=37+1.28\\times11=51.08\\approx51$ minutes.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.3.4.1",
+    "11.1.9.7"
+   ],
+   "question": "The graphs of $f(x)=x^2$ and $y=g(x)$ are shown. How many stationary points does the graph of $y=g\\left(f(x)\\right)$ have?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "correct": "D",
+   "images": [
+    "assets/img/adv-2024-abbotsleigh/q10.png"
+   ],
+   "answer": "By the chain rule, $\\dfrac{d}{dx}g(x^2)=2x\\,g'(x^2)$. This is zero when $x=0$, or when $x^2$ equals the $x$-coordinate of the vertex of $g$ (about $2$), giving $x\\approx\\pm\\sqrt2$. So there are $3$ stationary points.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.9"
+   ],
+   "question": "Solve $\\log_2 9=5\\log_2 3-\\log_2 x$.",
+   "images": [],
+   "answer": "$$\\log_2 9=\\log_2 3^5-\\log_2 x=\\log_2\\frac{243}{x}$$\nSo $9=\\dfrac{243}{x}$, giving $x=27$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q11(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.2.4"
+   ],
+   "question": "Given that $\\sin\\alpha=\\dfrac{5}{13}$ and $\\tan\\alpha<0$, find the exact value of $\\cos\\alpha$.",
+   "images": [],
+   "answer": "$\\sin\\alpha>0$ and $\\tan\\alpha<0$, so $\\alpha$ is in the second quadrant.\n\nThe related right-angled triangle has sides $5, 12, 13$. Since cosine is negative in the second quadrant, $\\cos\\alpha=-\\dfrac{12}{13}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q11(c)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "In $\\triangle ABC$, $AB=12$ cm, $\\angle A=45^\\circ$ and $\\angle B=75^\\circ$. Show that the length of $BC$ is $4\\sqrt6$ cm.",
+   "images": [
+    "assets/img/adv-2024-abbotsleigh/q11c.png"
+   ],
+   "answer": "$\\angle C=180^\\circ-45^\\circ-75^\\circ=60^\\circ$. By the sine rule, $\\dfrac{BC}{\\sin45^\\circ}=\\dfrac{12}{\\sin60^\\circ}$, so\n$$BC=\\frac{12\\sin45^\\circ}{\\sin60^\\circ}=12\\times\\frac{\\sqrt2}{2}\\times\\frac{2}{\\sqrt3}=\\frac{12\\sqrt2}{\\sqrt3}=\\frac{12\\sqrt6}{3}=4\\sqrt6\\text{ cm}$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q11(c)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "In $\\triangle ABC$, $AB=12$ cm, $BC=4\\sqrt6$ cm, $\\angle A=45^\\circ$ and $\\angle B=75^\\circ$. Find the area of the triangle to 2 decimal places.",
+   "images": [
+    "assets/img/adv-2024-abbotsleigh/q11c.png"
+   ],
+   "answer": "$$A=\\frac12\\times12\\times4\\sqrt6\\times\\sin75^\\circ\\approx56.78\\text{ cm}^2$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q11(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.3.4"
+   ],
+   "question": "Given that $f(x)=(1-\\cos x)^5$, find $f'\\left(\\dfrac{\\pi}{2}\\right)$.",
+   "images": [],
+   "answer": "$f'(x)=5(1-\\cos x)^4\\sin x$, so\n$$f'\\left(\\frac{\\pi}{2}\\right)=5\\left(1-\\cos\\frac{\\pi}{2}\\right)^4\\sin\\frac{\\pi}{2}=5$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q11(e)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.1",
+    "12.3.1.1"
+   ],
+   "question": "Find the derivative of the function $f(x)=x^2e^{5x}$. Give your answer in factorised form.",
+   "images": [],
+   "answer": "Product rule with $u=x^2$, $v=e^{5x}$:\n$$f'(x)=2xe^{5x}+5x^2e^{5x}=xe^{5x}(2+5x)$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q11(f)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.1.13",
+    "11.3.1.10"
+   ],
+   "question": "Solve the equation $(\\sin x+3)(2\\sin x+1)=0$ in the domain $0\\le x\\le 2\\pi$.",
+   "images": [],
+   "answer": "$\\sin x=-3$ has no solutions since $-1\\le\\sin x\\le1$.\n\n$\\sin x=-\\dfrac12$ gives $x=\\pi+\\dfrac{\\pi}{6},\\ 2\\pi-\\dfrac{\\pi}{6}$, so $x=\\dfrac{7\\pi}{6},\\dfrac{11\\pi}{6}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q11(g)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.6.3"
+   ],
+   "question": "Evaluate $\\displaystyle\\int_1^3\\frac{27x^2-21}{3x^3-7x+8}\\,dx$, leaving your answer in exact simplified form.",
+   "images": [],
+   "answer": "$$\\int_1^3\\frac{27x^2-21}{3x^3-7x+8}\\,dx=3\\int_1^3\\frac{9x^2-7}{3x^3-7x+8}\\,dx=3\\Big[\\ln|3x^3-7x+8|\\Big]_1^3$$\n$$=3(\\ln68-\\ln4)=3\\ln17$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(a)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.3.7"
+   ],
+   "question": "Consider the geometric series\n$$1+\\left(\\sqrt{11}-3\\right)+\\left(\\sqrt{11}-3\\right)^2+\\left(\\sqrt{11}-3\\right)^3+\\dots$$\nShow with calculations why this geometric series has a limiting sum.",
+   "images": [],
+   "answer": "The common ratio is $r=\\sqrt{11}-3\\approx0.3166$. Since $-1<r<1$, i.e. $|r|<1$, the series has a limiting sum.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(a)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.3.7",
+    "11.1.1.5"
+   ],
+   "question": "Determine the exact value of the limiting sum of the geometric series\n$$1+\\left(\\sqrt{11}-3\\right)+\\left(\\sqrt{11}-3\\right)^2+\\left(\\sqrt{11}-3\\right)^3+\\dots$$\nExpress your answer with a rational denominator.",
+   "images": [],
+   "answer": "$$S_\\infty=\\frac{a}{1-r}=\\frac{1}{1-(\\sqrt{11}-3)}=\\frac{1}{4-\\sqrt{11}}\\times\\frac{4+\\sqrt{11}}{4+\\sqrt{11}}=\\frac{4+\\sqrt{11}}{5}$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.7.2.4"
+   ],
+   "question": "**Future value interest factors for an annuity of \\$1**\n\n| Number of periods | 1.0% | 2.0% | 3.0% | 4.0% | 5.0% | 6.0% |\n|---|---|---|---|---|---|---|\n| 5 | 5.101 | 5.204 | 5.309 | 5.416 | 5.526 | 5.637 |\n| 10 | 10.462 | 10.950 | 11.464 | 12.006 | 12.578 | 13.181 |\n| 20 | 22.019 | 24.297 | 26.870 | 29.778 | 33.066 | 36.786 |\n| 30 | 34.785 | 40.568 | 47.575 | 56.085 | 66.439 | 79.058 |\n| 40 | 48.886 | 60.402 | 75.401 | 95.026 | 120.800 | 154.762 |\n\n**Present value interest factors for an annuity of \\$1**\n\n| Number of periods | 1.0% | 2.0% | 3.0% | 4.0% | 5.0% | 6.0% |\n|---|---|---|---|---|---|---|\n| 5 | 4.853 | 4.713 | 4.580 | 4.452 | 4.329 | 4.212 |\n| 10 | 9.471 | 8.983 | 8.530 | 8.111 | 7.722 | 7.360 |\n| 20 | 18.046 | 16.351 | 14.877 | 13.590 | 12.462 | 11.470 |\n| 30 | 25.808 | 22.396 | 19.600 | 17.292 | 15.372 | 13.765 |\n| 40 | 32.835 | 27.355 | 23.115 | 19.793 | 17.159 | 15.046 |\n\nIsabella plans to deposit \\$7500 at the end of each year into an annuity paying 5.0% p.a. compounding annually. What is the value of her investment after 10 years?",
+   "images": [],
+   "answer": "$$FV=7500\\times12.578=\\$94\\,335$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(b)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.2.4"
+   ],
+   "question": "**Future value interest factors for an annuity of \\$1**\n\n| Number of periods | 1.0% | 2.0% | 3.0% | 4.0% | 5.0% | 6.0% |\n|---|---|---|---|---|---|---|\n| 5 | 5.101 | 5.204 | 5.309 | 5.416 | 5.526 | 5.637 |\n| 10 | 10.462 | 10.950 | 11.464 | 12.006 | 12.578 | 13.181 |\n| 20 | 22.019 | 24.297 | 26.870 | 29.778 | 33.066 | 36.786 |\n| 30 | 34.785 | 40.568 | 47.575 | 56.085 | 66.439 | 79.058 |\n| 40 | 48.886 | 60.402 | 75.401 | 95.026 | 120.800 | 154.762 |\n\n**Present value interest factors for an annuity of \\$1**\n\n| Number of periods | 1.0% | 2.0% | 3.0% | 4.0% | 5.0% | 6.0% |\n|---|---|---|---|---|---|---|\n| 5 | 4.853 | 4.713 | 4.580 | 4.452 | 4.329 | 4.212 |\n| 10 | 9.471 | 8.983 | 8.530 | 8.111 | 7.722 | 7.360 |\n| 20 | 18.046 | 16.351 | 14.877 | 13.590 | 12.462 | 11.470 |\n| 30 | 25.808 | 22.396 | 19.600 | 17.292 | 15.372 | 13.765 |\n| 40 | 32.835 | 27.355 | 23.115 | 19.793 | 17.159 | 15.046 |\n\nIsabella plans to deposit \\$7500 at the end of each year for 10 years into an annuity paying 5.0% p.a. compounding annually. What single amount could Isabella invest now at 5.0% p.a. compounding annually to achieve the same financial outcome as the annuity after 10 years?",
+   "images": [],
+   "answer": "Using the present value factor:\n$$PV=7500\\times7.722=\\$57\\,915$$\nAlternatively, discounting the future value $\\$94\\,335$ gives $\\dfrac{94\\,335}{1.05^{10}}\\approx\\$57\\,913.51$ (the difference is due to rounding in the tables).",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.7.2",
+    "12.4.5.3",
+    "12.4.7.1"
+   ],
+   "question": "Find the primitive function of $\\sec^2(5x)-\\sin(x)+5^x$.",
+   "images": [],
+   "answer": "$$\\int\\left(\\sec^2 5x-\\sin x+5^x\\right)dx=\\frac15\\tan 5x+\\cos x+\\frac{5^x}{\\ln5}+C$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(d)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.2",
+    "12.3.2.3"
+   ],
+   "question": "Determine the equation of the tangent to the curve $y=\\ln\\left(3x^2+2\\right)$ at the point $(2,\\ln14)$. Express your answer in general form $ax+by+c=0$.",
+   "images": [],
+   "answer": "$y'=\\dfrac{6x}{3x^2+2}$, so at $x=2$, $m=\\dfrac{12}{14}=\\dfrac67$.\n$$y-\\ln14=\\frac67(x-2)$$\n$$6x-7y+7\\ln14-12=0$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(e)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.7.3",
+    "11.1.7.2"
+   ],
+   "question": "It is given that $y$ is inversely proportional to $x$. When $x=9$, $y=3$. Determine the equation relating $x$ and $y$, with $x$ expressed in terms of $y$.",
+   "images": [],
+   "answer": "$y=\\dfrac{k}{x}$, and $3=\\dfrac{k}{9}$ gives $k=27$. So $y=\\dfrac{27}{x}$, that is, $x=\\dfrac{27}{y}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(e)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.7.4"
+   ],
+   "question": "It is given that $y$ is inversely proportional to $x$, and that $y=3$ when $x=9$. If the value of $x$ is increased from $2$ to $18$, determine the change in the value of $y$.",
+   "images": [],
+   "answer": "$y=\\dfrac{27}{x}$. At $x=2$, $y=\\dfrac{27}{2}$; at $x=18$, $y=\\dfrac32$.\n\nChange in $y=\\dfrac32-\\dfrac{27}{2}=-12$, i.e. $y$ decreases by $12$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(e)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.5.1",
+    "11.1.7.4"
+   ],
+   "question": "It is given that $y$ is inversely proportional to $x$, with $y=3$ when $x=9$, $y=\\dfrac{27}{2}$ when $x=2$ and $y=\\dfrac32$ when $x=18$. Graph the relationship between $x$ and $y$ (for $x>0$) using these values.",
+   "images": [],
+   "answer": "The graph is the branch of the hyperbola $y=\\dfrac{27}{x}$ for $x>0$, through $\\left(2,\\dfrac{27}{2}\\right)$, $(9,3)$ and $\\left(18,\\dfrac32\\right)$, with both axes as asymptotes.",
+   "answer_images": [
+    "assets/img/adv-2024-abbotsleigh/q12eiii-sol.png"
+   ]
+  },
+  {
+   "ref": "Q13(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.6.1.6",
+    "11.6.1.10"
+   ],
+   "question": "The diagram shows the graph of $y=f(x)$. Sketch the graph of $y=f\\left(\\dfrac{x}{2}-1\\right)$, labelling all stationary points and intercepts.",
+   "images": [
+    "assets/img/adv-2024-abbotsleigh/q13a.png"
+   ],
+   "answer": "$y=f\\left(\\tfrac12(x-2)\\right)$: dilate horizontally by a factor of $2$, then translate $2$ units right. A point $(X,Y)$ moves to $(2X+2,\\,Y)$.\n\n- $(-1,0)\\to(0,0)$ (both intercepts at the origin)\n- $(0,4)\\to(2,4)$ (local maximum)\n- $(1,2)\\to(4,2)$\n- $(2,0)\\to(6,0)$ (local minimum, $x$-intercept)",
+   "answer_images": [
+    "assets/img/adv-2024-abbotsleigh/q13a-sol.png"
+   ]
+  },
+  {
+   "ref": "Q13(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "A population of bacteria in a laboratory is modelled by $P(t)=500e^{kt}$, where the initial population is $500$ bacteria, $k$ is the growth constant and $t$ is time in minutes. Find the value of $k$ correct to 1 significant figure, given that there are $1660$ bacteria present after 2 hours.",
+   "images": [],
+   "answer": "$t=120$: $1660=500e^{120k}$, so $e^{120k}=\\dfrac{83}{25}$.\n$$k=\\frac{1}{120}\\ln\\frac{83}{25}\\approx0.01$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.8",
+    "12.5.3.1"
+   ],
+   "question": "A population of bacteria in a laboratory is modelled by $P(t)=500e^{kt}$, where the initial population is $500$ bacteria, $k$ is the growth constant and $t$ is time in minutes. There are $1660$ bacteria present after 2 hours. Determine the rate of change of the population with respect to time after 2 hours. Give your answer to the nearest whole number.",
+   "images": [],
+   "answer": "$k=\\dfrac{1}{120}\\ln\\dfrac{83}{25}$ and $P'(t)=500ke^{kt}=kP$.\n$$P'(120)=k\\times1660\\approx16.6$$\nThe population is increasing at about $17$ bacteria per minute.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13(b)(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.1",
+    "12.5.3.6"
+   ],
+   "question": "A population of bacteria in a laboratory is modelled by $P(t)=500e^{kt}$, where the initial population is $500$ bacteria, $k$ is the growth constant and $t$ is time in minutes. There are $1660$ bacteria present after 2 hours. Ava, who manages the population, is concerned about the growth of the bacteria and wants to determine if she needs to introduce a control mechanism.\n\nInterpret the nature of the population growth with reference to the derivatives $P'(t)$ and $P''(t)$, and hence determine if a control would be needed.",
+   "images": [],
+   "answer": "$k=\\dfrac{1}{120}\\ln\\dfrac{83}{25}>0$, $P'(t)=500ke^{kt}$ and $P''(t)=500k^2e^{kt}$.\n\nSince $e^{kt}>0$ for all $t$, both $P'(t)>0$ and $P''(t)>0$. So the population is increasing at an increasing rate, and a control mechanism should be introduced.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.6.1.6"
+   ],
+   "question": "Lara works as a sales representative. The number of sales she makes in a day is given by the probability distribution table.\n\n| $x$ | 0 | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|---|\n| $P(X=x)$ | 0.14 | 0.15 | 0.25 | 0.30 | 0.11 | 0.05 |\n\nDetermine the expected value of the number of sales that Lara makes on a particular day.",
+   "images": [],
+   "answer": "$$E(X)=0(0.14)+1(0.15)+2(0.25)+3(0.30)+4(0.11)+5(0.05)=2.24$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.1.9",
+    "12.6.1.6"
+   ],
+   "question": "Lara works as a sales representative. The number of sales she makes in a day is given by the probability distribution table.\n\n| $x$ | 0 | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|---|\n| $P(X=x)$ | 0.14 | 0.15 | 0.25 | 0.30 | 0.11 | 0.05 |\n\nAnother sales representative, Rebecca, has an expected number of sales of $2.5$ and a standard deviation in the number of sales of $1.2$. The CEO of the company would like to promote a sales representative to be the leader of the sales team. If the CEO bases her decision on sales performance, is she more likely to promote Lara or Rebecca? Justify your answer with appropriate statistical reasoning.",
+   "images": [],
+   "answer": "For Lara, $E(X)=2.24$ and\n$$\\text{Var}(X)=\\sum x^2P(x)-\\mu^2=6.86-2.24^2=1.8424,\\qquad\\sigma=\\sqrt{1.8424}\\approx1.36$$\nRebecca has a higher mean ($2.5>2.24$) and a smaller standard deviation ($1.2<1.36$), so she sells more on average and is more consistent. Rebecca is more likely to be promoted.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13(d)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.1.10",
+    "11.2.3.4"
+   ],
+   "question": "Find all the values of $\\theta$, where $-\\pi\\le\\theta\\le\\pi$, such that $\\cos\\left(\\theta-\\dfrac{\\pi}{6}\\right)=-\\dfrac{\\sqrt3}{2}$.",
+   "images": [],
+   "answer": "$-\\dfrac{7\\pi}{6}\\le\\theta-\\dfrac{\\pi}{6}\\le\\dfrac{5\\pi}{6}$ and the related angle is $\\dfrac{\\pi}{6}$. So\n$$\\theta-\\frac{\\pi}{6}=-\\frac{7\\pi}{6},\\ -\\frac{5\\pi}{6},\\ \\frac{5\\pi}{6}$$\n$$\\theta=-\\pi,\\ -\\frac{2\\pi}{3},\\ \\pi$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14(a)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.2.2"
+   ],
+   "question": "The first three terms of an arithmetic series are $3, 9, 15, \\dots$ Calculate the fifteenth term in this series.",
+   "images": [],
+   "answer": "$a=3$, $d=6$, so $T_{15}=3+14\\times6=87$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14(a)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.5"
+   ],
+   "question": "The first three terms of an arithmetic series are $3, 9, 15, \\dots$ The sum of the first $n$ consecutive terms of the series is $243$. What is the value of $n$?",
+   "images": [],
+   "answer": "$$243=\\frac n2\\left(2\\times3+6(n-1)\\right)=3n^2$$\nSo $n^2=81$ and, since $n>0$, $n=9$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.3.7",
+    "11.7.3.8"
+   ],
+   "question": "A bag contains eight cards that are each printed with one of the following sets of characters.\n\naaa, aab, aba, baa, abb, bab, bba, bbb\n\nA student chooses one card at random. Let $N_1$ be the event that the first character printed on the card is an 'a' and $N_2$ be the event that the second character printed on the card is also an 'a'.\n\nDetermine whether $N_1$ and $N_2$ are independent events.",
+   "images": [],
+   "answer": "$N_1=\\{\\text{aaa, aab, aba, abb}\\}$, so $P(N_1)=\\dfrac48=\\dfrac12$.\n\n$N_2=\\{\\text{aaa, aab, baa, bab}\\}$, so $P(N_2)=\\dfrac48=\\dfrac12$.\n\n$N_1\\cap N_2=\\{\\text{aaa, aab}\\}$, so $P(N_1\\cap N_2)=\\dfrac28=\\dfrac14$.\n\nSince $P(N_1)\\times P(N_2)=\\dfrac14=P(N_1\\cap N_2)$, the events **are independent**.\n\n*Note: the school's solution is wrong here. It takes $P(N_2)=\\frac28$ (counting only cards with 'a' in both of the first two places) and concludes that the events are not independent.*",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14(c)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.2.4",
+    "12.7.2.1"
+   ],
+   "question": "Mr Fredricksen has just retired and has worked out that he will require \\$7000 per month for the next 20 years. He invests a set amount $P$ at 6% p.a. interest compounding monthly and withdraws \\$7000 from this account at the end of each month. Show that the amount $A_3$ remaining in the account after the third withdrawal of \\$7000 is $A_3=P(1.005)^3-7000\\left[(1.005)^2+1.005+1\\right]$.",
+   "images": [],
+   "answer": "The monthly rate is $0.005$.\n$$A_1=P(1.005)-7000$$\n$$A_2=A_1(1.005)-7000=P(1.005)^2-7000(1.005)-7000$$\n$$A_3=A_2(1.005)-7000=P(1.005)^3-7000\\left[(1.005)^2+1.005+1\\right]$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.2.4",
+    "12.2.3.8"
+   ],
+   "question": "Mr Fredricksen has just retired and has worked out that he will require \\$7000 per month for the next 20 years. He invests a set amount $P$ at 6% p.a. interest compounding monthly and withdraws \\$7000 from this account at the end of each month. The amount remaining after the third withdrawal is $A_3=P(1.005)^3-7000\\left[(1.005)^2+1.005+1\\right]$. Find the amount $P$ that will need to be invested if he is to withdraw \\$7000 each month for the next 20 years. Express your answer to the nearest cent.",
+   "images": [],
+   "answer": "After $240$ withdrawals:\n$$A_{240}=P(1.005)^{240}-7000\\left(1+1.005+\\dots+1.005^{239}\\right)=P(1.005)^{240}-7000\\times\\frac{1.005^{240}-1}{0.005}$$\nSetting $A_{240}=0$:\n$$P=\\frac{1\\,400\\,000\\left(1.005^{240}-1\\right)}{1.005^{240}}\\approx\\$977\\,065.40$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14(d)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "course": "extension1",
+   "dotpoints": [
+    "11.3.1.2",
+    "11.3.1.1"
+   ],
+   "question": "Sarah and Catherine are on separate sailing vessels out at sea, both able to see the light at the top $M$ of a lighthouse whose base is $B$. From Catherine's position $C$, the lighthouse is on a bearing of $203^\\circ$ and the angle of elevation to the light is $5^\\circ$. From Sarah's position $S$, the lighthouse is on a bearing of $255^\\circ$ and the angle of elevation to the light is $7^\\circ$. The light is $105$ metres above sea level. Show that $\\angle CBS=52^\\circ$.",
+   "images": [
+    "assets/img/adv-2024-abbotsleigh/q14d.png"
+   ],
+   "answer": "Bearings are reversed by $180^\\circ$:\n\n- the bearing of $C$ from $B$ is $203^\\circ-180^\\circ=023^\\circ$;\n- the bearing of $S$ from $B$ is $255^\\circ-180^\\circ=075^\\circ$.\n\nHence $\\angle CBS=75^\\circ-23^\\circ=52^\\circ$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14(d)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "course": "extension1",
+   "dotpoints": [
+    "11.3.1.3"
+   ],
+   "question": "Sarah and Catherine are on separate sailing vessels out at sea, both able to see the light at the top $M$ of a lighthouse whose base is $B$. From Catherine's position $C$, the lighthouse is on a bearing of $203^\\circ$ and the angle of elevation to the light is $5^\\circ$. From Sarah's position $S$, the lighthouse is on a bearing of $255^\\circ$ and the angle of elevation to the light is $7^\\circ$. The light is $105$ metres above sea level. Given that $\\angle CBS=52^\\circ$, find the distance between Catherine and Sarah. Give your answer to the nearest metre.",
+   "images": [
+    "assets/img/adv-2024-abbotsleigh/q14d.png"
+   ],
+   "answer": "In the right-angled triangles $MBC$ and $MBS$:\n$$BC=105\\cot5^\\circ,\\qquad BS=105\\cot7^\\circ$$\nBy the cosine rule in $\\triangle CBS$:\n$$CS^2=(105\\cot5^\\circ)^2+(105\\cot7^\\circ)^2-2(105\\cot5^\\circ)(105\\cot7^\\circ)\\cos52^\\circ\\approx907\\,933$$\n$$CS\\approx953\\text{ m}$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q15(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.7.2",
+    "12.4.8.1"
+   ],
+   "question": "Evaluate the definite integral $\\displaystyle\\int_0^\\pi 3\\sin\\left(\\frac x4\\right)dx$. Express your answer with a rational denominator.",
+   "images": [],
+   "answer": "$$\\int_0^\\pi3\\sin\\frac x4\\,dx=\\Big[-12\\cos\\frac x4\\Big]_0^\\pi=-12\\cos\\frac{\\pi}{4}+12\\cos0=12-6\\sqrt2$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q15(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.2.1"
+   ],
+   "question": "A particle moves along a straight line. Its velocity $v$, in m s$^{-1}$, is given by $v(t)=2-5\\sin\\left(\\dfrac{\\pi t}{4}\\right)$, where $t$ is the time in seconds and $0\\le t\\le8$. Find the particle's maximum and minimum velocity.",
+   "images": [],
+   "answer": "Since $-1\\le\\sin\\dfrac{\\pi t}{4}\\le1$:\n\nmaximum velocity $=2+5=7$ m s$^{-1}$, minimum velocity $=2-5=-3$ m s$^{-1}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q15(b)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.2",
+    "12.1.2.1"
+   ],
+   "question": "A particle moves along a straight line. Its velocity $v$, in m s$^{-1}$, is given by $v(t)=2-5\\sin\\left(\\dfrac{\\pi t}{4}\\right)$, where $t$ is the time in seconds and $0\\le t\\le8$. Sketch the graph of the particle's velocity, labelling all important features (you do not need to find the $t$-intercepts).",
+   "images": [],
+   "answer": "The period is $\\dfrac{2\\pi}{\\pi/4}=8$ s, the amplitude is $5$ and the centre line is $v=2$. The curve is a reflected sine curve through $(0,2)$, $(2,-3)$, $(4,2)$, $(6,7)$ and $(8,2)$.",
+   "answer_images": [
+    "assets/img/adv-2024-abbotsleigh/q15bii-sol.png"
+   ]
+  },
+  {
+   "ref": "Q15(b)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.10",
+    "12.1.2.1"
+   ],
+   "question": "A particle moves along a straight line. Its velocity $v$, in m s$^{-1}$, is given by $v(t)=2-5\\sin\\left(\\dfrac{\\pi t}{4}\\right)$, where $t$ is the time in seconds and $0\\le t\\le8$. Determine how many times the particle changes its direction. Explain your answer with reference to the graph of $v(t)$.",
+   "images": [],
+   "answer": "The particle changes direction when $v(t)=0$ and $v$ changes sign.\n\nOn $0\\le t\\le8$ the graph starts at $v=2$, falls to a minimum of $-3$ at $t=2$, then rises through $v=2$ at $t=4$. It therefore crosses the $t$-axis twice (once on each side of $t=2$) and stays positive afterwards. So the particle changes direction **twice**.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q15(c)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.3"
+   ],
+   "question": "A 40-centimetre length of wire is cut into three pieces. Two pieces are bent to form two congruent circles of radius $r$ centimetres and the final piece is bent to form a square. Show that the total area of the three shapes is given by $A=(10-\\pi r)^2+2\\pi r^2$.",
+   "images": [],
+   "answer": "Let the square have side $x$. Then $2(2\\pi r)+4x=40$, so $x=10-\\pi r$. Hence\n$$A=x^2+2\\pi r^2=(10-\\pi r)^2+2\\pi r^2$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q15(c)(ii)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.4",
+    "12.5.2.5"
+   ],
+   "question": "A 40-centimetre length of wire is cut into three pieces. Two pieces are bent to form two congruent circles of radius $r$ centimetres and the final piece is bent to form a square. The total area of the three shapes is $A=(10-\\pi r)^2+2\\pi r^2$. Find the length of the side of the square and the value of $r$ that will minimise the total area of the three shapes.",
+   "images": [],
+   "answer": "$$\\frac{dA}{dr}=-2\\pi(10-\\pi r)+4\\pi r=-20\\pi+2\\pi^2r+4\\pi r$$\n$\\dfrac{dA}{dr}=0$ gives $10=r(\\pi+2)$, so $r=\\dfrac{10}{\\pi+2}$ cm.\n\n$\\dfrac{d^2A}{dr^2}=2\\pi^2+4\\pi>0$, so $A$ is concave up everywhere and this is the minimum.\n\nSide of square: $x=10-\\dfrac{10\\pi}{\\pi+2}=\\dfrac{20}{\\pi+2}$ cm.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q16(a)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.3.6",
+    "12.6.3.10"
+   ],
+   "question": "A bag of jelly babies is labelled as having a net weight of 220 grams. The production process produces bags whose weights are normally distributed with a mean of 224.7 grams and a standard deviation of 2.35 grams. If 1200 bags of jelly babies are produced, how many bags would be expected to contain less than the labelled weight?",
+   "images": [],
+   "answer": "$$z=\\frac{220-224.7}{2.35}=-2$$\nBy the empirical rule, $P(Z<-2)\\approx\\dfrac{1-0.95}{2}=0.025$.\n\nExpected number $=1200\\times0.025=30$ bags.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q16(a)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.3.13"
+   ],
+   "question": "A bag of jelly babies is labelled as having a net weight of 220 grams. The production process produces bags whose weights are normally distributed with a mean of 224.7 grams and a standard deviation of 2.35 grams. A batch of 1200 bags is produced. The table gives the probability that a standard normal random variable lies below $z$ (the shaded area in the diagram) for some positive values of $z$.\n\n| $z$ | 0.00 | 0.01 | 0.02 | 0.03 | 0.04 | 0.05 | 0.06 | 0.07 | 0.08 | 0.09 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| 2.5 | 0.9938 | 0.9940 | 0.9941 | 0.9943 | 0.9945 | 0.9946 | 0.9948 | 0.9949 | 0.9951 | 0.9952 |\n| 2.6 | 0.9953 | 0.9955 | 0.9956 | 0.9957 | 0.9959 | 0.9960 | 0.9961 | 0.9962 | 0.9963 | 0.9964 |\n| 2.7 | 0.9965 | 0.9966 | 0.9967 | 0.9968 | 0.9969 | 0.9970 | 0.9971 | 0.9972 | 0.9973 | 0.9974 |\n\nHow many bags would be expected to have a weight of more than 231 grams, 5% over the labelled weight?",
+   "images": [
+    "assets/img/adv-2024-abbotsleigh/q16a.png"
+   ],
+   "answer": "$$z=\\frac{231-224.7}{2.35}\\approx2.68$$\n$$P(X>231)=1-0.9963=0.0037$$\nExpected number $=1200\\times0.0037=4.44$, so about $4$ bags.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q16(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.5"
+   ],
+   "question": "The diagram shows the graph of $y=p^x$, where $p>1$, together with 4 inner rectangles of width 1 unit between $x=0$ and $x=4$. Show that the total area of the 4 rectangles is $\\dfrac{p^4-1}{p-1}$ square units.",
+   "images": [
+    "assets/img/adv-2024-abbotsleigh/q16b.png"
+   ],
+   "answer": "The heights are $p^0,p^1,p^2,p^3$, so\n$$A=1+p+p^2+p^3$$\nThis is a geometric series with $a=1$, $r=p$ and $4$ terms, so $A=\\dfrac{p^4-1}{p-1}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q16(b)(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.5.3",
+    "12.4.8.2"
+   ],
+   "question": "The diagram shows the graph of $y=p^x$, where $p>1$, together with 4 inner rectangles of width 1 unit between $x=0$ and $x=4$. The total area of the 4 rectangles is $\\dfrac{p^4-1}{p-1}$. By finding the area under the curve $y=p^x$ between $x=0$ and $x=4$, and using this result, prove that $\\ln p<p-1$.",
+   "images": [
+    "assets/img/adv-2024-abbotsleigh/q16b.png"
+   ],
+   "answer": "$$\\int_0^4p^x\\,dx=\\left[\\frac{p^x}{\\ln p}\\right]_0^4=\\frac{p^4-1}{\\ln p}$$\nThe rectangles lie under the curve, so\n$$\\frac{p^4-1}{p-1}<\\frac{p^4-1}{\\ln p}$$\nSince $p>1$, $p^4-1>0$, $p-1>0$ and $\\ln p>0$. Dividing by $p^4-1$ gives $\\dfrac{1}{p-1}<\\dfrac{1}{\\ln p}$, hence $\\ln p<p-1$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q16(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.2.7",
+    "12.6.2.6"
+   ],
+   "question": "The waiting time in minutes, $t$, for a calculator check before a student is allowed to enter the gymnasium to sit a mathematics task has probability density function\n$$f(t)=\\begin{cases}kt\\left(36-t^2\\right) & 0\\le t\\le6\\\\ 0 & \\text{otherwise}\\end{cases}$$\nShow that $k=\\dfrac{1}{324}$.",
+   "images": [],
+   "answer": "$$1=k\\int_0^6\\left(36t-t^3\\right)dt=k\\Big[18t^2-\\frac{t^4}{4}\\Big]_0^6=k(648-324)=324k$$\nSo $k=\\dfrac{1}{324}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q16(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.8"
+   ],
+   "question": "The waiting time in minutes, $t$, for a calculator check before a student is allowed to enter the gymnasium to sit a mathematics task has probability density function\n$$f(t)=\\begin{cases}kt\\left(36-t^2\\right) & 0\\le t\\le6\\\\ 0 & \\text{otherwise}\\end{cases}$$\nGiven that $k=\\dfrac{1}{324}$, determine the mode waiting time.",
+   "images": [],
+   "answer": "$f(t)=\\dfrac t9-\\dfrac{t^3}{324}$, so $f'(t)=\\dfrac19-\\dfrac{t^2}{108}$.\n\n$f'(t)=0$ gives $t^2=12$, so $t=2\\sqrt3$ (as $t>0$).\n\n$f''(t)=-\\dfrac{t}{54}<0$ at $t=2\\sqrt3$, so this is a maximum. The mode is $2\\sqrt3\\approx3.46$ minutes.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q16(c)(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.6.2.7",
+    "11.7.3.4",
+    "12.6.2.9"
+   ],
+   "question": "The waiting time in minutes, $t$, for a calculator check before a student is allowed to enter the gymnasium to sit a mathematics task has probability density function\n$$f(t)=\\begin{cases}kt\\left(36-t^2\\right) & 0\\le t\\le6\\\\ 0 & \\text{otherwise}\\end{cases}$$\nGiven that $k=\\dfrac{1}{324}$, what is the probability that a candidate must wait for more than 3 minutes for a calculator check, given that they have already waited for 1 minute?",
+   "images": [],
+   "answer": "The cumulative distribution function on $0\\le t\\le6$ is\n$$F(t)=\\int_0^t\\left(\\frac x9-\\frac{x^3}{324}\\right)dx=\\frac{t^2}{18}-\\frac{t^4}{1296}$$\nso $F(1)=\\dfrac{71}{1296}$ and $F(3)=\\dfrac{7}{16}$.\n$$P(T>3\\mid T>1)=\\frac{P(T>3)}{P(T>1)}=\\frac{1-\\frac{7}{16}}{1-\\frac{71}{1296}}=\\frac{729}{1225}$$",
+   "answer_images": []
+  }
+ ]
+}
