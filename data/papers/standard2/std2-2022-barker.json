@@ -1,0 +1,873 @@
+{
+ "id": "std2-2022-barker",
+ "course": "standard2",
+ "school": "Barker",
+ "year": 2022,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5318",
+  "title": "Barker 2022 w. sol"
+ },
+ "indexed": "2026-12-22",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q3",
+   "reason": "Not in 2024 syllabus: percentage error"
+  },
+  {
+   "ref": "Q4",
+   "reason": "Not in 2024 syllabus: Pareto charts"
+  },
+  {
+   "ref": "Q25(a)",
+   "reason": "Only asks to complete a printed probability tree diagram"
+  },
+  {
+   "ref": "Q29(b)",
+   "reason": "Only asks to draw a box plot onto a printed diagram (the five-number summary is asked in Q29(a))"
+  },
+  {
+   "ref": "Q33(c)",
+   "reason": "Only asks to draw a line on a printed graph (the equation is asked in Q33(a))"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.8.2.4",
+    "12.8.2.6"
+   ],
+   "question": "Which would be the best approximation of Pearson's correlation coefficient ($r$) for the scatter plot below?",
+   "options": [
+    "$0.9$",
+    "$0.4$",
+    "$-0.4$",
+    "$-0.9$"
+   ],
+   "correct": "D",
+   "answer": "The points fall from left to right (negative) and lie close to a straight line (strong), so $r\\approx-0.9$.",
+   "images": [
+    "assets/img/std2-2022-barker/q1.png"
+   ]
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.1",
+    "11.5.2.2"
+   ],
+   "question": "In the triangle below, $AD$ is 30 cm, $BC$ is 28 cm and $CD$ is 12 cm in length. $BD$ is perpendicular to $AC$. Find the value of $\\theta = \\angle BAD$, to the nearest degree.",
+   "options": [
+    "$40^\\circ$",
+    "$42^\\circ$",
+    "$57^\\circ$",
+    "$69^\\circ$"
+   ],
+   "correct": "A",
+   "answer": "$BD=\\sqrt{28^2-12^2}=\\sqrt{640}\\approx 25.298$ cm, so $\\tan\\theta=\\dfrac{25.298}{30}$ and $\\theta\\approx 40^\\circ$.",
+   "images": [
+    "assets/img/std2-2022-barker/q2.png"
+   ]
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.1.6"
+   ],
+   "question": "Natasha was studying the black widow spider population in a woodchip storage yard. She caught and marked 30 spiders and released them back into the yard. A month later she caught 120 spiders, of which 10 were already marked. What is the estimated spider population in the storage yard?",
+   "options": [
+    "40",
+    "150",
+    "360",
+    "1200"
+   ],
+   "correct": "C",
+   "answer": "$\\dfrac{30}{N}=\\dfrac{10}{120}$, so $N=\\dfrac{30\\times120}{10}=360$."
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.4",
+    "11.7.1.4"
+   ],
+   "question": "Phillip needs to visit 4 sites called A, B, C and D. The distance between sites (in metres) is shown in the table below. A blank means there is no direct path.\n\n| | A | B | C | D |\n|---|---|---|---|---|\n| **A** | | 72 | | 35 |\n| **B** | 72 | | 57 | 28 |\n| **C** | | 57 | | 40 |\n| **D** | 35 | 28 | 40 | |\n\nFind the minimum distance Phillip can travel to visit each site if he does not want to retrace his steps. He starts at Site A and does not want to return to Site A.",
+   "options": [
+    "103 m",
+    "120 m",
+    "132 m",
+    "140 m"
+   ],
+   "correct": "B",
+   "answer": "The shortest route visiting every site once is $A\\to D\\to B\\to C$: $35+28+57=120$ m (compare $A\\to D\\to C\\to B = 132$ m and $A\\to B\\to D\\to C=140$ m)."
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.8.2.1",
+    "12.5.1.5"
+   ],
+   "question": "A school wishes to survey students about their study habits. The school has a total of 750 students, 95 of whom are boarders, distributed among the year groups as shown.\n\n| | Year 7 | Year 8 | Year 9 | Year 10 | Year 11 | Year 12 |\n|---|---|---|---|---|---|---|\n| Boarders | 8 | 14 | 11 | 14 | 18 | 30 |\n| Day students | 106 | 104 | 114 | 109 | 112 | 110 |\n\nA stratified sample of 80 students is to be randomly selected to take the survey. How many of these should be Year 12 boarders (to the nearest whole number)?",
+   "options": [
+    "3",
+    "10",
+    "15",
+    "25"
+   ],
+   "correct": "A",
+   "answer": "$\\dfrac{30}{750}\\times80=3.2\\approx 3$."
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.7"
+   ],
+   "question": "A group of students sat two different exam papers and their scores are given in the table below. Use your calculator to find the equation of the least-squares regression line for the scores (values are rounded).\n\n| Student | A | B | C | D | E | F | G | H |\n|---|---|---|---|---|---|---|---|---|\n| Paper 1 ($x$) | 65 | 73 | 42 | 52 | 84 | 60 | 70 | 79 |\n| Paper 2 ($y$) | 78 | 88 | 60 | 73 | 92 | 77 | 84 | 89 |",
+   "options": [
+    "$y=3.25x+1.25$",
+    "$y=1.25x-3.25$",
+    "$y=31.9x+0.735$",
+    "$y=0.735x+31.9$"
+   ],
+   "correct": "D",
+   "answer": "The calculator's regression mode gives gradient $\\approx 0.735$ and $y$-intercept $\\approx 31.9$, so $y=0.735x+31.9$."
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.2"
+   ],
+   "question": "Bruce bought a car for \\$38 000 in 2012 and sold it 10 years later. It depreciated using the declining balance method, at a rate of 8% p.a. By how much had the car depreciated when he sold it?",
+   "options": [
+    "\\$7 600",
+    "\\$16 507",
+    "\\$21 493",
+    "\\$30 400"
+   ],
+   "correct": "C",
+   "answer": "$S=38\\,000(1-0.08)^{10}\\approx\\$16\\,506.76$, so the depreciation is $38\\,000-16\\,506.76\\approx\\$21\\,493$."
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.10",
+    "12.5.2.9"
+   ],
+   "question": "Calculate the annual cost of running a 350 watt television every day for 3 hours per day, if the average rate for electricity is 19 c/kWh. (Take 1 year = 365 days and round to the nearest cent.)",
+   "options": [
+    "\\$199.50",
+    "\\$7.28",
+    "\\$72.82",
+    "\\$7281.75"
+   ],
+   "correct": "C",
+   "answer": "Energy $=0.35\\times3\\times365=383.25$ kWh. Cost $=383.25\\times\\$0.19\\approx\\$72.82$."
+  },
+  {
+   "ref": "Q11",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.2.2",
+    "12.1.2.4"
+   ],
+   "question": "Which of the following graphs represents $y=2^x-5$?",
+   "options": [
+    "![Graph A](assets/img/std2-2022-barker/q11a.png)",
+    "![Graph B](assets/img/std2-2022-barker/q11b.png)",
+    "![Graph C](assets/img/std2-2022-barker/q11c.png)",
+    "![Graph D](assets/img/std2-2022-barker/q11d.png)"
+   ],
+   "correct": "D",
+   "answer": "$y=2^x-5$ is increasing, has asymptote $y=-5$ and $y$-intercept $2^0-5=-4$. This is graph D."
+  },
+  {
+   "ref": "Q12",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.9"
+   ],
+   "question": "If $s=ut+\\dfrac12at^2$ is rearranged to make $a$ the subject, the correct expression is:",
+   "options": [
+    "$a=\\dfrac{2s-ut}{t^2}$",
+    "$a=\\dfrac{2(s-ut)}{t^2}$",
+    "$a=\\dfrac{\\sqrt{2s-2ut}}{t}$",
+    "$a=\\dfrac{-2ut+s}{t^2}$"
+   ],
+   "correct": "B",
+   "answer": "$s-ut=\\dfrac12at^2$, so $2(s-ut)=at^2$ and $a=\\dfrac{2(s-ut)}{t^2}$."
+  },
+  {
+   "ref": "Q13",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.1.4",
+    "12.6.1.3"
+   ],
+   "question": "For the network below, what is the maximum flow from the source to the sink?",
+   "options": [
+    "142",
+    "146",
+    "147",
+    "148"
+   ],
+   "correct": "B",
+   "answer": "The minimum cut passes through the edges of capacity $42, 19, 27, 37$ and $21$: $42+19+27+37+21=146$. By the maximum-flow minimum-cut theorem, the maximum flow is 146.",
+   "images": [
+    "assets/img/std2-2022-barker/q13.png"
+   ]
+  },
+  {
+   "ref": "Q14",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.8.5.1",
+    "11.8.5.3"
+   ],
+   "question": "Clint is practising firing arrows at a target and records his points out of 30:\n\n$$28, 30, 29, 30, 27, 29, 28, 25, 30, 28$$\n\nIf his next two scores are 28 and 30, which of the following will this affect?",
+   "options": [
+    "Mean only",
+    "Mean and median",
+    "Mean, median and mode",
+    "Range"
+   ],
+   "correct": "A",
+   "answer": "Mean changes from $28.4$ to $28.5$. The median stays $28.5$, the modes stay $28$ and $30$, and the range stays $5$."
+  },
+  {
+   "ref": "Q15",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.12"
+   ],
+   "question": "Tony bought 360 shares in Starkless Industries at a total cost of \\$2304. The dividend yield (based on the purchase price) was 12.5%. What was the value of the dividend per share?",
+   "options": [
+    "\\$0.80",
+    "\\$1.95",
+    "\\$2.88",
+    "\\$6.40"
+   ],
+   "correct": "A",
+   "answer": "Price per share $=2304\\div360=\\$6.40$. Dividend $=12.5\\%\\times6.40=\\$0.80$."
+  },
+  {
+   "ref": "Q16(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.3.2"
+   ],
+   "question": "The graph shows the balance owing on a home loan over time.\n\nHow much was borrowed?",
+   "answer": "At month 0 the amount owing is $300$ thousand, so \\$300 000 was borrowed.",
+   "images": [
+    "assets/img/std2-2022-barker/q16.png"
+   ]
+  },
+  {
+   "ref": "Q16(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.3.2"
+   ],
+   "question": "The graph shows the balance owing on a home loan over time.\n\nHow long did it take to pay off half of the loan? Answer in years and months.",
+   "answer": "Half of the loan is \\$150 000. From the graph, the balance reaches \\$150 000 at 200 months, which is **16 years 8 months**.",
+   "images": [
+    "assets/img/std2-2022-barker/q16.png"
+   ]
+  },
+  {
+   "ref": "Q17",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.1.4"
+   ],
+   "question": "Scott and Hope find some money and split it in the ratio $7:9$ (Scott : Hope). If Hope receives \\$450, how much money did they find in total?",
+   "answer": "9 parts $=\\$450$, so 1 part $=\\$50$. Total $=16\\times\\$50=\\$800$."
+  },
+  {
+   "ref": "Q18",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.2",
+    "11.7.2.1"
+   ],
+   "question": "For the network below, draw the minimum spanning tree and find its length.",
+   "answer": "Using Kruskal's algorithm, add edges from shortest to longest without forming a cycle: $hg\\,(1)$, $ic\\,(2)$, $gf\\,(2)$, $ab\\,(4)$, $cf\\,(4)$, $cd\\,(7)$, $ah\\,(8)$, $de\\,(9)$.\n\nLength $=1+2+2+4+4+7+8+9=37$.\n\n(Edge $bc\\,(8)$ may be used in place of $ah$; the length is still 37.)",
+   "images": [
+    "assets/img/std2-2022-barker/q18.png"
+   ],
+   "answer_images": [
+    "assets/img/std2-2022-barker/q18-sol.png"
+   ]
+  },
+  {
+   "ref": "Q19(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.2.8"
+   ],
+   "question": "On a full tank of 56 litres of petrol, Jarvis' car can travel a distance of 896 km.\n\nCalculate the fuel consumption of the car in L/100 km.",
+   "answer": "$\\dfrac{56}{896}\\times100=6.25$ L/100 km."
+  },
+  {
+   "ref": "Q19(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.2.6",
+    "12.5.2.8"
+   ],
+   "question": "On a full tank of 56 litres of petrol, Jarvis' car can travel a distance of 896 km.\n\nHow far can the car travel on 12 litres of petrol?",
+   "answer": "$\\dfrac{12}{56}\\times896=192$ km."
+  },
+  {
+   "ref": "Q20",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.2.6",
+    "11.3.2.2",
+    "11.3.2.4"
+   ],
+   "question": "This table shows the tax rates for the current financial year.\n\n| Taxable income | Tax on this income |\n|---|---|\n| 0 – \\$18,200 | Nil |\n| \\$18,201 – \\$45,000 | 19 cents for each \\$1 over \\$18,200 |\n| \\$45,001 – \\$120,000 | \\$5,092 plus 32.5 cents for each \\$1 over \\$45,000 |\n| \\$120,001 – \\$180,000 | \\$29,467 plus 37 cents for each \\$1 over \\$120,000 |\n| \\$180,001 and over | \\$51,667 plus 45 cents for each \\$1 over \\$180,000 |\n\nSam's annual taxable income is \\$96 400. He has made PAYG contributions of \\$2140 per month. He must also pay the Medicare levy, which is 2% of his taxable income. Will he have a tax debt or a tax refund? Justify your answer with calculations.",
+   "answer": "Income tax $=5092+0.325\\times(96\\,400-45\\,000)=\\$21\\,797$.\n\nMedicare levy $=0.02\\times96\\,400=\\$1928$.\n\nTotal payable $=21\\,797+1928=\\$23\\,725$.\n\nPAYG paid $=12\\times2140=\\$25\\,680$.\n\nSince he has paid more than he owes, Sam receives a **refund** of $25\\,680-23\\,725=\\$1955$."
+  },
+  {
+   "ref": "Q21(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.1.3",
+    "12.7.1.6"
+   ],
+   "question": "This network diagram shows the activities in a project. The time for each activity is shown in hours (the dotted arrow is a dummy activity).\n\nBy performing a forward and backward scan on the network diagram, find the minimum time required to complete the project.",
+   "answer": "Forward scan gives the earliest starting times: after A: 3; where B and the dummy meet: $\\max(4,3)=4$; after C: 9; before I: $\\max(3+3,\\,4+1)=6$; before J: $\\max(4+3,\\,9+9)=18$; before K: 12.\n\nFinish $=\\max(6+9,\\,18+3,\\,12+7)=21$.\n\nBackward scan from 21 gives latest starting times: before I: 12; before J: 18; before K: 14; after C: 9; after B/dummy: 11; after A: 9; start: 0.\n\nThe minimum completion time is **21 hours**.",
+   "images": [
+    "assets/img/std2-2022-barker/q21.png"
+   ],
+   "answer_images": [
+    "assets/img/std2-2022-barker/q21-sol.png"
+   ]
+  },
+  {
+   "ref": "Q21(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.5"
+   ],
+   "question": "This network diagram shows the activities in a project. The time for each activity is shown in hours (the dotted arrow is a dummy activity).\n\nList the activities (in order) that lie on the critical path.",
+   "answer": "The activities with zero float are **C, G, J** (length $9+9+3=21$ hours).",
+   "images": [
+    "assets/img/std2-2022-barker/q21.png"
+   ]
+  },
+  {
+   "ref": "Q21(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.4"
+   ],
+   "question": "This network diagram shows the activities in a project. The time for each activity is shown in hours (the dotted arrow is a dummy activity).\n\nWhat is the float time of activity I?",
+   "answer": "Activity I can start as early as hour 6 and takes 9 hours; the project finishes at hour 21. Float $=21-6-9=6$ hours.",
+   "images": [
+    "assets/img/std2-2022-barker/q21.png"
+   ]
+  },
+  {
+   "ref": "Q21(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.1.8",
+    "12.7.1.5"
+   ],
+   "question": "This network diagram shows the activities in a project. The time for each activity is shown in hours (the dotted arrow is a dummy activity).\n\nIf the time taken for activity D is changed to 9 hours, what change, if any, will this make to the critical path?",
+   "answer": "Path A, D, I now takes $3+9+9=21$ hours, so **A, D, I becomes a second critical path** alongside C, G, J. The minimum completion time stays 21 hours.",
+   "images": [
+    "assets/img/std2-2022-barker/q21.png"
+   ]
+  },
+  {
+   "ref": "Q22",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.1.7"
+   ],
+   "question": "The scale on a map is given as 3 cm = 5 km. The distance between two towns on the map is 2.2 cm. Find the actual distance between the two towns, correct to 1 decimal place.",
+   "answer": "$\\dfrac{2.2}{3}\\times5=3.666\\ldots\\approx3.7$ km."
+  },
+  {
+   "ref": "Q23(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.4"
+   ],
+   "question": "The diagram shows the volumes of various alcoholic drinks that contain one standard drink.\n\nBetween 7.30 pm and 10.15 pm, James drinks $2\\times285$ mL full strength beers, 90 mL of spirits and 200 mL of wine. James weighs 85 kg. Use the formula below to estimate his blood alcohol content (BAC), rounded to 3 decimal places.\n\n$$\\text{BAC}_{\\text{male}}=\\frac{10N-7.5H}{6.8M}$$",
+   "answer": "Standard drinks: beer $2$, spirits $90\\div30=3$, wine $200\\div100=2$, so $N=7$.\n\n$H=2$ h $45$ min $=2.75$, $M=85$.\n\n$$\\text{BAC}=\\frac{10\\times7-7.5\\times2.75}{6.8\\times85}=0.08542\\ldots\\approx0.085$$",
+   "images": [
+    "assets/img/std2-2022-barker/q23.png"
+   ]
+  },
+  {
+   "ref": "Q23(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.5",
+    "11.6.2.3"
+   ],
+   "question": "James' estimated BAC is 0.085 when he stops drinking at 10.15 pm. The number of hours required for a person to reach zero BAC after they stop consuming alcohol is given by\n\n$$\\text{Time}=\\frac{\\text{BAC}}{0.015}$$\n\nAt what time will he have a zero BAC? Give your answer to the nearest minute.",
+   "answer": "$\\text{Time}=\\dfrac{0.085}{0.015}=5.666\\ldots$ h $=5$ h $40$ min.\n\n10.15 pm $+\\;5$ h $40$ min $=$ **3:55 am** the next day.\n\n(Using the unrounded BAC gives 3:57 am.)"
+  },
+  {
+   "ref": "Q24(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.4",
+    "12.2.1.5"
+   ],
+   "question": "Carol wishes to save for an overseas holiday which will cost \\$28 000. She looks at investing \\$22 000 at 8% p.a. interest compounding monthly for 3 years. Will she save enough for the holiday or not? Calculate how much more or how much less than the required amount she will have.",
+   "answer": "$r=\\dfrac{0.08}{12}$, $n=36$.\n\n$$FV=22\\,000\\left(1+\\frac{0.08}{12}\\right)^{36}\\approx\\$27\\,945.22$$\n\nShe will **not** have enough: she is $28\\,000-27\\,945.22=\\$54.78$ short."
+  },
+  {
+   "ref": "Q24(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.1.5"
+   ],
+   "question": "Carol wishes to save \\$28 000 for an overseas holiday. She considers an annuity that pays 8% p.a., compounding quarterly. Using the table below, how much does she need to deposit each quarter to save \\$28 000 after 3 years?",
+   "answer": "Rate per quarter $=8\\%\\div4=2\\%$; number of periods $=3\\times4=12$. The future value factor is $13.4121$.\n\nDeposit $=28\\,000\\div13.4121\\approx\\$2087.67$ per quarter.",
+   "images": [
+    "assets/img/std2-2022-barker/q24.png"
+   ]
+  },
+  {
+   "ref": "Q24(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.1.7",
+    "12.2.1.6"
+   ],
+   "question": "Carol is comparing two options over 3 years to pay for a \\$28 000 holiday:\n\n- **Option 1:** invest a lump sum of \\$22 000 at 8% p.a. compounding monthly (this grows to \\$27 945.22).\n- **Option 2:** deposit \\$2087.67 each quarter into an annuity paying 8% p.a. compounding quarterly (this grows to \\$28 000).\n\nWhich option means Carol pays less, and by how much?",
+   "answer": "Option 2 total deposits $=12\\times2087.67=\\$25\\,052.04$.\n\n**Option 1** costs less, by $25\\,052.04-22\\,000=\\$3052.04$. (Note that Option 1 ends \\$54.78 short of \\$28 000.)"
+  },
+  {
+   "ref": "Q25(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.9.1.6",
+    "12.9.1.7"
+   ],
+   "question": "Jane holds a bag of 80 coins of the same shape and size. There are 30 silver and 50 gold coins. She randomly selects 2 coins without replacement.\n\nWhat is the probability that Jane will pick one coin of each type?",
+   "answer": "$$P(SG)+P(GS)=\\frac{30}{80}\\times\\frac{50}{79}+\\frac{50}{80}\\times\\frac{30}{79}=\\frac{75}{158}$$"
+  },
+  {
+   "ref": "Q25(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.9.1.5",
+    "12.9.1.6"
+   ],
+   "question": "Jane holds a bag of 80 coins of the same shape and size. There are 30 silver and 50 gold coins. She randomly selects 2 coins without replacement.\n\nWhat is the probability that Jane will pick at least one gold coin?",
+   "answer": "$$P(\\text{at least one gold})=1-P(SS)=1-\\frac{30}{80}\\times\\frac{29}{79}=\\frac{545}{632}$$"
+  },
+  {
+   "ref": "Q26(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.5"
+   ],
+   "question": "Data was collected on the height and lung capacity of a group of students. A scatter plot was created and a line of best fit constructed to model the relationship between height ($H$ cm) and lung capacity ($L$ cm³).\n\nDetermine the gradient of the line of best fit.",
+   "answer": "Choose two points on the line, for example $(150, 384)$ and $(174, 440)$:\n\n$$m=\\frac{440-384}{174-150}\\approx2.3$$\n\n(Small differences due to reading the graph are acceptable.)",
+   "images": [
+    "assets/img/std2-2022-barker/q26.png"
+   ]
+  },
+  {
+   "ref": "Q26(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.5"
+   ],
+   "question": "Data was collected on the height and lung capacity of a group of students. A scatter plot was created and a line of best fit constructed to model the relationship between height ($H$ cm) and lung capacity ($L$ cm³).\n\nDetermine the equation of the line of best fit shown on the graph.",
+   "answer": "The gradient is about $2.3$. Substituting a point on the line, $(164, 416)$, into $L=2.3H+c$:\n\n$$416=2.3\\times164+c\\quad\\Rightarrow\\quad c=38.8$$\n\n$$L=2.3H+38.8$$\n\n(Small differences due to reading the graph are acceptable.)",
+   "images": [
+    "assets/img/std2-2022-barker/q26.png"
+   ]
+  },
+  {
+   "ref": "Q26(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.9"
+   ],
+   "question": "Data was collected on the height and lung capacity of a group of students. A scatter plot was created and a line of best fit constructed to model the relationship between height ($H$ cm) and lung capacity ($L$ cm³).\n\nThe line of best fit has equation approximately $L=2.3H+38.8$. Give an approximate height for a person with a lung capacity of 489 cm³, to the nearest whole number.",
+   "answer": "$489=2.3H+38.8\\;\\Rightarrow\\;H=\\dfrac{450.2}{2.3}\\approx196$ cm.\n\nThis is an extrapolation beyond the data, so it should be treated with caution.",
+   "images": [
+    "assets/img/std2-2022-barker/q26.png"
+   ]
+  },
+  {
+   "ref": "Q27",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.10"
+   ],
+   "question": "Solve $\\dfrac{2x}{3}-5=\\dfrac{x+10}{4}$.",
+   "answer": "Multiply both sides by 12:\n\n$$8x-60=3(x+10)$$\n$$8x-60=3x+30$$\n$$5x=90$$\n$$x=18$$"
+  },
+  {
+   "ref": "Q28(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.4.4",
+    "12.1.4.5"
+   ],
+   "question": "The cost ($C$) per person to hire a venue varies inversely with the number of people ($P$) who are willing to pay. When 14 people pay, the cost is \\$64 per person.\n\nWrite an equation (in terms of $C$ and $P$) to model this situation.",
+   "answer": "$C=\\dfrac{k}{P}$. When $P=14$, $C=64$, so $k=14\\times64=896$. Hence $C=\\dfrac{896}{P}$."
+  },
+  {
+   "ref": "Q28(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.4.5"
+   ],
+   "question": "The cost ($C$) per person to hire a venue varies inversely with the number of people ($P$) who are willing to pay. When 14 people pay, the cost is \\$64 per person.\n\nHow many people have paid if the cost is reduced to \\$35.84 per person?",
+   "answer": "$C=\\dfrac{896}{P}$, so $P=\\dfrac{896}{35.84}=25$ people."
+  },
+  {
+   "ref": "Q29(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.8.6.1",
+    "11.8.4.3"
+   ],
+   "question": "A group (A) of students from Sokovia High School took a maths test. Their scores out of 16 are shown on the cumulative frequency histogram and polygon (ogive) below. Use the ogive to give the five-number summary for the scores.",
+   "answer": "There are 68 students. The median is the average of the 34th and 35th scores, $Q_1$ is the average of the 17th and 18th, and $Q_3$ the average of the 51st and 52nd. Reading across to the columns of the histogram:\n\n- Minimum $=9$\n- $Q_1=11$\n- Median $=12$\n- $Q_3=13$\n- Maximum $=16$",
+   "images": [
+    "assets/img/std2-2022-barker/q29.png"
+   ]
+  },
+  {
+   "ref": "Q29(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.8.7.4"
+   ],
+   "question": "Group A (68 students) and Group B at Sokovia High School took the same test out of 16. Group B's results are shown on the box plot below. If both groups had the same number of students, how many students in Group B had scores of 8 or more?",
+   "answer": "8 is the lower quartile of Group B, so about 75% of the group scored 8 or more: $\\dfrac34\\times68=51$ students.",
+   "images": [
+    "assets/img/std2-2022-barker/q29b-plot.png"
+   ]
+  },
+  {
+   "ref": "Q29(d)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.8.7.2",
+    "11.8.5.5",
+    "11.8.7.4"
+   ],
+   "question": "Two groups of students at Sokovia High School took the same test out of 16. Group A's five-number summary is: minimum 9, $Q_1=11$, median 12, $Q_3=13$, maximum 16. Group B's results are shown on the box plot below.\n\nGroup A claimed that they performed better on the test than Group B. Is this true? Justify your answer by referring to measures of location and spread for both groups.",
+   "answer": "| | Group A | Group B |\n|---|---|---|\n| Median | 12 | 10 |\n| IQR | 2 | 6 |\n| Range | 7 | 11 |\n\nYes, the claim is supported. Group A has the higher median (12 compared with 10), and its lower quartile (11) is above Group B's median. Group A's scores are also more consistent, with a smaller IQR (2 compared with 6) and a smaller range (7 compared with 11).",
+   "images": [
+    "assets/img/std2-2022-barker/q29b-plot.png"
+   ]
+  },
+  {
+   "ref": "Q30(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.10",
+    "11.5.2.6"
+   ],
+   "question": "Wanda wishes to measure the amount of water in a part of a river. The cross-section of the river, 21 m wide, is shown below, with depths measured at equal intervals.\n\nUse three applications of the trapezoidal rule to find an approximate area of the cross-section.",
+   "answer": "$h=21\\div3=7$ m, with depths $0, 12, 8, 5$.\n\n$$A\\approx\\frac72(0+12)+\\frac72(12+8)+\\frac72(8+5)=157.5\\text{ m}^2$$",
+   "images": [
+    "assets/img/std2-2022-barker/q30.png"
+   ]
+  },
+  {
+   "ref": "Q30(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.5",
+    "11.5.1.5"
+   ],
+   "question": "Wanda wishes to measure the amount of water in a part of a river. The cross-section of the river, 21 m wide, is shown below, with depths measured at equal intervals.\n\nThe area of the cross-section is approximately 157.5 m². Calculate the capacity of that part of the river if it is 14.5 metres in length. Give your answer in litres.",
+   "answer": "$V=157.5\\times14.5=2283.75$ m³.\n\nSince $1\\text{ m}^3=1000$ L, the capacity is $2\\,283\\,750$ L.",
+   "images": [
+    "assets/img/std2-2022-barker/q30.png"
+   ]
+  },
+  {
+   "ref": "Q31",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.4.5"
+   ],
+   "question": "Rocky has a credit card on which interest at 15% per annum is charged on the amount owing, compounding daily, including both the date of purchase and the date of payment. On 14th June Rocky owes \\$950 on his credit card. He makes no other purchases using the credit card. Calculate the amount owing on the credit card on 12th July.",
+   "answer": "Days: 14–30 June is 17 days, 1–12 July is 12 days, a total of 29 days.\n\n$$A=950\\left(1+\\frac{0.15}{365}\\right)^{29}\\approx\\$961.39$$"
+  },
+  {
+   "ref": "Q32(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.1.1"
+   ],
+   "question": "The distance it takes for a car to come to a stop after braking is approximated by the formula $d=0.01v^2$, where $d$ is the braking distance in metres and $v$ is the speed of the car in km/h.\n\nCalculate the braking distance of a car travelling at 95 km/h.",
+   "answer": "$d=0.01\\times95^2=90.25$ m."
+  },
+  {
+   "ref": "Q32(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.3"
+   ],
+   "question": "The distance it takes for a car to come to a stop after braking is approximated by the formula $d=0.01v^2$, where $d$ is the braking distance in metres and $v$ is the speed of the car in km/h.\n\nThe stopping distance of a car is given by\n\n$$\\text{Stopping distance}=\\text{reaction-time distance}+\\text{braking distance}$$\n\nCalculate the stopping distance for a car travelling at 95 km/h, assuming a reaction time of 2.5 seconds. Give your answer correct to 1 decimal place.",
+   "answer": "$95$ km/h $=\\dfrac{95}{3.6}$ m/s $\\approx26.39$ m/s.\n\nReaction distance $=\\dfrac{95}{3.6}\\times2.5\\approx65.97$ m.\n\nBraking distance $=0.01\\times95^2=90.25$ m.\n\nStopping distance $=65.97+90.25\\approx156.2$ m."
+  },
+  {
+   "ref": "Q33(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.1.3"
+   ],
+   "question": "Drax runs joy-flights around the city. Each flight costs him \\$768 for jet fuel plus \\$52 per person in other costs. Drax charges his passengers \\$84 per person.\n\nWrite an equation to represent Drax's costs.",
+   "answer": "$C=768+52n$, where $C$ is the cost in dollars and $n$ is the number of people."
+  },
+  {
+   "ref": "Q33(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.1.3"
+   ],
+   "question": "Drax runs joy-flights around the city. Each flight costs him \\$768 for jet fuel plus \\$52 per person in other costs. Drax charges his passengers \\$84 per person.\n\nWrite an equation to represent Drax's income.",
+   "answer": "$I=84n$, where $I$ is the income in dollars and $n$ is the number of people."
+  },
+  {
+   "ref": "Q33(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.5",
+    "12.1.1.1"
+   ],
+   "question": "Drax runs joy-flights around the city. Each flight costs him \\$768 for jet fuel plus \\$52 per person in other costs. Drax charges his passengers \\$84 per person.\n\nDrax's cost is $C=768+52n$ and his income is $I=84n$, where $n$ is the number of people. Using a graph of both equations, determine the number of people Drax needs to sign up to break even.",
+   "answer": "The lines intersect where $84n=768+52n$, so $32n=768$ and $n=24$.\n\nDrax breaks even with **24 people** (cost and income are both \\$2016).\n\nNote: the paper's solution reads \"24 or 25\" from its graph; the exact break-even point is 24.",
+   "answer_images": [
+    "assets/img/std2-2022-barker/q33d-sol.png"
+   ]
+  },
+  {
+   "ref": "Q34",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.4",
+    "12.4.1.5"
+   ],
+   "question": "In the triangle below, $\\angle A=26^\\circ$, $AB=15.8$ cm and $AC=22.1$ cm. Calculate the size of $\\angle B$, given that it is an obtuse angle. Give your answer to the nearest degree.",
+   "answer": "By the cosine rule:\n\n$$BC^2=15.8^2+22.1^2-2\\times15.8\\times22.1\\cos26^\\circ\\approx110.37,\\qquad BC\\approx10.506\\text{ cm}$$\n\nBy the sine rule:\n\n$$\\sin B=\\frac{22.1\\sin26^\\circ}{10.506}\\approx0.9222$$\n\nThe acute solution is $67^\\circ15'$. Since $B$ is obtuse, $\\angle B=180^\\circ-67^\\circ15'\\approx113^\\circ$.",
+   "images": [
+    "assets/img/std2-2022-barker/q34.png"
+   ]
+  },
+  {
+   "ref": "Q35",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.6.1.2"
+   ],
+   "question": "Town A is at $(37^\\circ\\text{N}, 135^\\circ\\text{W})$ and Town B is at $(41^\\circ\\text{N}, 105^\\circ\\text{E})$. Find the time and day in Town A if it is 8 am on Monday in Town B. It is given that $15^\\circ = 1$ hour of time difference. Ignore daylight saving.",
+   "answer": "The towns are on opposite sides of the prime meridian, so the difference in longitude is $135^\\circ+105^\\circ=240^\\circ$.\n\nTime difference $=240\\div15=16$ hours, and Town B (east) is ahead.\n\n16 hours before 8 am Monday is **4 pm Sunday** in Town A."
+  },
+  {
+   "ref": "Q36",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.6",
+    "11.1.1.8"
+   ],
+   "question": "A person's maximum heart rate (MHR) in beats per minute (bpm) is estimated using the formula $\\text{MHR}=220-\\text{age in years}$.\n\nHenry is 38 years old and exercises at 85% of his MHR. His heart pumps 70 mL with each beat. Calculate the volume of blood pumped by his heart during a 20-minute exercise session. Give your answer in litres, to 4 significant figures.",
+   "answer": "MHR $=220-38=182$ bpm.\n\nExercise heart rate $=0.85\\times182=154.7$ bpm.\n\nVolume $=154.7\\times70\\times20=216\\,580$ mL $\\approx216.6$ L."
+  },
+  {
+   "ref": "Q37",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.4"
+   ],
+   "question": "Eric wishes to paint the entire surfaces of the sphere and the cylinder below. The cylinder has a height of 14 cm and a radius of 2 cm. The sphere and the cylinder each take the same amount of paint. Find the radius $r$ of the sphere.",
+   "answer": "Surface area of the closed cylinder:\n\n$$2\\pi(2)^2+2\\pi(2)(14)=64\\pi$$\n\nEquate to the surface area of the sphere:\n\n$$4\\pi r^2=64\\pi\\;\\Rightarrow\\;r^2=16\\;\\Rightarrow\\;r=4\\text{ cm}\\quad(r>0)$$",
+   "images": [
+    "assets/img/std2-2022-barker/q37.png"
+   ]
+  },
+  {
+   "ref": "Q38(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.3.5",
+    "12.1.3.7"
+   ],
+   "question": "Loki launches a firework from a ledge. It travels along a quadratic path modelled by $h=-\\dfrac{t^2}{2}+7t+16$, where $h$ is the height above the ground (metres) and $t$ is the time (seconds), as shown on the graph below.\n\nBy first finding a suitable value of $t$, find the maximum height the firework reaches during its flight.",
+   "answer": "The axis of symmetry is halfway between the intercepts: $t=\\dfrac{-2+16}{2}=7$.\n\n$$h=-\\frac{7^2}{2}+7(7)+16=40.5\\text{ m}$$",
+   "images": [
+    "assets/img/std2-2022-barker/q38.png"
+   ]
+  },
+  {
+   "ref": "Q38(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.3.7"
+   ],
+   "question": "Loki launches a firework from a ledge. It travels along a quadratic path modelled by $h=-\\dfrac{t^2}{2}+7t+16$, where $h$ is the height above the ground (metres) and $t$ is the time (seconds), as shown on the graph below.\n\nWhat is the height of the cliff ledge from which Loki launches the firework?",
+   "answer": "At $t=0$, $h=16$, so the ledge is 16 m high.",
+   "images": [
+    "assets/img/std2-2022-barker/q38.png"
+   ]
+  },
+  {
+   "ref": "Q38(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.3.6"
+   ],
+   "question": "Loki launches a firework from a ledge. It travels along a quadratic path modelled by $h=-\\dfrac{t^2}{2}+7t+16$, where $h$ is the height above the ground (metres) and $t$ is the time (seconds), as shown on the graph below.\n\nHow much longer is the downward flight of the firework than the upward flight?",
+   "answer": "The maximum is at $t=7$. Upward flight lasts 7 s; downward flight lasts $16-7=9$ s. The downward flight is **2 s longer**.",
+   "images": [
+    "assets/img/std2-2022-barker/q38.png"
+   ]
+  },
+  {
+   "ref": "Q39",
+   "kind": "written",
+   "marks": 5,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.4.1.10",
+    "12.4.1.7",
+    "12.4.1.9"
+   ],
+   "question": "Nick acquires a triangular piece of land. He will put a circular pond on the property and the remaining (shaded) area is to be covered in grass.\n\n$PQ=84$ m, $OQ=82$ m and $RQ=93$ m. The true bearings of $P$, $Q$ and $R$ from $O$ are shown on the diagram. The radius of the pond is 25 m and the cost of the grass is \\$12 per m².\n\nCalculate the cost (to the nearest dollar) of the grass required. For any calculations, round each measurement to the nearest whole number or nearest degree.",
+   "answer": "**Angles at $O$:** $\\angle POQ=(360^\\circ-339^\\circ)+86^\\circ=107^\\circ$ and $\\angle QOR=172^\\circ-86^\\circ=86^\\circ$.\n\n**In $\\triangle POQ$:**\n$$\\sin\\angle OPQ=\\frac{82\\sin107^\\circ}{84}\\;\\Rightarrow\\;\\angle OPQ\\approx69^\\circ$$\n$$\\angle PQO=180^\\circ-107^\\circ-69^\\circ=4^\\circ$$\n\n**In $\\triangle QOR$:**\n$$\\sin\\angle ORQ=\\frac{82\\sin86^\\circ}{93}\\;\\Rightarrow\\;\\angle ORQ\\approx62^\\circ$$\n$$\\angle OQR=180^\\circ-86^\\circ-62^\\circ=32^\\circ$$\n\nSo $\\angle PQR=4^\\circ+32^\\circ=36^\\circ$.\n\n**Areas:**\n$$\\text{Triangle}=\\tfrac12\\times84\\times93\\times\\sin36^\\circ\\approx2296\\text{ m}^2$$\n$$\\text{Pond}=\\pi\\times25^2\\approx1963\\text{ m}^2$$\n\nGrass area $=2296-1963=333$ m².\n\n**Cost** $=333\\times\\$12=\\$3996$.\n\nNote: the paper's measurements are not consistent with its diagram (they give $OP\\approx6$ m, so a 25 m pond centred at $O$ would cross the boundary). This solution follows the intended method. The answer is also sensitive to the instructed rounding.",
+   "images": [
+    "assets/img/std2-2022-barker/q39.png"
+   ]
+  }
+ ]
+}
