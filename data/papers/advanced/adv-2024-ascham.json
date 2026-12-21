@@ -1,0 +1,741 @@
+{
+ "id": "adv-2024-ascham",
+ "course": "advanced",
+ "school": "Ascham",
+ "year": 2024,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "Ascham 2024 w. sol"
+ },
+ "indexed": "2026-12-22",
+ "answers": "worked",
+ "dropped": [],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.3.8"
+   ],
+   "question": "An amount of \\$6000 is invested at an interest rate of 6.5% p.a. compounded annually. How much interest, to the nearest dollar, has been earned after 15 years?",
+   "options": [
+    "\\$2333",
+    "\\$5850",
+    "\\$9431",
+    "\\$15 431"
+   ],
+   "correct": "C",
+   "answer": "$A = 6000(1.065)^{15} = 15431.04\\ldots$, so the interest is $A - P = 15431.04\\ldots - 6000 \\approx \\$9431$."
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.4.11",
+    "11.1.2.11"
+   ],
+   "question": "Which of the following could be the graph of $y = (x+3)^2(2-x)^3$?",
+   "options": [
+    "![Graph A](assets/img/adv-2024-ascham/q2a.png)",
+    "![Graph B](assets/img/adv-2024-ascham/q2b.png)",
+    "![Graph C](assets/img/adv-2024-ascham/q2c.png)",
+    "![Graph D](assets/img/adv-2024-ascham/q2d.png)"
+   ],
+   "correct": "D",
+   "answer": "The graph touches the $x$-axis at the double root $x=-3$ and has a horizontal point of inflection at the triple root $x=2$. The leading term is $-x^5$, so the curve starts high on the left and ends low on the right. This is graph D."
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.2.1",
+    "12.7.2.2"
+   ],
+   "question": "The table below shows the present value interest factors for an annuity of \\$1 invested at the end of each period for various interest rates $r$ (per period, as a decimal) and numbers of periods $n$.\n\n| $n$ \\ $r$ | 0.0075 | 0.0080 | 0.0085 | 0.0090 | 0.0095 |\n|---|---|---|---|---|---|\n| 71 | 54.89293 | 54.00754 | 53.14226 | 52.29657 | 51.46995 |\n| 72 | 55.47685 | 54.57097 | 53.68593 | 52.82118 | 51.97618 |\n| 73 | 56.05643 | 55.12993 | 54.22502 | 53.34111 | 52.47764 |\n| 74 | 56.63169 | 55.68446 | 54.75957 | 53.85641 | 52.97438 |\n\nLiv is planning to invest \\$100 at the end of each month at an interest rate of 0.0085 per month for 6 years. What single amount could Annabelle invest now at the same interest rate, in order to achieve the same future value as Liv in 6 years' time?",
+   "options": [
+    "\\$3914.42",
+    "\\$5368.59",
+    "\\$7200",
+    "\\$13 243.34"
+   ],
+   "correct": "B",
+   "answer": "The required single amount is the present value of Liv's annuity. With $n = 6 \\times 12 = 72$ and $r = 0.0085$: $PV = 100 \\times 53.68593 = \\$5368.59$."
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.1"
+   ],
+   "question": "Which expression shows $\\dfrac{45^{2-k}}{6^k}$ as a product of its prime factors in simplified form?",
+   "options": [
+    "$\\dfrac{15^{6-4k}}{2^k}$",
+    "$\\dfrac{15^{6-2k}}{2^k}$",
+    "$\\dfrac{3^{4-3k}\\times 5^{2-k}}{2^k}$",
+    "$\\dfrac{3^{4-k}\\times 5^{2-k}}{2^k}$"
+   ],
+   "correct": "C",
+   "answer": "$$\\frac{45^{2-k}}{6^k} = \\frac{(3^2\\times 5)^{2-k}}{(3\\times 2)^k} = \\frac{3^{4-2k}\\times 5^{2-k}}{3^k\\times 2^k} = \\frac{3^{4-3k}\\times 5^{2-k}}{2^k}$$"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.6.2.8"
+   ],
+   "question": "The probability density function of a continuous random variable is shown below. Which of the following is the mode of this probability density function?",
+   "options": [
+    "$0.29$",
+    "$0.42$",
+    "$3.75$",
+    "$4.5$"
+   ],
+   "correct": "C",
+   "answer": "The mode is the $x$-value at which $f(x)$ is greatest. The maximum is at $(3.75,\\ 0.42)$, so the mode is $3.75$.",
+   "images": [
+    "assets/img/adv-2024-ascham/q5.png"
+   ]
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.2.5",
+    "12.2.2.4"
+   ],
+   "question": "Which of the following formulas could be used to calculate the sum of the first $n$ positive **even** numbers?",
+   "options": [
+    "$S_n = n(1+n)$",
+    "$S_n = 2(2^n - 1)$",
+    "$S_n = 2n(n+1)$",
+    "$S_n = \\dfrac{n}{2}(6-2n)$"
+   ],
+   "correct": "A",
+   "answer": "$2+4+6+\\cdots$ is an AP with $a=2$, $d=2$: $S_n = \\dfrac{n}{2}\\left(4 + 2(n-1)\\right) = n(n+1)$."
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.6.3.13"
+   ],
+   "question": "A random variable is normally distributed with a mean of 0 and a standard deviation of 1. The table below gives the probability that this random variable lies below $z$ for some positive values of $z$.\n\n| $z$ | 1.30 | 1.31 | 1.32 | 1.33 | 1.34 | 1.35 | 1.36 | 1.37 | 1.38 | 1.39 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Probability | 0.9032 | 0.9049 | 0.9066 | 0.9082 | 0.9099 | 0.9115 | 0.9131 | 0.9147 | 0.9162 | 0.9177 |\n\nWhat is $P(z \\le -1.38)$?",
+   "options": [
+    "$-0.9162$",
+    "$0.0838$",
+    "$0.4851$",
+    "$0.9162$"
+   ],
+   "correct": "B",
+   "answer": "By symmetry, $P(z\\le -1.38) = P(z \\ge 1.38) = 1 - 0.9162 = 0.0838$."
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.6.1.6",
+    "11.6.1.10"
+   ],
+   "question": "The following transformations are applied to the function $f(x) = x^2 - 3$:\n\n- A vertical dilation with scale factor 3.\n- Then a horizontal dilation with scale factor 2.\n- Then a vertical translation down 1 unit.\n\nWhich of the following is the equation of the transformed function $g(x)$?",
+   "options": [
+    "$g(x) = 12x^2 - 4$",
+    "$g(x) = \\dfrac{3}{4}x^2 - 4$",
+    "$g(x) = 12x^2 - 10$",
+    "$g(x) = \\dfrac{3}{4}x^2 - 10$"
+   ],
+   "correct": "D",
+   "answer": "$x^2-3 \\to 3x^2 - 9 \\to 3\\left(\\dfrac{x}{2}\\right)^2 - 9 \\to \\dfrac{3}{4}x^2 - 10$."
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.10",
+    "12.4.8.8"
+   ],
+   "question": "The even function $y = f(x)$ is shown below. It is given that $\\displaystyle\\int_{x_2}^{x_3} f(x)\\,dx = 2$ and $\\displaystyle\\int_{0}^{x_4} f(x)\\,dx = -1$. What is the value of $\\displaystyle\\int_{x_2}^{x_4} f(x)\\,dx$?",
+   "options": [
+    "$-1$",
+    "$0$",
+    "$1$",
+    "$2$"
+   ],
+   "correct": "B",
+   "answer": "Since $f$ is even, $\\int_0^{x_3} f = 1$, so $\\int_{x_3}^{x_4} f = -1 - 1 = -2$. Hence $\\int_{x_2}^{x_4} f = 2 + (-2) = 0$.",
+   "images": [
+    "assets/img/adv-2024-ascham/q9.png"
+   ]
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.4.2",
+    "11.1.4.10",
+    "11.1.1.7"
+   ],
+   "question": "For which values of $k$ is the parabola $y = kx^2 - 2x + 3k + 2$ always positive?",
+   "options": [
+    "$k > 0$",
+    "$k > \\dfrac{1}{3}$",
+    "$-1 < k < \\dfrac{1}{3}$",
+    "$k < -1$ or $k > \\dfrac{1}{3}$"
+   ],
+   "correct": "B",
+   "answer": "We need $k>0$ and $\\Delta < 0$. $\\Delta = 4 - 4k(3k+2) = -4(3k-1)(k+1) < 0$ gives $k<-1$ or $k>\\dfrac13$. Combined with $k>0$: $k > \\dfrac13$."
+  },
+  {
+   "ref": "Q11",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.4.6"
+   ],
+   "question": "A parabola with vertex $(2,-5)$ has a $y$-intercept of 11. Find the equation of the parabola.",
+   "answer": "Let $y = a(x-2)^2 - 5$. When $x=0$, $y=11$:\n$$11 = 4a - 5 \\implies a = 4$$\n$$\\therefore y = 4(x-2)^2 - 5 \\quad (= 4x^2 - 16x + 11)$$"
+  },
+  {
+   "ref": "Q12",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.5"
+   ],
+   "question": "If $3 + \\dfrac{1}{x} = \\sqrt{15}$, find the exact value of $x$. Express your answer with a rational denominator.",
+   "answer": "$$\\frac1x = \\sqrt{15}-3 \\implies x = \\frac{1}{\\sqrt{15}-3} = \\frac{\\sqrt{15}+3}{15-9} = \\frac{\\sqrt{15}+3}{6}$$"
+  },
+  {
+   "ref": "Q13(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.1.9",
+    "12.6.1.6"
+   ],
+   "question": "A discrete random variable $X$ has the probability distribution shown in the table below, where $a$ and $b$ are real numbers and $E(X) = 2.2$.\n\n| $x$ | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|\n| $P(X=x)$ | $0.15$ | $3a+b$ | $0$ | $a-b$ | $0.05$ |\n\nFind the values of $a$ and $b$.",
+   "answer": "The probabilities sum to 1:\n$$0.15 + (3a+b) + (a-b) + 0.05 = 1 \\implies 4a = 0.8 \\implies a = 0.2$$\n$E(X) = 2.2$:\n$$0.15 + 2(0.6+b) + 4(0.2-b) + 5(0.05) = 2.2$$\n$$2.4 - 2b = 2.2 \\implies b = 0.1$$"
+  },
+  {
+   "ref": "Q13(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.1.6"
+   ],
+   "question": "A discrete random variable $X$ has the probability distribution shown in the table below, where $a$ and $b$ are real numbers and $E(X) = 2.2$.\n\n| $x$ | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|\n| $P(X=x)$ | $0.15$ | $3a+b$ | $0$ | $a-b$ | $0.05$ |\n\nGiven that $a = 0.2$ and $b = 0.1$, find $\\text{Var}(X)$.",
+   "answer": "$$E(X^2) = 1^2(0.15) + 2^2(0.7) + 4^2(0.1) + 5^2(0.05) = 5.8$$\n$$\\text{Var}(X) = E(X^2) - \\mu^2 = 5.8 - 2.2^2 = 0.96$$"
+  },
+  {
+   "ref": "Q14",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.2.3",
+    "11.5.2.9"
+   ],
+   "question": "Differentiate $y = \\ln\\left(\\dfrac{x^2}{2x+1}\\right)$.",
+   "answer": "$$y = 2\\ln x - \\ln(2x+1)$$\n$$y' = \\frac{2}{x} - \\frac{2}{2x+1}$$"
+  },
+  {
+   "ref": "Q15",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.4.5"
+   ],
+   "question": "Find $\\displaystyle\\int x^2(1-x^3)^5\\,dx$.",
+   "answer": "$$\\int x^2(1-x^3)^5\\,dx = -\\frac13\\int (-3x^2)(1-x^3)^5\\,dx = -\\frac13\\cdot\\frac{(1-x^3)^6}{6} + C = -\\frac{(1-x^3)^6}{18} + C$$"
+  },
+  {
+   "ref": "Q16",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "Use 3 applications of the trapezoidal rule to estimate $\\displaystyle\\int_0^{12}\\sqrt{x}\\,dx$. Give your answer correct to 1 decimal place.",
+   "answer": "| $x$ | 0 | 4 | 8 | 12 |\n|---|---|---|---|---|\n| $f(x)$ | $0$ | $2$ | $2\\sqrt2$ | $2\\sqrt3$ |\n\n$$\\int_0^{12}\\sqrt x\\,dx \\approx \\frac{4}{2}\\left[0 + 2\\sqrt3 + 2(2+2\\sqrt2)\\right] = 26.24\\ldots \\approx 26.2$$"
+  },
+  {
+   "ref": "Q17(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.7",
+    "12.5.3.8"
+   ],
+   "question": "When Alexia plugs her phone in to charge, the battery percentage displayed on her phone is given by $B = -50e^{-0.6t} + 92$, where $B$ is the battery percentage and $t$ is the number of hours the phone has been charging.\n\nSketch the graph of $B$ for $t \\ge 0$.",
+   "answer": "When $t=0$, $B = -50 + 92 = 42$. As $t\\to\\infty$, $e^{-0.6t}\\to 0$, so $B \\to 92$ (horizontal asymptote $B=92$).\n\nThe curve increases from $(0,42)$, concave down, towards $B=92$. A further point is $t=2$: $B = 92 - 50e^{-1.2} \\approx 76.9$.",
+   "answer_images": [
+    "assets/img/adv-2024-ascham/q17a-sol.png"
+   ]
+  },
+  {
+   "ref": "Q17(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "When Alexia plugs her phone in to charge, the battery percentage displayed on her phone is given by $B = -50e^{-0.6t} + 92$, where $B$ is the battery percentage and $t$ is the number of hours the phone has been charging.\n\nWhat is the maximum charge capacity of Alexia's phone battery?",
+   "answer": "As $t\\to\\infty$, $B\\to 92$, so the maximum charge the battery approaches is $92\\%$."
+  },
+  {
+   "ref": "Q17(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.1",
+    "12.3.1.1"
+   ],
+   "question": "When Alexia plugs her phone in to charge, the battery percentage displayed on her phone is given by $B = -50e^{-0.6t} + 92$, where $B$ is the battery percentage and $t$ is the number of hours the phone has been charging.\n\nAt what rate is Alexia's phone charging after being plugged in for 2 hours? Give your answer rounded to the nearest whole number.",
+   "answer": "$$\\frac{dB}{dt} = -50 \\times (-0.6)e^{-0.6t} = 30e^{-0.6t}$$\nWhen $t=2$: $\\dfrac{dB}{dt} = 30e^{-1.2} = 9.03\\ldots \\approx 9$.\n\nThe phone is charging at about 9% per hour."
+  },
+  {
+   "ref": "Q18",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.4.3",
+    "12.5.1.4",
+    "12.4.1.9"
+   ],
+   "question": "The graph of $y = f'(x)$ is shown below. Sketch a graph of $y = f(x)$ on the same axes, given that $f(0) = 20$.",
+   "answer": "- $f'(0)=0$ and $f'$ changes from positive to negative, so there is a local maximum at $(0,20)$.\n- $f'(5)=0$ and $f'$ is negative on both sides, so there is a horizontal point of inflection at $x=5$.\n- $f'$ has a minimum at $x\\approx 1.7$, so $f$ has a point of inflection there (where it is steepest).\n- $f$ increases for $x<0$ and decreases for $x>0$ (stationary only at $x=5$).\n\nFor scale, the area between $f'$ and the $x$-axis from 0 to 5 is about 52 square units, so $f(5)$ is about $20 - 52 = -32$ (the paper's hand-drawn sketch places it much higher; the marks are for the two features above).",
+   "images": [
+    "assets/img/adv-2024-ascham/q18.png"
+   ],
+   "answer_images": [
+    "assets/img/adv-2024-ascham/q18-sol.png"
+   ]
+  },
+  {
+   "ref": "Q19(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.11.5"
+   ],
+   "question": "Graph the function $y = |2x+1| - 3$, labelling all important features.",
+   "answer": "This is $y = 2\\left|x+\\tfrac12\\right| - 3$: a V shape with vertex $\\left(-\\tfrac12,\\,-3\\right)$ and arm gradients $\\pm 2$.\n\n$y$-intercept: $|1| - 3 = -2$.\n\n$x$-intercepts: $|2x+1| = 3 \\implies x = 1$ or $x = -2$.",
+   "answer_images": [
+    "assets/img/adv-2024-ascham/q19a-sol.png"
+   ]
+  },
+  {
+   "ref": "Q19(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.11.6",
+    "11.1.11.5"
+   ],
+   "question": "By using the graph of $y = |2x+1| - 3$, or otherwise, solve $|2x+1| - 3 \\le 0$.",
+   "answer": "The graph is on or below the $x$-axis between its $x$-intercepts $x=-2$ and $x=1$:\n$$-2 \\le x \\le 1$$"
+  },
+  {
+   "ref": "Q20",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.4.7.2"
+   ],
+   "question": "Find $\\displaystyle\\int \\sin\\left(\\dfrac{x}{2}\\right)dx$.",
+   "answer": "$$\\int \\sin\\frac{x}{2}\\,dx = -2\\cos\\frac{x}{2} + C$$"
+  },
+  {
+   "ref": "Q21",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.7",
+    "12.2.3.8"
+   ],
+   "question": "Amalie is bouncing on a trampoline. Her first bounce takes her to a height of 30 cm above the trampoline. She then lands on the trampoline and continues to bounce. Each time Amalie bounces, she rises to 70% of her previous height above the trampoline. Find the total distance Amalie will cover eventually.",
+   "answer": "The heights $30, 21, 14.7, \\ldots$ form a GP with $a=30$, $r=0.7$. Each height is travelled twice (up and down), so\n$$\\text{Total distance} = 2S_\\infty = 2\\times\\frac{a}{1-r} = 2\\times\\frac{30}{1-0.7} = 200 \\text{ cm}$$"
+  },
+  {
+   "ref": "Q22",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.6.1.6",
+    "11.6.1.10"
+   ],
+   "question": "A function $y = f(x)$ undergoes the following transformations:\n\n- A reflection in the $x$-axis\n- Then a horizontal dilation with scale factor $\\dfrac13$\n- Then a horizontal translation 7 units left\n\nThe point $P(x,y)$ lies on $y=f(x)$. The image of $P$ on the transformed function is $P'(-2, 1)$. Find the coordinates of $P$.",
+   "answer": "Following $P(x,y)$ through the transformations:\n$$(x,y) \\to (x,-y) \\to \\left(\\frac x3, -y\\right) \\to \\left(\\frac x3 - 7, -y\\right)$$\nSo $\\dfrac x3 - 7 = -2 \\implies x = 15$, and $-y = 1 \\implies y = -1$.\n\n$$\\therefore P(15,-1)$$"
+  },
+  {
+   "ref": "Q23(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.9.8"
+   ],
+   "question": "Consider the functions $f(x) = x^2 - 6x$ and $g(x) = \\sqrt{x+5}$.\n\nFind an equation for the composite function $g(f(x))$.",
+   "answer": "$$g(f(x)) = \\sqrt{x^2 - 6x + 5}$$"
+  },
+  {
+   "ref": "Q23(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.9.3",
+    "11.1.4.10"
+   ],
+   "question": "Consider the functions $f(x) = x^2 - 6x$ and $g(x) = \\sqrt{x+5}$.\n\nHence, using $g(f(x)) = \\sqrt{x^2-6x+5}$, find the domain of $g(f(x))$.",
+   "answer": "We need $x^2 - 6x + 5 \\ge 0$, that is $(x-5)(x-1)\\ge 0$.\n\n$$\\therefore x\\le 1 \\text{ or } x\\ge 5$$"
+  },
+  {
+   "ref": "Q24",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.3.8",
+    "11.2.3.6",
+    "11.2.3.7"
+   ],
+   "question": "In the diagram below, the length of minor arc $XY$ is $\\dfrac{5\\pi}{2}$ cm, $\\theta$ is the angle subtended by that arc, and the area of the shaded sector $XOY$ is $\\dfrac{15\\pi}{4}$ cm². Find the exact value of $\\theta$ in radians.",
+   "answer": "$$r\\theta = \\frac{5\\pi}{2} \\implies r = \\frac{5\\pi}{2\\theta}$$\n$$\\frac12 r^2\\theta = \\frac{15\\pi}{4} \\implies \\frac12\\left(\\frac{5\\pi}{2\\theta}\\right)^2\\theta = \\frac{15\\pi}{4}$$\n$$\\frac{25\\pi^2}{8\\theta} = \\frac{15\\pi}{4} \\implies \\theta = \\frac{5\\pi}{6}$$",
+   "images": [
+    "assets/img/adv-2024-ascham/q24.png"
+   ]
+  },
+  {
+   "ref": "Q25",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.1.3",
+    "11.3.1.1"
+   ],
+   "question": "The diagram below shows plane $XYZ$ inside a rectangular prism. $M$ is the midpoint of the base diagonal $YZ$. Find, correct to the nearest degree, the size of angle $WMX$.",
+   "answer": "In the base, $YZ = \\sqrt{8^2+6^2} = 10$ cm, so $MZ = 5$ cm. The midpoint of the hypotenuse of right-angled $\\triangle WYZ$ is equidistant from all three vertices, so $WM = 5$ cm.\n\n$XW = 3$ cm and $\\angle XWM = 90^\\circ$, so\n$$\\tan\\angle WMX = \\frac35 \\implies \\angle WMX = 30.96\\ldots^\\circ \\approx 31^\\circ$$",
+   "course": "extension1",
+   "images": [
+    "assets/img/adv-2024-ascham/q25.png"
+   ]
+  },
+  {
+   "ref": "Q26",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.2",
+    "11.4.3.9"
+   ],
+   "question": "Find the gradient of the tangent to the curve $y = \\dfrac{\\sqrt{x-1}}{x^2}$ at the point where $x=2$.",
+   "answer": "Using the quotient rule with $u=(x-1)^{1/2}$, $v = x^2$:\n$$y' = \\frac{\\tfrac12 x^2(x-1)^{-1/2} - 2x(x-1)^{1/2}}{x^4}$$\nWhen $x=2$: $y' = \\dfrac{2 - 4}{16} = -\\dfrac18$.\n\nThe gradient of the tangent is $-\\dfrac18$."
+  },
+  {
+   "ref": "Q27",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.2.6",
+    "12.4.8.13"
+   ],
+   "question": "A bullet train is travelling from Sendai to Tokyo. The train leaves Sendai and accelerates at a constant rate until it reaches 304 km/h. It continues at this speed for 45 minutes before decelerating at a constant rate and coming to a stop in Tokyo. The total travel time is $1\\frac12$ hours. By considering the velocity–time graph shown below, find the total distance the train travelled.",
+   "answer": "The distance is the area under the graph, a trapezium with parallel sides $0.75$ h and $1.5$ h and height $304$ km/h:\n$$\\text{Distance} = \\frac{304}{2}(0.75 + 1.5) = 342 \\text{ km}$$",
+   "images": [
+    "assets/img/adv-2024-ascham/q27.png"
+   ]
+  },
+  {
+   "ref": "Q28(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.3.6"
+   ],
+   "question": "Tish runs a business selling packets of stickers. The number of stickers per packet is normally distributed with a mean of 200 and a standard deviation of 2. In order to balance customer satisfaction and profits, Tish only sells packets that contain between 198 and 204 stickers.\n\nIf Tish produces 400 packets of stickers per month, how many of these can she sell?",
+   "answer": "$198$ is $z=-1$ and $204$ is $z=2$. By the empirical rule:\n$$P(-1<z<2) = \\tfrac12(68\\%) + \\tfrac12(95\\%) = 81.5\\%$$\nNumber that can be sold $= 0.815 \\times 400 = 326$."
+  },
+  {
+   "ref": "Q28(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.3.4",
+    "12.6.3.6"
+   ],
+   "question": "Tish runs a business selling packets of stickers. The number of stickers per packet is normally distributed with a mean of 200 and a standard deviation of 2. In order to balance customer satisfaction and profits, Tish only sells packets that contain between 198 and 204 stickers.\n\nGiven that a packet is unable to be sold, what is the probability that it contains fewer stickers than average? Give your answer to the nearest percent.",
+   "answer": "An unsold packet has fewer than 198 or more than 204 stickers. Using the empirical rule, $P(\\text{sold}) = 81.5\\%$ and $P(X<198) = 50\\% - 34\\% = 16\\%$.\n$$P(\\text{below average}\\mid\\text{unsold}) = \\frac{P(X<198)}{P(\\text{unsold})} = \\frac{0.16}{1-0.815} = 0.864\\ldots \\approx 86\\%$$"
+  },
+  {
+   "ref": "Q29(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.6.5"
+   ],
+   "question": "May has a mango orchard with 20 trees that each produce 400 mangoes per year. For every additional tree that May plants in the orchard, the output of every tree decreases by 10 mangoes per year.\n\nShow that the number of mangoes, $M$, produced by May's orchard each year is given by $M = -10x^2 + 200x + 8000$, where $x$ is the number of additional trees planted.",
+   "answer": "There are $20+x$ trees, each producing $400 - 10x$ mangoes:\n$$M = (20+x)(400-10x) = 8000 + 200x - 10x^2 = -10x^2 + 200x + 8000$$"
+  },
+  {
+   "ref": "Q29(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.4",
+    "11.1.6.5"
+   ],
+   "question": "May has a mango orchard with 20 trees that each produce 400 mangoes per year. For every additional tree that May plants in the orchard, the output of every tree decreases by 10 mangoes per year.\n\nThe number of mangoes produced each year is $M = -10x^2+200x+8000$, where $x$ is the number of additional trees planted. Find the number of additional trees May should plant in order to maximise the number of mangoes grown each year.",
+   "answer": "$M' = -20x + 200 = 0 \\implies x = 10$.\n\n$M'' = -20 < 0$, so this is a maximum. May should plant 10 more trees."
+  },
+  {
+   "ref": "Q30(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.2"
+   ],
+   "question": "Let $f(x) = \\cos\\left(3x + \\dfrac{\\pi}{2}\\right) - 1$.\n\nSketch $y = f(x)$ in the domain $0\\le x\\le\\pi$, labelling all important features.",
+   "answer": "$f(x) = \\cos\\left(3\\left(x+\\dfrac\\pi6\\right)\\right) - 1$ (equivalently $-\\sin 3x - 1$).\n\nPeriod $\\dfrac{2\\pi}{3}$, amplitude 1, centre line $y=-1$, range $-2\\le y\\le 0$.\n\nKey points: $(0,-1)$, $\\left(\\dfrac\\pi6,-2\\right)$, $\\left(\\dfrac\\pi3,-1\\right)$, $\\left(\\dfrac\\pi2,0\\right)$, $\\left(\\dfrac{2\\pi}3,-1\\right)$, $\\left(\\dfrac{5\\pi}6,-2\\right)$, $(\\pi,-1)$.",
+   "answer_images": [
+    "assets/img/adv-2024-ascham/q30a-sol.png"
+   ]
+  },
+  {
+   "ref": "Q30(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.3",
+    "11.3.1.10"
+   ],
+   "question": "Let $f(x) = \\cos\\left(3x + \\dfrac{\\pi}{2}\\right) - 1$.\n\nUsing the graph of $y=f(x)$, or otherwise, solve $\\cos\\left(3x+\\dfrac\\pi2\\right) = -1$ for $0\\le x\\le\\pi$.",
+   "answer": "$\\cos\\left(3x+\\dfrac\\pi2\\right) = -1$ is the same as $f(x) = -2$, the minimum points of the graph.\n\nEquivalently, $3x + \\dfrac\\pi2 = \\pi, 3\\pi$, so\n$$x = \\frac\\pi6,\\ \\frac{5\\pi}6$$"
+  },
+  {
+   "ref": "Q31(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.2.2",
+    "12.7.2.4"
+   ],
+   "question": "At the beginning of January 2023, Hannah decides that she wants to go travelling after finishing Year 12. To save for her trip, she starts investing \\$100 at the end of each month into a bank account which earns interest at a rate of 6% p.a. compounded monthly.\n\nThe table below shows the future value interest factors for an annuity of \\$1 invested at the end of each period.\n\n| Periods $n$ | 0.25% | 0.5% | 1.00% | 2.00% | 3.00% | 4.00% | 5.00% | 6.00% |\n|---|---|---|---|---|---|---|---|---|\n| 6 | 6.0376 | 6.0755 | 6.1520 | 6.3081 | 6.4684 | 6.6330 | 6.8019 | 6.9753 |\n| 7 | 7.0527 | 7.1059 | 7.2135 | 7.4343 | 7.6625 | 7.8983 | 8.1420 | 8.3938 |\n| 8 | 8.0704 | 8.1414 | 8.2857 | 8.5830 | 8.8923 | 9.2142 | 9.5491 | 9.8975 |\n| 9 | 9.0905 | 9.1821 | 9.3685 | 9.7546 | 10.1591 | 10.5828 | 11.0266 | 11.4913 |\n| 10 | 10.1133 | 10.2280 | 10.4622 | 10.9497 | 11.4639 | 12.0061 | 12.5779 | 13.1808 |\n| 11 | 11.1385 | 11.2792 | 11.5668 | 12.1687 | 12.8078 | 13.4864 | 14.2068 | 14.9716 |\n| 12 | 12.1664 | 12.3356 | 12.6825 | 13.4121 | 14.1920 | 15.0258 | 15.9171 | 16.8699 |\n\nUse the table to find Hannah's account balance at the end of December 2023.",
+   "answer": "$r = \\dfrac{6\\%}{12} = 0.5\\%$ per month and $n = 12$.\n$$FV = 100\\times 12.3356 = \\$1233.56$$"
+  },
+  {
+   "ref": "Q31(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.2.4",
+    "12.2.3.8"
+   ],
+   "question": "At the beginning of January 2023, Hannah decides that she wants to go travelling after finishing Year 12. To save for her trip, she starts investing \\$100 at the end of each month into a bank account which earns interest at a rate of 6% p.a. compounded monthly.\n\nAt the end of December 2023 her balance is \\$1233.56. At the beginning of January 2024, Hannah starts working at a new job and increases her monthly investments to \\$200. The future value interest factor for an annuity of \\$1 invested at the end of each month for 12 months at 0.5% per month is 12.3356.\n\nIf Hannah continues this for the year, show that her account balance at the end of December 2024 is \\$3776.76.",
+   "answer": "The balance is the existing amount with compound interest plus the new annuity:\n$$FV = 1233.56(1.005)^{12} + 200\\times 12.3356 = 3776.763\\ldots \\approx \\$3776.76$$"
+  },
+  {
+   "ref": "Q31(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.7.1.3",
+    "12.7.2.1",
+    "12.2.3.5"
+   ],
+   "question": "Hannah has \\$3776.76 in an account at the beginning of January 2025, when she starts her trip and stops contributing to the account. Instead, she withdraws \\$400 from the account **at the start** of each month to cover expenses. The account continues to earn interest at 6% p.a. compounded monthly. Show that Hannah's account balance, $A_n$, at the end of the $n$th month of her trip is given by\n$$A_n = 3776.76(1.005)^n - 80400\\left(1.005^n - 1\\right)$$",
+   "answer": "Each month \\$400 is withdrawn first, then interest is added.\n$$A_1 = (3776.76 - 400)(1.005) = 3776.76(1.005) - 400(1.005)$$\n$$A_2 = (A_1 - 400)(1.005) = 3776.76(1.005)^2 - 400(1.005 + 1.005^2)$$\nContinuing the pattern:\n$$A_n = 3776.76(1.005)^n - 400\\left(1.005 + 1.005^2 + \\cdots + 1.005^n\\right)$$\nThe bracket is a GP with $a = 1.005$, $r = 1.005$ and $n$ terms:\n$$A_n = 3776.76(1.005)^n - 400\\times\\frac{1.005(1.005^n - 1)}{0.005} = 3776.76(1.005)^n - 80400(1.005^n - 1)$$"
+  },
+  {
+   "ref": "Q31(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.1.3",
+    "11.5.2.5"
+   ],
+   "question": "Hannah has a travel fund from which she withdraws \\$400 at the start of each month. The balance at the end of the $n$th month is\n$$A_n = 3776.76(1.005)^n - 80400\\left(1.005^n - 1\\right)$$\nHow many \\$400 withdrawals can Hannah make from her travel fund?",
+   "answer": "The fund runs out when $A_n = 0$:\n$$80400 - 76623.24(1.005)^n = 0 \\implies 1.005^n = \\frac{80400}{76623.24} = 1.0492\\ldots$$\n$$n = \\frac{\\ln 1.0492\\ldots}{\\ln 1.005} = 9.64\\ldots$$\nSo Hannah can make **9** withdrawals of \\$400 (after 9 months about \\$259 remains, which is less than \\$400)."
+  },
+  {
+   "ref": "Q32(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.7",
+    "12.6.2.6"
+   ],
+   "question": "The time in minutes taken for Claudia to score her first point in a tennis match can be represented by a continuous random variable $X$ with probability density function\n$$f(x) = \\begin{cases} ke^x & \\text{for } 0\\le x\\le 4 \\\\ ke & \\text{for } 4 < x \\le 10 \\\\ 0 & \\text{for all other } x\\end{cases}$$\n\nFind the exact value of the constant $k$.",
+   "answer": "$$\\int_0^4 ke^x\\,dx + \\int_4^{10} ke\\,dx = 1$$\n$$k(e^4 - 1) + 6ke = 1$$\n$$k = \\frac{1}{e^4 + 6e - 1}$$"
+  },
+  {
+   "ref": "Q32(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.11",
+    "11.5.2.5"
+   ],
+   "question": "The time in minutes taken for Claudia to score her first point in a tennis match can be represented by a continuous random variable $X$ with probability density function\n$$f(x) = \\begin{cases} ke^x & \\text{for } 0\\le x\\le 4 \\\\ ke & \\text{for } 4 < x \\le 10 \\\\ 0 & \\text{for all other } x\\end{cases}$$\n\nIt can be shown that $k = \\dfrac{1}{e^4+6e-1}$. The median time taken for Claudia to score her first point is less than 4 minutes. Find this median time, giving your answer correct to the nearest second.",
+   "answer": "For median $m$ (where $m<4$):\n$$\\int_0^m ke^x\\,dx = 0.5 \\implies k(e^m - 1) = 0.5$$\n$$e^m = 1 + \\frac{e^4+6e-1}{2} = 35.954\\ldots$$\n$$m = \\ln 35.954\\ldots = 3.5822\\ldots \\text{ minutes}$$\nThe median time is 3 minutes 35 seconds."
+  },
+  {
+   "ref": "Q33",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.1",
+    "12.4.1.7"
+   ],
+   "question": "The diagram below shows the graphs of $y = -\\sqrt{2x+16}$ and $y = -\\dfrac{x^2}{25} + \\dfrac x5 - 4$, which intersect at $(0,-4)$ and $(10,-6)$. Find the area of the shaded region.",
+   "answer": "$$A = \\int_0^{10}\\left(-\\frac{x^2}{25}+\\frac x5 - 4 + \\sqrt{2x+16}\\right)dx$$\n$$= \\left[-\\frac{x^3}{75}+\\frac{x^2}{10}-4x + \\frac{(2x+16)^{3/2}}{3}\\right]_0^{10}$$\n$$= \\left(-\\frac{130}{3} + \\frac{216}{3}\\right) - \\frac{64}{3} = \\frac{22}{3} \\text{ square units}$$",
+   "images": [
+    "assets/img/adv-2024-ascham/q33.png"
+   ]
+  },
+  {
+   "ref": "Q34(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.8",
+    "12.3.4.1"
+   ],
+   "question": "Let $f(x) = 10e^{-x}(1-x)$.\n\nFind the exact coordinates of any stationary points on $y=f(x)$ and determine their nature.",
+   "answer": "$$f'(x) = -10e^{-x}(1-x) - 10e^{-x} = -10e^{-x}(2-x)$$\n$f'(x) = 0 \\implies x = 2$ (since $e^{-x}\\ne 0$).\n$$f''(x) = 10e^{-x}(2-x) + 10e^{-x} = 10e^{-x}(3-x)$$\n$f''(2) = 10e^{-2} > 0$ and $f(2) = -10e^{-2}$, so $(2,\\,-10e^{-2})$ is a local minimum."
+  },
+  {
+   "ref": "Q34(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.7"
+   ],
+   "question": "Let $f(x) = 10e^{-x}(1-x)$.\n\nFind the exact coordinates of any points of inflection on $y=f(x)$. You may use $f''(x) = 10e^{-x}(3-x)$.",
+   "answer": "$f''(x) = 0 \\implies x = 3$.\n\n| $x$ | 2.5 | 3 | 3.5 |\n|---|---|---|---|\n| $f''(x)$ | $0.41$ | $0$ | $-0.15$ |\n\nThe concavity changes, and $f(3) = -20e^{-3}$, so $(3,\\,-20e^{-3})$ is a point of inflection."
+  },
+  {
+   "ref": "Q34(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.9"
+   ],
+   "question": "Let $f(x) = 10e^{-x}(1-x)$.\n\nThe curve $y=f(x)$ has a local minimum at $(2,-10e^{-2})$ and a point of inflection at $(3,-20e^{-3})$. Sketch the graph of $y=f(x)$ for $x\\ge 0$, showing all important features.",
+   "answer": "$y$-intercept: $f(0) = 10$. $x$-intercept: $10e^{-x}(1-x) = 0 \\implies x = 1$.\n\nAs $x\\to\\infty$, $f(x)\\to 0^-$ (the $x$-axis is an asymptote).\n\nThe curve falls from $(0,10)$ through $(1,0)$ to the minimum at $(2,-10e^{-2})$, then rises, changing concavity at $(3,-20e^{-3})$, towards $y=0$ from below.",
+   "answer_images": [
+    "assets/img/adv-2024-ascham/q34c-sol.png"
+   ]
+  },
+  {
+   "ref": "Q35(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.2.7",
+    "11.7.3.8"
+   ],
+   "question": "Matty and Charlie are playing a game where they take turns tossing their own coin. Matty's coin is a fair coin, while Charlie's coin has a $\\dfrac13$ chance of showing heads. Matty goes first and the first person whose coin toss shows a head wins the game.\n\nBy drawing a probability tree or otherwise, find the probability that Charlie wins the game on her first or second toss.",
+   "answer": "$$P = P(\\overline M C) + P(\\overline M\\,\\overline C\\,\\overline M C) = \\frac12\\cdot\\frac13 + \\frac12\\cdot\\frac23\\cdot\\frac12\\cdot\\frac13 = \\frac16 + \\frac1{18} = \\frac29$$"
+  },
+  {
+   "ref": "Q35(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.3.7",
+    "11.7.2.7"
+   ],
+   "question": "Matty and Charlie are playing a game where they take turns tossing their own coin. Matty's coin is a fair coin, while Charlie's coin has a $\\dfrac13$ chance of showing heads. Matty goes first and the first person whose coin toss shows a head wins the game.\n\nWhat is the probability that Charlie will win the game?",
+   "answer": "Charlie can win on her 1st, 2nd, 3rd, … toss:\n$$P = \\frac16 + \\frac16\\cdot\\frac13 + \\frac16\\cdot\\left(\\frac13\\right)^2 + \\cdots$$\n(each further round needs both to miss: $\\tfrac12\\cdot\\tfrac23 = \\tfrac13$). This is a limiting sum with $a=\\tfrac16$, $r=\\tfrac13$:\n$$P = \\frac{1/6}{1-1/3} = \\frac14$$"
+  },
+  {
+   "ref": "Q36(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.10"
+   ],
+   "question": "The graph below shows $y=f(x)$ with all stationary points labelled: $(-4,1)$, $(-2,2)$ and $(3,-6)$.\n\nSketch the graph of $y = f'(x)$.",
+   "answer": "$f'(x) = 0$ at the stationary points, so $y=f'(x)$ has $x$-intercepts $-4$, $-2$ and $3$.\n\n- $f$ decreasing for $x<-4$: $f'<0$.\n- $f$ increasing for $-4<x<-2$: $f'>0$.\n- $f$ decreasing for $-2<x<3$: $f'<0$.\n- $f$ increasing for $x>3$: $f'>0$.\n\nThe sketch is a cubic-shaped curve with these intercepts (shown in blue).",
+   "images": [
+    "assets/img/adv-2024-ascham/q36.png"
+   ],
+   "answer_images": [
+    "assets/img/adv-2024-ascham/q36a-sol.png"
+   ]
+  },
+  {
+   "ref": "Q36(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.5",
+    "12.4.3.2"
+   ],
+   "question": "The graph below shows $y=f(x)$ with all stationary points labelled: $(-4,1)$, $(-2,2)$ and $(3,-6)$.\n\nWithout finding the equation of $y=f'(x)$, find the area bounded by the curve $y=f'(x)$ and the $x$-axis.",
+   "answer": "The curve $y=f'(x)$ meets the $x$-axis at $x=-4,-2,3$.\n$$A = \\int_{-4}^{-2}f'(x)\\,dx + \\left|\\int_{-2}^{3}f'(x)\\,dx\\right|$$\n$$= \\big(f(-2)-f(-4)\\big) + \\big|f(3)-f(-2)\\big| = (2-1) + |-6-2| = 9 \\text{ square units}$$",
+   "images": [
+    "assets/img/adv-2024-ascham/q36.png"
+   ]
+  }
+ ]
+}
