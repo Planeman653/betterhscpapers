@@ -1,0 +1,680 @@
+{
+ "id": "adv-2024-amity",
+ "course": "advanced",
+ "school": "Amity",
+ "year": 2024,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "Amity 2024 w. sol"
+ },
+ "indexed": "2026-12-22",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q6",
+   "reason": "Not in 2024 syllabus: effect of adding a constant on the mean and median of a dataset."
+  },
+  {
+   "ref": "Q15",
+   "reason": "Not in 2024 syllabus: bivariate data (scatter plot, correlation and line of best fit)."
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.9.3",
+    "11.5.2.11"
+   ],
+   "question": "What is the domain of $y=\\ln(x-1)+\\sqrt{4-x}$?",
+   "options": [
+    "$(1,4)$",
+    "$[4,\\infty)$",
+    "$(-\\infty,4)$",
+    "$(1,4]$"
+   ],
+   "correct": "D",
+   "answer": "We need $x-1>0$ and $4-x\\ge0$, so $1<x\\le4$, i.e. $(1,4]$."
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.7"
+   ],
+   "question": "What is $\\displaystyle\\int\\frac{10}{(2x+3)^2}\\,dx$?",
+   "options": [
+    "$-5\\ln(2x+3)+c$",
+    "$10\\ln(2x+3)+c$",
+    "$\\dfrac{-5}{2x+3}+c$",
+    "$\\dfrac{-20}{(2x+3)^3}+c$"
+   ],
+   "correct": "C",
+   "answer": "$\\displaystyle\\int 10(2x+3)^{-2}\\,dx=\\frac{10(2x+3)^{-1}}{(-1)(2)}+c=\\frac{-5}{2x+3}+c$."
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.7"
+   ],
+   "question": "There are ten pieces of fruit in a basket. Four are apples and six are oranges. Mia randomly picks a piece from the basket and eats it. Liam then randomly picks and eats one of the remaining fruits.\n\nWhat is the probability that Liam ate an orange?",
+   "options": [
+    "$\\dfrac35$",
+    "$\\dfrac45$",
+    "$\\dfrac{27}{50}$",
+    "$\\dfrac{22}{45}$"
+   ],
+   "correct": "A",
+   "answer": "$P(\\text{Liam eats an orange})=\\dfrac{6}{10}\\cdot\\dfrac59+\\dfrac4{10}\\cdot\\dfrac69=\\dfrac{54}{90}=\\dfrac35$."
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.6.1.6",
+    "11.5.2.11"
+   ],
+   "question": "Which of the following best represents the graph of $y=\\ln(-2x)$?",
+   "options": [
+    "![Graph A](assets/img/adv-2024-amity/q4a.png)",
+    "![Graph B](assets/img/adv-2024-amity/q4b.png)",
+    "![Graph C](assets/img/adv-2024-amity/q4c.png)",
+    "![Graph D](assets/img/adv-2024-amity/q4d.png)"
+   ],
+   "correct": "D",
+   "answer": "The domain is $-2x>0$, so $x<0$. The $x$-intercept is where $-2x=1$, i.e. $x=-\\dfrac12$. This is graph D."
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.3.10"
+   ],
+   "question": "It is given that $y=f(2x+3)$, where $f(7)=5$, $f(2)=3$, $f'(7)=-1$ and $f'(2)=2$.\n\nWhat is the value of $y'(2)$?",
+   "options": [
+    "$-2$",
+    "$4$",
+    "$6$",
+    "$10$"
+   ],
+   "correct": "A",
+   "answer": "By the chain rule $y'=2f'(2x+3)$, so $y'(2)=2f'(7)=-2$."
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.9.3",
+    "12.5.2.2"
+   ],
+   "question": "What is the range of $y=x^3-3x^2$ for $-1<x\\le1$?",
+   "options": [
+    "$[-4,0]$",
+    "$(-4,0]$",
+    "$(-4,1]$",
+    "$(-4,-2]$"
+   ],
+   "correct": "B",
+   "answer": "$y'=3x(x-2)$, so there is a maximum at $x=0$ where $y=0$. At the ends, $y(-1)=-4$ (not attained since $x=-1$ is excluded) and $y(1)=-2$. So the range is $(-4,0]$."
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.4",
+    "12.4.8.9"
+   ],
+   "question": "The graph of $y=f(x)$ is shown. Which of the following gives the area of the shaded region?",
+   "options": [
+    "$\\displaystyle-\\int_{-2}^0f(x)\\,dx+\\int_0^1f(x)\\,dx$",
+    "$\\displaystyle\\int_{-2}^1f(x)\\,dx$",
+    "$\\displaystyle\\int_{-2}^0f(x)\\,dx+\\int_1^0f(x)\\,dx$",
+    "$\\displaystyle\\int_{-2}^{-1}f(x)\\,dx-\\int_{-1}^1f(x)\\,dx$"
+   ],
+   "correct": "C",
+   "images": [
+    "assets/img/adv-2024-amity/q8.png"
+   ],
+   "answer": "The area is $\\displaystyle\\int_{-2}^0f(x)\\,dx-\\int_0^1f(x)\\,dx$. Reversing the limits of the second integral gives $\\displaystyle\\int_{-2}^0f(x)\\,dx+\\int_1^0f(x)\\,dx$."
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.1",
+    "12.3.3.1"
+   ],
+   "question": "A cylindrical tank with a radius of 3 metres is being filled with water. The height of the water in the tank, $h(t)$ in metres, is given by $h(t)=5\\sin t+6$, where $t$ is the time in hours.\n\nWhat is the rate of change of the volume of water in the tank at $t=\\dfrac{\\pi}{2}$ hours?",
+   "options": [
+    "$0\\ \\text{m}^3/\\text{h}$",
+    "$15\\pi\\ \\text{m}^3/\\text{h}$",
+    "$15\\sqrt2\\pi\\ \\text{m}^3/\\text{h}$",
+    "$15\\sqrt3\\pi\\ \\text{m}^3/\\text{h}$"
+   ],
+   "correct": "A",
+   "answer": "$V=\\pi(3)^2h=9\\pi(5\\sin t+6)$, so $\\dfrac{dV}{dt}=45\\pi\\cos t$. At $t=\\dfrac\\pi2$, $\\dfrac{dV}{dt}=0$."
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.6.1.6",
+    "11.6.1.10"
+   ],
+   "question": "The graphs of $y=f(x)$ (dashed) and $y=g(x)$ (solid) are shown. The function $g(x)$ can be obtained by applying transformations to $f(x)$.\n\nWhich of the following is correct?",
+   "options": [
+    "$g(x)=-f(x+4)$",
+    "$g(x)=-f(2x+4)$",
+    "$g(x)=f(-2x)+4$",
+    "$g(x)=f(-x-2)+4$"
+   ],
+   "correct": "B",
+   "images": [
+    "assets/img/adv-2024-amity/q10.png"
+   ],
+   "answer": "Test the marked points with $g(x)=-f(2x+4)$: $g(-2)=-f(0)=0$ and $g(-1)=-f(2)=4$, which match. The other options fail at least one of these points."
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "A chemical is used to control the population growth of an invasive plant species. The amount of the chemical in the soil decays exponentially according to $C=C_0e^{kt}$, where $C_0$ is the initial amount in kilograms and $t$ is the time in years. Initially 50 kg of the chemical is applied, and after one year 10 kg remains in the soil.\n\nShow that $k=\\ln\\left(\\dfrac15\\right)$.",
+   "answer": "$C_0=50$, and $C=10$ when $t=1$:\n$$10=50e^{k}\\ \\Rightarrow\\ e^k=\\frac15\\ \\Rightarrow\\ k=\\ln\\left(\\frac15\\right).$$"
+  },
+  {
+   "ref": "Q11(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "A chemical is used to control the population growth of an invasive plant species. The amount of the chemical in the soil decays exponentially according to $C=C_0e^{kt}$, where $C_0$ is the initial amount in kilograms and $t$ is the time in years. Initially 50 kg of the chemical is applied, and after one year 10 kg remains in the soil. It is given that $k=\\ln\\left(\\dfrac15\\right)$.\n\nFind the amount of chemical in the soil after five years.",
+   "answer": "$$C=50e^{5\\ln\\frac15}=50\\left(\\frac15\\right)^5=0.016\\ \\text{kg}\\ (16\\ \\text{g}).$$"
+  },
+  {
+   "ref": "Q12",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.4",
+    "12.2.2.2"
+   ],
+   "question": "Find the sum of the arithmetic series $-17-9-1+7+15+\\dots+495$.",
+   "answer": "$a=-17$, $d=8$. For the last term: $495=-17+8(n-1)\\Rightarrow n=65$.\n$$S_{65}=\\frac{65}{2}(-17+495)=15535.$$"
+  },
+  {
+   "ref": "Q13",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.6.3"
+   ],
+   "question": "Find $\\displaystyle\\int\\frac{x+2}{x^2+4x}\\,dx$.",
+   "answer": "Since $\\dfrac{d}{dx}(x^2+4x)=2(x+2)$,\n$$\\int\\frac{x+2}{x^2+4x}\\,dx=\\frac12\\int\\frac{2x+4}{x^2+4x}\\,dx=\\frac12\\ln|x^2+4x|+C.$$"
+  },
+  {
+   "ref": "Q14",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.11",
+    "12.4.8.13"
+   ],
+   "question": "Sam is measuring the width of a field at regular intervals along its length to estimate its total area. The table gives the width $w(x)$ in metres at each distance $x$ metres from the starting point.\n\n| $x$ | 0 | 2 | 4 | 6 | 8 | 10 |\n|---|---|---|---|---|---|---|\n| $w(x)$ | 5 | 6 | 5.5 | 6.5 | 7 | 6.5 |\n\nThe area of the field is given by $\\displaystyle\\int_0^{10}w(x)\\,dx$. Use the trapezoidal rule with all six width values to find the approximate area of the field in square metres.",
+   "answer": "With $h=2$:\n$$A\\approx\\frac{2}{2}\\left[5+6.5+2(6+5.5+6.5+7)\\right]=61.5\\ \\text{m}^2.$$"
+  },
+  {
+   "ref": "Q16(a)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.11.5",
+    "11.1.5.1",
+    "11.6.1.6"
+   ],
+   "question": "Sketch the graphs of the functions $y=\\dfrac4x$ and $y=|x+1|+2$, showing the coordinates of their intersection point and intercept(s).",
+   "answer": "**$y=\\dfrac4x$:** a hyperbola in quadrants 1 and 3 with asymptotes $x=0$ and $y=0$.\n\n**$y=|x+1|+2$:** a V shape with vertex $(-1,2)$, gradients $\\pm1$, and $y$-intercept $(0,3)$. It has no $x$-intercept.\n\n**Intersection:** for $x\\ge-1$, $\\dfrac4x=x+3\\Rightarrow x^2+3x-4=0\\Rightarrow x=1$ (reject $x=-4$). For $x<-1$, $\\dfrac4x=1-x$ gives $x^2-x+4=0$, which has no real roots. So the only intersection is $(1,4)$.",
+   "answer_images": [
+    "assets/img/adv-2024-amity/q16a-sol.png"
+   ]
+  },
+  {
+   "ref": "Q16(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.11.6",
+    "11.1.5.1"
+   ],
+   "question": "The graphs of $y=\\dfrac4x$ and $y=|x+1|+2$ intersect only at the point $(1,4)$. Hence, or otherwise, solve $\\dfrac4x\\ge|x+1|+2$.",
+   "answer": "The hyperbola is on or above the V graph only to the right of its asymptote $x=0$, up to the intersection at $x=1$. (For $x<0$ the hyperbola is negative.) So $0<x\\le1$."
+  },
+  {
+   "ref": "Q17",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.7",
+    "12.2.3.6"
+   ],
+   "question": "Find the values of $x$ for which the series $1+(3x-5)+(3x-5)^2+(3x-5)^3+\\dots$ has a limiting value. Hence state all possible values of the limiting value, if it exists.",
+   "answer": "This is geometric with $a=1$, $r=3x-5$. A limiting sum exists when $|3x-5|<1$:\n$$-1<3x-5<1\\ \\Rightarrow\\ \\frac43<x<2.$$\nThen\n$$S_\\infty=\\frac{1}{1-(3x-5)}=\\frac{1}{6-3x}.$$\nAs $x$ goes from $\\frac43$ to $2$, $6-3x$ decreases from $2$ towards $0$, so $S_\\infty>\\dfrac12$."
+  },
+  {
+   "ref": "Q18",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.1.12",
+    "11.5.2.9"
+   ],
+   "question": "Show that $\\log_e(1+\\sin x)-\\log_e(1-\\sin x)=2\\log_e(\\sec x+\\tan x)$.",
+   "answer": "$$\\begin{aligned}\\text{LHS}&=\\ln\\frac{1+\\sin x}{1-\\sin x}=\\ln\\frac{(1+\\sin x)^2}{1-\\sin^2x}=\\ln\\left(\\frac{1+\\sin x}{\\cos x}\\right)^2\\\\&=2\\ln\\left(\\frac1{\\cos x}+\\frac{\\sin x}{\\cos x}\\right)=2\\ln(\\sec x+\\tan x)=\\text{RHS}.\\end{aligned}$$\n(This holds where $\\cos x>0$, so that $\\sec x+\\tan x>0$.)"
+  },
+  {
+   "ref": "Q19(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.9",
+    "11.5.2.5"
+   ],
+   "question": "The curves $y=e^x$ and $y=2e^{-x}+1$ intersect at one point, as shown in the diagram.\n\nBy solving an appropriate equation, show that the two curves intersect at $x=\\ln2$.",
+   "images": [
+    "assets/img/adv-2024-amity/q19.png"
+   ],
+   "answer": "$$e^x=2e^{-x}+1\\ \\Rightarrow\\ (e^x)^2-e^x-2=0\\ \\Rightarrow\\ (e^x-2)(e^x+1)=0.$$\nSince $e^x>0$, $e^x=2$, so $x=\\ln2$."
+  },
+  {
+   "ref": "Q19(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.5",
+    "12.4.5.2"
+   ],
+   "question": "The curves $y=e^x$ and $y=2e^{-x}+1$ intersect at one point, as shown in the diagram. They intersect at $x=\\ln 2$.\n\nFind the exact area of the shaded region (between the two curves and the $y$-axis).",
+   "images": [
+    "assets/img/adv-2024-amity/q19.png"
+   ],
+   "answer": "$$\\begin{aligned}A&=\\int_0^{\\ln2}\\left(2e^{-x}+1-e^x\\right)dx=\\Big[-2e^{-x}+x-e^x\\Big]_0^{\\ln2}\\\\&=(-1+\\ln2-2)-(-2+0-1)=\\ln2\\ \\text{units}^2.\\end{aligned}$$"
+  },
+  {
+   "ref": "Q19(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.6.1.2",
+    "11.5.1.1"
+   ],
+   "question": "The curves $y=e^x$ and $y=2e^{-x}+1$ intersect at one point, as shown in the diagram.\n\nState all values of $k$ such that the equation $e^x+k=2e^{-x}+1$ has a positive solution.",
+   "images": [
+    "assets/img/adv-2024-amity/q19.png"
+   ],
+   "answer": "We need $y=e^x+k$ to meet $y=2e^{-x}+1$ at some $x>0$. The first curve is increasing and the second decreasing, so this happens exactly when the first starts below the second at $x=0$:\n$$1+k<3\\ \\Rightarrow\\ k<2.$$"
+  },
+  {
+   "ref": "Q20(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.3.1.12"
+   ],
+   "question": "Show that $\\dfrac{\\sec^2x}{\\tan^2x}=\\text{cosec}^2x$.",
+   "answer": "$$\\frac{\\sec^2x}{\\tan^2x}=\\frac{1}{\\cos^2x}\\times\\frac{\\cos^2x}{\\sin^2x}=\\frac1{\\sin^2x}=\\text{cosec}^2x.$$"
+  },
+  {
+   "ref": "Q20(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.4.5",
+    "12.4.7.1"
+   ],
+   "question": "Using the result $\\dfrac{\\sec^2x}{\\tan^2x}=\\text{cosec}^2x$, or otherwise, evaluate $\\displaystyle\\int_{\\pi/6}^{\\pi/3}\\text{cosec}^2x\\,dx$. Leave your answer in exact form.",
+   "answer": "$$\\int_{\\pi/6}^{\\pi/3}\\sec^2x\\,(\\tan x)^{-2}\\,dx=\\left[-\\frac1{\\tan x}\\right]_{\\pi/6}^{\\pi/3}=-\\frac1{\\sqrt3}+\\sqrt3=\\frac{2}{\\sqrt3}.$$"
+  },
+  {
+   "ref": "Q21",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.10",
+    "11.1.9.6"
+   ],
+   "question": "Let $f(x)$ be an even function. If $\\displaystyle\\int_0^8f(x)\\,dx=10$ and $\\displaystyle\\int_4^8f(x)\\,dx=-2$, evaluate $\\displaystyle\\int_{-1}^1f(4x)\\,dx$.",
+   "answer": "$\\displaystyle\\int_0^4f(x)\\,dx=10-(-2)=12$, and since $f$ is even, $\\displaystyle\\int_{-4}^4f(x)\\,dx=24$.\n\nThe graph of $y=f(4x)$ is $y=f(x)$ dilated horizontally by a factor of $\\frac14$, so areas are multiplied by $\\frac14$:\n$$\\int_{-1}^1f(4x)\\,dx=\\frac14\\int_{-4}^4f(x)\\,dx=6.$$"
+  },
+  {
+   "ref": "Q22(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.2.2",
+    "12.2.3.8"
+   ],
+   "question": "On the day Alex was born, his grandmother deposited \\$4000 into an account earning 4% per annum compounded annually. On each of Alex's birthdays after this, she deposited \\$1200 into the same account, making her final deposit on his 15th birthday (16 deposits in total).\n\nLet $B_n$ be the amount in the account on Alex's $n$th birthday, after the deposit is made. Show that $B_4=\\$9775.19$.",
+   "answer": "$B_1=4000(1.04)+1200$, $B_2=4000(1.04)^2+1200(1.04)+1200$, and continuing,\n$$\\begin{aligned}B_4&=4000(1.04)^4+1200\\left(1+1.04+1.04^2+1.04^3\\right)\\\\&=4000(1.04)^4+1200\\cdot\\frac{1.04^4-1}{0.04}=\\$9775.19.\\end{aligned}$$"
+  },
+  {
+   "ref": "Q22(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.7.2.4",
+    "12.2.3.8"
+   ],
+   "question": "On his 15th birthday, just after the final deposit is made, Alex has \\$31 232.08 in an account earning 4% per annum compounded annually. He leaves the money in the account, and on his 16th birthday and on each birthday after this he withdraws \\$2500.\n\nHow many withdrawals of \\$2500 will Alex be able to make?",
+   "answer": "Let $A_n$ be the balance after the $n$th withdrawal:\n$$A_n=31232.08(1.04)^n-2500\\left(1+1.04+\\dots+1.04^{n-1}\\right)=31232.08(1.04)^n-62500(1.04^n-1).$$\nSet $A_n=0$:\n$$31267.92(1.04)^n=62500\\ \\Rightarrow\\ 1.04^n=1.99885\\ldots\\ \\Rightarrow\\ n=\\frac{\\ln1.99885\\ldots}{\\ln1.04}\\approx17.66.$$\nSo Alex can make **17** full withdrawals of \\$2500."
+  },
+  {
+   "ref": "Q23",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.1.2",
+    "11.3.1.9"
+   ],
+   "question": "The diagram shows a triangle $ABC$ where $AB=13$, $AC=12$ and $BC=24$. Find the area of triangle $ABC$, correct to two decimal places.",
+   "images": [
+    "assets/img/adv-2024-amity/q23.png"
+   ],
+   "answer": "By the cosine rule,\n$$\\cos A=\\frac{13^2+12^2-24^2}{2\\times13\\times12}=-\\frac{263}{312}\\ \\Rightarrow\\ A\\approx147^\\circ27'10''.$$\n$$\\text{Area}=\\tfrac12\\times13\\times12\\times\\sin A\\approx41.96\\ \\text{units}^2.$$"
+  },
+  {
+   "ref": "Q24(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.3.5"
+   ],
+   "question": "The graph of $y=x^2-2x-3$ and its tangents at its $x$-intercepts are shown.\n\nShow that the equations of the tangents are $y=4x-12$ and $y=-4x-4$.",
+   "images": [
+    "assets/img/adv-2024-amity/q24.png"
+   ],
+   "answer": "$x^2-2x-3=(x-3)(x+1)=0$, so the $x$-intercepts are $x=-1$ and $x=3$. Also $y'=2x-2$.\n\nAt $(-1,0)$: $m=-4$, so $y=-4(x+1)$, i.e. $y=-4x-4$.\n\nAt $(3,0)$: $m=4$, so $y=4(x-3)$, i.e. $y=4x-12$."
+  },
+  {
+   "ref": "Q24(b)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.5",
+    "12.4.8.8"
+   ],
+   "question": "The graph of $y=x^2-2x-3$ and its tangents at its $x$-intercepts are shown. The tangents are $y=4x-12$ and $y=-4x-4$.\n\nFind the shaded area between the parabola and its tangents.",
+   "images": [
+    "assets/img/adv-2024-amity/q24.png"
+   ],
+   "answer": "The tangents meet where $4x-12=-4x-4$, i.e. $x=1$.\n$$\\begin{aligned}A&=\\int_{-1}^1\\left(x^2-2x-3-(-4x-4)\\right)dx+\\int_1^3\\left(x^2-2x-3-(4x-12)\\right)dx\\\\&=\\int_{-1}^1(x+1)^2\\,dx+\\int_1^3(x-3)^2\\,dx=\\frac83+\\frac83=\\frac{16}{3}\\ \\text{units}^2.\\end{aligned}$$"
+  },
+  {
+   "ref": "Q25(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.3.13",
+    "12.6.3.10"
+   ],
+   "question": "A random variable $Z$ is normally distributed with mean 0 and standard deviation 1. The table gives $P(Z<z)$ for different values of $z$.\n\n| $z$ | $-2$ | $-1.5$ | $-1$ | $-0.5$ | $0$ | $0.5$ | $1$ | $1.5$ | $2$ |\n|---|---|---|---|---|---|---|---|---|---|\n| $P(Z<z)$ | 0.023 | 0.067 | 0.159 | 0.309 | 0.500 | 0.692 | 0.841 | 0.933 | 0.977 |\n\nIn a particular city, monthly rents for apartments are normally distributed with a mean of \\$1200 and a standard deviation of \\$200.\n\nAn apartment is chosen at random. Using the table, find the probability that its rent is between \\$1000 and \\$1500 per month.",
+   "answer": "$z=\\dfrac{1000-1200}{200}=-1$ and $z=\\dfrac{1500-1200}{200}=1.5$.\n$$P(-1<Z<1.5)=0.933-0.159=0.774.$$"
+  },
+  {
+   "ref": "Q25(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.3.13",
+    "11.7.3.8"
+   ],
+   "question": "A random variable $Z$ is normally distributed with mean 0 and standard deviation 1. The table gives $P(Z<z)$ for different values of $z$.\n\n| $z$ | $-2$ | $-1.5$ | $-1$ | $-0.5$ | $0$ | $0.5$ | $1$ | $1.5$ | $2$ |\n|---|---|---|---|---|---|---|---|---|---|\n| $P(Z<z)$ | 0.023 | 0.067 | 0.159 | 0.309 | 0.500 | 0.692 | 0.841 | 0.933 | 0.977 |\n\nIn a particular city, monthly rents for apartments are normally distributed with a mean of \\$1200 and a standard deviation of \\$200.\n\nTwo apartments are chosen at random. Using the table, find the probability that at least one of them has a rent less than \\$1300 per month, correct to three decimal places.",
+   "answer": "For \\$1300, $z=0.5$, so $P(\\text{rent}\\ge1300)=1-0.692=0.308$.\n$$P(\\text{at least one}<1300)=1-0.308^2=0.905.$$"
+  },
+  {
+   "ref": "Q26(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.6",
+    "12.4.7.2"
+   ],
+   "question": "A continuous random variable $X$ has the probability density function\n$$f(x)=\\begin{cases}k\\left(\\sin(\\pi x)+2x\\right), & 0\\le x\\le3\\\\0, & \\text{for all other values of }x.\\end{cases}$$\n\nShow that $k=\\dfrac{\\pi}{2+9\\pi}$.",
+   "answer": "$$\\int_0^3k(\\sin\\pi x+2x)\\,dx=k\\left[-\\frac{\\cos\\pi x}{\\pi}+x^2\\right]_0^3=k\\left(\\frac1\\pi+9+\\frac1\\pi\\right)=k\\cdot\\frac{2+9\\pi}{\\pi}.$$\nThis must equal 1, so $k=\\dfrac{\\pi}{2+9\\pi}$."
+  },
+  {
+   "ref": "Q26(b)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.6.2.8",
+    "12.5.2.4"
+   ],
+   "question": "A continuous random variable $X$ has the probability density function\n$$f(x)=\\begin{cases}k\\left(\\sin(\\pi x)+2x\\right), & 0\\le x\\le3\\\\0, & \\text{for all other values of }x.\\end{cases}$$\n\nwhere $k=\\dfrac{\\pi}{2+9\\pi}$. The graph of the density function is shown. Find the mode of $X$, correct to two decimal places.",
+   "images": [
+    "assets/img/adv-2024-amity/q26b.png"
+   ],
+   "answer": "The mode is the $x$-value at the global maximum of $f$.\n$$f'(x)=k(\\pi\\cos\\pi x+2)=0\\ \\Rightarrow\\ \\cos\\pi x=-\\frac2\\pi,\\quad0\\le\\pi x\\le3\\pi.$$\nWith reference angle $\\cos^{-1}\\frac2\\pi\\approx0.8807$:\n$$\\pi x=\\pi-0.8807,\\ \\pi+0.8807,\\ 3\\pi-0.8807\\ \\Rightarrow\\ x\\approx0.72,\\ 1.28,\\ 2.72.$$\nFrom the graph, the highest point is the last stationary point, so the mode is $x\\approx2.72$."
+  },
+  {
+   "ref": "Q27",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.9"
+   ],
+   "question": "Solve $2\\log_2(x-6)=\\log_2x$.",
+   "answer": "$$\\log_2(x-6)^2=\\log_2x\\ \\Rightarrow\\ x^2-13x+36=0\\ \\Rightarrow\\ (x-9)(x-4)=0.$$\nThe logarithm $\\log_2(x-6)$ requires $x>6$, so $x=9$ only."
+  },
+  {
+   "ref": "Q28(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.2",
+    "12.3.2.3"
+   ],
+   "question": "Show that the equation of the tangent to the graph of $y=\\ln(ax+a)$, where $a>0$, at $x=1$ is $y=\\dfrac x2+\\dfrac{2\\ln(2a)-1}{2}$.",
+   "answer": "$y'=\\dfrac{a}{ax+a}$, so at $x=1$ the gradient is $\\dfrac12$ and the point is $(1,\\ln 2a)$.\n$$y-\\ln2a=\\tfrac12(x-1)\\ \\Rightarrow\\ y=\\frac x2+\\frac{2\\ln(2a)-1}{2}.$$"
+  },
+  {
+   "ref": "Q28(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.9",
+    "12.3.4.2"
+   ],
+   "question": "The tangent to the graph of $y=\\ln(ax+a)$ at $x=1$ is $y=\\dfrac x2+\\dfrac{2\\ln(2a)-1}{2}$. Find all values of $a$ such that this tangent has a negative $y$-intercept.",
+   "answer": "The $y$-intercept is $\\dfrac{2\\ln(2a)-1}{2}<0$, so $\\ln 2a<\\dfrac12$, giving $2a<e^{1/2}$. The logarithm also requires $a>0$, so\n$$0<a<\\frac{\\sqrt e}{2}.$$"
+  },
+  {
+   "ref": "Q29(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.2.1"
+   ],
+   "question": "The water depth, $y$ metres, in a lake can be modelled by $y=5+3\\cos\\left(\\dfrac{\\pi t}{6}\\right)$, where $t$ is the time in hours after 6:00 am.\n\nDetermine the time between successive high tides, and the maximum and minimum depths.",
+   "answer": "The period is $\\dfrac{2\\pi}{\\pi/6}=12$, so high tides are 12 hours apart.\n\nMaximum depth $=5+3=8$ m and minimum depth $=5-3=2$ m."
+  },
+  {
+   "ref": "Q29(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.2",
+    "12.1.2.1"
+   ],
+   "question": "The water depth, $y$ metres, in a lake can be modelled by $y=5+3\\cos\\left(\\dfrac{\\pi t}{6}\\right)$, where $t$ is the time in hours after 6:00 am.\n\nSketch the graph of $y(t)$ for $0\\le t\\le24$.",
+   "answer": "The graph is a cosine curve with centre line $y=5$, amplitude 3 and period 12. It has maxima of 8 at $t=0,12,24$, minima of 2 at $t=6,18$, and crosses $y=5$ at $t=3,9,15,21$.",
+   "answer_images": [
+    "assets/img/adv-2024-amity/q29b-sol.png"
+   ]
+  },
+  {
+   "ref": "Q29(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.1.2.1",
+    "11.3.1.10"
+   ],
+   "question": "The water depth, $y$ metres, in a lake can be modelled by $y=5+3\\cos\\left(\\dfrac{\\pi t}{6}\\right)$, where $t$ is the time in hours after 6:00 am.\n\nA boat is to sail from a dock to a canal and then out to the main lake. An overhead bridge 7 metres above the bottom of the lake obstructs the boat's exit from the dock. The boat has a height of 3 metres from the waterline to its highest point.\n\nWhat is the earliest time (after 6:00 am) that the boat can leave the dock? Give your answer correct to the nearest minute.",
+   "answer": "The boat fits under the bridge when $y+3\\le7$, i.e. $y\\le4$.\n$$5+3\\cos\\frac{\\pi t}6=4\\ \\Rightarrow\\ \\cos\\frac{\\pi t}6=-\\frac13\\ \\Rightarrow\\ \\frac{\\pi t}{6}\\approx1.9106\\ \\Rightarrow\\ t\\approx3.649\\ \\text{h}.$$\nThis is about 3 h 39 min after 6:00 am, so the earliest time is **9:39 am**."
+  },
+  {
+   "ref": "Q30(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.1",
+    "11.4.4.1"
+   ],
+   "question": "Show that the function $f(x)=\\dfrac{\\sin x}{1+\\cos x}$ is increasing for $0<x<\\pi$.",
+   "answer": "$$f'(x)=\\frac{\\cos x(1+\\cos x)+\\sin^2x}{(1+\\cos x)^2}=\\frac{1+\\cos x}{(1+\\cos x)^2}=\\frac1{1+\\cos x}.$$\nFor $0<x<\\pi$, $-1<\\cos x<1$, so $1+\\cos x>0$. Hence $f'(x)>0$ and $f$ is increasing."
+  },
+  {
+   "ref": "Q30(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.6.3"
+   ],
+   "question": "Find, in simplest exact form, $\\displaystyle\\int_{\\pi/3}^{2\\pi/3}\\frac{\\sin x}{1+\\cos x}\\,dx$.",
+   "answer": "$$\\int_{\\pi/3}^{2\\pi/3}\\frac{\\sin x}{1+\\cos x}\\,dx=-\\Big[\\ln|1+\\cos x|\\Big]_{\\pi/3}^{2\\pi/3}=-\\left(\\ln\\tfrac12-\\ln\\tfrac32\\right)=\\ln3.$$"
+  },
+  {
+   "ref": "Q31(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.9.3"
+   ],
+   "question": "Consider the function $f(x)=x^3\\sqrt{2x+4}$.\n\nFind the domain of $f(x)$.",
+   "answer": "$2x+4\\ge0$, so $x\\ge-2$, i.e. $[-2,\\infty)$."
+  },
+  {
+   "ref": "Q31(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.3.11",
+    "11.4.3.8"
+   ],
+   "question": "Consider the function $f(x)=x^3\\sqrt{2x+4}$.\n\nShow that $f'(x)=\\dfrac{x^2(7x+12)}{\\sqrt{2x+4}}$.",
+   "answer": "By the product rule,\n$$f'(x)=3x^2\\sqrt{2x+4}+\\frac{x^3}{\\sqrt{2x+4}}=\\frac{3x^2(2x+4)+x^3}{\\sqrt{2x+4}}=\\frac{x^2(7x+12)}{\\sqrt{2x+4}}.$$"
+  },
+  {
+   "ref": "Q31(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.4"
+   ],
+   "question": "Consider the function $f(x)=x^3\\sqrt{2x+4}$. Given that $f'(x)=\\dfrac{x^2(7x+12)}{\\sqrt{2x+4}}$, state the coordinates and nature of the stationary points of $f$.",
+   "answer": "$f'(x)=0$ when $x=0$ or $x=-\\dfrac{12}{7}$. Since $x^2\\ge0$, the sign of $f'(x)$ is the sign of $7x+12$ (for $x\\ne0$).\n\n* At $x=-\\dfrac{12}7$, $f'$ changes from negative to positive, so $\\left(-\\dfrac{12}{7},\\,-\\dfrac{3456\\sqrt7}{2401}\\right)\\approx(-1.71,-3.81)$ is a **minimum** turning point.\n* At $x=0$, $f'$ is positive on both sides, so $(0,0)$ is a **horizontal point of inflection**.\n\n*Note: the school's marking guide calls the point at $x=-\\frac{12}{7}$ a maximum. It is a minimum.*"
+  },
+  {
+   "ref": "Q31(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.9"
+   ],
+   "question": "Consider the function $f(x)=x^3\\sqrt{2x+4}$. Its stationary points are a minimum at $\\left(-\\dfrac{12}{7},-\\dfrac{3456\\sqrt7}{2401}\\right)$ and a horizontal point of inflection at $(0,0)$.\n\nSketch the graph of $y=f(x)$, indicating the coordinates of the intercepts and stationary points.",
+   "answer": "The domain is $x\\ge-2$ and the intercepts are $(-2,0)$ and $(0,0)$. The curve falls from $(-2,0)$ to the minimum, then rises through the horizontal inflection at the origin and keeps increasing.",
+   "answer_images": [
+    "assets/img/adv-2024-amity/q31d-sol.png"
+   ]
+  },
+  {
+   "ref": "Q32(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.1.2"
+   ],
+   "question": "The diagram shows the ellipse $\\dfrac{x^2}{4}+\\dfrac{y^2}{9}=1$. The point $A$ has coordinates $(-2,0)$. Points $B$ (in the first quadrant) and $C$ both lie on the ellipse such that the interval $BC$ is vertical. Triangle $ABC$ is shaded.\n\nShow that for points in the top half of the ellipse, $y=\\sqrt{9-\\dfrac94x^2}$.",
+   "images": [
+    "assets/img/adv-2024-amity/q32.png"
+   ],
+   "answer": "$\\dfrac{y^2}{9}=1-\\dfrac{x^2}{4}$, so $y^2=9-\\dfrac94x^2$. In the top half $y\\ge0$, so $y=\\sqrt{9-\\dfrac94x^2}$."
+  },
+  {
+   "ref": "Q32(b)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.4",
+    "12.5.2.3"
+   ],
+   "question": "The diagram shows the ellipse $\\dfrac{x^2}{4}+\\dfrac{y^2}{9}=1$. The point $A$ has coordinates $(-2,0)$. Points $B$ (in the first quadrant) and $C$ both lie on the ellipse such that the interval $BC$ is vertical. Triangle $ABC$ is shaded. For points in the top half of the ellipse, $y=\\sqrt{9-\\dfrac94x^2}$.\n\nFind the $x$-coordinate of $B$ that maximises the area of triangle $ABC$. Justify your answer.",
+   "images": [
+    "assets/img/adv-2024-amity/q32.png"
+   ],
+   "answer": "Let $B=(x,y)$ with $0<x<2$. Then $BC=2y$ and the perpendicular height from $A$ is $x+2$, so\n$$A(x)=(x+2)\\sqrt{9-\\tfrac94x^2}.$$\n$$A'(x)=\\sqrt{9-\\tfrac94x^2}-\\frac{9x(x+2)}{4\\sqrt{9-\\frac94x^2}}=\\frac{-18(x^2+x-2)}{4\\sqrt{9-\\frac94x^2}}=\\frac{-18(x+2)(x-1)}{4\\sqrt{9-\\frac94x^2}}.$$\n$A'(x)=0$ gives $x=1$ (reject $x=-2$). For $0<x<1$, $A'(x)>0$, and for $1<x<2$, $A'(x)<0$. So the area is a maximum when the $x$-coordinate of $B$ is $1$."
+  }
+ ]
+}
