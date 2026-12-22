@@ -1,0 +1,676 @@
+{
+ "id": "adv-2024-baulkham-hills",
+ "course": "advanced",
+ "school": "Baulkham Hills",
+ "year": 2024,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "Baulkham Hills 2024 w. sol"
+ },
+ "indexed": "2026-12-23",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q2",
+   "reason": "Not in 2024 Advanced syllabus: least-squares regression / bivariate data"
+  },
+  {
+   "ref": "Q6",
+   "reason": "Not in 2024 Advanced syllabus: Pareto charts"
+  },
+  {
+   "ref": "Q15",
+   "reason": "Not in 2024 Advanced syllabus: correlation coefficient and line of best fit for bivariate data"
+  },
+  {
+   "ref": "Q18(a)",
+   "reason": "Only asks to complete a printed probability tree diagram (the probabilities are used in parts b and c)"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.6.4"
+   ],
+   "question": "A small business makes and sells bird houses. Technology was used to draw straight-line graphs to represent the cost of making bird houses ($C$) and the revenue from selling bird houses ($R$). The $x$-axis displays the number of bird houses and the $y$-axis displays the cost/revenue in dollars.\n\nHow many bird houses need to be sold to break even?",
+   "answer": "Break-even is where revenue equals cost, which is the point of intersection of the two lines, at $x=20$.",
+   "options": [
+    "$10$",
+    "$20$",
+    "$30$",
+    "$40$"
+   ],
+   "correct": "B",
+   "images": [
+    "assets/img/adv-2024-baulkham-hills/q1.png"
+   ]
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.2.4",
+    "12.7.2.2"
+   ],
+   "question": "The table below shows the future value of a \\$1 annuity for varying interest rates over different time periods.\n\n| Time period | 1% | 2% | 3% | 4% | 5% |\n|---|---|---|---|---|---|\n| 1 | 1.0000 | 1.0000 | 1.0000 | 1.0000 | 1.0000 |\n| 2 | 2.0100 | 2.0200 | 2.0300 | 2.0400 | 2.0500 |\n| 3 | 3.0301 | 3.0604 | 3.0909 | 3.1216 | 3.1525 |\n| 4 | 4.0604 | 4.1216 | 4.1836 | 4.2465 | 4.3101 |\n| 5 | 5.1010 | 5.2040 | 5.3091 | 5.4163 | 5.5256 |\n| 6 | 6.1520 | 6.3081 | 6.4684 | 6.6330 | 6.8019 |\n| 7 | 7.2135 | 7.4343 | 7.6625 | 7.8983 | 8.1420 |\n| 8 | 8.2857 | 8.5830 | 8.8923 | 9.2142 | 9.5491 |\n\nWhat is the present value of an annuity, correct to the nearest dollar, that would provide a future value of \\$62 000 after $3$ years at $2\\%$ per annum, compounded half-yearly?",
+   "answer": "Half-yearly compounding for $3$ years gives $6$ periods at $2\\%\\div2=1\\%$ per period, so the table factor is $6.1520$. The regular contribution that gives a future value of \\$62 000 is $\\dfrac{62\\,000}{6.1520}\\approx\\$10\\,078.02$.",
+   "options": [
+    "\\$9828.63",
+    "\\$10\\,078.02",
+    "\\$20\\,258.79",
+    "\\$20\\,461.37"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "The diagram shows a poppy field. All measurements are in metres.\n\nWhat is an approximate value for the area of the poppy field using the trapezoidal rule with $5$ sub-intervals?",
+   "answer": "There are $5$ strips of width $6$ m with heights $3,\\,3.8,\\,4,\\,3.2,\\,2,\\,0$:\n$$A\\approx\\frac62\\big[3+0+2(3.8+4+3.2+2)\\big]=3(3+26)=87\\ \\text{m}^2.$$",
+   "options": [
+    "$67.5\\ \\text{m}^2$",
+    "$72.5\\ \\text{m}^2$",
+    "$81\\ \\text{m}^2$",
+    "$87\\ \\text{m}^2$"
+   ],
+   "correct": "D",
+   "images": [
+    "assets/img/adv-2024-baulkham-hills/q4.png"
+   ]
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.5.1",
+    "11.6.1.6"
+   ],
+   "question": "Consider the graph of $y=\\dfrac{k}{x+b}+c$ below, with $y$-intercept at $\\left(0,-\\dfrac{11}{3}\\right)$.\n\nWhich of the following statements is true?",
+   "answer": "The vertical asymptote is $x=3$, so $x+b=0$ at $x=3$ and $b=-3$. The horizontal asymptote is $y=-2$, so $c=-2$. Substituting $\\left(0,-\\tfrac{11}{3}\\right)$: $-\\tfrac{11}{3}=\\dfrac{k}{-3}-2$, so $\\dfrac{k}{-3}=-\\tfrac53$ and $k=5$. Hence $b<c<k$.",
+   "options": [
+    "$k<b<c$",
+    "$b<k<c$",
+    "$k<c<b$",
+    "$b<c<k$"
+   ],
+   "correct": "D",
+   "images": [
+    "assets/img/adv-2024-baulkham-hills/q5.png"
+   ]
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.3.2",
+    "12.4.4.4"
+   ],
+   "question": "Let $g(x)=1-f(x)$. If $\\displaystyle\\int_1^4 f(x)\\,dx=7$, what is the value of $\\displaystyle\\int_1^4 g(x)\\,dx$?",
+   "answer": "$\\int_1^4 g(x)\\,dx=\\int_1^4 1\\,dx-\\int_1^4 f(x)\\,dx=[x]_1^4-7=3-7=-4$.",
+   "options": [
+    "$-6$",
+    "$-4$",
+    "$8$",
+    "$10$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.2.8",
+    "12.6.2.12"
+   ],
+   "question": "The cumulative distribution function for the continuous random variable $X$ is graphed below.\n\nWhat is the mode of the probability density function?",
+   "answer": "The PDF is the derivative (gradient) of the CDF, so its mode is where the CDF is steepest. The CDF is steepest at B.",
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct": "B",
+   "images": [
+    "assets/img/adv-2024-baulkham-hills/q8.png"
+   ]
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.9.5",
+    "11.1.9.7"
+   ],
+   "question": "It is known that $f(x)$ is an odd function and $g(x)$ is an even function. Given that $f(2)=2$ and $g(2)=-2$, what is the value of $f(g(-2))+g(f(-2))$?",
+   "answer": "$g(-2)=g(2)=-2$ (even) and $f(-2)=-f(2)=-2$ (odd). Then $f(g(-2))=f(-2)=-2$ and $g(f(-2))=g(-2)=-2$, so the sum is $-4$.",
+   "options": [
+    "$-4$",
+    "$-2$",
+    "$0$",
+    "$4$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.2.6",
+    "12.4.8.3"
+   ],
+   "question": "By using the graph below, which value of $k$ satisfies $\\displaystyle\\int_{-6}^{k} f(x)\\,dx=0$?",
+   "answer": "Signed areas: from $-6$ to $2$ the triangle above the axis has area $\\tfrac12(8)(5)=20$. From $2$ to $4$ the triangle below the axis has area $\\tfrac12(2)(2)=2$ (negative). From $4$ to $k$ the rectangle below the axis has area $2(k-4)$ (negative). So $20-2-2(k-4)=0$, giving $26-2k=0$ and $k=13$.",
+   "options": [
+    "$6$",
+    "$11$",
+    "$12$",
+    "$13$"
+   ],
+   "correct": "D",
+   "images": [
+    "assets/img/adv-2024-baulkham-hills/q10.png"
+   ]
+  },
+  {
+   "ref": "Q11",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.3"
+   ],
+   "question": "Simplify $\\dfrac{2}{x-1}-\\dfrac{6}{(x-1)(2x+1)}$.",
+   "answer": "$\\dfrac{2(2x+1)-6}{(x-1)(2x+1)}=\\dfrac{4x-4}{(x-1)(2x+1)}=\\dfrac{4(x-1)}{(x-1)(2x+1)}=\\dfrac{4}{2x+1}$."
+  },
+  {
+   "ref": "Q12",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.1.10",
+    "11.3.1.5"
+   ],
+   "question": "Solve the equation $2\\sec\\theta-1=9$, $0\\le\\theta\\le2\\pi$. Give your answers correct to two decimal places.",
+   "answer": "$2\\sec\\theta=10$, so $\\sec\\theta=5$ and $\\cos\\theta=\\dfrac15$. The first quadrant solution is $\\theta=\\cos^{-1}(0.2)=1.37$; cosine is also positive in the fourth quadrant, so $\\theta=2\\pi-1.37=4.91$. Hence $\\theta=1.37$ or $4.91$."
+  },
+  {
+   "ref": "Q13(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.1.3",
+    "12.6.1.9"
+   ],
+   "question": "The probability distribution of a discrete random variable $X$ is shown in the table below, where $a$, $b$ and $c$ are constants.\n\n| $x$ | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|\n| $P(X=x)$ | $a$ | $b$ | $b$ | $c$ |\n\nThe cumulative distribution function of $X$ is shown in the table below, where $d$ and $e$ are constants.\n\n| $x$ | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|\n| $F(x)$ | $\\frac16$ | $d$ | $\\frac23$ | $e$ |\n\nDetermine the value of each of the constants $a$, $b$, $c$, $d$ and $e$.",
+   "answer": "$F(1)=P(X=1)=a=\\dfrac16$ and $F(4)=1$, so $e=1$.\n\n$F(3)=a+2b=\\dfrac23$, so $\\dfrac16+2b=\\dfrac23$, giving $2b=\\dfrac12$ and $b=\\dfrac14$.\n\n$d=F(2)=a+b=\\dfrac16+\\dfrac14=\\dfrac5{12}$.\n\n$a+2b+c=1$, so $c=1-\\dfrac23=\\dfrac13$.\n\nSummary: $a=\\dfrac16,\\ b=\\dfrac14,\\ c=\\dfrac13,\\ d=\\dfrac5{12},\\ e=1$."
+  },
+  {
+   "ref": "Q13(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.1.9"
+   ],
+   "question": "The probability distribution of a discrete random variable $X$ is shown in the table below, where $a$, $b$ and $c$ are constants.\n\n| $x$ | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|\n| $P(X=x)$ | $a$ | $b$ | $b$ | $c$ |\n\nThe cumulative distribution function of $X$ is shown in the table below, where $d$ and $e$ are constants.\n\n| $x$ | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|\n| $F(x)$ | $\\frac16$ | $d$ | $\\frac23$ | $e$ |\n\nThe discrete random variable $Y$ is defined as $Y=10-3X$. Find the value of $P(Y>X)$.",
+   "answer": "$Y>X\\iff10-3X>X\\iff X<2.5$, so $X=1$ or $2$.\n\n$P(Y>X)=P(X=1)+P(X=2)=a+b=\\dfrac16+\\dfrac14=\\dfrac5{12}$."
+  },
+  {
+   "ref": "Q14(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.4.3.3"
+   ],
+   "question": "Differentiate $y=x^4+2x^{5/2}$.",
+   "answer": "$y'=4x^3+5x^{3/2}$."
+  },
+  {
+   "ref": "Q14(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.3.8",
+    "12.3.1.4",
+    "12.3.3.2"
+   ],
+   "question": "Differentiate $y=e^{2x}\\tan x$.",
+   "answer": "Product rule with $u=e^{2x}$, $v=\\tan x$: $y'=2e^{2x}\\tan x+e^{2x}\\sec^2x$."
+  },
+  {
+   "ref": "Q14(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.3.10",
+    "12.3.2.3"
+   ],
+   "question": "Differentiate $y=(x^3-3\\ln x)^5$.",
+   "answer": "Chain rule: $y'=5\\left(3x^2-\\dfrac3x\\right)(x^3-3\\ln x)^4=\\left(15x^2-\\dfrac{15}{x}\\right)(x^3-3\\ln x)^4$."
+  },
+  {
+   "ref": "Q14(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.3.9",
+    "12.3.3.4"
+   ],
+   "question": "Differentiate $y=\\dfrac{4x}{\\cos3x}$.",
+   "answer": "Quotient rule with $u=4x$, $v=\\cos3x$, $u'=4$, $v'=-3\\sin3x$:\n$$y'=\\frac{4\\cos3x+12x\\sin3x}{\\cos^23x}.$$"
+  },
+  {
+   "ref": "Q16",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.2.5",
+    "12.2.2.6"
+   ],
+   "question": "Seats in a theatre are arranged in rows. The number of seats in each row forms the terms of an arithmetic series. The sixth row has $23$ seats, and the fifteenth row has $50$ seats. If the theatre has $20$ rows, how many seats are in the theatre?",
+   "answer": "$a+5d=23$ and $a+14d=50$. Subtracting: $9d=27$, so $d=3$ and $a=8$.\n\n$S_{20}=\\dfrac{20}{2}\\left[2(8)+19(3)\\right]=10(73)=730$ seats."
+  },
+  {
+   "ref": "Q17",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.1.12",
+    "11.3.1.11"
+   ],
+   "question": "Prove that $\\dfrac{1}{\\sec x-\\tan x}+\\dfrac{1}{\\sec x+\\tan x}=2\\sec x$.",
+   "answer": "$$\\text{LHS}=\\frac{(\\sec x+\\tan x)+(\\sec x-\\tan x)}{(\\sec x-\\tan x)(\\sec x+\\tan x)}=\\frac{2\\sec x}{\\sec^2x-\\tan^2x}=\\frac{2\\sec x}{1}=2\\sec x=\\text{RHS},$$\nusing $\\sec^2x-\\tan^2x=1$."
+  },
+  {
+   "ref": "Q18(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.2.7",
+    "11.7.3.4"
+   ],
+   "question": "During the winter, Andrew attends weekly business meetings in Queenstown and always travels to these meetings by car. The probability of being dry, raining or snowing during his travel to these meetings is $\\dfrac12$, $\\dfrac13$ and $\\dfrac16$ respectively. The respective probabilities of Andrew arriving on time when it is dry, raining or snowing are $\\dfrac45$, $\\dfrac25$ and $\\dfrac1{10}$.\n\nDetermine the probability that Andrew will arrive late to his next winter business meeting.",
+   "answer": "The probabilities of being late are $\\frac15$ (dry), $\\frac35$ (rain) and $\\frac9{10}$ (snow).\n\n$P(\\text{late})=\\dfrac12\\cdot\\dfrac15+\\dfrac13\\cdot\\dfrac35+\\dfrac16\\cdot\\dfrac9{10}=\\dfrac1{10}+\\dfrac15+\\dfrac3{20}=\\dfrac9{20}$."
+  },
+  {
+   "ref": "Q18(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.3.4",
+    "11.7.3.7"
+   ],
+   "question": "During the winter, Andrew attends weekly business meetings in Queenstown and always travels to these meetings by car. The probability of being dry, raining or snowing during his travel to these meetings is $\\dfrac12$, $\\dfrac13$ and $\\dfrac16$ respectively. The respective probabilities of Andrew arriving on time when it is dry, raining or snowing are $\\dfrac45$, $\\dfrac25$ and $\\dfrac1{10}$.\n\nAndrew arrived late for his meeting last week. Find the probability that it was raining on that day.",
+   "answer": "$P(\\text{rain}\\mid\\text{late})=\\dfrac{P(\\text{rain and late})}{P(\\text{late})}=\\dfrac{\\frac13\\cdot\\frac35}{\\frac9{20}}=\\dfrac{1/5}{9/20}=\\dfrac49$."
+  },
+  {
+   "ref": "Q19",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.3.10",
+    "12.6.3.13"
+   ],
+   "question": "A random variable is normally distributed with a mean of $0$ and a standard deviation of $1$. The table below gives the probability that this random variable lies below $z$ for some positive values of $z$.\n\nThe weekly mileages covered by a sales rep, $M$ miles, are normally distributed with a mean of $365$ and variance of $600$. Find the probability that in a random week the rep will cover a mileage between $380$ and $410$.",
+   "answer": "The standard deviation is $\\sqrt{600}\\approx24.49$.\n\n$z_{410}=\\dfrac{410-365}{\\sqrt{600}}\\approx1.84$ and $z_{380}=\\dfrac{380-365}{\\sqrt{600}}\\approx0.61$.\n\n$P(380<M<410)=P(z<1.84)-P(z<0.61)=0.9671-0.7291=0.238$.",
+   "images": [
+    "assets/img/adv-2024-baulkham-hills/q19.png"
+   ]
+  },
+  {
+   "ref": "Q20",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.2"
+   ],
+   "question": "The figure below shows the graph of the curve with equation $y=A\\cos(x-B)$, $0^\\circ\\le x\\le360^\\circ$, where $A$ and $B$ are positive constants with $0^\\circ<B<90^\\circ$. The graph meets the $x$-axis at point $Q(130,0)$ and the point $P(220,-5)$ is the minimum point of the curve. State the value of $A$ and the value of $B$.",
+   "answer": "The minimum value of $A\\cos(x-B)$ is $-A=-5$, so $A=5$. The graph of $y=\\cos x$ has its minimum at $x=180^\\circ$; here the minimum is at $x=220^\\circ$, a shift of $40^\\circ$ to the right, so $B=40^\\circ$. (Check: $5\\cos(130^\\circ-40^\\circ)=5\\cos90^\\circ=0$.)",
+   "images": [
+    "assets/img/adv-2024-baulkham-hills/q20.png"
+   ]
+  },
+  {
+   "ref": "Q21(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.4.3",
+    "12.4.7.2"
+   ],
+   "question": "Find $\\displaystyle\\int\\left(\\sqrt{x}-4\\cos2x\\right)dx$.",
+   "answer": "$\\displaystyle\\int\\left(x^{1/2}-4\\cos2x\\right)dx=\\dfrac23x^{3/2}-2\\sin2x+C$."
+  },
+  {
+   "ref": "Q21(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.5.3"
+   ],
+   "question": "Find $\\displaystyle\\int3^{2x+1}\\,dx$.",
+   "answer": "$\\displaystyle\\int3^{2x+1}dx=\\dfrac{3^{2x+1}}{2\\ln3}+C$."
+  },
+  {
+   "ref": "Q21(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.4.3",
+    "12.4.6.1"
+   ],
+   "question": "Find $\\displaystyle\\int\\left(\\dfrac3x+\\dfrac4{x^2}-\\dfrac2{x^3}\\right)dx$.",
+   "answer": "$\\displaystyle\\int\\left(\\dfrac3x+4x^{-2}-2x^{-3}\\right)dx=3\\ln|x|-\\dfrac4x+\\dfrac1{x^2}+C$."
+  },
+  {
+   "ref": "Q22(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.4.5",
+    "11.1.4.1"
+   ],
+   "question": "Sketch the graphs of the functions $f(x)=x-2$ and $g(x)=(2x-1)(2-x)$, showing the intercepts.",
+   "answer": "$f(x)=x-2$ is a straight line with $x$-intercept $2$ and $y$-intercept $-2$.\n\n$g(x)=(2x-1)(2-x)$ is a concave-down parabola (the $x^2$ coefficient is $-2$) with $x$-intercepts $\\tfrac12$ and $2$, and $y$-intercept $g(0)=-2$.\n\nThe graphs are shown; they meet at $(0,-2)$ and $(2,0)$.",
+   "answer_images": [
+    "assets/img/adv-2024-baulkham-hills/a22.png"
+   ]
+  },
+  {
+   "ref": "Q22(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.4.10",
+    "11.1.4.9"
+   ],
+   "question": "Hence, or otherwise, solve the inequality $x-2>(2x-1)(2-x)$.",
+   "answer": "The graphs meet at $x=0$ and $x=2$. The line is above the parabola for $x<0$ or $x>2$.\n\n(Algebraically: $x-2+(2x-1)(x-2)>0\\Rightarrow(x-2)(2x)>0$, so $x<0$ or $x>2$.)",
+   "answer_images": [
+    "assets/img/adv-2024-baulkham-hills/a22.png"
+   ]
+  },
+  {
+   "ref": "Q23",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.1",
+    "12.5.2.2",
+    "12.5.2.4"
+   ],
+   "question": "Find the global maximum and minimum values of $y=x^3-3x^2+5$, where $-\\dfrac12\\le x\\le4$.",
+   "answer": "$\\dfrac{dy}{dx}=3x^2-6x=3x(x-2)=0$ gives $x=0$ or $x=2$.\n\nEvaluate $y$ at the stationary points and the endpoints:\n- $x=-\\tfrac12$: $y=-\\tfrac18-\\tfrac34+5=4.125$\n- $x=0$: $y=5$\n- $x=2$: $y=8-12+5=1$\n- $x=4$: $y=64-48+5=21$\n\nGlobal maximum value $=21$ (at $x=4$); global minimum value $=1$ (at $x=2$)."
+  },
+  {
+   "ref": "Q24(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.3.8",
+    "11.2.3.4"
+   ],
+   "question": "A water sprinkler covers a circular lawn area of radius $10$ metres. The sprinkler ($O$) is placed $5$ metres from a rectangular garden bed. Garden stakes are placed at $A$ and $B$, as shown in the diagram.\n\nShow that $\\angle AOB=\\dfrac{2\\pi}{3}$.",
+   "answer": "Let $M$ be the midpoint of $AB$, so $OM=5$ is perpendicular to $AB$ and $OA=10$. In right triangle $OMA$: $\\cos\\angle AOM=\\dfrac5{10}=\\dfrac12$, so $\\angle AOM=\\dfrac\\pi3$. Then $\\angle AOB=2\\times\\dfrac\\pi3=\\dfrac{2\\pi}3$.",
+   "images": [
+    "assets/img/adv-2024-baulkham-hills/q24.png"
+   ]
+  },
+  {
+   "ref": "Q24(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.3.6"
+   ],
+   "question": "A water sprinkler covers a circular lawn area of radius $10$ metres. The sprinkler ($O$) is placed $5$ metres from a rectangular garden bed. Garden stakes are placed at $A$ and $B$, as shown in the diagram.\n\nShow that the major arc length of the lawn area covered by the sprinkler is $\\dfrac{40\\pi}{3}$ m.",
+   "answer": "The major arc subtends the reflex angle $2\\pi-\\dfrac{2\\pi}3=\\dfrac{4\\pi}3$. Arc length $=r\\theta=10\\times\\dfrac{4\\pi}3=\\dfrac{40\\pi}3$ m.",
+   "images": [
+    "assets/img/adv-2024-baulkham-hills/q24.png"
+   ]
+  },
+  {
+   "ref": "Q24(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.3.7",
+    "11.2.3.8"
+   ],
+   "question": "A water sprinkler covers a circular lawn area of radius $10$ metres. The sprinkler ($O$) is placed $5$ metres from a rectangular garden bed. Garden stakes are placed at $A$ and $B$, as shown in the diagram.\n\nFind the exact area of the lawn that the sprinkler will cover.",
+   "answer": "Lawn area $=$ area of circle $-$ area of the minor segment cut off by $AB$.\n\nMinor segment $=\\tfrac12r^2(\\theta-\\sin\\theta)=\\tfrac12(100)\\left(\\dfrac{2\\pi}3-\\sin\\dfrac{2\\pi}3\\right)=\\dfrac{100\\pi}3-50\\cdot\\dfrac{\\sqrt3}2=\\dfrac{100\\pi}3-25\\sqrt3$.\n\nLawn area $=100\\pi-\\dfrac{100\\pi}3+25\\sqrt3=\\dfrac{200\\pi}3+25\\sqrt3\\ \\text{m}^2$.",
+   "images": [
+    "assets/img/adv-2024-baulkham-hills/q24.png"
+   ]
+  },
+  {
+   "ref": "Q25(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.3.9"
+   ],
+   "question": "Differentiate $y=\\dfrac{\\ln x}{x}$.",
+   "answer": "Quotient rule: $y'=\\dfrac{x\\cdot\\frac1x-\\ln x}{x^2}=\\dfrac{1-\\ln x}{x^2}$."
+  },
+  {
+   "ref": "Q25(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.8.1",
+    "12.4.6.1"
+   ],
+   "question": "Hence, evaluate $\\displaystyle\\int_e^{e^2}\\dfrac{2-\\ln x^2}{x^2}\\,dx$.",
+   "answer": "$2-\\ln x^2=2-2\\ln x=2(1-\\ln x)$, so the integrand is $2\\cdot\\dfrac{1-\\ln x}{x^2}$, which is $2\\dfrac d{dx}\\left(\\dfrac{\\ln x}x\\right)$ by part (a).\n\n$$\\int_e^{e^2}\\frac{2-\\ln x^2}{x^2}dx=2\\left[\\frac{\\ln x}x\\right]_e^{e^2}=2\\left(\\frac2{e^2}-\\frac1e\\right)=\\frac4{e^2}-\\frac2e.$$"
+  },
+  {
+   "ref": "Q26(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.9"
+   ],
+   "question": "A particle $P$ is moving on the $x$-axis and its velocity $v\\ \\text{m s}^{-1}$, $t$ seconds after a given instant, is given by $v=t^2(3-t)$, $t\\ge0$. When $t=2$, $P$ is observed to be $4$ m from the origin $O$, in the positive direction of the $x$-axis.\n\nFind the acceleration of $P$ when $t=2$.",
+   "answer": "$v=3t^2-t^3$, so $a=\\dfrac{dv}{dt}=6t-3t^2$. At $t=2$: $a=12-12=0\\ \\text{m s}^{-2}$."
+  },
+  {
+   "ref": "Q26(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.10",
+    "12.4.4.3"
+   ],
+   "question": "A particle $P$ is moving on the $x$-axis and its velocity $v\\ \\text{m s}^{-1}$, $t$ seconds after a given instant, is given by $v=t^2(3-t)$, $t\\ge0$. When $t=2$, $P$ is observed to be $4$ m from the origin $O$, in the positive direction of the $x$-axis.\n\nThe particle is initially at rest and is also at rest when $t=T$. Determine the distance of $P$ from $O$ when $t=T$.",
+   "answer": "At rest means $v=0$: $t^2(3-t)=0$, so $t=0$ or $t=3$. Hence $T=3$.\n\nDisplacement: $x=\\int(3t^2-t^3)\\,dt=t^3-\\dfrac{t^4}4+C$. When $t=2$, $x=4$: $4=8-4+C$, so $C=0$ and $x=t^3-\\dfrac{t^4}4$.\n\nAt $t=3$: $x=27-\\dfrac{81}4=6.75$. The particle is $6.75$ m from $O$."
+  },
+  {
+   "ref": "Q27(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.3"
+   ],
+   "question": "A car dealership has a car for sale for a cash price of \\$20 000. It can also be bought on terms over three years. The first six months are interest free. After the first six months, reducible interest is charged at the rate of $1\\%$ per month, calculated at the end of each month. Repayments are to be made in equal monthly instalments beginning at the end of the first month.\n\nA customer buys the car on these terms and agrees to monthly repayments of \\$$M$. Let \\$$A_n$ be the amount owing at the end of the $n$th month.\n\nFind an expression for $A_6$.",
+   "answer": "No interest is charged for the first $6$ months, so $A_1=20\\,000-M$, $A_2=20\\,000-2M$, $\\ldots$, $A_6=20\\,000-6M$."
+  },
+  {
+   "ref": "Q27(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.1.1"
+   ],
+   "question": "A car dealership has a car for sale for a cash price of \\$20 000. It can also be bought on terms over three years. The first six months are interest free. After the first six months, reducible interest is charged at the rate of $1\\%$ per month, calculated at the end of each month. Repayments are to be made in equal monthly instalments beginning at the end of the first month.\n\nA customer buys the car on these terms and agrees to monthly repayments of \\$$M$. Let \\$$A_n$ be the amount owing at the end of the $n$th month.\n\nShow that $A_8=(20\\,000-6M)(1.01)^2-M(1+1.01)$.",
+   "answer": "$A_7=1.01A_6-M=(20\\,000-6M)(1.01)-M$.\n\n$A_8=1.01A_7-M=(20\\,000-6M)(1.01)^2-M(1.01)-M=(20\\,000-6M)(1.01)^2-M(1+1.01)$."
+  },
+  {
+   "ref": "Q27(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.7.1.3",
+    "12.2.3.8"
+   ],
+   "question": "A car dealership has a car for sale for a cash price of \\$20 000. It can also be bought on terms over three years. The first six months are interest free. After the first six months, reducible interest is charged at the rate of $1\\%$ per month, calculated at the end of each month. Repayments are to be made in equal monthly instalments beginning at the end of the first month.\n\nA customer buys the car on these terms and agrees to monthly repayments of \\$$M$. Let \\$$A_n$ be the amount owing at the end of the $n$th month.\n\nFind the value of $M$.",
+   "answer": "Continuing the pattern, after $30$ more months (to the end of month $36$):\n$$A_{36}=(20\\,000-6M)(1.01)^{30}-M\\left(1+1.01+\\cdots+1.01^{29}\\right)=(20\\,000-6M)(1.01)^{30}-M\\cdot\\frac{1.01^{30}-1}{0.01}.$$\nThe loan is repaid when $A_{36}=0$:\n$$M=\\frac{20\\,000(1.01)^{30}}{6(1.01)^{30}+\\dfrac{1.01^{30}-1}{0.01}}\\approx\\$628.78.$$"
+  },
+  {
+   "ref": "Q28(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.1.4",
+    "12.5.1.8"
+   ],
+   "question": "Consider $f(x)=e^{2x+1}x^4$.\n\nFind the stationary point(s) and determine their nature.",
+   "answer": "$f'(x)=2e^{2x+1}x^4+4x^3e^{2x+1}=2x^3e^{2x+1}(x+2)$. Setting $f'(x)=0$ gives $x=0$ or $x=-2$.\n\nAt $x=-2$: $f''(-2)\\approx-0.79<0$, so it is a local maximum, at $(-2,\\,16e^{-3})\\approx(-2,\\,0.80)$.\n\nAt $x=0$: $f''(0)=0$ is inconclusive, so test $f'$: for $-2<x<0$, $f'(x)<0$ and for $x>0$, $f'(x)>0$. So $(0,0)$ is a local (and global) minimum."
+  },
+  {
+   "ref": "Q28(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.1.6",
+    "12.5.1.7"
+   ],
+   "question": "Consider $f(x)=e^{2x+1}x^4$.\n\nFind the point(s) of inflection.",
+   "answer": "$f''(x)=4e^{2x+1}x^4+16x^3e^{2x+1}+12x^2e^{2x+1}=4x^2e^{2x+1}(x^2+4x+3)=4x^2e^{2x+1}(x+1)(x+3)$.\n\n$f''(x)=0$ at $x=-3,\\,-1,\\,0$. Testing the sign of $f''$ either side:\n- $x=-3$: positive for $x<-3$, negative between $-3$ and $-1$, so the concavity changes.\n- $x=-1$: negative for $-3<x<-1$, positive for $-1<x<0$, so the concavity changes.\n- $x=0$: $f''\\ge0$ on both sides (because of the $x^2$ factor), so it is not a point of inflection.\n\nThe points of inflection are $(-3,\\,81e^{-5})\\approx(-3,\\,0.55)$ and $(-1,\\,e^{-1})\\approx(-1,\\,0.37)$."
+  },
+  {
+   "ref": "Q28(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.1.9"
+   ],
+   "question": "Consider $f(x)=e^{2x+1}x^4$.\n\nSketch the graph of $f(x)$ showing all features.",
+   "answer": "Features: $f(x)\\ge0$ for all $x$; the only intercept is $(0,0)$ (a minimum); local maximum $(-2,0.80)$; inflections at $(-3,0.55)$ and $(-1,0.37)$; $f(x)\\to0$ as $x\\to-\\infty$ (the $x$-axis is a horizontal asymptote); and $f(x)$ increases rapidly for $x>0$. The sketch is shown.",
+   "answer_images": [
+    "assets/img/adv-2024-baulkham-hills/a28.png"
+   ]
+  },
+  {
+   "ref": "Q29",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.5",
+    "12.4.8.13"
+   ],
+   "question": "The diagram shows the curve with equation $y=(x-4)^2$, intersected by the straight line with equation $y=4$ at the points $A$ and $B$. The curve meets the $y$-axis at the point $C$.\n\nCalculate the exact area of the shaded region, bounded by the curve and the straight-line segments $AB$ and $BC$.",
+   "answer": "$(x-4)^2=4$ gives $x=2$ or $x=6$, so $A(2,4)$, $B(6,4)$. When $x=0$, $y=16$, so $C(0,16)$.\n\nThe region lies under the line $CB$ and above the curve from $C$ to $A$ and the line $AB$.\n\nArea under line $CB$ (a trapezium from $x=0$ to $6$): $\\dfrac{16+4}2\\times6=60$.\n\nSubtract the rectangle under $AB$: $4\\times4=16$.\n\nSubtract the area under the curve from $x=0$ to $x=2$: $\\displaystyle\\int_0^2(x-4)^2dx=\\left[\\dfrac{(x-4)^3}3\\right]_0^2=\\dfrac{-8}3+\\dfrac{64}3=\\dfrac{56}3$.\n\nShaded area $=60-16-\\dfrac{56}3=\\dfrac{76}3$ square units.",
+   "images": [
+    "assets/img/adv-2024-baulkham-hills/q29.png"
+   ]
+  },
+  {
+   "ref": "Q30(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.3"
+   ],
+   "question": "The figure below shows the design of a coffee jar with a lid sitting directly on top. The jar is in the shape of a right circular cylinder of radius $x$ cm and height $h$ cm. It is fitted with a lid of height $2$ cm, which fits tightly on the top of the jar, so it may be assumed that it has the same radius as the jar. The jar and its lid are made of thin sheet metal and there is no wastage. The total metal used to make the jar and its lid is $190\\pi\\ \\text{cm}^2$.\n\nShow that the volume of the jar, $V\\ \\text{cm}^3$, is given by $V=\\pi(95x-2x^2-x^3)$.",
+   "answer": "The surface area is the curved surface of the jar plus its base, plus the curved surface of the lid plus its top:\n$$2\\pi xh+\\pi x^2+2\\pi x(2)+\\pi x^2=190\\pi.$$\nDividing by $\\pi$: $2xh+4x+2x^2=190$, so $xh=95-2x-x^2$.\n\n$V=\\pi x^2h=\\pi x(xh)=\\pi x(95-2x-x^2)=\\pi(95x-2x^2-x^3)$.",
+   "images": [
+    "assets/img/adv-2024-baulkham-hills/q30.png"
+   ]
+  },
+  {
+   "ref": "Q30(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.4",
+    "12.5.2.5"
+   ],
+   "question": "The figure below shows the design of a coffee jar with a lid sitting directly on top. The jar is in the shape of a right circular cylinder of radius $x$ cm and height $h$ cm. It is fitted with a lid of height $2$ cm, which fits tightly on the top of the jar, so it may be assumed that it has the same radius as the jar. The jar and its lid are made of thin sheet metal and there is no wastage. The total metal used to make the jar and its lid is $190\\pi\\ \\text{cm}^2$.\n\nFind the maximum volume of the jar, leaving your answer in exact form.",
+   "answer": "$\\dfrac{dV}{dx}=\\pi(95-4x-3x^2)=0\\Rightarrow3x^2+4x-95=0\\Rightarrow(3x+19)(x-5)=0$, so $x=5$ (since $x>0$).\n\n$\\dfrac{d^2V}{dx^2}=\\pi(-4-6x)=-34\\pi<0$ at $x=5$, so this is a maximum.\n\n$V=\\pi(95\\cdot5-2\\cdot25-125)=300\\pi\\ \\text{cm}^3$.",
+   "images": [
+    "assets/img/adv-2024-baulkham-hills/q30.png"
+   ]
+  },
+  {
+   "ref": "Q31",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.1.9.8",
+    "11.1.9.7"
+   ],
+   "question": "Given $f(x)=\\dfrac{x+1}{2x-1}$ and $f(g(x))=\\dfrac{3x+2}{3x-5}$, find $g(x)$.",
+   "answer": "$f(g(x))=\\dfrac{g(x)+1}{2g(x)-1}=\\dfrac{3x+2}{3x-5}$.\n\nCross-multiplying: $(g+1)(3x-5)=(3x+2)(2g-1)$, so $3xg-5g+3x-5=6xg-3x+4g-2$.\n\nCollecting the $g$ terms: $9g+3xg=6x-3$, so $g(3x+9)=6x-3$ and\n$$g(x)=\\frac{6x-3}{3x+9}=\\frac{2x-1}{x+3}.$$"
+  },
+  {
+   "ref": "Q32",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.4.5"
+   ],
+   "question": "Find $\\displaystyle\\int\\dfrac{1}{\\sqrt{x^{3/2}+5x}}\\,dx$.",
+   "answer": "$x^{3/2}+5x=x\\left(x^{1/2}+5\\right)$, so the integrand is $x^{-1/2}\\left(x^{1/2}+5\\right)^{-1/2}$.\n\nWith $u=x^{1/2}+5$, $\\dfrac{du}{dx}=\\tfrac12x^{-1/2}$, so the integral is $\\displaystyle\\int2u^{-1/2}\\,du=4u^{1/2}+C$:\n$$\\int\\frac{dx}{\\sqrt{x^{3/2}+5x}}=4\\sqrt{\\sqrt{x}+5}+C.$$"
+  }
+ ]
+}
