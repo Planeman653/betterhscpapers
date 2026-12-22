@@ -12,6 +12,17 @@ This is the procedure for **Better HSC Papers** (https://planeman653.github.io/b
 Maths uses the NESA 11–12 (2024) syllabuses; Physics, Chemistry and Biology use the NESA Stage 6 (2017) syllabuses (Year 12 modules 5–8 only).
 Advanced-content parts found in Ext 1 papers still go on the Advanced page (`"course": "advanced"`).
 
+## 1b. Papers without solutions, and older-syllabus papers
+
+`thsc.py pick` returns each candidate with a `tier`, lowest first:
+1. Current syllabus, with solutions.
+2. Biology only: current syllabus, **no solutions**. Write every sample answer yourself and verify each against the syllabus
+   and the marks allocated; work out MC answers and give the reason.
+3. **Older syllabus**, with solutions. For each question, choose the current-syllabus dot points it connects to (this
+   overrides the "follow the 2017 syllabus" assumption in §3). Keep it only if it genuinely tests that dot point. If there
+   is no connection, drop it with reason "No link to a current dot point". Check old solutions against current conventions
+   and terminology. If no question in a paper connects, mark the paper skipped.
+
 ## 0. Setup
 
 ```bash

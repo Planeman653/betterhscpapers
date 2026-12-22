@@ -25,16 +25,16 @@
   </section>
   <div class="group-h">Mathematics · NESA 11–12 (2024) syllabuses</div>
   <section class="cards">
-    <a class="card" href="standard2.html"><h2>Mathematics Standard 2</h2><div class="big" data-n="standard2">–</div><div class="muted" data-p="standard2">questions</div></a>
-    <a class="card" href="advanced.html"><h2>Mathematics Advanced</h2><div class="big" data-n="advanced">–</div><div class="muted" data-p="advanced">questions</div></a>
-    <a class="card" href="extension1.html"><h2>Mathematics Extension 1</h2><div class="big" data-n="extension1">–</div><div class="muted" data-p="extension1">questions</div></a>
-    <a class="card" href="extension2.html"><h2>Mathematics Extension 2</h2><div class="big" data-n="extension2">–</div><div class="muted" data-p="extension2">questions</div></a>
+    <a class="card" href="standard2.html"><h2>Mathematics Standard 2</h2><div class="big" data-n="standard2">–</div><div class="muted" data-p="standard2">questions</div><div class="muted" data-l="standard2"></div></a>
+    <a class="card" href="advanced.html"><h2>Mathematics Advanced</h2><div class="big" data-n="advanced">–</div><div class="muted" data-p="advanced">questions</div><div class="muted" data-l="advanced"></div></a>
+    <a class="card" href="extension1.html"><h2>Mathematics Extension 1</h2><div class="big" data-n="extension1">–</div><div class="muted" data-p="extension1">questions</div><div class="muted" data-l="extension1"></div></a>
+    <a class="card" href="extension2.html"><h2>Mathematics Extension 2</h2><div class="big" data-n="extension2">–</div><div class="muted" data-p="extension2">questions</div><div class="muted" data-l="extension2"></div></a>
   </section>
   <div class="group-h">Science · NESA Stage 6 (2017) syllabuses, Year 12 modules</div>
   <section class="cards">
-    <a class="card" href="physics.html"><h2>Physics</h2><div class="big" data-n="physics">–</div><div class="muted" data-p="physics">questions</div></a>
-    <a class="card" href="chemistry.html"><h2>Chemistry</h2><div class="big" data-n="chemistry">–</div><div class="muted" data-p="chemistry">questions</div></a>
-    <a class="card" href="biology.html"><h2>Biology</h2><div class="big" data-n="biology">–</div><div class="muted" data-p="biology">questions</div></a>
+    <a class="card" href="physics.html"><h2>Physics</h2><div class="big" data-n="physics">–</div><div class="muted" data-p="physics">questions</div><div class="muted" data-l="physics"></div></a>
+    <a class="card" href="chemistry.html"><h2>Chemistry</h2><div class="big" data-n="chemistry">–</div><div class="muted" data-p="chemistry">questions</div><div class="muted" data-l="chemistry"></div></a>
+    <a class="card" href="biology.html"><h2>Biology</h2><div class="big" data-n="biology">–</div><div class="muted" data-p="biology">questions</div><div class="muted" data-l="biology"></div></a>
   </section>
   <section class="recent">
     <h3>Indexed papers</h3>
@@ -55,6 +55,12 @@ fetch("data/build/stats.json", {cache: "no-cache"}).then(r => r.json()).then(s =
   document.getElementById("recent").innerHTML = rows.map(p =>
     `<tr><td>${p.label}</td><td>${short[p.course]}</td><td>${p.count}</td><td>${p.indexed || ""}</td></tr>`).join("") || `<tr><td colspan="4">None yet</td></tr>`;
 }).catch(() => { document.getElementById("recent").innerHTML = `<tr><td colspan="4">No papers indexed yet.</td></tr>`; });
+fetch("data/remaining.json", {cache: "no-cache"}).then(r => r.json()).then(left => {
+  for (const [c, n] of Object.entries(left)) {
+    const el = document.querySelector(`[data-l="${c}"]`);
+    if (el) el.textContent = `${n} paper${n === 1 ? "" : "s"} left to index`;
+  }
+}).catch(() => {});
 </script>
 </body>
 </html>

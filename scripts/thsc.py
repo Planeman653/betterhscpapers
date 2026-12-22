@@ -4,12 +4,12 @@
   python3 scripts/thsc.py list [--course extension2]          # all candidate papers (JSON lines)
   python3 scripts/thsc.py pick                                 # today's papers: 1 per subject in DAILY (newest first)
   python3 scripts/thsc.py pick 1 --course physics              # a replacement paper for one subject
+  python3 scripts/thsc.py remaining                            # refresh data/remaining.json
   python3 scripts/thsc.py download <course> "<title>" <out.pdf>
   python3 scripts/thsc.py mark <course> "<title>" indexed|skipped "<paper-id or reason>"
 
-Candidates = trial papers listed on the THSC Online year-12 trial pages for each subject (see PAGES)
-whose title ends in "w. sol" (has solutions) and whose year >= MIN_YEAR (papers before 2019/2020 follow
-an older syllabus).  The ledger (data/ledger.json) records every paper already indexed or skipped.
+Candidates = trial papers listed on the THSC Online year-12 trial pages for each subject (see PAGES);
+see candidates() for the order: current-syllabus papers first, then older-syllabus ones (INDEXING.md §1b).  The ledger (data/ledger.json) records every paper already indexed or skipped.
 """
 import gzip, html, json, os, re, sys, urllib.parse, urllib.request
 
@@ -59,21 +59,56 @@ def listing(course):
     return out
 
 
+NO_SOL = {"biology"}   # courses that also take papers without solutions (we write the sample answers)
+REMAINING = os.path.join(ROOT, "data/remaining.json")
+
+
+def school_year(course, title):
+    m = re.match(r"(.+?) (\d{4})\b", title)
+    return (course, m.group(1), int(m.group(2))) if m else (course, title, 0)
+
+
 def candidates(course=None):
-    done = {p["key"] for p in ledger()["papers"]}
+    """Un-indexed papers. tier 1: current syllabus with solutions; tier 2: current syllabus without
+    solutions (NO_SOL courses only); tier 3: older syllabus with solutions."""
+    papers = ledger()["papers"]
+    done = {p["key"] for p in papers}
     res = []
     for c in ([course] if course else COURSES):
+        seen = {school_year(c, p["title"]) for p in papers if p["course"] == c}
+        found = []
         for p in listing(c):
-            if p["solutions"] and p["year"] >= MIN_YEAR[c] and key(c, p["title"]) not in done:
+            if p["year"] >= MIN_YEAR[c]:
+                tier = 1 if p["solutions"] else 2 if c in NO_SOL else None
+            else:
+                tier = 3 if p["solutions"] else None
+            if tier and key(c, p["title"]) not in done:
+                found.append(dict(p, tier=tier))
+        for p in sorted(found, key=lambda p: p["tier"]):
+            sy = school_year(c, p["title"])
+            if p["tier"] == 1 or sy not in seen:
+                seen.add(sy)
                 res.append(p)
     return res
+
+
+def remaining(courses=None):
+    """Write data/remaining.json (papers left to index per course, shown on the homepage)."""
+    try:
+        data = json.load(open(REMAINING))
+    except FileNotFoundError:
+        data = {}
+    for c in courses or COURSES:
+        data[c] = len(candidates(c))
+    json.dump(data, open(REMAINING, "w"), indent=1)
+    print(json.dumps(data))
 
 
 def pick(n=1, courses=None):
     """n papers for each course in `courses` (default DAILY), newest year first."""
     chosen = []
     for c in courses or DAILY:
-        chosen += sorted(candidates(c), key=lambda p: (-p["year"], p["school"]))[:n]
+        chosen += sorted(candidates(c), key=lambda p: (p["tier"], -p["year"], p["school"]))[:n]
     return chosen
 
 
@@ -103,6 +138,11 @@ def mark(course, title, status, note):
     L["papers"].sort(key=lambda p: p["key"])
     json.dump(L, open(LEDGER, "w"), indent=1, ensure_ascii=False)
     print("ledger:", status, course, title)
+    if course in COURSES:
+        try:
+            remaining([course])
+        except Exception as e:
+            print("warning: remaining.json not updated:", e, file=sys.stderr)
 
 
 if __name__ == "__main__":
@@ -120,6 +160,8 @@ if __name__ == "__main__":
             n = 1
         for p in pick(n, [a[a.index("--course") + 1]] if "--course" in a else None):
             print(json.dumps(p))
+    elif a[0] == "remaining":
+        remaining()
     elif a[0] == "download":
         download(a[1], a[2], a[3])
     elif a[0] == "mark":
