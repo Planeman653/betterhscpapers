@@ -1,0 +1,779 @@
+{
+ "id": "adv-2024-barker",
+ "course": "advanced",
+ "school": "Barker",
+ "year": 2024,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "Barker 2024 w. sol"
+ },
+ "indexed": "2026-12-23",
+ "answers": "worked",
+ "dropped": [],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.9.3",
+    "11.1.8.4"
+   ],
+   "question": "What is the domain of $y=\\sqrt{16-x^2}$?",
+   "answer": "We need $16-x^2\\ge0$, so $x^2\\le16$ and $-4\\le x\\le4$, i.e. $[-4,4]$ (the upper semicircle of radius $4$).",
+   "options": [
+    "$(0,4)$",
+    "$(-4,4)$",
+    "$[-4,4]$",
+    "$[0,4]$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.6.1.6",
+    "11.6.1.1"
+   ],
+   "question": "The graph of the function $y=f(x)$ is known to have a minimum turning point at $P(-4,-8)$. What will be the coordinates of the maximum turning point on the graph of $y=-f(2x)$?",
+   "answer": "$f(2x)$ halves the $x$-coordinate: $(-2,-8)$ (horizontal dilation by factor $\\tfrac12$). Then $-f(2x)$ reflects in the $x$-axis: $(-2,8)$, which is a maximum.",
+   "options": [
+    "$(-2,8)$",
+    "$(-8,8)$",
+    "$(-4,8)$",
+    "$(2,-8)$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.10",
+    "12.4.8.9"
+   ],
+   "question": "Which of the following statements is NOT true?",
+   "answer": "A: $x^3$ is odd, so the integral over $[-3,3]$ is $0$ (true). B: $x^2$ is even (true). C: $x$ is odd, so $\\int_{-3}^0x\\,dx=-\\int_0^3x\\,dx$ (true). D: $\\int_0^3x^2dx=9$ but $2\\int_0^{1.5}x^2dx=2\\times1.125=2.25$, so D is false.",
+   "options": [
+    "$\\displaystyle\\int_{-3}^{3}x^3\\,dx=0$",
+    "$\\displaystyle\\int_{-3}^{3}x^2\\,dx=2\\int_{0}^{3}x^2\\,dx$",
+    "$\\displaystyle\\int_{0}^{3}x\\,dx=-\\int_{-3}^{0}x\\,dx$",
+    "$\\displaystyle\\int_{0}^{3}x^2\\,dx=2\\int_{0}^{1.5}x^2\\,dx$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.2.10",
+    "11.2.2.8"
+   ],
+   "question": "In $\\triangle ABC$, $AC=8$, $BC=20$ and $\\angle BAC=130^\\circ$ as shown.\n\nWhich of the following statements is correct?",
+   "answer": "Sine rule: $\\dfrac{\\sin B}{AC}=\\dfrac{\\sin A}{BC}$, so $\\dfrac{\\sin B}{8}=\\dfrac{\\sin130^\\circ}{20}$ and $\\sin B=\\dfrac{8}{20}\\sin130^\\circ=0.4\\sin130^\\circ$.",
+   "options": [
+    "$\\sin B=0.4\\sin130^\\circ$",
+    "$\\sin B=2.5\\sin130^\\circ$",
+    "$\\sin C=0.4\\sin130^\\circ$",
+    "$\\sin C=2.5\\sin130^\\circ$"
+   ],
+   "correct": "A",
+   "images": [
+    "assets/img/adv-2024-barker/q4.png"
+   ]
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.2.1",
+    "11.1.2.7"
+   ],
+   "question": "Consider the graph shown below. What type of relation is this?",
+   "answer": "The graph fails the vertical line test (some $x$-values have several $y$-values, so it is \"one-to-many\" in that direction) and also fails the horizontal line test (some $y$-values have several $x$-values, \"many-to-one\"). So it is many-to-many.",
+   "options": [
+    "One-to-many",
+    "Many-to-one",
+    "One-to-one",
+    "Many-to-many"
+   ],
+   "correct": "D",
+   "images": [
+    "assets/img/adv-2024-barker/q5.png"
+   ]
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.2.4",
+    "12.7.2.2"
+   ],
+   "question": "A table of future value interest factors for an annuity of \\$1 is shown.\n\n| Period | 1% | 4% | 8% | 12% | 16% | 20% |\n|---|---|---|---|---|---|---|\n| 1 | 1.0000 | 1.0000 | 1.0000 | 1.0000 | 1.0000 | 1.0000 |\n| 2 | 2.0100 | 2.0400 | 2.0800 | 2.1200 | 2.1600 | 2.2000 |\n| 3 | 3.0301 | 3.1216 | 3.2464 | 3.3744 | 3.5056 | 3.6400 |\n| 4 | 4.0604 | 4.2465 | 4.5061 | 4.7793 | 5.0665 | 5.3680 |\n| 5 | 5.1010 | 5.4163 | 5.8666 | 6.3528 | 6.8771 | 7.4416 |\n| 6 | 6.1520 | 6.6330 | 7.3359 | 8.1152 | 8.9775 | 9.9299 |\n\nSophie wants to save \\$10 000 over the next 2 years by investing equal payments every 6 months into an account that earns interest of 8% p.a. compounded half-yearly.\n\nWhat should be the value of each payment?",
+   "answer": "There are $2\\times2=4$ payments, at $8\\%\\div2=4\\%$ per period. The table factor (4%, 4 periods) is $4.2465$, so each payment is $\\dfrac{10\\,000}{4.2465}\\approx\\$2354.88$.",
+   "options": [
+    "\\$4807.69",
+    "\\$2354.88",
+    "\\$4901.96",
+    "\\$2219.21"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.6.1",
+    "12.4.4.4"
+   ],
+   "question": "Which of the following is equivalent to $\\displaystyle\\int\\frac{t^2-2t}{t^3}\\,dt$?",
+   "answer": "$\\dfrac{t^2-2t}{t^3}=\\dfrac1t-\\dfrac2{t^2}$, so $\\displaystyle\\int\\left(\\frac1t-2t^{-2}\\right)dt=\\ln|t|+\\frac2t+C$.",
+   "options": [
+    "$-\\dfrac1{t^2}+\\dfrac4{t^3}+C$",
+    "$\\ln|t|+\\dfrac4t+C$",
+    "$\\ln|t|+\\dfrac2t+C$",
+    "$\\ln|t|+\\dfrac2{t^2}+C$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.2",
+    "12.1.1.3"
+   ],
+   "question": "The graph of $y=k\\cos(nx)$ is shown. What are the values of $k$ and $n$?",
+   "answer": "The graph has maximum $3$ at $x=0$, so the amplitude is $3$ and $k=3$ (positive). Successive maxima are $3\\pi$ apart, so the period is $3\\pi=\\dfrac{2\\pi}{n}$, giving $n=\\dfrac23$.",
+   "options": [
+    "$k=3,\\ n=\\dfrac32$",
+    "$k=-3,\\ n=\\dfrac32$",
+    "$k=3,\\ n=\\dfrac23$",
+    "$k=-3,\\ n=\\dfrac23$"
+   ],
+   "correct": "C",
+   "images": [
+    "assets/img/adv-2024-barker/q8.png"
+   ]
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.9.7",
+    "11.1.9.3"
+   ],
+   "question": "Let $f(x)=\\dfrac{1}{\\sqrt x}$ and $g(x)=1-x$. What is the range of $g(f(x))$?",
+   "answer": "$g(f(x))=1-\\dfrac1{\\sqrt x}$ with $x>0$. Since $\\dfrac1{\\sqrt x}>0$ takes all positive values, $y=1-\\dfrac1{\\sqrt x}$ takes all values less than $1$: $y<1$.",
+   "options": [
+    "$y>0$",
+    "$y\\neq0$",
+    "$y>1$",
+    "$y<1$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.4.3.5",
+    "11.4.3.6"
+   ],
+   "question": "The graph of $y=\\sqrt x$ has a tangent line drawn at point $P$ shown. The equation of the tangent line at this point is $y=ax+3$.\n\nWhat is the value of $a$?",
+   "answer": "Let $P$ have $x$-coordinate $c$. The gradient there is $a=\\dfrac1{2\\sqrt c}$, and $P$ lies on both graphs: $\\sqrt c=ac+3=\\dfrac{\\sqrt c}2+3$. So $\\sqrt c=6$, $c=36$ and $a=\\dfrac1{12}$.",
+   "options": [
+    "$a=\\dfrac12$",
+    "$a=\\dfrac16$",
+    "$a=\\dfrac18$",
+    "$a=\\dfrac1{12}$"
+   ],
+   "correct": "D",
+   "images": [
+    "assets/img/adv-2024-barker/q10.png"
+   ]
+  },
+  {
+   "ref": "Q11",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.5.2.7",
+    "11.5.2.9"
+   ],
+   "question": "If $\\log p=a$ and $\\log q=b$, express $\\log(pq^2)$ in terms of $a$ and $b$.",
+   "answer": "$\\log(pq^2)=\\log p+\\log q^2=\\log p+2\\log q=a+2b$."
+  },
+  {
+   "ref": "Q12",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.3.1.10"
+   ],
+   "question": "Solve the equation $2\\cos\\theta=1$ for $0\\le\\theta\\le2\\pi$.",
+   "answer": "$\\cos\\theta=\\tfrac12$, related acute angle $\\tfrac\\pi3$, cosine positive in quadrants 1 and 4: $\\theta=\\dfrac\\pi3,\\ \\dfrac{5\\pi}3$."
+  },
+  {
+   "ref": "Q13(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.4.3.3",
+    "11.4.3.4"
+   ],
+   "question": "Differentiate with respect to $x$: $f(x)=x^4-\\dfrac3x$.",
+   "answer": "$f(x)=x^4-3x^{-1}$, so $f'(x)=4x^3+3x^{-2}=4x^3+\\dfrac3{x^2}$."
+  },
+  {
+   "ref": "Q13(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.2.3"
+   ],
+   "question": "Differentiate with respect to $x$: $y=\\ln(7-3x)$.",
+   "answer": "$\\dfrac{dy}{dx}=\\dfrac{-3}{7-3x}$."
+  },
+  {
+   "ref": "Q14(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.3.2"
+   ],
+   "question": "A weightlifter training for an event performs a series of consecutive lifts. In each go, she lifts $90\\%$ of the previous weight. In her first go, she lifts $200$ kg.\n\nWhat weight will she lift on her fifth go?",
+   "answer": "Geometric sequence with $a=200$, $r=0.9$: $T_5=200(0.9)^4=131.22$ kg."
+  },
+  {
+   "ref": "Q14(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.3.7",
+    "12.2.3.6"
+   ],
+   "question": "A weightlifter training for an event performs a series of consecutive lifts. In each go, she lifts $90\\%$ of the previous weight. In her first go, she lifts $200$ kg.\n\nTheoretically, what would be the total weight lifted by the time she is totally exhausted?",
+   "answer": "Since $|r|=0.9<1$ the limiting sum exists: $S_\\infty=\\dfrac{a}{1-r}=\\dfrac{200}{1-0.9}=2000$ kg."
+  },
+  {
+   "ref": "Q15",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.6.3",
+    "12.4.8.1"
+   ],
+   "question": "Find the exact value of $\\displaystyle\\int_2^3\\frac{x}{1-x^2}\\,dx$.",
+   "answer": "$$\\int_2^3\\frac{x}{1-x^2}dx=-\\frac12\\int_2^3\\frac{-2x}{1-x^2}dx=-\\frac12\\Big[\\ln|1-x^2|\\Big]_2^3=-\\frac12(\\ln8-\\ln3)=-\\frac12\\ln\\frac83$$"
+  },
+  {
+   "ref": "Q16",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.2",
+    "12.3.1.1"
+   ],
+   "question": "Determine the equation of the tangent to $y=e^{2x}$ at $x=\\ln2$.",
+   "answer": "$\\dfrac{dy}{dx}=2e^{2x}$. At $x=\\ln2$: $e^{2\\ln2}=e^{\\ln4}=4$, so $y=4$ and the gradient is $2\\times4=8$.\n\nTangent: $y-4=8(x-\\ln2)$, i.e. $y=8x+4-8\\ln2$."
+  },
+  {
+   "ref": "Q17",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.5.3",
+    "12.4.7.2"
+   ],
+   "question": "Find the primitive function of $7^x+\\sec^2(3x)$.",
+   "answer": "$$\\int\\left(7^x+\\sec^2 3x\\right)dx=\\frac{7^x}{\\ln7}+\\frac13\\tan3x+C$$"
+  },
+  {
+   "ref": "Q18(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.6.1.6"
+   ],
+   "question": "Alf plays archery competitively as part of a team. The number of attempts ($X$) that he needs to hit the target is given by the probability distribution table.\n\n| $x$ | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|\n| $P(X=x)$ | 0.12 | 0.35 | 0.32 | 0.17 | 0.04 |\n\nFind the expected number of attempts Alf needs to hit the target.",
+   "answer": "$E(X)=1(0.12)+2(0.35)+3(0.32)+4(0.17)+5(0.04)=2.66$."
+  },
+  {
+   "ref": "Q18(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.1.6",
+    "12.6.1.9"
+   ],
+   "question": "Alf plays archery competitively as part of a team. The number of attempts ($X$) that he needs to hit the target is given by the probability distribution table.\n\n| $x$ | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|\n| $P(X=x)$ | 0.12 | 0.35 | 0.32 | 0.17 | 0.04 |\n\nThe team's coach would like to select someone from the team to be the captain. Another archer in the team, Lena, has the same expected number of attempts as Alf, and a standard deviation of $1.2$.\n\nIf the coach bases their decision on performance, are they more likely to choose Alf or Lena? Justify your answer with appropriate statistical reasoning.",
+   "answer": "$E(X)=2.66$ for Alf. $E(X^2)=1(0.12)+4(0.35)+9(0.32)+16(0.17)+25(0.04)=8.12$, so\n$$\\text{Var}(X)=8.12-2.66^2=1.0444,\\qquad \\sigma\\approx1.02.$$\nBoth archers have the same mean ($2.66$ attempts), but Alf's standard deviation ($1.02$) is smaller than Lena's ($1.2$), so Alf is more consistent. The coach is more likely to choose Alf."
+  },
+  {
+   "ref": "Q19(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.1.12",
+    "11.3.1.11"
+   ],
+   "question": "Show that $\\dfrac{1}{\\sec\\theta-\\tan\\theta}-\\dfrac{1}{\\sec\\theta+\\tan\\theta}=2\\tan\\theta$.",
+   "answer": "$$\\text{LHS}=\\frac{(\\sec\\theta+\\tan\\theta)-(\\sec\\theta-\\tan\\theta)}{(\\sec\\theta-\\tan\\theta)(\\sec\\theta+\\tan\\theta)}=\\frac{2\\tan\\theta}{\\sec^2\\theta-\\tan^2\\theta}=\\frac{2\\tan\\theta}{1}=2\\tan\\theta=\\text{RHS}$$\nusing $1+\\tan^2\\theta=\\sec^2\\theta$."
+  },
+  {
+   "ref": "Q19(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.6.3",
+    "12.4.7.3"
+   ],
+   "question": "Given that $\\dfrac{1}{\\sec\\theta-\\tan\\theta}-\\dfrac{1}{\\sec\\theta+\\tan\\theta}=2\\tan\\theta$, find $$\\int\\left(\\frac{1}{\\sec\\theta-\\tan\\theta}-\\frac{1}{\\sec\\theta+\\tan\\theta}\\right)d\\theta.$$",
+   "answer": "$$\\int2\\tan\\theta\\,d\\theta=2\\int\\frac{\\sin\\theta}{\\cos\\theta}d\\theta=-2\\int\\frac{-\\sin\\theta}{\\cos\\theta}d\\theta=-2\\ln|\\cos\\theta|+C$$"
+  },
+  {
+   "ref": "Q20(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.5"
+   ],
+   "question": "A block of ice is removed from the refrigerator. The amount $M$ grams of ice remaining after $t$ minutes is given by $M=M_0e^{-kt}$, where $M_0$ is the initial amount of ice.\n\nShow that $M=M_0e^{-kt}$ is a solution to the equation $\\dfrac{dM}{dt}=-kM$.",
+   "answer": "$\\dfrac{dM}{dt}=-kM_0e^{-kt}=-k\\left(M_0e^{-kt}\\right)=-kM$, so $M=M_0e^{-kt}$ is a solution."
+  },
+  {
+   "ref": "Q20(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "A block of ice is removed from the refrigerator. The amount $M$ grams of ice remaining after $t$ minutes is given by $M=M_0e^{-kt}$, where $M_0$ is the initial amount of ice.\n\nAfter $35$ minutes, only half of the ice remains. Find the value of $k$ to $3$ significant figures.",
+   "answer": "$\\tfrac12M_0=M_0e^{-35k}\\Rightarrow e^{-35k}=\\tfrac12\\Rightarrow -35k=\\ln\\tfrac12\\Rightarrow k=\\dfrac{\\ln2}{35}\\approx0.0198$."
+  },
+  {
+   "ref": "Q20(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "A block of ice is removed from the refrigerator. The amount $M$ grams of ice remaining after $t$ minutes is given by $M=M_0e^{-kt}$, where $M_0$ is the initial amount of ice.\n\nAfter $35$ minutes only half of the ice remains, so $k=\\dfrac{\\ln2}{35}\\approx0.0198$.\n\nAfter how many hours and minutes will $5\\%$ of the original amount of ice remain?",
+   "answer": "$0.05M_0=M_0e^{-kt}\\Rightarrow t=\\dfrac{\\ln20}{k}=\\dfrac{\\ln20\\times35}{\\ln2}\\approx151.3$ minutes.\n\nThat is $2$ hours $31$ minutes (to the nearest minute)."
+  },
+  {
+   "ref": "Q21(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.1.3"
+   ],
+   "question": "Consider the graph of the function $y=3x^2-x^3+9x-3$.\n\nFind $\\dfrac{dy}{dx}$ and $\\dfrac{d^2y}{dx^2}$.",
+   "answer": "$\\dfrac{dy}{dx}=6x-3x^2+9$, $\\quad\\dfrac{d^2y}{dx^2}=6-6x$."
+  },
+  {
+   "ref": "Q21(ii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.4",
+    "12.5.1.8"
+   ],
+   "question": "Consider the graph of the function $y=3x^2-x^3+9x-3$.\n\nFind the coordinates of the stationary points and determine their nature.",
+   "answer": "Stationary points: $-3x^2+6x+9=0\\Rightarrow x^2-2x-3=0\\Rightarrow(x-3)(x+1)=0$, so $x=-1$ or $x=3$.\n\n$x=-1$: $y=3+1-9-3=-8$; $y''=12>0$ (concave up), so $(-1,-8)$ is a local minimum.\n\n$x=3$: $y=27-27+27-3=24$; $y''=-12<0$ (concave down), so $(3,24)$ is a local maximum."
+  },
+  {
+   "ref": "Q21(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.6",
+    "12.5.1.7"
+   ],
+   "question": "Consider the graph of the function $y=3x^2-x^3+9x-3$.\n\nFind the coordinates of the point of inflexion.",
+   "answer": "$y''=6-6x=0\\Rightarrow x=1$. The sign of $y''$ changes ($y''(0)=6>0$, $y''(2)=-6<0$), so there is a point of inflexion at $x=1$, $y=3-1+9-3=8$: $(1,8)$."
+  },
+  {
+   "ref": "Q21(iv)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.9"
+   ],
+   "question": "Consider the graph of the function $y=3x^2-x^3+9x-3$.\n\nThe stationary points are the local minimum $(-1,-8)$ and the local maximum $(3,24)$, and the point of inflexion is $(1,8)$.\n\nSketch the graph of the function in the domain $-2\\le x\\le5$, clearly identifying the stationary points, point of inflexion and $y$-intercept.",
+   "answer": "The $y$-intercept is $(0,-3)$. The end points are $(-2,-1)$ (since $12+8-18-3=-1$) and $(5,-8)$ (since $75-125+45-3=-8$). The curve falls from $(-2,-1)$ to the minimum $(-1,-8)$, rises through the inflexion $(1,8)$ to the maximum $(3,24)$, then falls to $(5,-8)$.",
+   "answer_images": [
+    "assets/img/adv-2024-barker/a21iv.png"
+   ]
+  },
+  {
+   "ref": "Q22(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.2"
+   ],
+   "question": "The $4^{\\text{th}}$ term of an arithmetic sequence is $30$ and its $10^{\\text{th}}$ term is $54$.\n\nFind the $20^{\\text{th}}$ term in the sequence.",
+   "answer": "$a+3d=30$ and $a+9d=54$. Subtracting: $6d=24$, so $d=4$ and $a=18$.\n\n$T_{20}=18+19\\times4=94$."
+  },
+  {
+   "ref": "Q22(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.2.5",
+    "12.2.2.4"
+   ],
+   "question": "The $4^{\\text{th}}$ term of an arithmetic sequence is $30$ and its $10^{\\text{th}}$ term is $54$ (so $a=18$, $d=4$).\n\nFind the sum of the first $20$ terms.",
+   "answer": "$S_{20}=\\dfrac{20}{2}\\left[2(18)+19(4)\\right]=10\\times112=1120$."
+  },
+  {
+   "ref": "Q23(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.7.2.7",
+    "11.7.2.6"
+   ],
+   "question": "A sprinter knows that the probability of achieving a personal best time in any race is $0.2$. The tree diagram below shows the possible outcomes for the sprinter across $3$ successive races in achieving a personal best time (PB) or not achieving a personal best time (No PB).\n\nFind the probability that the sprinter will not achieve a personal best time in any of the three races.",
+   "answer": "$P(\\text{No PB})=0.8$ each race, so $P(\\text{NNN})=0.8^3=0.512$.",
+   "images": [
+    "assets/img/adv-2024-barker/q23.png"
+   ]
+  },
+  {
+   "ref": "Q23(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.7"
+   ],
+   "question": "A sprinter knows that the probability of achieving a personal best time in any race is $0.2$. The tree diagram below shows the possible outcomes for the sprinter across $3$ successive races in achieving a personal best time (PB) or not achieving a personal best time (No PB).\n\nFind the probability that the sprinter will achieve a personal best time in exactly one of the three races.",
+   "answer": "Three branches have exactly one PB (PB-N-N, N-PB-N, N-N-PB), each with probability $0.2\\times0.8^2=0.128$.\n\n$P=3\\times0.128=0.384$.",
+   "images": [
+    "assets/img/adv-2024-barker/q23.png"
+   ]
+  },
+  {
+   "ref": "Q24(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.2.1.2"
+   ],
+   "question": "The diagram shows two wire cables, $ST$ and $DT$, that are used to secure an electricity tower $BT$ that is $50$ metres in height ($B$ is the base of the tower on horizontal ground). From position $S$, which is due South of $B$, the angle of elevation to the top of the tower ($T$) is $48^\\circ$. From position $D$, which is on a true bearing of $085^\\circ$ from $B$, the angle of elevation to the top of the tower ($T$) is $35^\\circ$.\n\nFind the distance $SB$.",
+   "answer": "$\\tan48^\\circ=\\dfrac{50}{SB}\\Rightarrow SB=\\dfrac{50}{\\tan48^\\circ}\\approx45.02$ m.",
+   "images": [
+    "assets/img/adv-2024-barker/q24.png"
+   ]
+  },
+  {
+   "ref": "Q24(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.2.10",
+    "11.2.1.2"
+   ],
+   "question": "The diagram shows two wire cables, $ST$ and $DT$, that are used to secure an electricity tower $BT$ that is $50$ metres in height ($B$ is the base of the tower on horizontal ground). From position $S$, which is due South of $B$, the angle of elevation to the top of the tower ($T$) is $48^\\circ$. From position $D$, which is on a true bearing of $085^\\circ$ from $B$, the angle of elevation to the top of the tower ($T$) is $35^\\circ$.\n\nFind the distance $SD$, correct to the nearest metre.",
+   "answer": "$SB=\\dfrac{50}{\\tan48^\\circ}\\approx45.02$ m and $BD=\\dfrac{50}{\\tan35^\\circ}\\approx71.41$ m.\n\n$S$ is due south of $B$ (bearing $180^\\circ$) and $D$ is on bearing $085^\\circ$, so $\\angle SBD=180^\\circ-85^\\circ=95^\\circ$.\n\n$$SD^2=SB^2+BD^2-2(SB)(BD)\\cos95^\\circ\\approx7686.2\\ \\Rightarrow\\ SD\\approx87.7\\approx88\\text{ m}$$",
+   "images": [
+    "assets/img/adv-2024-barker/q24.png"
+   ]
+  },
+  {
+   "ref": "Q25(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.3",
+    "12.6.2.4"
+   ],
+   "question": "The graph of a cumulative distribution function $F(x)$ for a continuous random variable $X$ is shown. The curved section of the graph, from $x=1$ to $x=A$, is part of the function $y=\\dfrac{(x-1)^3}{6}$; $F(x)=0$ for $x\\le1$ and $F(x)=1$ for $x\\ge A$.\n\nFind the exact value of $A$.",
+   "answer": "$F(A)=1$: $\\dfrac{(A-1)^3}{6}=1\\Rightarrow(A-1)^3=6\\Rightarrow A=1+\\sqrt[3]{6}$.",
+   "images": [
+    "assets/img/adv-2024-barker/q25.png"
+   ]
+  },
+  {
+   "ref": "Q25(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.3"
+   ],
+   "question": "The graph of a cumulative distribution function $F(x)$ for a continuous random variable $X$ is shown. The curved section of the graph, from $x=1$ to $x=A$, is part of the function $y=\\dfrac{(x-1)^3}{6}$; $F(x)=0$ for $x\\le1$ and $F(x)=1$ for $x\\ge A$.\n\nFind $P(1.5<X<2.5)$, correct to $2$ decimal places.",
+   "answer": "Since $A=1+\\sqrt[3]6\\approx2.82>2.5$, both values lie on the curved section.\n$$P(1.5<X<2.5)=F(2.5)-F(1.5)=\\frac{1.5^3}{6}-\\frac{0.5^3}{6}=\\frac{3.25}{6}\\approx0.54$$",
+   "images": [
+    "assets/img/adv-2024-barker/q25.png"
+   ]
+  },
+  {
+   "ref": "Q26(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "The graph of $f(x)=3\\ln(x+1)+2$ is shown. The shaded region lies between the graph and the $x$-axis from $x=0$ to $x=2$.\n\nUse the trapezoidal rule with two subintervals to find the approximate shaded area bound by $f(x)$ and the $x$-axis between $x=0$ and $x=2$. Round your answer to $2$ decimal places.",
+   "answer": "With $h=1$: $f(0)=2$, $f(1)=3\\ln2+2\\approx4.0794$, $f(2)=3\\ln3+2\\approx5.2958$.\n$$A\\approx\\frac12\\Big[f(0)+2f(1)+f(2)\\Big]=\\frac12\\big[2+2(4.0794)+5.2958\\big]\\approx7.73$$",
+   "images": [
+    "assets/img/adv-2024-barker/q26.png"
+   ]
+  },
+  {
+   "ref": "Q26(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "The graph of $f(x)=3\\ln(x+1)+2$ is shown. The shaded region lies between the graph and the $x$-axis from $x=0$ to $x=2$.\n\nThe trapezoidal rule with two subintervals gives an estimate of $7.73$ for the shaded area.\n\nDoes this estimate overestimate or underestimate the true area? Give reasons for your answer.",
+   "answer": "It **underestimates** the area. The curve is concave down ($f''(x)=-\\dfrac{3}{(x+1)^2}<0$), so the chords forming the tops of the trapezia lie below the curve.",
+   "images": [
+    "assets/img/adv-2024-barker/q26.png"
+   ]
+  },
+  {
+   "ref": "Q26(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.6.1.10",
+    "11.6.1.2",
+    "11.6.1.6"
+   ],
+   "question": "The function $f(x)=3\\ln(x+1)+2$ undergoes the following transformations in the order given to form a new function $g(x)$:\n\n1. Horizontal translation $2$ units to the right\n2. Vertical translation $3$ units up\n3. Vertical dilation by a factor of $2$\n\nState the equation of $g(x)$.",
+   "answer": "1. Replace $x$ by $x-2$: $3\\ln(x-1)+2$.\n2. Add $3$: $3\\ln(x-1)+5$.\n3. Multiply by $2$: $g(x)=6\\ln(x-1)+10$."
+  },
+  {
+   "ref": "Q27(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.3.2",
+    "11.7.2.7"
+   ],
+   "question": "A university is made up of students who hold a scholarship and students who do not. $85\\%$ of students do not hold a scholarship. $25\\%$ of students without a scholarship have changed courses. Of the students who hold a scholarship, $45\\%$ have changed courses.\n\nFind the probability that a randomly chosen student has changed courses.",
+   "answer": "$P(\\text{changed})=0.15\\times0.45+0.85\\times0.25=0.0675+0.2125=0.28$."
+  },
+  {
+   "ref": "Q27(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.3.4",
+    "11.7.3.1"
+   ],
+   "question": "A university is made up of students who hold a scholarship and students who do not. $85\\%$ of students do not hold a scholarship. $25\\%$ of students without a scholarship have changed courses. Of the students who hold a scholarship, $45\\%$ have changed courses.\n\nHence or otherwise, find the probability that a student holds a scholarship given they have changed courses. Round your answer to $2$ decimal places.",
+   "answer": "$P(S\\mid C)=\\dfrac{P(S\\cap C)}{P(C)}=\\dfrac{0.15\\times0.45}{0.28}=\\dfrac{0.0675}{0.28}\\approx0.24$."
+  },
+  {
+   "ref": "Q28(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.2.2",
+    "12.2.3.5"
+   ],
+   "question": "Alba joins a superannuation fund when she turns $20$ years old and deposits \\$3000 in the fund. She continues to deposit the same amount every $6$ months until she retires on the day she turns $60$, with the last deposit made on this day. The fund pays an interest rate of $4\\%$ per annum compounded half-yearly. Let $V_n$ be the value of the fund immediately after the $n^{\\text{th}}$ deposit.\n\nShow that $V_3=150\\,000\\left(1.02^3-1\\right)$.",
+   "answer": "The interest rate per half-year is $2\\%$.\n\n$V_1=3000$; $V_2=3000(1.02)+3000$; $V_3=V_2(1.02)+3000=3000\\left(1.02^2+1.02+1\\right)$.\n\nThis is a geometric series with $a=1$, $r=1.02$, $n=3$:\n$$V_3=3000\\cdot\\frac{1.02^3-1}{1.02-1}=\\frac{3000}{0.02}\\left(1.02^3-1\\right)=150\\,000\\left(1.02^3-1\\right)$$"
+  },
+  {
+   "ref": "Q28(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.2.4"
+   ],
+   "question": "Alba joins a superannuation fund when she turns $20$ years old and deposits \\$3000 in the fund. She continues to deposit the same amount every $6$ months until she retires on the day she turns $60$, with the last deposit made on this day. The fund pays an interest rate of $4\\%$ per annum compounded half-yearly. Let $V_n$ be the value of the fund immediately after the $n^{\\text{th}}$ deposit.\n\nCalculate the value of the fund at retirement, to the nearest dollar.",
+   "answer": "Deposits are made at ages $20,20\\tfrac12,\\dots,60$: $n=(60-20)\\times2+1=81$ deposits.\n$$V_{81}=150\\,000\\left(1.02^{81}-1\\right)\\approx\\$595\\,942$$"
+  },
+  {
+   "ref": "Q28(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.7.2.1",
+    "12.2.3.5",
+    "12.7.1.3"
+   ],
+   "question": "Alba joins a superannuation fund when she turns $20$ years old and deposits \\$3000 in the fund. She continues to deposit the same amount every $6$ months until she retires on the day she turns $60$, with the last deposit made on this day. The fund pays an interest rate of $4\\%$ per annum compounded half-yearly. Let $V_n$ be the value of the fund immediately after the $n^{\\text{th}}$ deposit.\n\nAt retirement the value of the fund is \\$595 942. Alba stops depositing money into the fund, but the balance of the fund continues to accrue at $4\\%$ p.a. compounded half-yearly. To cover living expenses, she begins to withdraw \\$30 000 from the fund every half year with the first withdrawal occurring $6$ months after retirement.\n\nHow many \\$30 000 withdrawals will she be able to make from the fund?",
+   "answer": "Let $A_n$ be the balance after the $n^{\\text{th}}$ withdrawal:\n$$A_n=595\\,942(1.02)^n-30\\,000\\left(1+1.02+\\dots+1.02^{n-1}\\right)=595\\,942(1.02)^n-30\\,000\\cdot\\frac{1.02^n-1}{0.02}$$\nSetting $A_n=0$: $595\\,942(1.02)^n=1\\,500\\,000(1.02^n-1)$, so $904\\,058(1.02)^n=1\\,500\\,000$ and\n$$1.02^n=1.65918\\ \\Rightarrow\\ n=\\frac{\\ln1.65918}{\\ln1.02}\\approx25.57$$\nSo she can make $25$ full withdrawals (after $25$ withdrawals about \\$16 800 remains, not enough for a $26$th)."
+  },
+  {
+   "ref": "Q29(i)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.4",
+    "12.3.4.1"
+   ],
+   "question": "The amount of insulin ($y$ units) present in your blood stream $t$ hours after eating a certain food can be approximately modelled by the function $y=\\dfrac{100t}{t+e^t}$.\n\nFind the amount of time it takes for the amount of insulin present to reach a maximum.",
+   "answer": "By the quotient rule:\n$$\\frac{dy}{dt}=\\frac{100(t+e^t)-100t(1+e^t)}{(t+e^t)^2}=\\frac{100e^t-100te^t}{(t+e^t)^2}=\\frac{100e^t(1-t)}{(t+e^t)^2}$$\nThis is $0$ when $t=1$. For $t<1$, $\\dfrac{dy}{dt}>0$ (e.g. $100$ at $t=0$) and for $t>1$, $\\dfrac{dy}{dt}<0$ (e.g. $\\approx-8.4$ at $t=2$), so $t=1$ is a maximum: after $1$ hour."
+  },
+  {
+   "ref": "Q29(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.4"
+   ],
+   "question": "The amount of insulin ($y$ units) present in your blood stream $t$ hours after eating a certain food can be approximately modelled by the function $y=\\dfrac{100t}{t+e^t}$.\n\nThe maximum occurs when $t=1$. Find the maximum amount of insulin reached, rounding to the nearest whole number.",
+   "answer": "$y(1)=\\dfrac{100}{1+e}\\approx26.9\\approx27$ units."
+  },
+  {
+   "ref": "Q30(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.7.2",
+    "12.5.3.2"
+   ],
+   "question": "Water flows into and out of a tank at a rate given by $\\dfrac{dV}{dt}=2\\pi\\sin(\\pi t)$ litres/hour, where $V$ represents the volume at time $t$ hours. The tank is initially empty.\n\nFind an expression for the volume ($V$ litres) of water in the tank after $t$ hours.",
+   "answer": "$V=\\int2\\pi\\sin(\\pi t)\\,dt=-2\\cos(\\pi t)+C$. Since $V(0)=0$: $0=-2+C$, so $C=2$ and\n$$V=2-2\\cos(\\pi t).$$"
+  },
+  {
+   "ref": "Q30(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.2",
+    "12.5.2.4"
+   ],
+   "question": "Water flows into and out of a tank at a rate given by $\\dfrac{dV}{dt}=2\\pi\\sin(\\pi t)$ litres/hour, where $V$ represents the volume at time $t$ hours. The tank is initially empty.\n\nThe volume of water in the tank after $t$ hours is $V=2-2\\cos(\\pi t)$.\n\nFind the maximum volume of water in the tank.",
+   "answer": "$V$ is greatest when $\\cos(\\pi t)=-1$ (i.e. $t=1$): $V_{\\max}=2-2(-1)=4$ litres."
+  },
+  {
+   "ref": "Q30(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.3.3",
+    "12.5.3.1"
+   ],
+   "question": "Water flows into and out of a tank at a rate given by $\\dfrac{dV}{dt}=2\\pi\\sin(\\pi t)$ litres/hour, where $V$ represents the volume at time $t$ hours. The tank is initially empty.\n\nFind the first time when the tank is filling at its fastest rate.",
+   "answer": "The rate of filling is $\\dfrac{dV}{dt}=2\\pi\\sin(\\pi t)$, which is greatest when $\\sin(\\pi t)=1$ (equivalently $\\dfrac{d^2V}{dt^2}=2\\pi^2\\cos(\\pi t)=0$ with the rate changing from increasing to decreasing).\n\n$\\pi t=\\dfrac\\pi2\\Rightarrow t=\\dfrac12$. The tank is first filling fastest after $\\tfrac12$ hour (at the rate $2\\pi\\approx6.28$ L/h)."
+  },
+  {
+   "ref": "Q31(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.4.3.7"
+   ],
+   "question": "The graphs of the curve $3x=y^2$, the circle $x^2+y^2=4$, and the line $L_1$ are shown. The curve $3x=y^2$ and the line $L_1$ intersect at $(0,0)$ and $(1,\\sqrt3)$.\n\nFind the acute angle of inclination of the line $L_1$ with the $x$-axis.",
+   "answer": "Gradient $=\\dfrac{\\sqrt3-0}{1-0}=\\sqrt3=\\tan\\theta$, so $\\theta=60^\\circ\\ \\left(\\dfrac\\pi3\\right)$.",
+   "images": [
+    "assets/img/adv-2024-barker/q31.png"
+   ]
+  },
+  {
+   "ref": "Q31(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.3.4"
+   ],
+   "question": "The graphs of the curve $3x=y^2$, the circle $x^2+y^2=4$, and the line $L_1$ are shown. The curve $3x=y^2$ and the line $L_1$ intersect at $(0,0)$ and $(1,\\sqrt3)$.\n\nFind the equation of line $L_1$.",
+   "answer": "$L_1$ passes through the origin with gradient $\\sqrt3$: $y=\\sqrt3\\,x$.",
+   "images": [
+    "assets/img/adv-2024-barker/q31.png"
+   ]
+  },
+  {
+   "ref": "Q31(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.4.8.5",
+    "11.2.3.7",
+    "12.4.8.6"
+   ],
+   "question": "The graphs of the curve $3x=y^2$, the circle $x^2+y^2=4$, and the line $L_1$ are shown. The curve $3x=y^2$ and the line $L_1$ intersect at $(0,0)$ and $(1,\\sqrt3)$.\n\nThe line $L_1$ is $y=\\sqrt3\\,x$, making an angle of $\\dfrac\\pi3$ with the $x$-axis.\n\nHence or otherwise, calculate the exact shaded area bound by the two curves and the $x$-axis.",
+   "answer": "Split the region into a circular sector and the segment between the parabola and the line $L_1$.\n\nSector (radius $2$, angle $\\dfrac\\pi3$, since $(1,\\sqrt3)$ is on the circle at $60^\\circ$): $A=\\tfrac12(2)^2\\dfrac\\pi3=\\dfrac{2\\pi}3$.\n\nArea between the curve $y=\\sqrt{3x}$ and the line $L_1$ (the triangle under $L_1$ has area $\\tfrac12\\times1\\times\\sqrt3$):\n$$\\int_0^1\\sqrt3\\,x^{1/2}dx-\\frac{\\sqrt3}2=\\sqrt3\\cdot\\frac23\\Big[x^{3/2}\\Big]_0^1-\\frac{\\sqrt3}2=\\frac{2\\sqrt3}3-\\frac{\\sqrt3}2=\\frac{\\sqrt3}6$$\n\nTotal shaded area $=\\dfrac{2\\pi}3+\\dfrac{\\sqrt3}6$ square units.",
+   "images": [
+    "assets/img/adv-2024-barker/q31.png"
+   ]
+  },
+  {
+   "ref": "Q32",
+   "kind": "written",
+   "marks": 5,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.3.10",
+    "12.5.3.9",
+    "11.4.5.2"
+   ],
+   "question": "A particle is undergoing straight line motion. At time $t$ seconds it has displacement of $x$ metres from a fixed point $O$ on the line. The particle's velocity is given by $v=3\\sin t-\\sqrt3\\cos t$. Initially, the particle is $5$ metres to the right of $O$.\n\nFind the exact total distance travelled by the particle in the first $\\pi$ seconds.",
+   "answer": "$x=\\int v\\,dt=-3\\cos t-\\sqrt3\\sin t+C$. At $t=0$, $x=5$: $-3+C=5$, so $C=8$ and $x=8-3\\cos t-\\sqrt3\\sin t$.\n\nThe particle changes direction when $v=0$: $3\\sin t=\\sqrt3\\cos t\\Rightarrow\\tan t=\\dfrac1{\\sqrt3}\\Rightarrow t=\\dfrac\\pi6$ (the next time is $\\dfrac{7\\pi}6>\\pi$). For $0<t<\\dfrac\\pi6$, $v<0$ (moving left); for $\\dfrac\\pi6<t\\le\\pi$, $v>0$ (moving right).\n\nPositions: $x(0)=5$; $x\\!\\left(\\tfrac\\pi6\\right)=8-\\dfrac{3\\sqrt3}2-\\dfrac{\\sqrt3}2=8-2\\sqrt3\\ (\\approx4.54)$; $x(\\pi)=8+3=11$.\n\nDistance $=\\left[5-(8-2\\sqrt3)\\right]+\\left[11-(8-2\\sqrt3)\\right]=(2\\sqrt3-3)+(3+2\\sqrt3)=4\\sqrt3$ metres."
+  }
+ ]
+}
