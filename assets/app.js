@@ -30,7 +30,7 @@
     showAnswers: store.get("showAnswers", false),
     hideEmpty: true,
     strictDp: store.get("strictDp", false),
-    y11only: store.get("y11only", false),   // also show questions whose dot points are all Year 11
+    onlyY11: store.get("onlyY11", false),   // show just the questions whose dot points are all Year 11
     basket: new Set(store.get("basket:" + COURSE, [])),
     opened: new Set(),                    // per-question answers opened manually
     prevOpen: new Set(),                  // per-question "previous parts" opened
@@ -150,7 +150,7 @@
   function passesForProgress(q) {
     if (!passesNonTopic(q)) return false;
     if (A.user && S.savedOnly && !isSaved(q.id)) return false;
-    if (S.syl.years.length > 1 && !S.y11only && !q.dotpoints.some((d) => !d.startsWith("11."))) return false;
+    if (S.syl.years.length > 1 && q.dotpoints.every((d) => d.startsWith("11.")) !== S.onlyY11) return false;
     if (S.sel.size !== Object.keys(S.dp).length) {
       if (!q.dotpoints.some((d) => S.sel.has(d))) return false;
       if (S.strictDp && !q.dotpoints.every((d) => S.sel.has(d))) return false;
@@ -502,14 +502,14 @@
 
   function getFilters() {
     return { off: Object.keys(S.dp).filter((d) => !S.sel.has(d)), diff: [...S.diff], kinds: [...S.kinds], papers: [...S.papers],
-      sort: S.sort, group: S.group, hideEmpty: S.hideEmpty, search: S.search, strictDp: S.strictDp, y11only: S.y11only };
+      sort: S.sort, group: S.group, hideEmpty: S.hideEmpty, search: S.search, strictDp: S.strictDp, onlyY11: S.onlyY11 };
   }
   function saveFilters() { store.set("filters:" + COURSE, getFilters()); }
   function restoreFilters(f) {
     if (!f) f = store.get("filters:" + COURSE, null); if (!f) return;
     S.sel = new Set(Object.keys(S.dp));
     if (typeof f.strictDp === "boolean") S.strictDp = f.strictDp;
-    if (typeof f.y11only === "boolean") S.y11only = f.y11only;
+    if (typeof f.onlyY11 === "boolean") S.onlyY11 = f.onlyY11;
     if (Array.isArray(f.off)) for (const d of f.off) S.sel.delete(d);
     if (Array.isArray(f.diff)) S.diff = new Set(f.diff);
     if (Array.isArray(f.kinds)) S.kinds = new Set(f.kinds);
@@ -538,7 +538,7 @@
       restoreFilters(f);
       $("hide-empty").checked = S.hideEmpty; $("sort").value = S.sort; $("group").value = S.group; $("search").value = S.search;
       $("strict-dp").checked = S.strictDp; store.set("strictDp", S.strictDp);
-      if ($("y11-only")) { $("y11-only").checked = S.y11only; store.set("y11only", S.y11only); }
+      if ($("only-y11")) { $("only-y11").checked = S.onlyY11; store.set("onlyY11", S.onlyY11); }
       document.querySelectorAll("[data-diff]").forEach((b) => b.classList.toggle("on", S.diff.has(+b.dataset.diff)));
       document.querySelectorAll("[data-kind]").forEach((b) => b.classList.toggle("on", S.kinds.has(b.dataset.kind)));
       buildPapers(); refresh(true);
@@ -699,16 +699,16 @@
     document.querySelectorAll("[data-diff]").forEach((b) => b.classList.toggle("on", S.diff.has(+b.dataset.diff)));
     document.querySelectorAll("[data-kind]").forEach((b) => b.classList.toggle("on", S.kinds.has(b.dataset.kind)));
     $("hide-empty").addEventListener("change", (e) => { S.hideEmpty = e.target.checked; saveFilters(); buildTree(); });
-    if ($("y11-only")) {
-      $("y11-only").checked = S.y11only;
-      $("y11-only").addEventListener("change", (e) => { S.y11only = e.target.checked; store.set("y11only", S.y11only); refresh(false); });
+    if ($("only-y11")) {
+      $("only-y11").checked = S.onlyY11;
+      $("only-y11").addEventListener("change", (e) => { S.onlyY11 = e.target.checked; store.set("onlyY11", S.onlyY11); refresh(false); });
     }
     $("strict-dp").checked = S.strictDp;
     $("strict-dp").addEventListener("change", (e) => { S.strictDp = e.target.checked; store.set("strictDp", S.strictDp); refresh(true); });
     $("clear-topics").addEventListener("click", () => { S.sel.clear(); refresh(true); });
     if ($("all-topics")) $("all-topics").addEventListener("click", () => { S.sel = new Set(Object.keys(S.dp)); refresh(true); });
     $("reset").addEventListener("click", () => {
-      S.y11only = false; store.set("y11only", false); if ($("y11-only")) $("y11-only").checked = false; S.sel = new Set(Object.keys(S.dp)); S.papers.clear(); S.diff = new Set([1, 2, 3, 4, 5]); S.kinds = new Set(["mc", "written"]); S.search = ""; $("search").value = "";
+      S.onlyY11 = false; store.set("onlyY11", false); if ($("only-y11")) $("only-y11").checked = false; S.sel = new Set(Object.keys(S.dp)); S.papers.clear(); S.diff = new Set([1, 2, 3, 4, 5]); S.kinds = new Set(["mc", "written"]); S.search = ""; $("search").value = "";
       document.querySelectorAll("[data-diff],[data-kind]").forEach((b) => b.classList.add("on")); buildPapers(); refresh(true);
     });
     $("tree").addEventListener("change", (e) => {
