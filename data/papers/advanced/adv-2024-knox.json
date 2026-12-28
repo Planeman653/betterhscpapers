@@ -1,0 +1,727 @@
+{
+ "id": "adv-2024-knox",
+ "course": "advanced",
+ "school": "Knox",
+ "year": 2024,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "Knox 2024 w. sol"
+ },
+ "indexed": "2026-12-28",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q27(a)",
+   "reason": "Flawed: table gives f'' negative for x<0 but positive at x=0 with no inflection, so no polynomial fits"
+  },
+  {
+   "ref": "Q27(b)",
+   "reason": "Flawed: table gives f'' negative for x<0 but positive at x=0 with no inflection, so no polynomial fits"
+  },
+  {
+   "ref": "Q27(c)",
+   "reason": "Flawed: table gives f'' negative for x<0 but positive at x=0 with no inflection, so no polynomial fits"
+  },
+  {
+   "ref": "Q1",
+   "reason": "Not in current syllabus: regression"
+  },
+  {
+   "ref": "Q16(a)",
+   "reason": "Not in current syllabus: regression"
+  },
+  {
+   "ref": "Q16(b)",
+   "reason": "Not in current syllabus: regression"
+  },
+  {
+   "ref": "Q16(c)",
+   "reason": "Not in current syllabus: regression"
+  },
+  {
+   "ref": "Q8",
+   "reason": "Not in current syllabus: dataset median and IQR"
+  },
+  {
+   "ref": "Q15(b)",
+   "reason": "Only asks to draw on a printed grid"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.4"
+   ],
+   "question": "Which gives the area of the shaded region between $y=f(x)$ and the $x$-axis from $x=-2$ to $x=1$?",
+   "images": [
+    "assets/img/adv-2024-knox/q02.png"
+   ],
+   "answer": "Reversing limits makes the part below the axis positive.",
+   "answer_images": [],
+   "options": [
+    "$-\\int_{-2}^0f\\,dx+\\int_0^1f\\,dx$",
+    "$\\int_{-2}^1f\\,dx$",
+    "$\\int_{-2}^0f\\,dx+\\int_1^0f\\,dx$",
+    "$\\int_{-2}^0f\\,dx+\\int_0^1f\\,dx$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.7"
+   ],
+   "question": "A basket has 4 apples and 6 oranges. Mia eats one fruit chosen at random, then Liam does. What is the probability that Liam ate an orange?",
+   "images": [],
+   "answer": "By symmetry it is $\\frac6{10}$.",
+   "answer_images": [],
+   "options": [
+    "$\\dfrac35$",
+    "$\\dfrac45$",
+    "$\\dfrac{27}{50}$",
+    "$\\dfrac{22}{45}$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.4.11"
+   ],
+   "question": "Which shows the graph of $f(x)=(b-x)^2(a+x)$, where $a,b>0$?",
+   "images": [
+    "assets/img/adv-2024-knox/q04.png"
+   ],
+   "answer": "Positive cubic with a double root at $b$ and a single root at $-a$.",
+   "answer_images": [],
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.3.1",
+    "12.5.3.1"
+   ],
+   "question": "The height of water in a tank is $h(t)=5\\sin t+6$ metres, $t$ in hours. What is the rate of change of the height at $t=\\frac\\pi2$?",
+   "images": [],
+   "answer": "$h'=5\\cos t=0$.",
+   "answer_images": [],
+   "options": [
+    "0 m/h",
+    "$15\\pi$ m/h",
+    "$15\\pi\\sqrt2$ m/h",
+    "$15\\pi\\sqrt3$ m/h"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.3.7"
+   ],
+   "question": "OAB and OCD are sectors with centre O and $\\angle AOB=\\frac{2\\pi}3$. $AC=11$ cm and the shaded area is $143\\pi$ cm². Find $OA$ to the nearest cm.",
+   "images": [
+    "assets/img/adv-2024-knox/q06.png"
+   ],
+   "answer": "$\\frac\\pi3((r+11)^2-r^2)=143\\pi$.",
+   "answer_images": [],
+   "options": [
+    "12 cm",
+    "14 cm",
+    "20 cm",
+    "25 cm"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.9.3"
+   ],
+   "question": "What is the domain of $y=\\ln(x+1)+\\sqrt{4-x}$?",
+   "images": [],
+   "answer": "$x>-1$ and $x\\le4$.",
+   "answer_images": [],
+   "options": [
+    "$(-1,4)$",
+    "$[4,\\infty)$",
+    "$(-\\infty,4)$",
+    "$(-1,4]$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.1.6"
+   ],
+   "question": "$X$ takes values $-2,-1,0,3$ with probabilities $k^2$, $5k$, $k$, $-k^2-6k+1$. What is the maximum possible mean?",
+   "images": [],
+   "answer": "$\\mu=-5k^2-23k+3$ with $k\\ge0$.",
+   "answer_images": [],
+   "options": [
+    "0",
+    "1",
+    "3",
+    "$\\dfrac{589}{20}$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.3"
+   ],
+   "question": "$f(x)=k\\sin(mx+l)$ with $m>0$, $k>0$ is continuous and increasing on $[a,b]$, with $f(a)=-k$, $f(b)=k$. For $g(x)=k\\cos(mx+l)$ on $[a,b]$, which is true?",
+   "images": [],
+   "answer": "The angle runs from $-\\frac\\pi2$ to $\\frac\\pi2$, so cosine reaches 1.",
+   "answer_images": [],
+   "options": [
+    "$g$ is always increasing",
+    "$g$ is always decreasing",
+    "$g(c)=k$ for some $c$",
+    "$g(c)=-k$ for some $c$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "A chemical in soil decays as $C=C_0e^{kt}$ ($t$ in years). 50 kg is applied and 10 kg remains after one year. Show that $k=\\ln\\frac15$.",
+   "images": [],
+   "answer": "$10=50e^k$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q11(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "A chemical in soil decays as $C=C_0e^{kt}$ ($t$ in years). 50 kg is applied and 10 kg remains after one year. Find the amount left after five years.",
+   "images": [],
+   "answer": "$50(\\frac15)^5=0.016$ kg.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.6"
+   ],
+   "question": "Find the sum of the arithmetic series $-17-9-1+7+\\cdots+495$.",
+   "images": [],
+   "answer": "$n=65$, sum $=15\\,535$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.1.3",
+    "12.3.3.1"
+   ],
+   "question": "Differentiate $7^x+\\cos x$.",
+   "images": [],
+   "answer": "$7^x\\ln7-\\sin x$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.6.3"
+   ],
+   "question": "Find $\\displaystyle\\int\\frac{2x+4}{x^2+4x}\\,dx$.",
+   "images": [],
+   "answer": "$\\ln|x^2+4x|+C$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q15(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.6.1"
+   ],
+   "question": "Company A hires electric bikes for \\$40 for the first 20 hours, then \\$2 per extra hour, as graphed. Find the cost of a 35 hour rental.",
+   "images": [
+    "assets/img/adv-2024-knox/q15.png"
+   ],
+   "answer": "\\$70.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q15(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.6.3"
+   ],
+   "question": "Company A hires electric bikes for \\$40 for the first 20 hours, then \\$2 per extra hour, as graphed. Company B charges \\$4 per hour with no fixed cost. After how many hours does B cost more than A?",
+   "images": [
+    "assets/img/adv-2024-knox/q15.png"
+   ],
+   "answer": "After 10 hours.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q17(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.1.12"
+   ],
+   "question": "Show that $\\dfrac{\\cot x}{1+\\csc x}+\\dfrac{1+\\csc x}{\\cot x}=\\dfrac2{\\cos x}$.",
+   "images": [],
+   "answer": "Combine over a common denominator and use $\\cot^2x+1=\\csc^2x$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q17(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.3.1.13"
+   ],
+   "question": "Solve $\\dfrac{\\cot x}{1+\\csc x}+\\dfrac{1+\\csc x}{\\cot x}=1+3\\cos x$ for $0\\le x\\le2\\pi$.",
+   "images": [],
+   "answer": "$x\\approx0.841, 5.442$. (The school solution also gives $x=\\pi$, where $\\cot x$ is undefined.)",
+   "answer_images": []
+  },
+  {
+   "ref": "Q18",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.1.6"
+   ],
+   "question": "$f(x)=x^2+x-\\dfrac12$ has $x$-intercepts $x_2<0<x_1$. Show that $\\dfrac{x_1}{x_2}=\\sqrt3-2$.",
+   "images": [
+    "assets/img/adv-2024-knox/q18.png"
+   ],
+   "answer": "$x=\\dfrac{-1\\pm\\sqrt3}2$; divide and rationalise.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q19",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.9"
+   ],
+   "question": "Solve $\\log_35=2\\log_3 10-\\log_3x$.",
+   "images": [],
+   "answer": "$x=20$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q20(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.2.4"
+   ],
+   "question": "The future value factor for a \\$1 annuity over 7 periods at 4% is 7.8983. What yearly contribution gives \\$315 932 after 7 years?",
+   "images": [],
+   "answer": "\\$40 000.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q20(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.2.4"
+   ],
+   "question": "\\$5000 is invested every six months for 3 years at 4% p.a. compounded six-monthly. The future value factor for 6 periods at 2% is 6.3081. Find the interest earned.",
+   "images": [],
+   "answer": "$31\\,540.50-30\\,000=\\$1540.50$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q21(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.2.2"
+   ],
+   "question": "Alex's account earns 4% p.a. compounded annually. \\$4000 is deposited at birth and \\$1200 on each birthday. Show the balance after the 4th birthday deposit is \\$9775.19.",
+   "images": [],
+   "answer": "$4000(1.04)^4+1200(1+1.04+1.04^2+1.04^3)=9775.19$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q21(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.7.2.4"
+   ],
+   "question": "Alex's account earns 4% p.a. compounded annually. On the 15th birthday there is \\$31 232.08. From the 16th birthday Alex withdraws \\$2500 each birthday. How many withdrawals can be made?",
+   "images": [],
+   "answer": "17.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q22(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.3.5"
+   ],
+   "question": "Show that the tangents to $y=x^2-2x-3$ at its $x$-intercepts are $y=4x-12$ and $y=-4x-4$.",
+   "images": [
+    "assets/img/adv-2024-knox/q22.png"
+   ],
+   "answer": "Intercepts $-1$, $3$ with gradients $-4$, $4$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q22(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.6"
+   ],
+   "question": "Find the area between $y=x^2-2x-3$ and its tangents $y=4x-12$ and $y=-4x-4$.",
+   "images": [
+    "assets/img/adv-2024-knox/q22.png"
+   ],
+   "answer": "$\\dfrac{16}3$ square units.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q23(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "The top T of the Harbour Bridge is 50 m above its base B. From D, B is on a bearing of $078^\\circ$ and T has elevation $35^\\circ$. From S, B is on a bearing of $140^\\circ$ and T has elevation $48^\\circ$. Show that $\\angle SBD=62^\\circ$.",
+   "images": [
+    "assets/img/adv-2024-knox/q23.png"
+   ],
+   "answer": "From B the bearings of D and S are $258^\\circ$ and $320^\\circ$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q23(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "The top T of the Harbour Bridge is 50 m above its base B. From D, B is on a bearing of $078^\\circ$ and T has elevation $35^\\circ$. From S, B is on a bearing of $140^\\circ$ and T has elevation $48^\\circ$. Find the distance SD to two decimal places.",
+   "images": [
+    "assets/img/adv-2024-knox/q23.png"
+   ],
+   "answer": "$SB=50\\cot48^\\circ$, $DB=50\\cot35^\\circ$; cosine rule gives $SD\\approx64.09$ m.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q24(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.3.6"
+   ],
+   "question": "Chocolate box weights are normally distributed with mean 205 g and standard deviation 2 g. About 30% weigh less than 204 g. About what percentage weigh between 206 g and 207 g?",
+   "images": [],
+   "answer": "$30\\%-16\\%=14\\%$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q24(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.3.13"
+   ],
+   "question": "Chocolate box weights are normally distributed with mean 205 g and standard deviation 2 g. Given $P(Z<1.8)=0.96407$, find the probability a box weighs more than 208.6 g.",
+   "images": [],
+   "answer": "$0.03593$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q25",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.4"
+   ],
+   "question": "A farmer has 120 m of fencing for a rectangular enclosure divided into three equal sections by two fences parallel to one side. Find the dimensions giving maximum area, and that area.",
+   "images": [
+    "assets/img/adv-2024-knox/q25.png"
+   ],
+   "answer": "15 m (the side parallel to the dividers) by 30 m; 450 m².",
+   "answer_images": []
+  },
+  {
+   "ref": "Q26(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.7"
+   ],
+   "question": "$X$ has density $f(x)=k\\sin(\\pi x)+2kx$ for $0\\le x\\le3$, and 0 otherwise. Show that $k=\\dfrac{\\pi}{2+9\\pi}$.",
+   "images": [],
+   "answer": "$k\\left(\\frac2\\pi+9\\right)=1$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q26(b)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.6.2.8"
+   ],
+   "question": "$X$ has density $f(x)=k\\sin(\\pi x)+2kx$ for $0\\le x\\le3$, and 0 otherwise. Find the mode, to two decimal places.",
+   "images": [
+    "assets/img/adv-2024-knox/q26.png"
+   ],
+   "answer": "$f'(x)=0$ gives $\\cos\\pi x=-\\frac2\\pi$; the highest point is at $x\\approx2.72$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q28(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "A particle leaves A with velocity $v=1+3e^{\\frac12(t-4)}$ m/s for $0\\le t\\le4$, reaching B at $t=4$. When is its velocity 3 m/s?",
+   "images": [],
+   "answer": "$4+2\\ln\\frac23\\approx3.19$ s.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q28(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.9"
+   ],
+   "question": "A particle leaves A with velocity $v=1+3e^{\\frac12(t-4)}$ m/s for $0\\le t\\le4$, reaching B at $t=4$. Find its initial acceleration.",
+   "images": [],
+   "answer": "$\\frac32e^{-2}\\approx0.203$ m/s².",
+   "answer_images": []
+  },
+  {
+   "ref": "Q28(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.3.9"
+   ],
+   "question": "A particle leaves A with velocity $v=1+3e^{\\frac12(t-4)}$ m/s for $0\\le t\\le4$, reaching B at $t=4$. Find its velocity at B.",
+   "images": [],
+   "answer": "4 m/s.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q29(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.2.1"
+   ],
+   "question": "A lake's depth is $y=5+3\\cos\\dfrac{\\pi t}6$ metres, $t$ hours after 6:00 am. Find the time between high tides and the maximum and minimum depths.",
+   "images": [],
+   "answer": "12 hours; 8 m and 2 m.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q29(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.2"
+   ],
+   "question": "A lake's depth is $y=5+3\\cos\\dfrac{\\pi t}6$ metres, $t$ hours after 6:00 am. Sketch $y$ for $0\\le t\\le24$.",
+   "images": [],
+   "answer": "Two cosine cycles from 8 m down to 2 m, period 12 h.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q29(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.1.2.1"
+   ],
+   "question": "A lake's depth is $y=5+3\\cos\\dfrac{\\pi t}6$ metres, $t$ hours after 6:00 am. A bridge is 7 m above the lake bed and a boat reaches 3 m above the water. What is the earliest time it can pass under, to the nearest minute?",
+   "images": [],
+   "answer": "Depth $\\le4$ first at $t\\approx3.649$: 9:39 am.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q30(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.9"
+   ],
+   "question": "$y=f(x)$ has $f'(x)=x^{\\frac12}-x^{-\\frac12}$ and passes through $Q(4,0)$. The tangent at Q meets the $y$-axis at P. Find $f(x)$.",
+   "images": [
+    "assets/img/adv-2024-knox/q30.png"
+   ],
+   "answer": "$f(x)=\\frac23x^{\\frac32}-2x^{\\frac12}-\\frac43$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q30(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.3.5"
+   ],
+   "question": "$y=f(x)$ has $f'(x)=x^{\\frac12}-x^{-\\frac12}$ and passes through $Q(4,0)$. The tangent at Q meets the $y$-axis at P. Show that the $y$-coordinate of P is $-6$.",
+   "images": [
+    "assets/img/adv-2024-knox/q30.png"
+   ],
+   "answer": "Tangent $y=\\frac32(x-4)$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q30(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.8.6"
+   ],
+   "question": "$y=f(x)$ has $f'(x)=x^{\\frac12}-x^{-\\frac12}$ and passes through $Q(4,0)$. The tangent at Q meets the $y$-axis at P. Find the area between the curve, the tangent and the $y$-axis. Use $f(x)=\\frac23x^{\\frac32}-2x^{\\frac12}-\\frac43$.",
+   "images": [
+    "assets/img/adv-2024-knox/q30.png"
+   ],
+   "answer": "$\\dfrac{68}{15}$ square units.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q31(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "In a 100 m race an iguana finishes in 12.5 s. A hippopotamus has speed $S_H=2.453te^{-0.08t}$ m/s. Use the trapezoidal rule with 5 subintervals to estimate the hippo's distance in 12.5 s.",
+   "images": [],
+   "answer": "About 100 m.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q31(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.1.5",
+    "12.3.1.4"
+   ],
+   "question": "In a 100 m race an iguana finishes in 12.5 s. A hippopotamus has speed $S_H=2.453te^{-0.08t}$ m/s. Find $\\dfrac{d^2S_H}{dt^2}$ and decide whether the hippo finishes ahead of the iguana.",
+   "images": [],
+   "answer": "$S_H''=2.453e^{-0.08t}(0.0064t-0.16)<0$, so the trapezoidal rule underestimates: the hippo passes 100 m first.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q31(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.2.3"
+   ],
+   "question": "Differentiate $\\left(\\ln\\dfrac{t+2}2\\right)^2$.",
+   "images": [],
+   "answer": "$\\dfrac{2\\ln\\frac{t+2}2}{t+2}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q31(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.8.13"
+   ],
+   "question": "A cow runs at $S_C=\\dfrac{50[\\ln(t+2)-\\ln2]}{t+2}$ m/s. An iguana finishes 100 m in 12.5 s and a hippo finishes sooner. Show the cow comes last.",
+   "images": [],
+   "answer": "Distance $=25(\\ln7.25)^2\\approx98.1$ m after 12.5 s, short of 100 m.",
+   "answer_images": []
+  }
+ ]
+}
