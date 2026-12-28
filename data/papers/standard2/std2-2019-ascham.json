@@ -1,0 +1,984 @@
+{
+ "id": "std2-2019-ascham",
+ "course": "standard2",
+ "school": "Ascham",
+ "year": 2019,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5318",
+  "title": "Ascham 2019 w. sol"
+ },
+ "indexed": "2026-12-29",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q6",
+   "reason": "Flawed question: the option diagrams are too faint to verify, and more than one option appears to be a valid spanning tree of the network"
+  },
+  {
+   "ref": "Q10",
+   "reason": "Not in 2024 syllabus: Eulerian trails"
+  },
+  {
+   "ref": "Q15",
+   "reason": "Not in 2024 syllabus: percentage error of a measurement"
+  },
+  {
+   "ref": "Q16(c)(iv)",
+   "reason": "Not in 2024 syllabus: Eulerian trails"
+  },
+  {
+   "ref": "Q19(b)(i)",
+   "reason": "Only asks to draw a network diagram from a table"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.2"
+   ],
+   "question": "Which statement is true for the given triangle? (Sides 18 cm and 20 cm; angles $65^\\circ$, $67^\\circ$, $48^\\circ$; side $x$ is the right-hand side, opposite the $65^\\circ$ angle.)",
+   "images": [
+    "assets/img/std2-2019-ascham/q01.png"
+   ],
+   "answer": "The side $x$ is opposite the $65^\\circ$ angle and the 18 cm side is opposite the $48^\\circ$ angle, so the sine rule gives $\\dfrac{x}{\\sin65^\\circ}=\\dfrac{18}{\\sin48^\\circ}$. The triangle is not right-angled, and the cosine rule has a minus sign.",
+   "answer_images": [],
+   "options": [
+    "$x^2 = 20^2 - 18^2$",
+    "$x^2 = 20^2 - 18^2 + 2\\times20\\times18\\times\\cos65^\\circ$",
+    "$\\dfrac{x}{\\sin65^\\circ} = \\dfrac{18}{\\sin48^\\circ}$",
+    "$x = \\dfrac12\\times20\\times18\\times\\sin65^\\circ$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.10.2.5",
+    "12.10.3.1"
+   ],
+   "question": "The results of a Mathematics exam were normally distributed. Betty gained a $z$-score of $-2$. What percentage of students scored better than Betty?",
+   "images": [],
+   "answer": "About 95% of scores have $z$ between $-2$ and $2$, so about 2.5% have $z<-2$ and 2.5% have $z>2$. Those who scored better than Betty have $z>-2$: $100\\% - 2.5\\% = 97.5\\%$.",
+   "answer_images": [],
+   "options": [
+    "84%",
+    "97.5%",
+    "95%",
+    "2.5%"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.1.2",
+    "11.2.1.1"
+   ],
+   "question": "Which line below has the equation $y = 4 - 3x$?",
+   "images": [
+    "assets/img/std2-2019-ascham/q03.png"
+   ],
+   "answer": "$y=4-3x$ has $y$-intercept $4$ and gradient $-3$ (steeply downward). Line $b$ passes through $(0,4)$ and slopes steeply downward ($y=0$ at $x\\approx1.3$). Line $a$ also has intercept 4 but is much flatter; $c$ and $d$ have positive gradients.",
+   "answer_images": [],
+   "options": [
+    "Line $a$",
+    "Line $b$",
+    "Line $c$",
+    "Line $d$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.3.2",
+    "12.1.3.4"
+   ],
+   "question": "The equation of the graph below is:",
+   "images": [
+    "assets/img/std2-2019-ascham/q04.png"
+   ],
+   "answer": "The parabola opens downward (negative $x^2$ term), with $y$-intercept $3$ and $x$-intercepts at about $\\pm1.7$ ($=\\pm\\sqrt3$): $y = 3 - x^2$.",
+   "answer_images": [],
+   "options": [
+    "$y = 3 - x^2$",
+    "$y = -x^2$",
+    "$y = x^2 - 3$",
+    "$y = x^2 + 3$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.4"
+   ],
+   "question": "Grant wins \\$500 and invests it for 4 years at 8% p.a. interest compounded quarterly. To calculate the amount of interest earned on the investment, Grant would use:",
+   "images": [],
+   "answer": "Quarterly rate $=8\\%\\div4 = 2\\%$ and number of periods $=4\\times4=16$, so $FV = 500(1.02)^{16}$. Interest $= FV - 500$, which is A (C is the future value, not the interest).",
+   "answer_images": [],
+   "options": [
+    "$500\\times1.02^{16} - 500$",
+    "$500\\times0.8\\times4$",
+    "$500\\times(1+0.02)^{16}$",
+    "$500\\times1.08^{4} - 500$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.8"
+   ],
+   "question": "What is the compass bearing of $P$ from $O$? (Point $P$ is $30^\\circ$ north of the East direction from $O$.)",
+   "images": [
+    "assets/img/std2-2019-ascham/q07.png"
+   ],
+   "answer": "$P$ is $30^\\circ$ from East towards North, so it is $90^\\circ-30^\\circ = 60^\\circ$ from North towards East: $\\text{N}60^\\circ\\text{E}$. (Compass bearings are measured from N or S, and an angle of $120^\\circ$ cannot be used.)",
+   "answer_images": [],
+   "options": [
+    "$\\text{E}30^\\circ\\text{N}$",
+    "$\\text{N}30^\\circ\\text{E}$",
+    "$\\text{S}120^\\circ\\text{E}$",
+    "$\\text{N}60^\\circ\\text{E}$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.3"
+   ],
+   "question": "Which of the following is the fastest speed?",
+   "images": [],
+   "answer": "Convert to km/h: $20\\ \\text{m/s} = 20\\times3.6 = 72\\ \\text{km/h}$; $60\\ \\text{km/h}$; $100\\ \\text{m/min} = 6\\ \\text{km/h}$; $25\\,000\\ \\text{m/h} = 25\\ \\text{km/h}$. The fastest is $20\\ \\text{m/s}$.",
+   "answer_images": [],
+   "options": [
+    "$20\\ \\text{m/s}$",
+    "$60\\ \\text{km/h}$",
+    "$100\\ \\text{m/min}$",
+    "$25\\,000\\ \\text{m/h}$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.10",
+    "12.4.1.8"
+   ],
+   "question": "A ship sails a distance of 50 km on a bearing of $040^\\circ$. Which expression can be used to find how far east the ship travelled?",
+   "images": [
+    "assets/img/std2-2019-ascham/q09.png"
+   ],
+   "answer": "The bearing $040^\\circ$ is measured clockwise from north, so the angle at the start between the path and the north line is $40^\\circ$. The eastward distance is opposite this angle, so it equals $50\\sin40^\\circ$.",
+   "answer_images": [],
+   "options": [
+    "$50\\times\\cos40^\\circ$",
+    "$50\\times\\sin40^\\circ$",
+    "$\\dfrac{50}{\\sin40^\\circ}$",
+    "$50\\times\\tan40^\\circ$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q11",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.6.2.6"
+   ],
+   "question": "If it is 10:35 am in Vancouver (UTC $-8$), what is the local time in Paris (UTC $+1$)?",
+   "images": [],
+   "answer": "Paris is $1-(-8) = 9$ hours ahead of Vancouver: 10:35 am $+\\,9\\ \\text{h}$ = 7:35 pm.",
+   "answer_images": [],
+   "options": [
+    "1:35 am",
+    "5:35 pm",
+    "3:35 am",
+    "7:35 pm"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q12",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.1.2"
+   ],
+   "question": "Convert $8.5\\ \\text{m}^2$ to $\\text{cm}^2$.",
+   "images": [],
+   "answer": "$1\\ \\text{m}^2 = 100\\times100 = 10\\,000\\ \\text{cm}^2$, so $8.5\\ \\text{m}^2 = 85\\,000\\ \\text{cm}^2$.",
+   "answer_images": [],
+   "options": [
+    "85",
+    "8 500",
+    "850",
+    "85 000"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q13",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.9.1.3"
+   ],
+   "question": "The Whitney Hotel in London offers the following menu options for its Christmas Lunch.\n\n**Starters:** carrot and coriander soup; prawn cocktail; duck and pork terrine.\n\n**Mains:** Christmas dinner; roast salmon; beef medallions; vegetarian nut roast.\n\n**Desserts:** Christmas pudding with brandy sauce; sticky toffee pudding; lemon cheesecake with mixed fruit coulis.\n\nHow many 3-course selections (one starter, one main, one dessert) are possible?",
+   "images": [],
+   "answer": "By the multiplication principle: $3\\times4\\times3 = 36$.",
+   "answer_images": [],
+   "options": [
+    "3",
+    "24",
+    "10",
+    "36"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q14",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.1.1"
+   ],
+   "question": "What is the effect of a 40% increase, followed by a 40% decrease, on a sum of money?",
+   "images": [],
+   "answer": "Multiplier $=1.4\\times0.6 = 0.84$, so the final amount is 84% of the original: an overall decrease of 16%.",
+   "answer_images": [],
+   "options": [
+    "An overall increase on the original amount.",
+    "An overall decrease on the original amount.",
+    "No change to the original amount.",
+    "Not enough information has been provided."
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q16(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.2.10",
+    "12.5.2.9"
+   ],
+   "question": "Allison uses a dishwasher with a rating of 800 W for 2.5 hours each day. Find the daily cost of electricity for using the dishwasher if electricity is charged at a rate of 21.40 cents per kWh.",
+   "images": [],
+   "answer": "$800\\ \\text{W} = 0.8\\ \\text{kW}$. Energy used $= 0.8\\times2.5 = 2\\ \\text{kWh}$. Cost $= 2\\times\\$0.214 = \\$0.428 \\approx \\$0.43$ (43 cents).",
+   "answer_images": []
+  },
+  {
+   "ref": "Q16(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.4.4"
+   ],
+   "question": "The weight of a person, $w$, on a seesaw varies inversely with their distance $d$ from the middle of the seesaw, modelled by $w=\\dfrac{k}{d}$ where $k$ is a constant. Given that Maddie weighs 65 kg and is sitting 1.20 m from the middle, find the value of the constant $k$ and state the equation of the relationship.",
+   "images": [],
+   "answer": "$65 = \\dfrac{k}{1.20} \\Rightarrow k = 65\\times1.20 = 78$. The equation is $w = \\dfrac{78}{d}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q16(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.4.5"
+   ],
+   "question": "The weight of a person on a seesaw is modelled by $w=\\dfrac{78}{d}$, where $w$ is the weight in kg and $d$ is the distance in metres from the middle of the seesaw. Annie weighs 40 kg. Find the distance at which she needs to sit for the seesaw to work.",
+   "images": [],
+   "answer": "$40 = \\dfrac{78}{d} \\Rightarrow d = \\dfrac{78}{40} = 1.95\\ \\text{m}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q16(c)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.7.1.2"
+   ],
+   "question": "Consider the network shown. It has vertices $A$, $B$, $C$, $D$, $E$, $F$; there is a loop at $C$ and two curved edges from $F$ (to $E$ and to $D$). State the number of edges in the network.",
+   "images": [
+    "assets/img/std2-2019-ascham/q16c.png"
+   ],
+   "answer": "The edges are $AF$, $AC$, $BF$, $BD$, $CF$, $CD$, $EF$, $ED$, $FD$ and the loop at $C$: **10 edges**.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q16(c)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.1.2"
+   ],
+   "question": "Consider the network shown. It has vertices $A$, $B$, $C$, $D$, $E$, $F$; there is a loop at $C$ and two curved edges from $F$ (to $E$ and to $D$). Find the sum of the degrees of the vertices in the network.",
+   "images": [
+    "assets/img/std2-2019-ascham/q16c.png"
+   ],
+   "answer": "Degrees: $A=2$, $B=2$, $C=5$ (the loop counts 2), $D=4$, $E=2$, $F=5$. Sum $=2+2+5+4+2+5 = 20$ (which equals twice the number of edges).",
+   "answer_images": []
+  },
+  {
+   "ref": "Q16(c)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.1"
+   ],
+   "question": "Consider the network shown. It has vertices $A$, $B$, $C$, $D$, $E$, $F$; there is a loop at $C$ and two curved edges from $F$ (to $E$ and to $D$). Write one path that includes all of the vertices.",
+   "images": [
+    "assets/img/std2-2019-ascham/q16c.png"
+   ],
+   "answer": "A path visits no vertex more than once. For example $A\\to C\\to D\\to E\\to F\\to B$ (each step is an edge of the network and every vertex appears once). Other answers are possible.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q16(c)(v)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.1"
+   ],
+   "question": "Consider the network shown. It has vertices $A$, $B$, $C$, $D$, $E$, $F$; there is a loop at $C$ and two curved edges from $F$ (to $E$ and to $D$). Find one spanning tree for this network.",
+   "images": [
+    "assets/img/std2-2019-ascham/q16c.png"
+   ],
+   "answer": "A spanning tree joins all 6 vertices using 5 edges with no cycles. For example the edges $AF$, $BF$, $CF$, $EF$ and $CD$ (loops and repeated connections left out). Other spanning trees are possible.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q16(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.2.2"
+   ],
+   "question": "Monique purchased new appliances after renovating her home. The appliances depreciate at a rate of 15% per annum. After three years, the appliances are worth \\$19 770. What was the original purchase price of the appliances? Give your answer correct to the nearest dollar.",
+   "images": [],
+   "answer": "$S = V_0(1-r)^n$ with $S=19\\,770$, $r=0.15$, $n=3$:\n\n$$V_0 = \\frac{19\\,770}{(0.85)^3} = 32\\,192.14\\ldots \\approx \\$32\\,192$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q16(e)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.8.2.1"
+   ],
+   "question": "There are 2 480 phone numbers on a list. Every 8th number is phoned. What type of sampling is this?",
+   "images": [],
+   "answer": "**Systematic sampling**: the sample is chosen at a fixed interval (every 8th number) from an ordered list.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q17(a)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.9.1.4",
+    "12.9.1.3"
+   ],
+   "question": "A three-digit number is made up of the digits 4, 5 and 8. If the digits are not repeated, what is the probability that the number is even?",
+   "images": [],
+   "answer": "The 6 equally likely numbers are 458, 485, 548, 584, 845, 854. Even numbers end in 4 or 8: 458, 548, 584, 854 (4 of 6). $P(\\text{even}) = \\dfrac46 = \\dfrac23$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q17(a)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.9.1.4"
+   ],
+   "question": "A three-digit number is made up of the digits 4, 5 and 8, with no digit repeated. What is the probability that the number ends in 5?",
+   "images": [],
+   "answer": "Of the 6 numbers (458, 485, 548, 584, 845, 854), two end in 5 (485 and 845). $P = \\dfrac26 = \\dfrac13$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q17(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.1.4"
+   ],
+   "question": "Given $\\text{BAC}_{\\text{male}}=\\dfrac{10N-7.5H}{6.8M}$ (where $N$ is the number of standard drinks, $H$ the hours since the first drink and $M$ the mass in kg), calculate the BAC for a 95 kilogram male who has consumed 3 standard drinks between 7 pm and 9.30 pm.",
+   "images": [],
+   "answer": "$N=3$, $M=95$, $H = 2.5$ (7 pm to 9:30 pm): $$\\text{BAC}=\\frac{10(3)-7.5(2.5)}{6.8(95)}=\\frac{11.25}{646}=0.0174\\ldots\\approx0.02$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q17(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.6.2.6",
+    "11.6.2.3"
+   ],
+   "question": "Mel leaves Darwin (UTC $+9.5$) at 1.40 pm on Monday and arrives in Singapore (UTC $+8$) at 4.50 pm on Monday. How long is Mel's direct flight from Darwin to Singapore?",
+   "images": [],
+   "answer": "Convert to UTC: departure $1{:}40\\ \\text{pm} - 9.5\\ \\text{h} = 4{:}10$ am; arrival $4{:}50\\ \\text{pm} - 8\\ \\text{h} = 8{:}50$ am. Flight time $= 8{:}50 - 4{:}10 = 4$ h 40 min. (Equivalently, 1:40 pm in Darwin is 12:10 pm in Singapore; 12:10 pm to 4:50 pm is 4 h 40 min.)",
+   "answer_images": []
+  },
+  {
+   "ref": "Q17(d)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.10.3.1",
+    "12.10.3.3"
+   ],
+   "question": "Use the table of the standard normal distribution (cumulative probabilities $P(z<a)$) shown. Find $P(z>1.43)$.",
+   "images": [
+    "assets/img/std2-2019-ascham/ztable.png"
+   ],
+   "answer": "From the table, $P(z<1.43)=0.92364$. $P(z>1.43) = 1 - 0.92364 = 0.07636$ (about 7.6%).",
+   "answer_images": []
+  },
+  {
+   "ref": "Q17(d)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.10.3.3",
+    "12.10.3.2"
+   ],
+   "question": "Use the table of the standard normal distribution (cumulative probabilities $P(z<a)$) shown. What is the probability that a randomly chosen score has a $z$-score that falls in the shaded areas of the diagram (the tails below $z=-1.25$ and above $z=1.43$)?",
+   "images": [
+    "assets/img/std2-2019-ascham/ztable.png",
+    "assets/img/std2-2019-ascham/q17d2.png"
+   ],
+   "answer": "By symmetry $P(z<-1.25)=P(z>1.25)=1-0.89435 = 0.10565$, and $P(z>1.43)=1-0.92364=0.07636$. Total $=0.10565+0.07636 = 0.18201$ (about 18.2%).",
+   "answer_images": []
+  },
+  {
+   "ref": "Q17(e)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.6"
+   ],
+   "question": "In the diagram, $A$, $D$ and $C$ lie on a horizontal line, $\\angle C = 90^\\circ$ and $B$ is directly above $C$ (north is vertically up). $AD = 9$ cm, $BD=11$ cm and $AB=18$ cm, and $\\theta=\\angle ADB$. Use the cosine rule to show that $\\theta = 128^\\circ$, correct to the nearest degree.",
+   "images": [
+    "assets/img/std2-2019-ascham/q17e.png"
+   ],
+   "answer": "$$\\cos\\theta=\\frac{AD^2+BD^2-AB^2}{2\\times AD\\times BD}=\\frac{9^2+11^2-18^2}{2\\times9\\times11}=\\frac{-122}{198}=-0.6161\\ldots$$ so $\\theta = 128.0^\\circ\\approx128^\\circ$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q17(e)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.10"
+   ],
+   "question": "In the diagram, $A$, $D$ and $C$ lie on a horizontal line, $\\angle C = 90^\\circ$ and $B$ is directly above $C$ (north is vertically up). $AD = 9$ cm, $BD=11$ cm and $AB=18$ cm, and $\\theta=\\angle ADB$. ($\\theta=128^\\circ$.) What is the angle of elevation of $B$ from $D$?",
+   "images": [
+    "assets/img/std2-2019-ascham/q17e.png"
+   ],
+   "answer": "The angle of elevation is $\\angle BDC = 180^\\circ - 128^\\circ = 52^\\circ$ (angles on a straight line).",
+   "answer_images": []
+  },
+  {
+   "ref": "Q17(e)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.8",
+    "12.4.1.10"
+   ],
+   "question": "In the diagram, $A$, $D$ and $C$ lie on a horizontal line, $\\angle C = 90^\\circ$ and $B$ is directly above $C$ (north is vertically up). $AD = 9$ cm, $BD=11$ cm and $AB=18$ cm, and $\\theta=\\angle ADB$. ($\\theta=128^\\circ$ and $\\angle BDC=52^\\circ$.) Find the bearing of $D$ from $B$.",
+   "images": [
+    "assets/img/std2-2019-ascham/q17e.png"
+   ],
+   "answer": "In right triangle $BCD$, $\\angle DBC = 90^\\circ-52^\\circ = 38^\\circ$. $D$ is south-west of $B$, $38^\\circ$ west of due south, so the true bearing is $180^\\circ+38^\\circ = 218^\\circ$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q17(e)(iv)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.1",
+    "12.4.1.10"
+   ],
+   "question": "In the diagram, $A$, $D$ and $C$ lie on a horizontal line, $\\angle C = 90^\\circ$ and $B$ is directly above $C$ (north is vertically up). $AD = 9$ cm, $BD=11$ cm and $AB=18$ cm, and $\\theta=\\angle ADB$. ($\\angle BDC=52^\\circ$, $\\angle DBC=38^\\circ$.) Find the length of $AC$, correct to one decimal place.",
+   "images": [
+    "assets/img/std2-2019-ascham/q17e.png"
+   ],
+   "answer": "$AC=AD+DC$. In right triangle $BCD$: $DC = BD\\sin\\angle DBC = 11\\sin38^\\circ = 6.77\\ldots\\approx6.8$ cm (or $11\\cos52^\\circ$). $AC = 9+6.8 = 15.8$ cm.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q18(a)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.7"
+   ],
+   "question": "The side of the square base of one of the smaller pyramids in Giza has length 1.4 cm on a map. The scale used is 1:15 000. What is the actual length of the side of the pyramid's base in metres?",
+   "images": [],
+   "answer": "Actual length $=1.4\\times15\\,000 = 21\\,000\\ \\text{cm} = 210\\ \\text{m}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q18(a)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.2"
+   ],
+   "question": "Each side of a pyramid forms an isosceles triangle with base 210 m, apex angle $76^\\circ$ and base angles $52^\\circ$. Find the actual length of the slant edge of the pyramid.",
+   "images": [
+    "assets/img/std2-2019-ascham/q18a2.png"
+   ],
+   "answer": "Sine rule, with $x$ the slant edge (opposite a $52^\\circ$ angle) and the 210 m base opposite the $76^\\circ$ apex:\n\n$$\\frac{x}{\\sin52^\\circ}=\\frac{210}{\\sin76^\\circ}\\ \\Rightarrow\\ x=\\frac{210\\sin52^\\circ}{\\sin76^\\circ}=170.5\\ \\text{m (1 d.p.)}$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q18(a)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.5"
+   ],
+   "question": "The base edges of the smaller and larger pyramids at Giza are in the ratio 7 : 13. The smaller pyramid has a square base of side 210 m. Find the area of the square base of the larger pyramid.",
+   "images": [],
+   "answer": "$\\dfrac{210}{\\text{large}}=\\dfrac{7}{13}\\Rightarrow \\text{large}=\\dfrac{13\\times210}{7}=390\\ \\text{m}$. Area $=390^2 = 152\\,100\\ \\text{m}^2$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q18(b)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.5"
+   ],
+   "question": "The volume of a sphere is $4988.92\\ \\text{cm}^3$. Find, correct to 1 decimal place, the sphere's radius.",
+   "images": [],
+   "answer": "$V=\\dfrac43\\pi r^3\\Rightarrow r^3=\\dfrac{4988.92}{\\frac43\\pi}=1191.0169\\ldots\\Rightarrow r=\\sqrt[3]{1191.0169}=10.6\\ \\text{cm}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q18(b)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.4"
+   ],
+   "question": "A sphere has radius $10.6$ cm. Find its surface area, correct to 1 decimal place.",
+   "images": [],
+   "answer": "$A=4\\pi r^2=4\\pi(10.6)^2 = 1412.0\\ \\text{cm}^2$ (1 d.p.).",
+   "answer_images": []
+  },
+  {
+   "ref": "Q18(c)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.6",
+    "12.5.1.10"
+   ],
+   "question": "The diagram shows the plan of a reservoir. $M$, $N$, $P$ are points along a baseline with $MN=NP=100$ m; the widths (offsets) at $M$, $N$ and $P$ are 60 m, 80 m and 0 m. Use the Trapezoidal rule to estimate the area of the reservoir, correct to the nearest square metre.",
+   "images": [
+    "assets/img/std2-2019-ascham/q18c.png"
+   ],
+   "answer": "Apply the rule to each strip ($h=100$): $A\\approx\\dfrac{100}{2}(60+80)+\\dfrac{100}{2}(80+0) = 7000+4000 = 11\\,000\\ \\text{m}^2$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q18(c)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.1.5",
+    "12.5.1.11"
+   ],
+   "question": "A reservoir has an area of $11\\,000\\ \\text{m}^2$ and is 2.4 m deep. What is its capacity in ML?",
+   "images": [],
+   "answer": "$V=A\\times d = 11\\,000\\times2.4 = 26\\,400\\ \\text{m}^3$. Since $1\\ \\text{m}^3=1000$ L, this is $26\\,400\\,000\\ \\text{L} = 26.4$ ML.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q18(d)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.1.4"
+   ],
+   "question": "The table shows the future value of an annuity with a contribution of \\$1 for each period and interest rate per period. Angela is saving for a holiday by contributing \\$500 into an annuity that pays interest at the rate of 8% p.a., compounded quarterly. Use the table to find how much she will have in 2 years' time.",
+   "images": [
+    "assets/img/std2-2019-ascham/q18d.png"
+   ],
+   "answer": "Periods $=2\\times4=8$; rate per period $=8\\%\\div4=2\\%$. Table factor $=8.5830$. $FV = 500\\times8.5830 = \\$4291.50$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q18(d)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.1.5"
+   ],
+   "question": "The table shows the future value of an annuity with a contribution of \\$1 for each period and interest rate per period. Milla is saving for the same trip and needs \\$7000 in total. How much more than Angela does she need to contribute each quarter, using the same annuity (8% p.a. compounded quarterly), if she wishes to have enough money in 2 years' time? (Angela contributes \\$500 per quarter.)",
+   "images": [
+    "assets/img/std2-2019-ascham/q18d.png"
+   ],
+   "answer": "With factor $8.5830$ (8 periods at 2%): contribution $=\\dfrac{7000}{8.5830}=\\$815.56\\ldots$. Rounding up to be sure of reaching \\$7000 gives \\$815.57 per quarter, so Milla needs about $815.57-500 = \\$315.57$ more per quarter. (Rounding to the nearest cent gives \\$315.56.)",
+   "answer_images": []
+  },
+  {
+   "ref": "Q19(a)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.13"
+   ],
+   "question": "Belinda wishes to invest in shares. Option 1: 1500 shares with a market price of \\$2.15 each, dividend yield 15% and brokerage 3%. Option 2: 1000 shares with a market price of \\$3.45 each, paying a dividend of 32 cents per share, brokerage 2.5%. Which option will cost less in terms of brokerage?",
+   "images": [],
+   "answer": "Option 1: $3\\%\\times(1500\\times2.15)=3\\%\\times\\$3225 = \\$96.75$. Option 2: $2.5\\%\\times(1000\\times3.45)=2.5\\%\\times\\$3450=\\$86.25$. **Option 2** has the lower brokerage.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q19(a)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.13"
+   ],
+   "question": "Belinda is considering two share options. Option 1: 1500 shares at \\$2.15 each with brokerage of 3%. Option 2: 1000 shares at \\$3.45 each with brokerage of 2.5%. Which option is cheaper in terms of the total cost of purchasing the shares?",
+   "images": [],
+   "answer": "Option 1: $3225+96.75=\\$3321.75$. Option 2: $3450+86.25=\\$3536.25$. **Option 1** is cheaper in total cost.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q19(a)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.1.12"
+   ],
+   "question": "Belinda chose Option 2: 1000 shares with a market price of \\$3.45 each paying a dividend of 32 cents per share. Find her expected dividend yield.",
+   "images": [],
+   "answer": "$$\\text{Dividend yield}=\\frac{\\text{dividend per share}}{\\text{market price}}\\times100\\%=\\frac{0.32}{3.45}\\times100\\% = 9.28\\%\\ (2\\text{ d.p.})$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q19(a)(iv)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.1.13"
+   ],
+   "question": "Belinda bought 1000 shares at \\$3.45 each, paying brokerage of 2.5% (total cost \\$3536.25). She suddenly needs to cash in the shares and sells them at the market price of \\$3.55, but pays a higher brokerage fee of 2.9%. Did she make a profit or loss with this sale? Calculate the amount.",
+   "images": [],
+   "answer": "Sale value $=1000\\times3.55=\\$3550$; brokerage $=2.9\\%\\times3550=\\$102.95$; amount received $=3550-102.95=\\$3447.05$. Since $3447.05<3536.25$ she made a **loss** of $3536.25-3447.05=\\$89.20$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q19(b)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.2.2"
+   ],
+   "question": "The table shows the distances (weights) of the edges of a network joining the vertices $P, Q, R, S, T$. Find the minimum spanning tree.",
+   "images": [
+    "assets/img/std2-2019-ascham/q19b.png"
+   ],
+   "answer": "Using Kruskal's algorithm, list the edges in increasing weight: $RT=3$, $QR=5$, $PQ=9$, $QS=12$, $PT=15$, $QT=20$, $SP=25$, $RS=30$, $ST=35$. Add $RT$, $QR$, $PQ$, $QS$ (each joins a new vertex; $PT$ would form a cycle with $PQ$, $QR$, $RT$ and so would the others). The minimum spanning tree has edges $RT$, $QR$, $PQ$, $QS$, total weight $3+5+9+12=29$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q19(d)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.8"
+   ],
+   "question": "Tilly owns a car which she uses both in the city and in the country. The fuel consumption rate in the city is 10.5 L/100 km. When she was last in the country, she used 28 L of petrol and travelled 350 kilometres. Show that the fuel consumption rate in the country is 8 L/100 km.",
+   "images": [],
+   "answer": "$\\dfrac{28\\ \\text{L}}{350\\ \\text{km}}=0.08\\ \\text{L/km}=0.08\\times100 = 8\\ \\text{L/100 km}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q19(d)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.8"
+   ],
+   "question": "Tilly's car uses 10.5 L/100 km in the city and 8 L/100 km in the country. Last year, Tilly drove 14 000 km in the city and 20 000 km in the country. How much fuel did she use in total?",
+   "images": [],
+   "answer": "City: $\\dfrac{14\\,000}{100}\\times10.5=1470$ L. Country: $\\dfrac{20\\,000}{100}\\times8=1600$ L. Total $=3070$ L.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q19(d)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.2.8"
+   ],
+   "question": "Tilly spends an average of \\$4500 on fuel per year. She is considering switching to a cheaper fuel that costs \\$1.30/L. She used 3070 L last year. How much money would she have saved last year if she had used this cheaper fuel?",
+   "images": [],
+   "answer": "New cost $=3070\\times1.30=\\$3991$. Saving $=4500-3991=\\$509$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q20(a)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.6"
+   ],
+   "question": "The cost of catering, $C$ (dollars), is related to the number of people $n$ attending an event:\n\n| $n$ | 5 | 10 | 15 | 20 | 25 | 30 | 35 | 40 | 45 | 50 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| $C$ | 65 | 92 | 110 | 119 | 143 | 162 | 175 | 190 | 204 | 240 |\n\nFind, correct to 4 decimal places, Pearson's correlation coefficient, $r$.",
+   "images": [],
+   "answer": "Using the statistics mode of a calculator: $r = 0.994639\\ldots \\approx 0.9946$ (a very strong positive linear association).",
+   "answer_images": []
+  },
+  {
+   "ref": "Q20(a)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.8.5.4",
+    "11.8.5.1"
+   ],
+   "question": "The cost of catering, $C$ (dollars), is related to the number of people $n$ attending an event:\n\n| $n$ | 5 | 10 | 15 | 20 | 25 | 30 | 35 | 40 | 45 | 50 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| $C$ | 65 | 92 | 110 | 119 | 143 | 162 | 175 | 190 | 204 | 240 |\n\nCalculate the mean and standard deviation of the number of people, $\\bar{x}_n$ and $\\sigma_n$.",
+   "images": [],
+   "answer": "$\\bar{x}_n = 27.50$ and (population) $\\sigma_n = 14.3614\\ldots\\approx14.36$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q20(a)(iii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.8.5.4",
+    "11.8.5.1"
+   ],
+   "question": "The cost of catering, $C$ (dollars), is related to the number of people $n$ attending an event:\n\n| $n$ | 5 | 10 | 15 | 20 | 25 | 30 | 35 | 40 | 45 | 50 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| $C$ | 65 | 92 | 110 | 119 | 143 | 162 | 175 | 190 | 204 | 240 |\n\nCalculate the mean and standard deviation of the cost, $\\bar{x}_C$ and $\\sigma_C$.",
+   "images": [],
+   "answer": "$\\bar{x}_C=150$ and $\\sigma_C=51.5596\\ldots\\approx51.56$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q20(a)(iv)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.8.2.7"
+   ],
+   "question": "The cost of catering, $C$ (dollars), is related to the number of people $n$ attending an event:\n\n| $n$ | 5 | 10 | 15 | 20 | 25 | 30 | 35 | 40 | 45 | 50 |\n|---|---|---|---|---|---|---|---|---|---|---|\n| $C$ | 65 | 92 | 110 | 119 | 143 | 162 | 175 | 190 | 204 | 240 |\n\nShow that the equation of the least-squares line of best fit is given by $C=3.57n+51.83$.",
+   "images": [],
+   "answer": "Gradient $=r\\dfrac{\\sigma_C}{\\sigma_n}=0.9946\\times\\dfrac{51.56}{14.36}=3.5711\\ldots\\approx3.57$. The line passes through $(\\bar{x}_n,\\bar{x}_C)$, so intercept $=150-3.57\\times27.5=51.825\\approx51.83$. Hence $C=3.57n+51.83$.\n\n(Note: using the unrounded gradient $3.5709$ the intercept is exactly $51.80$; the question's $51.83$ comes from the rounded gradient 3.57.)",
+   "answer_images": []
+  },
+  {
+   "ref": "Q20(a)(v)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.8.2.9",
+    "12.8.2.7"
+   ],
+   "question": "A least-squares line for the cost of catering $C$ (dollars) for $n$ people is $C=3.57n+51.83$. Use the equation to calculate the cost of catering for a hundred people.",
+   "images": [],
+   "answer": "$C = 3.57(100)+51.83 = \\$408.83$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q20(b)(i)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.10.2.5",
+    "12.10.3.1"
+   ],
+   "question": "A speed camera on a road in the outback records car speeds and the results are normally distributed with mean speed 65 km/h and standard deviation 15 km/h. What percentage of drivers drive at a speed between 35 km/h and 80 km/h?",
+   "images": [],
+   "answer": "$35 = 65-2(15)$ ($z=-2$) and $80=65+15$ ($z=1$). Using the empirical rule: $\\dfrac{95\\%}{2}+34\\% = 47.5\\%+34\\%=81.5\\%$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q20(b)(ii)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.10.2.5",
+    "12.10.3.4"
+   ],
+   "question": "A speed camera on a road in the outback records car speeds and the results are normally distributed with mean speed 65 km/h and standard deviation 15 km/h. Millie was faster than 16% of all drivers. What was her speed?",
+   "images": [],
+   "answer": "Of the 32% outside $\\mu\\pm1\\sigma$, 16% lie below $\\mu-\\sigma$. Faster than only 16% means her speed is 1 standard deviation below the mean: $65-15 = 50$ km/h.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q20(b)(iii)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.10.2.3",
+    "12.10.3.3"
+   ],
+   "question": "A speed camera on a road in the outback records car speeds and the results are normally distributed with mean speed 65 km/h and standard deviation 15 km/h. Given that the speed limit is 70 km/h, what percentage of drivers recorded will be fined for exceeding the speed limit? (Use the table of the standard normal distribution.)",
+   "images": [
+    "assets/img/std2-2019-ascham/ztable.png"
+   ],
+   "answer": "$z=\\dfrac{x-\\mu}{\\sigma}=\\dfrac{70-65}{15}=0.33$ (2 d.p.). From the table $P(z<0.33)=0.62930$, so $P(z>0.33)=1-0.62930=0.3707$: about **37%** of drivers (37.07%) exceed the limit.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q20(c)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.3.5",
+    "12.2.3.1"
+   ],
+   "question": "Ella is considering options for a personal loan of \\$50 000. **Option 1:** the graph shows the amount owing on her personal loan over time (in months) with monthly repayments of \\$650. **Option 2:** a monthly reducible personal loan over a period of 15 years at 7.75% p.a., with monthly repayments per \\$1000 borrowed given in the table. Find which option is better for Ella by considering the total amount of interest charged and the total Ella can save over the term of the loan.",
+   "images": [
+    "assets/img/std2-2019-ascham/q20c1.png",
+    "assets/img/std2-2019-ascham/q20c2.png"
+   ],
+   "answer": "**Option 1:** the loan is repaid after 120 months, so total repayments $=120\\times650=\\$78\\,000$; interest $=78\\,000-50\\,000=\\$28\\,000$.\n\n**Option 2:** the table gives \\$9.4128 per \\$1000 (15 years, 7.75%). Monthly repayment $=50\\times9.4128 = \\$470.64$; total repayments $=470.64\\times15\\times12=\\$84\\,715.20$; interest $=84\\,715.20-50\\,000=\\$34\\,715.20$.\n\n**Option 1 is better** because less interest is charged. Ella saves $34\\,715.20-28\\,000=\\$6715.20$ in interest over the term (although Option 1 has higher monthly repayments, \\$650 vs \\$470.64, and a shorter term).",
+   "answer_images": []
+  },
+  {
+   "ref": "Q21(a)(i)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.2",
+    "12.2.3.5"
+   ],
+   "question": "Sophie wishes to purchase a holiday home at a price of \\$340 000. She has a deposit of \\$70 000. She will take the loan over 25 years at 9.6% p.a. compounding monthly. For the first 5 years she wishes to reduce her expenses by making interest-only repayments. Find Sophie's monthly repayment for the first five years of the loan period.",
+   "images": [],
+   "answer": "Loan $=340\\,000-70\\,000=\\$270\\,000$. Monthly rate $=9.6\\%\\div12=0.8\\%=0.008$. Interest-only repayment $=0.008\\times270\\,000=\\$2160$ per month.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q21(a)(ii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.3.2",
+    "12.2.3.5"
+   ],
+   "question": "Sophie borrows \\$270 000 at 9.6% p.a. compounding monthly over 25 years. She makes interest-only repayments of \\$2160 per month for the first 5 years. Find her monthly repayment for the remaining loan period (20 years), when the full \\$270 000 is still owing.",
+   "images": [],
+   "answer": "Remaining term $=20\\times12=240$ months, $r=0.008$, present value $=\\$270\\,000$. Using the present value of an annuity (or a spreadsheet):\n\n$$270\\,000 = M\\left[\\frac{(1.008)^{240}-1}{0.008(1.008)^{240}}\\right]\\ \\Rightarrow\\ M=\\$2534.41$$",
+   "answer_images": []
+  },
+  {
+   "ref": "Q21(a)(iii)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.5"
+   ],
+   "question": "Sophie borrows \\$270 000. She pays \\$2160 per month for the first 5 years (interest only) and then \\$2534.41 per month for the remaining 20 years. Calculate the total amount of interest Sophie pays over the loan period.",
+   "images": [],
+   "answer": "Total paid $=5\\times12\\times2160+20\\times12\\times2534.41=129\\,600+608\\,258.40=\\$737\\,858.40$. Interest $=737\\,858.40-270\\,000=\\$467\\,858.40$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q21(b)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.2.4.5",
+    "12.2.4.3",
+    "12.2.4.4"
+   ],
+   "question": "The annual interest rate on a credit card is 21.5% p.a. There is an interest-free period of 55 days for purchases and a 1.5% fee for cash advances (added on at the end of the month). Assume there is no interest-free period remaining on the opening balance. The March statement shows:\n\n| Date | Details | Amount (\\$) |\n|---|---|---|\n| 1 Mar | Opening balance | 450 |\n| 7 Mar | Purchase | 230 |\n| 12 Mar | Cash advance | 100 |\n| 20 Mar | Payment | -500 |\n| 25 Mar | Purchase | 350 |\n\nCalculate the balance on this credit card at the end of March.",
+   "images": [],
+   "answer": "Daily rate $=\\dfrac{21.5\\%}{365}=0.000589$ (6 d.p.).\n\n**1. Interest-bearing amounts (daily compounding):** the two purchases are interest-free, so interest accrues on the opening balance and the cash advance, less the payment.\n- 1–6 Mar (6 days): $450(1.000589)^6=451.59$\n- 7–11 Mar (5 days): $451.59(1.000589)^5=452.92$\n- 12–19 Mar (8 days, add \\$100 cash advance): $552.92(1.000589)^8=555.53$\n- 20–24 Mar (5 days, payment \\$500): $55.53(1.000589)^5=55.69$\n- 25–31 Mar (7 days): $55.69(1.000589)^7=55.92$\n\n**2. Cash advance fee:** $1.5\\%\\times100=\\$1.50$.\n\n**3. Interest-free purchases:** $230+350=\\$580$.\n\nBalance at end of March $=55.92+1.50+580=\\$637.42$ (about \\$637; using simple daily interest gives a figure within a few cents).",
+   "answer_images": []
+  }
+ ]
+}
