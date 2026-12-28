@@ -1,0 +1,704 @@
+{
+ "id": "adv-2024-killara",
+ "course": "advanced",
+ "school": "Killara",
+ "year": 2024,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "Killara 2024 w. sol"
+ },
+ "indexed": "2026-12-28",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q5",
+   "reason": "Not in current syllabus: dataset mean and median"
+  },
+  {
+   "ref": "Q25",
+   "reason": "Not in current syllabus: dataset mean and median"
+  },
+  {
+   "ref": "Q16",
+   "reason": "Not in current syllabus: Pareto charts"
+  },
+  {
+   "ref": "Q17",
+   "reason": "Flawed: the point (π/3, 1/2) is not on y = sin x"
+  },
+  {
+   "ref": "Q24(a)",
+   "reason": "Not in current syllabus: regression"
+  },
+  {
+   "ref": "Q24(b)",
+   "reason": "Not in current syllabus: regression"
+  },
+  {
+   "ref": "Q24(c)",
+   "reason": "Not in current syllabus: regression"
+  },
+  {
+   "ref": "Q29",
+   "reason": "Only asks to draw on a printed grid"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.11.5"
+   ],
+   "question": "Which is the correct sketch of $y=|3x-2|$?",
+   "images": [
+    "assets/img/adv-2024-killara/q01.png"
+   ],
+   "answer": "V shape with vertex at $x=\\frac23$.",
+   "answer_images": [],
+   "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.9.4",
+    "11.1.9.5"
+   ],
+   "question": "If $f(x)=3x^2$ and $g(x)=\\dfrac3x$, which statement is correct?",
+   "images": [],
+   "answer": "$f(-x)=f(x)$, $g(-x)=-g(x)$.",
+   "answer_images": [],
+   "options": [
+    "$f$ and $g$ are both odd",
+    "$f$ is even and $g$ is odd",
+    "$f$ and $g$ are both even",
+    "Neither is even nor odd"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.6",
+    "11.7.2.7"
+   ],
+   "question": "A bag has 4 blue and 6 red marbles. Three are drawn without replacement. What is the probability that at least one is blue?",
+   "images": [],
+   "answer": "$1-\\frac{6\\cdot5\\cdot4}{10\\cdot9\\cdot8}$.",
+   "answer_images": [],
+   "options": [
+    "$\\dfrac16$",
+    "$\\dfrac12$",
+    "$\\dfrac56$",
+    "$\\dfrac{29}{30}$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.5.2.11",
+    "11.1.9.3"
+   ],
+   "question": "What is the domain of $f(x)=\\log_2(1-2x)$?",
+   "images": [],
+   "answer": "$1-2x>0$.",
+   "answer_images": [],
+   "options": [
+    "$x>\\dfrac12$",
+    "$x>-\\dfrac12$",
+    "$x<\\dfrac12$",
+    "$x<-\\dfrac12$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.3.2",
+    "11.2.3.4"
+   ],
+   "question": "In a sector, the ratio of arc length to radius is $\\frac{\\pi}{a}$. Which gives the central angle in degrees?",
+   "images": [
+    "assets/img/adv-2024-killara/q06.png"
+   ],
+   "answer": "$\\theta=\\pi/a$ radians.",
+   "answer_images": [],
+   "options": [
+    "$180a$",
+    "$\\dfrac{180}{a}$",
+    "$\\dfrac{180\\pi}{a}$",
+    "$\\pi a$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.4.11"
+   ],
+   "question": "Which function could give this polynomial graph?",
+   "images": [
+    "assets/img/adv-2024-killara/q07.png"
+   ],
+   "answer": "Double root at $-2$ and negative leading coefficient.",
+   "answer_images": [],
+   "options": [
+    "$y=(x+2)^2(x-1)(x-3)$",
+    "$y=-(x+2)^2(x-1)(x+3)$",
+    "$y=(x+2)(x-1)^2(3-x)$",
+    "$y=(x+2)^2(x-1)(3-x)$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.3.9"
+   ],
+   "question": "$h(x)=\\dfrac{f(x)}{g(x)}$ with $f(2)=4$, $g(2)=-2$, $f'(2)=\\frac12$ and $g'(2)=2$. What is the gradient of the tangent to $y=h(x)$ at $x=2$?",
+   "images": [],
+   "answer": "$\\frac{f'g-fg'}{g^2}=-\\frac94$.",
+   "answer_images": [],
+   "options": [
+    "$-\\dfrac94$",
+    "$\\dfrac94$",
+    "$\\dfrac9{16}$",
+    "$-2$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.10"
+   ],
+   "question": "Which $f(x)$ could satisfy $\\displaystyle\\int_{-k}^{k}f(x)\\,dx=2\\int_0^k f(x)\\,dx$?",
+   "images": [],
+   "answer": "It must be even.",
+   "answer_images": [],
+   "options": [
+    "$\\sin2x$",
+    "$\\cos2x$",
+    "$\\tan2x$",
+    "$\\csc 2x$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.3"
+   ],
+   "question": "The graph of $y=\\sin\\frac{\\pi x}{3}$ on $[0,7]$ is shown. Solve $\\sin\\frac{\\pi x}{3}+\\frac12\\ge0$.",
+   "images": [
+    "assets/img/adv-2024-killara/q10.png"
+   ],
+   "answer": "The curve drops below $-\\frac12$ only for $\\frac72<x<\\frac{11}2$.",
+   "answer_images": [],
+   "options": [
+    "$[0,\\frac12]\\cup[\\frac52,7]$",
+    "$[\\frac12,\\frac52]$",
+    "$[0,\\frac72]\\cup[\\frac{11}2,7]$",
+    "$[\\frac72,\\frac{11}2]$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q11",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.1.2"
+   ],
+   "question": "Solve $6(2x-3)=8-2(3x+1)$.",
+   "images": [],
+   "answer": "$x=\\dfrac43$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.6.1"
+   ],
+   "question": "A town's population declined linearly from 34 300 in 2011 to 27 740 in 2019. Express the population $P$ in terms of $t$, the years since 2011.",
+   "images": [],
+   "answer": "$P=34300-820t$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.6.1"
+   ],
+   "question": "A town's population declined linearly from 34 300 in 2011 to 27 740 in 2019. If the decline continues, find the population in 2025.",
+   "images": [],
+   "answer": "22 820.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.7",
+    "12.4.8.1"
+   ],
+   "question": "Evaluate $\\displaystyle\\int_1^3(2x+1)^2\\,dx$.",
+   "images": [],
+   "answer": "$\\dfrac{158}{3}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.1.6"
+   ],
+   "question": "$X$ takes values 1, 2, 3, 4 with probabilities $0.3, a, b, 0.2$. Given $E(X)=2.5$, find $a$ and $b$.",
+   "images": [],
+   "answer": "$a=0.1$, $b=0.4$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q15",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "Use the trapezoidal rule with four function values to estimate the area under $y=\\sqrt{x^2+9}$ from $x=1$ to $x=4$, to 2 decimal places.",
+   "images": [
+    "assets/img/adv-2024-killara/q15.png"
+   ],
+   "answer": "11.93 square units.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q18",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.6"
+   ],
+   "question": "An arithmetic series has first term 7, common difference 2, and the sum of its first $n$ terms is 247. Find $n$.",
+   "images": [],
+   "answer": "$n^2+6n-247=0$, so $n=13$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q19(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "A bacteria population is $P(t)=P_0e^{kt}$ ($t$ in hours), with $P_0=100$, and it triples every 4 hours. Show that $k=\\dfrac{\\ln3}{4}$.",
+   "images": [],
+   "answer": "$300=100e^{4k}$, so $k=\\frac{\\ln3}4$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q19(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "A bacteria population is $P(t)=P_0e^{kt}$ ($t$ in hours), with $P_0=100$, and it triples every 4 hours. Find the population after 12 hours.",
+   "images": [],
+   "answer": "2700.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q19(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "A bacteria population is $P(t)=P_0e^{kt}$ ($t$ in hours), with $P_0=100$, and it triples every 4 hours. Find the time to reach 100 000, to the nearest minute.",
+   "images": [],
+   "answer": "$t=\\dfrac{4\\ln1000}{\\ln3}\\approx$ 25 h 9 min.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q20",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.4.1"
+   ],
+   "question": "Find where $f(x)=2x^3-\\dfrac52x^2-4x+2$ is decreasing.",
+   "images": [],
+   "answer": "$-\\dfrac12<x<\\dfrac43$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q21",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.9.7",
+    "11.1.9.3"
+   ],
+   "question": "$f(x)=x^2-3$ and $g(x)=\\sqrt{2-x}$. Find the domain and range of $f(g(x))$.",
+   "images": [],
+   "answer": "$f(g(x))=-1-x$; domain $x\\le2$, range $y\\ge-3$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q22(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.1.12"
+   ],
+   "question": "Prove $\\dfrac{\\sec^22\\theta}{\\sec^22\\theta-1}=\\csc^22\\theta$.",
+   "images": [],
+   "answer": "$\\frac{\\sec^22\\theta}{\\tan^22\\theta}=\\frac1{\\sin^22\\theta}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q22(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.1.13"
+   ],
+   "question": "Solve $\\dfrac{\\sec^22\\theta}{\\sec^22\\theta-1}=2$ for $0\\le\\theta\\le\\pi$.",
+   "images": [],
+   "answer": "$\\theta=\\frac\\pi8,\\frac{3\\pi}8,\\frac{5\\pi}8,\\frac{7\\pi}8$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q23(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "A ship sails 150 km from P on a bearing of $060^\\circ$ to Q, then 200 km on a bearing of $160^\\circ$ to R. Find PR to 2 decimal places.",
+   "images": [
+    "assets/img/adv-2024-killara/q23.png"
+   ],
+   "answer": "$\\angle PQR=80^\\circ$, so $PR\\approx228.21$ km.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q23(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "A ship sails 150 km from P on a bearing of $060^\\circ$ to Q, then 200 km on a bearing of $160^\\circ$ to R. Find the bearing from R back to P, to the nearest degree.",
+   "images": [
+    "assets/img/adv-2024-killara/q23.png"
+   ],
+   "answer": "$300^\\circ$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q26(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.4.5.3"
+   ],
+   "question": "The graph shows the velocity of a particle over 7 seconds. It starts at the origin moving right at 5 m/s, with $v=0$ at $t=1$ and $t=5$ and a turning point at $t=3$. Explain the meaning of the intercept at $t=1$.",
+   "images": [
+    "assets/img/adv-2024-killara/q26.png"
+   ],
+   "answer": "The particle is momentarily at rest (and about to change direction).",
+   "answer_images": []
+  },
+  {
+   "ref": "Q26(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.5.3"
+   ],
+   "question": "The graph shows the velocity of a particle over 7 seconds. It starts at the origin moving right at 5 m/s, with $v=0$ at $t=1$ and $t=5$ and a turning point at $t=3$. When the acceleration is not zero, what is its direction?",
+   "images": [
+    "assets/img/adv-2024-killara/q26.png"
+   ],
+   "answer": "Left for $0\\le t<3$; right for $3<t\\le7$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q26(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.5.3"
+   ],
+   "question": "The graph shows the velocity of a particle over 7 seconds. It starts at the origin moving right at 5 m/s, with $v=0$ at $t=1$ and $t=5$ and a turning point at $t=3$. The displacement is zero at $t=0$, $2.2$ and $6.8$ s. Sketch the displacement–time graph.",
+   "images": [
+    "assets/img/adv-2024-killara/q26.png"
+   ],
+   "answer": "A smooth curve from the origin with a maximum at $t=1$, an inflection at $t=3$, a minimum at $t=5$, crossing zero at 2.2 and 6.8.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q27",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.3.7"
+   ],
+   "question": "Solve $x-2x^2+x^3-2x^4+x^5-2x^6+\\cdots=-\\dfrac25$ for $-1<x<1$.",
+   "images": [],
+   "answer": "The sum is $\\dfrac{x-2x^2}{1-x^2}$, giving $x=\\dfrac23$ or $-\\dfrac14$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q28",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.9",
+    "12.4.7.2"
+   ],
+   "question": "$\\dfrac{dy}{dx}=\\cos\\left(x-\\dfrac\\pi4\\right)$ and $y=2$ when $x=\\dfrac{3\\pi}4$. Find $y$.",
+   "images": [],
+   "answer": "$y=\\sin\\left(x-\\frac\\pi4\\right)+1$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q30(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.2.1"
+   ],
+   "question": "A chemical's quantity in the body is $Q(t)=4+3\\cos\\dfrac{\\pi t}{4}$ mL, $t$ hours after midnight. Find the period.",
+   "images": [],
+   "answer": "8 hours.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q30(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.2.1"
+   ],
+   "question": "A chemical's quantity in the body is $Q(t)=4+3\\cos\\dfrac{\\pi t}{4}$ mL, $t$ hours after midnight. At what times of the day is $Q$ a minimum?",
+   "images": [],
+   "answer": "4 am, 12 noon and 8 pm.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q30(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.2.1"
+   ],
+   "question": "A chemical's quantity in the body is $Q(t)=4+3\\cos\\dfrac{\\pi t}{4}$ mL, $t$ hours after midnight. Find the minimum quantity.",
+   "images": [],
+   "answer": "1 mL.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q30(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.2.1"
+   ],
+   "question": "A chemical's quantity in the body is $Q(t)=4+3\\cos\\dfrac{\\pi t}{4}$ mL, $t$ hours after midnight. A pill is needed when $Q$ falls to 1.5. When is the first pill of the day, to the nearest minute?",
+   "images": [],
+   "answer": "3:15 am.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q31(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.1"
+   ],
+   "question": "Given $y=x^2\\ln x$, show that $\\dfrac{dy}{dx}=2x\\ln x+x$.",
+   "images": [],
+   "answer": "Product rule.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q31(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.6.1"
+   ],
+   "question": "Given $\\dfrac{d}{dx}(x^2\\ln x)=2x\\ln x+x$, show that $\\displaystyle\\int x\\ln x\\,dx=\\dfrac{x^2\\ln x}{2}-\\dfrac{x^2}{4}+C$.",
+   "images": [],
+   "answer": "Integrate both sides, subtract $\\int x\\,dx$ and halve.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q32(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.1"
+   ],
+   "question": "An infinite geometric sequence starts $20,\\ 16\\sin^2\\theta$, where $0<\\theta<2\\pi$, $\\theta\\ne\\pi$. Find the range of the common ratio $r$.",
+   "images": [],
+   "answer": "$0<r\\le\\dfrac45$. (The school solution includes $r=0$, which $\\theta\\ne\\pi$ excludes.)",
+   "answer_images": []
+  },
+  {
+   "ref": "Q32(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.3.7"
+   ],
+   "question": "An infinite geometric sequence starts $20,\\ 16\\sin^2\\theta$, where $0<\\theta<2\\pi$, $\\theta\\ne\\pi$. Find the values of $\\theta$ that give the greatest limiting sum.",
+   "images": [],
+   "answer": "$S=\\dfrac{100}{5-4\\sin^2\\theta}$, greatest at $\\theta=\\frac\\pi2,\\frac{3\\pi}2$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q33",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.5",
+    "12.4.7.2"
+   ],
+   "question": "The shaded region lies under $y=\\sqrt2\\sin2x$ from 0 to $\\frac\\pi4$ and under $y=2\\cos x$ from $\\frac\\pi4$ to $\\frac\\pi2$. Find its exact area.",
+   "images": [
+    "assets/img/adv-2024-killara/q33.png"
+   ],
+   "answer": "$\\dfrac{4-\\sqrt2}{2}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q34",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "11.7.3.4"
+   ],
+   "question": "Monthly claims $N$ have $P(N=n)=\\dfrac{2}{3^{n+1}}$, $n=0,1,2,\\ldots$, independently between months. Over two months, find the probability of more than one claim in total, given at least one month had none.",
+   "images": [],
+   "answer": "$\\dfrac{4/27}{8/9}=\\dfrac16$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q35(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.7.2.4"
+   ],
+   "question": "Melinda deposits \\$Q at 3.5% p.a. to withdraw \\$8000 at the end of each year. Show the minimum $Q$ for $n$ years is $\\dfrac{8000}{1.035}+\\dfrac{8000}{1.035^2}+\\cdots+\\dfrac{8000}{1.035^n}$.",
+   "images": [],
+   "answer": "The balance after $n$ years is $Q(1.035)^n-8000(1+\\cdots+1.035^{n-1})\\ge0$; divide by $1.035^n$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q35(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.7",
+    "12.7.2.4"
+   ],
+   "question": "Melinda deposits \\$Q at 3.5% p.a. to withdraw \\$8000 at the end of each year. Find the minimum $Q$ allowing withdrawals forever, to the nearest dollar.",
+   "images": [],
+   "answer": "$\\dfrac{8000}{0.035}=228\\,571.43$, so \\$228 572.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q36",
+   "kind": "written",
+   "marks": 5,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.2.4"
+   ],
+   "question": "A precinct is sector OAB (radius $x$ km, angle $\\theta$) joined to equilateral triangle BCO. Its perimeter is $12-2\\sqrt3$ km. Find its maximum area exactly.",
+   "images": [
+    "assets/img/adv-2024-killara/q36.png"
+   ],
+   "answer": "$\\theta=\\frac{12-2\\sqrt3}{x}-3$; the maximum is at $x=2$, area $6-\\sqrt3$ km².",
+   "answer_images": []
+  }
+ ]
+}
