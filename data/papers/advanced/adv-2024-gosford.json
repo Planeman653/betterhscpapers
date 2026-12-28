@@ -1,0 +1,753 @@
+{
+ "id": "adv-2024-gosford",
+ "course": "advanced",
+ "school": "Gosford",
+ "year": 2024,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "Gosford 2024 w. sol"
+ },
+ "indexed": "2026-12-28",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q3",
+   "reason": "Not in 2024 syllabus: correlation / regression (bivariate data)"
+  },
+  {
+   "ref": "Q14(a)",
+   "reason": "Not in 2024 syllabus: correlation / regression (bivariate data)"
+  },
+  {
+   "ref": "Q14(b)",
+   "reason": "Not in 2024 syllabus: correlation / regression (bivariate data)"
+  },
+  {
+   "ref": "Q14(c)",
+   "reason": "Not in 2024 syllabus: correlation / regression (bivariate data)"
+  },
+  {
+   "ref": "Q4",
+   "reason": "Not in 2024 syllabus: median, IQR and variance of datasets"
+  },
+  {
+   "ref": "Q18",
+   "reason": "Not in 2024 syllabus: Pareto charts"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.2.7"
+   ],
+   "question": "A standard die is thrown and a spinner numbered 1 to 5 is spun. The score is the product of the two numbers. What is the probability of an even score?",
+   "images": [],
+   "answer": "Odd needs both odd: $\\frac36\\times\\frac35=\\frac3{10}$, so even is $\\frac7{10}$.",
+   "answer_images": [],
+   "options": [
+    "$\\frac3{10}$",
+    "$\\frac5{10}$",
+    "$\\frac6{10}$",
+    "$\\frac7{10}$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.3.6",
+    "11.2.2.10"
+   ],
+   "question": "An athlete runs 500 m around a circular track of radius 200 m. How far, in a straight line, is she from her starting position?",
+   "images": [],
+   "answer": "$\\theta=2.5$, and the chord is $400\\sin1.25\\approx380$ m.",
+   "answer_images": [],
+   "options": [
+    "200 m",
+    "283 m",
+    "380 m",
+    "458 m"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.1.10"
+   ],
+   "question": "How many solutions does $\\sec\\theta+\\tan\\theta=0$ have for $-\\pi\\le\\theta\\le\\pi$?",
+   "images": [],
+   "answer": "It needs $\\sin\\theta=-1$, where $\\cos\\theta=0$ and both are undefined.",
+   "answer_images": [],
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.9.7",
+    "11.1.9.3"
+   ],
+   "question": "Let $g(x)=\\sqrt{2-x}$. What is the domain of $g(g(x))$?",
+   "images": [],
+   "answer": "Need $x\\le2$ and $\\sqrt{2-x}\\le2$.",
+   "answer_images": [],
+   "options": [
+    "$x\\le\\sqrt2$",
+    "$x\\le2$",
+    "$-\\sqrt2\\le x\\le\\sqrt2$",
+    "$-2\\le x\\le2$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.4.11"
+   ],
+   "question": "Which graph shows $f(x)=(x+a)^2(b-x)$, where $a>0$ and $b>0$?",
+   "images": [
+    "assets/img/adv-2024-gosford/q7.png"
+   ],
+   "answer": "Double root at $x=-a$, single root at $x=b$, negative leading coefficient.",
+   "answer_images": [],
+   "options": [
+    "Graph A",
+    "Graph B",
+    "Graph C",
+    "Graph D"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.4.8",
+    "11.6.1.6"
+   ],
+   "question": "The graph of $y=e^x(1+x)$ is shown. How many solutions has $e^x(1+x)=1-(x+1)^2$?",
+   "images": [
+    "assets/img/adv-2024-gosford/q8.png"
+   ],
+   "answer": "The parabola $y=1-(x+1)^2$ meets the curve twice.",
+   "answer_images": [],
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.8"
+   ],
+   "question": "Given $\\displaystyle\\int_1^6f(x)\\,dx=-2$ and $\\displaystyle\\int_3^6f(x)\\,dx=6$, what is $\\displaystyle\\int_1^3\\left(f(x)+x\\right)dx$?",
+   "images": [],
+   "answer": "$(-2-6)+4=-4$.",
+   "answer_images": [],
+   "options": [
+    "$-8$",
+    "$-4$",
+    "$4$",
+    "$8$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.6.1.6",
+    "11.6.1.10"
+   ],
+   "question": "The graphs of $y=f(x)$ (dashed) and $y=g(x)$ are shown. Which is correct?",
+   "images": [
+    "assets/img/adv-2024-gosford/q10.png"
+   ],
+   "answer": "Dilate horizontally by $\\frac12$, translate 2 left and reflect in the $x$-axis.",
+   "answer_images": [],
+   "options": [
+    "$g(x)=-f(x+4)$",
+    "$g(x)=-f(2x+4)$",
+    "$g(x)=f(-2x)-4$",
+    "$g(x)=f(-x+2)-4$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q11",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.2.3"
+   ],
+   "question": "In triangle $ABC$, $\\cos A=-\\dfrac25$. Find the exact value of $\\tan A$.",
+   "images": [],
+   "answer": "$A$ is obtuse, so $\\tan A=-\\dfrac{\\sqrt{21}}{2}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.11.6"
+   ],
+   "question": "Solve $|3x+2|=4$.",
+   "images": [],
+   "answer": "$x=\\frac23$ or $x=-2$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.2.2",
+    "12.3.4.2"
+   ],
+   "question": "Find the exact equation of the tangent to $y=\\log_2x$ at $x=4$.",
+   "images": [],
+   "answer": "$y'=\\dfrac{1}{x\\ln2}$. $y=\\dfrac{x}{4\\ln2}-\\dfrac{1}{\\ln2}+2$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q15",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.3.9"
+   ],
+   "question": "Differentiate $\\dfrac{(2x+1)^2}{4+x}$.",
+   "images": [],
+   "answer": "$\\dfrac{4x^2+32x+15}{(4+x)^2}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q16(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.1"
+   ],
+   "question": "Show that $\\dfrac{d}{dx}\\left(x^2e^{x^2}\\right)=2xe^{x^2}(1+x^2)$.",
+   "images": [],
+   "answer": "Product rule: $2xe^{x^2}+2x^3e^{x^2}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q16(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.4.1"
+   ],
+   "question": "Given $\\dfrac{d}{dx}\\left(x^2e^{x^2}\\right)=2xe^{x^2}(1+x^2)$, show that $y=x^2e^{x^2}$ is decreasing for all $x<0$.",
+   "images": [],
+   "answer": "For $x<0$, $2x<0$ while $e^{x^2}(1+x^2)>0$, so $y'<0$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q17",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.6.3"
+   ],
+   "question": "Find $\\displaystyle\\int\\frac{x-3}{x^2-6x}\\,dx$.",
+   "images": [],
+   "answer": "$\\frac12\\ln|x^2-6x|+C$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q19(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.3.6"
+   ],
+   "question": "A 2 kg bag of potatoes is filled by a process whose weights are normal with mean 2.05 kg and standard deviation 0.05 kg.\n\nOut of 2000 bags, how many weigh less than 2 kg?",
+   "images": [],
+   "answer": "$z=-1$: 16% of 2000 = 320 bags.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q19(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.3.14",
+    "12.6.3.10"
+   ],
+   "question": "A 2 kg bag of potatoes is filled by a process whose weights are normal with mean 2.05 kg and standard deviation 0.05 kg.\n\nFor a standard normal variable, $P(Z<0.84)=0.7995$. Above what weight are the heaviest 20% of bags?",
+   "images": [],
+   "answer": "$2.05+0.84\\times0.05=2.092$ kg.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q20(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.7.1.9"
+   ],
+   "question": "Sixty people visited a pool. Thirteen of the 23 who wore goggles were adults. There were 19 children.\n\nConstruct a two-way table of adults/children against goggles/no goggles.",
+   "images": [],
+   "answer": "| | Goggles | No goggles | Total |\n|---|---|---|---|\n| Adults | 13 | 28 | 41 |\n| Children | 10 | 9 | 19 |\n| Total | 23 | 37 | 60 |",
+   "answer_images": []
+  },
+  {
+   "ref": "Q20(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.3.4"
+   ],
+   "question": "Sixty people visited a pool. Thirteen of the 23 who wore goggles were adults. There were 19 children.\n\nAn adult is chosen at random. What is the probability they wore goggles?",
+   "images": [],
+   "answer": "$\\dfrac{13}{41}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q20(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.2.3"
+   ],
+   "question": "Sixty people visited a pool. Thirteen of the 23 who wore goggles were adults. There were 19 children.\n\nMore adults without goggles arrive. Now the probability a random person is an adult without goggles is 0.6. How many arrived?",
+   "images": [],
+   "answer": "$\\dfrac{28+x}{60+x}=0.6$, so $x=20$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q21(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.4"
+   ],
+   "question": "$f'(x)=3x^2-4x+1$. Find the $x$-coordinates of the stationary points of $f$ and determine their nature.",
+   "images": [],
+   "answer": "$x=\\frac13$ (maximum) and $x=1$ (minimum), using $f''(x)=6x-4$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q21(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.9"
+   ],
+   "question": "$f'(x)=3x^2-4x+1$. The $y$-intercept is $-2$. Find $f(x)$.",
+   "images": [],
+   "answer": "$f(x)=x^3-2x^2+x-2$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q21(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.9"
+   ],
+   "question": "Sketch $f(x)=x^3-2x^2+x-2$, showing stationary points and intercepts.",
+   "images": [],
+   "answer": "Maximum $\\left(\\frac13,-\\frac{50}{27}\\right)$, minimum $(1,-2)$, intercepts $(0,-2)$ and $(2,0)$.",
+   "answer_images": [
+    "assets/img/adv-2024-gosford/a21c.png"
+   ]
+  },
+  {
+   "ref": "Q21(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.5"
+   ],
+   "question": "For what values of $x$ is $y=x^3-2x^2+x-2$ concave down?",
+   "images": [],
+   "answer": "$6x-4<0$, so $x<\\frac23$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q22(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.3.7"
+   ],
+   "question": "$P(A)=0.3$, $P(B)=0.5$ and $P(A\\mid B)=0.4$. Show that $P(A\\cup B)=0.6$.",
+   "images": [],
+   "answer": "$P(A\\cap B)=0.4\\times0.5=0.2$; $0.3+0.5-0.2=0.6$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q22(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.7.2.6"
+   ],
+   "question": "$P(A)=0.3$, $P(B)=0.5$ and $P(A\\mid B)=0.4$. Given $P(A\\cup B)=0.6$, find $P(\\text{neither }A\\text{ nor }B)$.",
+   "images": [],
+   "answer": "$0.4$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q23",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.1.8.4",
+    "11.6.1.7"
+   ],
+   "question": "Find two possible equations of a semicircle with range $[3,5]$ that is an even function.",
+   "images": [],
+   "answer": "$y=3+\\sqrt{4-x^2}$ and $y=5-\\sqrt{4-x^2}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q24",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.2.6",
+    "12.5.3.10"
+   ],
+   "question": "A lift accelerates uniformly from rest to 5 m/s, travels at this speed for 12 s, then decelerates uniformly to rest. The total time is 30 s. Find the distance travelled.",
+   "images": [],
+   "answer": "Area of the velocity–time trapezium: $\\frac52(12+30)=105$ m.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q25(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.1.6"
+   ],
+   "question": "A discrete random variable has:\n\n| $x$ | 0 | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|---|\n| $P(X=x)$ | $p^2+p$ | $p^2$ | $p$ | $2p^2$ | $p$ |\n\nShow that $p=\\frac14$.",
+   "images": [],
+   "answer": "$4p^2+3p=1$, so $(4p-1)(p+1)=0$ and $p>0$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q25(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.6.1.5"
+   ],
+   "question": "A discrete random variable has:\n\n| $x$ | 0 | 1 | 2 | 3 | 4 |\n|---|---|---|---|---|---|\n| $P(X=x)$ | $p^2+p$ | $p^2$ | $p$ | $2p^2$ | $p$ |\n\nGiven $p=\\frac14$, find $E(X)$.",
+   "images": [],
+   "answer": "$E(X)=\\dfrac{31}{16}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q26",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.5.2.9",
+    "11.3.1.12"
+   ],
+   "question": "Show that $\\log_e(1+\\sin x)-\\log_e(1-\\sin x)=2\\log_e(\\sec x+\\tan x)$.",
+   "images": [],
+   "answer": "$(\\sec x+\\tan x)^2=\\dfrac{(1+\\sin x)^2}{1-\\sin^2x}=\\dfrac{1+\\sin x}{1-\\sin x}$; take logs.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q27(a)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.11.5",
+    "11.1.5.1"
+   ],
+   "question": "Sketch $y=\\dfrac4x$ and $y=|x+1|-4$, showing intersections and intercepts.",
+   "images": [],
+   "answer": "They meet at $(-4,-1)$, $(-1,-4)$ and $(4,1)$.",
+   "answer_images": [
+    "assets/img/adv-2024-gosford/a27.png"
+   ]
+  },
+  {
+   "ref": "Q27(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.1.11.6"
+   ],
+   "question": "Solve $|x+1|-4\\le\\dfrac4x$.",
+   "images": [],
+   "answer": "$[-4,-1]\\cup(0,4]$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q28(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "Let $f(x)=\\sqrt{1-x^2}$. Use the trapezoidal rule with 4 subintervals to estimate $\\int_0^1f(x)\\,dx$.",
+   "images": [],
+   "answer": "$\\frac18\\left[1+0+2\\left(\\frac{\\sqrt{15}}4+\\frac{\\sqrt3}2+\\frac{\\sqrt7}4\\right)\\right]\\approx0.7489$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q28(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.2.6"
+   ],
+   "question": "Let $f(x)=\\sqrt{1-x^2}$. Find the exact value of $\\int_0^1f(x)\\,dx$, and, using the trapezoidal estimate 0.748927, an approximation for $\\pi$ to 3 decimal places.",
+   "images": [],
+   "answer": "Quarter circle: $\\frac\\pi4$. So $\\pi\\approx4\\times0.748927\\approx2.996$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q28(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "The trapezoidal rule applied to $\\int_0^1\\sqrt{1-x^2}\\,dx$ gives $\\pi\\approx2.996$. Why is this an underestimate?",
+   "images": [],
+   "answer": "The curve is concave down, so every trapezium lies below it.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q29",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "Triangle $ABC$ has $AB=9$, $AC=8$ and $BC=15$. Find its area to one decimal place.",
+   "images": [
+    "assets/img/adv-2024-gosford/q29.png"
+   ],
+   "answer": "$\\cos C=\\dfrac{13}{15}$, $C\\approx29^\\circ56'$. Area $=\\frac12(8)(15)\\sin C\\approx29.9$ units².",
+   "answer_images": []
+  },
+  {
+   "ref": "Q30(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.1.12"
+   ],
+   "question": "Show that $\\dfrac{\\operatorname{cosec}x}{\\operatorname{cosec}x-\\sin x}=\\sec^2x$.",
+   "images": [],
+   "answer": "Multiply top and bottom by $\\sin x$: $\\dfrac{1}{1-\\sin^2x}=\\sec^2x$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q30(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.7.3"
+   ],
+   "question": "Hence, or otherwise, find $\\displaystyle\\int_0^{\\pi/3}\\tan^2x\\left(\\frac{\\operatorname{cosec}x}{\\operatorname{cosec}x-\\sin x}\\right)dx$.",
+   "images": [],
+   "answer": "$\\displaystyle\\int_0^{\\pi/3}\\tan^2x\\sec^2x\\,dx=\\left[\\tfrac13\\tan^3x\\right]_0^{\\pi/3}=\\sqrt3$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q31",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.1.5"
+   ],
+   "question": "A discrete random variable has $E(X)=5$ and $\\operatorname{Var}(X)=3$. Find $E(2X+1)$.",
+   "images": [],
+   "answer": "$2(5)+1=11$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q32(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.3.6"
+   ],
+   "question": "A wire of length $L$ is bent into a sector of radius $r$ and angle $\\theta$. Show that $\\theta=\\dfrac{L-2r}{r}$.",
+   "images": [],
+   "answer": "$L=2r+r\\theta$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q32(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.4",
+    "11.2.3.7"
+   ],
+   "question": "A wire of length $L$ is bent into a sector of radius $r$ and angle $\\theta$. Given $\\theta=\\dfrac{L-2r}{r}$, show the area is maximised when $r=\\dfrac L4$.",
+   "images": [],
+   "answer": "$A=\\frac{Lr}{2}-r^2$, $A'=\\frac L2-2r=0$ at $r=\\frac L4$, and $A''=-2<0$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q33(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.1.10"
+   ],
+   "question": "The curves $y=3\\tan x$ and $y=\\cot x$ meet at $A$. Show that the $x$-coordinate of $A$ is $\\dfrac\\pi6$.",
+   "images": [
+    "assets/img/adv-2024-gosford/q33.png"
+   ],
+   "answer": "$3\\tan^2x=1$, and $0<x<\\frac\\pi2$ gives $x=\\frac\\pi6$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q33(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.8.6",
+    "12.4.6.3"
+   ],
+   "question": "The curves $y=3\\tan x$ and $y=\\cot x$ meet at $A$. They meet at $x=\\frac\\pi6$. Using $\\int\\frac{f'(x)}{f(x)}dx=\\ln|f(x)|+C$, find the exact area enclosed by the curves and the $x$-axis between $x=0$ and $x=\\frac\\pi2$.",
+   "images": [
+    "assets/img/adv-2024-gosford/q33.png"
+   ],
+   "answer": "$\\displaystyle\\int_0^{\\pi/6}3\\tan x\\,dx+\\int_{\\pi/6}^{\\pi/2}\\cot x\\,dx=\\ln\\dfrac{16}{3\\sqrt3}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q34",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.3.14",
+    "12.6.3.6"
+   ],
+   "question": "Oranges under 150 g (16% of all oranges) are rejected and those over 300 g (2.5%) go to restaurants. Weights are normally distributed. Find the mean and standard deviation.",
+   "images": [],
+   "answer": "150 is $z=-1$ and 300 is $z=2$, so $\\sigma=50$ g and $\\mu=200$ g.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q35(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.7"
+   ],
+   "question": "A continuous random variable has density $f(x)=k(\\sin\\pi x+2x)$ for $0\\le x\\le3$, and 0 otherwise. Show that $k=\\dfrac{\\pi}{2+9\\pi}$.",
+   "images": [],
+   "answer": "$k\\left[-\\frac{\\cos\\pi x}{\\pi}+x^2\\right]_0^3=k\\left(9+\\frac2\\pi\\right)=1$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q35(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.8",
+    "12.6.2.11"
+   ],
+   "question": "A continuous random variable has density $f(x)=k(\\sin\\pi x+2x)$ for $0\\le x\\le3$, and 0 otherwise. Its graph is shown. Without calculation, explain why the mode must be greater than the median.",
+   "images": [
+    "assets/img/adv-2024-gosford/q35.png"
+   ],
+   "answer": "The mode is at the highest point, and more than half the area lies to its left, so the median is smaller.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q35(c)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.6.2.8"
+   ],
+   "question": "A continuous random variable has density $f(x)=k(\\sin\\pi x+2x)$ for $0\\le x\\le3$, and 0 otherwise. Find the mode of $X$ to two decimal places.",
+   "images": [],
+   "answer": "$f'=0$ gives $\\cos\\pi x=-\\dfrac2\\pi$, so $x\\approx0.72,1.28,2.72$. The greatest maximum is at **2.72**.",
+   "answer_images": []
+  }
+ ]
+}
