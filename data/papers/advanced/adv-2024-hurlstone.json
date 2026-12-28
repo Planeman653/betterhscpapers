@@ -1,0 +1,790 @@
+{
+ "id": "adv-2024-hurlstone",
+ "course": "advanced",
+ "school": "Hurlstone",
+ "year": 2024,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "Hurlstone 2024 w. sol"
+ },
+ "indexed": "2026-12-28",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q8",
+   "reason": "Not in 2024 syllabus: scatter plots, correlation and lines of best fit"
+  },
+  {
+   "ref": "Q35(a)",
+   "reason": "Not in 2024 syllabus: scatter plots, correlation and lines of best fit"
+  },
+  {
+   "ref": "Q35(b)",
+   "reason": "Not in 2024 syllabus: scatter plots, correlation and lines of best fit"
+  },
+  {
+   "ref": "Q36",
+   "reason": "Not in 2024 syllabus: interquartile range and outliers"
+  },
+  {
+   "ref": "Q20",
+   "reason": "Question page missing from the PDF"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.4.4"
+   ],
+   "question": "Which is correct for the parabola $y=x^2-4x+6$?",
+   "images": [],
+   "answer": "$y=(x-2)^2+2$.",
+   "answer_images": [],
+   "options": [
+    "Axis $x=2$, vertex $(2,-2)$",
+    "Axis $x=2$, vertex $(2,2)$",
+    "Axis $x=6$, vertex $(6,-18)$",
+    "Axis $x=6$, vertex $(6,18)$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.4.9"
+   ],
+   "question": "The equations $2ax+y-5=0$ and $x+3y-2a=0$ have no real solutions. What is $a$?",
+   "images": [],
+   "answer": "The lines are parallel when $2a=\\frac13$.",
+   "answer_images": [],
+   "options": [
+    "$\\dfrac16$",
+    "$\\dfrac23$",
+    "$-\\dfrac16$",
+    "$-\\dfrac23$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.2"
+   ],
+   "question": "Which is a term of the geometric series $4x-8x^2+16x^3-\\dots$?",
+   "images": [],
+   "answer": "$T_n=4x(-2x)^{n-1}$, so $T_{10}=-2048x^{10}$.",
+   "answer_images": [],
+   "options": [
+    "$-2048x^9$",
+    "$-2048x^{10}$",
+    "$2048x^9$",
+    "$2048x^{10}$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.4.2",
+    "12.5.1.5"
+   ],
+   "question": "Which describes the curve $y=f(x)$ on $a\\le x\\le b$?",
+   "images": [
+    "assets/img/adv-2024-hurlstone/q4.png"
+   ],
+   "answer": "Below the axis, increasing and concave down.",
+   "answer_images": [],
+   "options": [
+    "$f<0,\\ f'<0,\\ f''<0$",
+    "$f>0,\\ f'<0,\\ f''>0$",
+    "$f<0,\\ f'>0,\\ f''<0$",
+    "$f>0,\\ f'>0,\\ f''<0$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.3.4"
+   ],
+   "question": "If $f(x)=\\tan^2x$, what is $f'(x)$?",
+   "images": [],
+   "answer": "Chain rule.",
+   "answer_images": [],
+   "options": [
+    "$\\sec^4x$",
+    "$\\tan^2x\\sec^2x$",
+    "$2\\tan x\\sec^2x$",
+    "$2\\tan^2x\\sec^2x$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.5.2"
+   ],
+   "question": "What is $\\int(e^x+2)^2\\,dx$?",
+   "images": [],
+   "answer": "Expand, then integrate.",
+   "answer_images": [],
+   "options": [
+    "$2e^x(e^x+2)+c$",
+    "$\\dfrac{(e^x+2)^3}{3}+c$",
+    "$2e^{2x}+4e^x+4x+c$",
+    "$\\dfrac12e^{2x}+4e^x+4x+c$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.10"
+   ],
+   "question": "Which is NOT true?",
+   "images": [],
+   "answer": "Only the $x^3$ term is odd, so the integral is not zero.",
+   "answer_images": [],
+   "options": [
+    "$\\int x(x^2-1)^2dx=\\dfrac{(x^2-1)^3}{6}+c$",
+    "$\\int_{-3}^3\\sqrt{9-x^2}\\,dx=\\dfrac{9\\pi}2$",
+    "$\\int_{-1}^1 3^x dx=\\dfrac{8}{3\\ln3}$",
+    "$\\int_{-5}^5(4x^4-x^3+\\cos x)\\,dx=0$"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.1.2"
+   ],
+   "question": "Which function has period $\\dfrac\\pi2$?",
+   "images": [],
+   "answer": "$2\\pi/4=\\pi/2$.",
+   "answer_images": [],
+   "options": [
+    "$\\sin\\left(\\frac x2-\\frac{2\\pi}3\\right)$",
+    "$\\sin\\left(2x-\\frac{2\\pi}3\\right)$",
+    "$\\sin\\left(4x-\\frac{2\\pi}3\\right)$",
+    "$\\sin\\left(\\frac x4-\\frac{2\\pi}3\\right)$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.6"
+   ],
+   "question": "Which is true for $f(x)=\\frac23x^3-6x^2+20x-5$?",
+   "images": [],
+   "answer": "$f''=4x-12$ changes sign at $x=3$; $f'>0$ always.",
+   "answer_images": [],
+   "options": [
+    "It has a maximum.",
+    "It has a minimum.",
+    "It is decreasing for all $x$.",
+    "It has a point of inflection."
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q11",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.9.3"
+   ],
+   "question": "State the domain and range of $y=2\\sqrt{16-x^2}$.",
+   "images": [],
+   "answer": "Domain $[-4,4]$, range $[0,8]$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.9"
+   ],
+   "question": "Solve $\\log_e(x+2)=\\log_e(2x)$.",
+   "images": [],
+   "answer": "$x=2$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "The number of toxic cells per litre of blood after $t$ hours is $D(t)=12\\times1.16^t$. What is the initial number?",
+   "images": [],
+   "answer": "12.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "The number of toxic cells per litre of blood after $t$ hours is $D(t)=12\\times1.16^t$. To the nearest hour, when does it first exceed 200 per litre?",
+   "images": [],
+   "answer": "$t>18.96$, so about 19 hours.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.11.5"
+   ],
+   "question": "Sketch $y=2|x-1|-3$, showing all intercepts.",
+   "images": [],
+   "answer": "See the graph.",
+   "answer_images": [
+    "assets/img/adv-2024-hurlstone/a14.png"
+   ]
+  },
+  {
+   "ref": "Q14(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.11.6"
+   ],
+   "question": "Solve $2|x-1|-3<-1$.",
+   "images": [],
+   "answer": "$0<x<2$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q15",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.6.1.6"
+   ],
+   "question": "Sketch $y=e^{1-x}+2$ by transforming $y=e^x$, showing intercepts, asymptotes and another point.",
+   "images": [],
+   "answer": "$y$-intercept $e+2$, asymptote $y=2$, passes through $(1,3)$.",
+   "answer_images": [
+    "assets/img/adv-2024-hurlstone/a15.png"
+   ]
+  },
+  {
+   "ref": "Q16",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.2.2"
+   ],
+   "question": "Find the twentieth term of $50,41,32,23,\\dots$",
+   "images": [],
+   "answer": "$-121$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q17",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.6"
+   ],
+   "question": "Find the sum of all positive multiples of 7 less than 1000.",
+   "images": [],
+   "answer": "142 terms, sum $71\\,071$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q18",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.7",
+    "11.1.1.5"
+   ],
+   "question": "Find the limiting sum of $2+\\dfrac{2}{\\sqrt2+1}+\\dfrac{2}{(\\sqrt2+1)^2}+\\dots$ with a rational denominator.",
+   "images": [],
+   "answer": "$r=\\sqrt2-1$, $S=2+\\sqrt2$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q19",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.3.7"
+   ],
+   "question": "Why does $2+\\dfrac{2}{\\sqrt2-1}+\\dfrac{2}{(\\sqrt2-1)^2}+\\dots$ have no limiting sum?",
+   "images": [],
+   "answer": "$r=\\frac1{\\sqrt2-1}\\approx2.41>1$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q21",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.2.3"
+   ],
+   "question": "Differentiate $\\log_e(e^{2x}+1)$.",
+   "images": [],
+   "answer": "$\\dfrac{2e^{2x}}{e^{2x}+1}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q22",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.5"
+   ],
+   "question": "For what $x$ is $y=x^3+6x^2-x+4$ concave down?",
+   "images": [],
+   "answer": "$x<-2$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q23",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.1.4"
+   ],
+   "question": "Find the stationary points of $y=\\cos x-x$ for $0\\le x\\le2\\pi$ and determine their nature.",
+   "images": [],
+   "answer": "$\\left(\\frac{3\\pi}2,-\\frac{3\\pi}2\\right)$, a horizontal point of inflection.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q24",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.4.3"
+   ],
+   "question": "The curve $y=f(x)$ has a maximum at $x=3$ and a minimum at $x=0$. Sketch $y=f'(x)$.",
+   "images": [
+    "assets/img/adv-2024-hurlstone/q24.png"
+   ],
+   "answer": "Zeros at $x=0$ and $3$; positive between them and negative outside, approaching 0 on the far left.",
+   "answer_images": [
+    "assets/img/adv-2024-hurlstone/a24.png"
+   ]
+  },
+  {
+   "ref": "Q25(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.1.4"
+   ],
+   "question": "Let $f(x)=\\dfrac{5}{2+3^{-x}}$ for $x\\ge0$. Show that $f'(x)>0$ for all $x$ in the domain.",
+   "images": [],
+   "answer": "$f'(x)=\\dfrac{5\\ln3\\cdot3^{-x}}{(2+3^{-x})^2}>0$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q25(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.9"
+   ],
+   "question": "Let $f(x)=\\dfrac{5}{2+3^{-x}}$ for $x\\ge0$. What happens to $f(x)$ as $x$ gets larger?",
+   "images": [],
+   "answer": "$f(x)\\to\\frac52$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q25(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.9"
+   ],
+   "question": "Let $f(x)=\\dfrac{5}{2+3^{-x}}$ for $x\\ge0$. Sketch the curve, showing all important features.",
+   "images": [],
+   "answer": "Increasing from $(0,\\frac53)$ towards the asymptote $y=\\frac52$.",
+   "answer_images": [
+    "assets/img/adv-2024-hurlstone/a25.png"
+   ]
+  },
+  {
+   "ref": "Q26",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "Use the trapezoidal rule with 3 function values to approximate $\\int_0^2\\sqrt{1+x^2}\\,dx$ to 2 decimal places.",
+   "images": [],
+   "answer": "3.03.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q27",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.9"
+   ],
+   "question": "If $f'(x)=6x^2+3$ and $f(2)=8$, find $f(x)$.",
+   "images": [],
+   "answer": "$f(x)=2x^3+3x-14$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q28",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.4"
+   ],
+   "question": "Find the area bounded by the $x$-axis and $y=x^2-x-6$ for $0\\le x\\le4$.",
+   "images": [
+    "assets/img/adv-2024-hurlstone/q28.png"
+   ],
+   "answer": "$\\dfrac{49}{3}$ units².",
+   "answer_images": []
+  },
+  {
+   "ref": "Q29",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.9"
+   ],
+   "question": "Given $\\int_0^{x_2}f=-3$, $\\int_0^{x_3}f=-1$ and $\\int_0^{x_4}f=-4$, find $\\int_{x_2}^{x_4}f(x)\\,dx$.",
+   "images": [
+    "assets/img/adv-2024-hurlstone/q29.png"
+   ],
+   "answer": "$-4-(-3)=-1$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q30(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.2"
+   ],
+   "question": "A logo is the region between $y=\\sin x$ and $y=x\\sin x$ for $0\\le x\\le\\pi$. Given $\\frac{d}{dx}(x\\cos x)=\\cos x-x\\sin x$, show that $\\int x\\sin x\\,dx=\\sin x-x\\cos x+C$.",
+   "images": [
+    "assets/img/adv-2024-hurlstone/q30.png"
+   ],
+   "answer": "Integrate both sides and rearrange.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q30(b)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.8.6"
+   ],
+   "question": "A logo is the region between $y=\\sin x$ and $y=x\\sin x$ for $0\\le x\\le\\pi$. Given $\\int x\\sin x\\,dx=\\sin x-x\\cos x+C$, find the shaded area to 2 decimal places.",
+   "images": [
+    "assets/img/adv-2024-hurlstone/q30.png"
+   ],
+   "answer": "The curves meet at $x=0,1,\\pi$. Area $=(1-\\sin1)+(\\pi-1-\\sin1)=\\pi-2\\sin1\\approx1.46$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q31",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.5.2",
+    "12.4.6.2"
+   ],
+   "question": "Find $\\int\\left(e^{-x}-\\dfrac{4}{2x+1}\\right)dx$.",
+   "images": [],
+   "answer": "$-e^{-x}-2\\ln|2x+1|+c$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q32",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.1.6"
+   ],
+   "question": "$X$ takes values 15, 16, 17, 18 with probabilities $0.1, m, 0.25, 0.4$. Find $m$, $E(X)$ and $\\mathrm{Var}(X)$.",
+   "images": [],
+   "answer": "$m=0.25$, $E(X)=16.95$, $\\mathrm{Var}(X)=1.0475$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q33(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.7.1.9"
+   ],
+   "question": "Of 60 students, 26 study Mathematics Advanced, 29 study Biology and 14 study both. Describe the Venn diagram by giving the number in each region.",
+   "images": [],
+   "answer": "Maths only 12, both 14, Biology only 15, neither 19.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q33(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.7.3.4"
+   ],
+   "question": "Of 60 students, 26 study Mathematics Advanced, 29 study Biology and 14 study both. Find the probability a student studies Biology given they study Mathematics Advanced.",
+   "images": [],
+   "answer": "$\\dfrac{7}{13}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q34(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.7.3.8"
+   ],
+   "question": "A PIN has six digits, each 0–9 with repetition allowed. A finder guesses six digits. What is the probability the PIN is correct?",
+   "images": [],
+   "answer": "$10^{-6}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q34(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.3.8"
+   ],
+   "question": "A PIN has six digits, each 0–9 with repetition allowed. A finder guesses six digits. What is the probability at least one digit is in its correct position?",
+   "images": [],
+   "answer": "$1-0.9^6\\approx0.469$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q37",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.1.10"
+   ],
+   "question": "Solve $\\sqrt3\\sin2x=-\\cos2x$ for $-\\frac\\pi2\\le x\\le\\frac\\pi2$.",
+   "images": [],
+   "answer": "$x=-\\dfrac{\\pi}{12},\\dfrac{5\\pi}{12}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q38",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.3.1.12"
+   ],
+   "question": "Prove that $\\dfrac{\\sin x+\\tan x}{1+\\sec x}=\\sin x$.",
+   "images": [],
+   "answer": "Multiply top and bottom by $\\cos x$, then cancel $\\cos x+1$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q39(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.9.3"
+   ],
+   "question": "Let $y=1-\\cos\\left(x+\\frac\\pi2\\right)$. State the range in interval notation.",
+   "images": [],
+   "answer": "$[0,2]$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q39(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.2"
+   ],
+   "question": "Let $y=1-\\cos\\left(x+\\frac\\pi2\\right)$. Sketch the curve for $0\\le x\\le2\\pi$.",
+   "images": [],
+   "answer": "It is $y=1+\\sin x$.",
+   "answer_images": [
+    "assets/img/adv-2024-hurlstone/a39.png"
+   ]
+  },
+  {
+   "ref": "Q40(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.2.1"
+   ],
+   "question": "Water depth (m) at rock pools is $d=2+\\frac12\\sin\\frac{\\pi}{6}t$, $0\\le t\\le12$, with $t$ hours after 7 am. What is the depth at high tide?",
+   "images": [],
+   "answer": "2.5 m.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q40(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.3"
+   ],
+   "question": "Water depth (m) at rock pools is $d=2+\\frac12\\sin\\frac{\\pi}{6}t$, $0\\le t\\le12$, with $t$ hours after 7 am. It is safe to visit when the depth is below 1.75 m. Between what times is this?",
+   "images": [],
+   "answer": "$7<t<11$: between 2 pm and 6 pm.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q41",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.2.4"
+   ],
+   "question": "A 28 m wire is cut into a square of side $x$ and a circle. The total area is $A=\\pi\\left(\\dfrac{14-2x}{\\pi}\\right)^2+x^2$. What lengths minimise it?",
+   "images": [],
+   "answer": "$x=\\dfrac{28}{4+\\pi}$: square piece $\\dfrac{112}{4+\\pi}$ m, circle piece $\\dfrac{28\\pi}{4+\\pi}$ m.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q42(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.2"
+   ],
+   "question": "A bird population grows at $\\dfrac{dP}{dt}=9e^{t^2/5}-2t$ ($t$ in months), starting at 34. Given $\\int_0^4e^{t^2/5}dt\\approx22.26$, show $P=218$ to the nearest integer at $t=4$.",
+   "images": [],
+   "answer": "$P=34+9(22.26)-16\\approx218$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q42(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "A bird population grows at $\\dfrac{dP}{dt}=9e^{t^2/5}-2t$ ($t$ in months), starting at 34. Pollution from $t=4$ means $P=Ate^{-0.05t}-100$. Given $P(4)=218$, show $A\\approx97$.",
+   "images": [],
+   "answer": "$A=\\dfrac{318}{4e^{-0.2}}\\approx97$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q42(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.4"
+   ],
+   "question": "From $t\\ge4$, pollution makes the bird population follow $P=97te^{-0.05t}-100$. Find the maximum population as an integer.",
+   "images": [],
+   "answer": "$P'=0$ at $t=20$; $P\\approx613$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q42(d)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.5"
+   ],
+   "question": "From $t\\ge4$, pollution makes the bird population follow $P=97te^{-0.05t}-100$. Make $e^{0.05t}$ the subject.",
+   "images": [],
+   "answer": "$e^{0.05t}=\\dfrac{97t}{P+100}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q42(e)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "From $t\\ge4$, pollution makes the bird population follow $P=97te^{-0.05t}-100$. Using the graph of $y=e^{0.05t}$, find when the birds become extinct, to the nearest month.",
+   "images": [
+    "assets/img/adv-2024-hurlstone/q42.png"
+   ],
+   "answer": "Intersect with $y=0.97t$: $t\\approx89$ months. (The school states about 90.)",
+   "answer_images": []
+  }
+ ]
+}
