@@ -1,0 +1,783 @@
+{
+ "id": "adv-2023-baulkham-hills",
+ "course": "advanced",
+ "school": "Baulkham Hills",
+ "year": 2023,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "Baulkham Hills 2023 w. sol"
+ },
+ "indexed": "2026-12-30",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q11",
+   "reason": "Not in 2024 syllabus: Pareto charts"
+  },
+  {
+   "ref": "Q16",
+   "reason": "Not in 2024 syllabus: box plots / interquartile range comparison"
+  },
+  {
+   "ref": "Q19",
+   "reason": "Not in 2024 syllabus: bivariate data (correlation and least-squares regression)"
+  },
+  {
+   "ref": "Q24",
+   "reason": "Requires drawing on a printed graph"
+  },
+  {
+   "ref": "Q28(b)",
+   "reason": "Requires drawing on a printed graph"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.6.4"
+   ],
+   "question": "Stephanie bakes cupcakes to sell. The cost $C$, in dollars, for $x$ cupcakes to be produced is given by the equation $C=200+2x$. Each cupcake is then sold for \\$4. How many cupcakes does Stephanie need to make to break even?",
+   "options": [
+    "0",
+    "25",
+    "100",
+    "200"
+   ],
+   "images": [],
+   "answer": "Break-even occurs when cost = income: $200+2x=4x\\Rightarrow2x=200\\Rightarrow x=100$.",
+   "answer_images": [],
+   "correct": "C"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.1.5"
+   ],
+   "question": "What is $\\dfrac{4\\sqrt2\\times5\\sqrt{34}}{\\sqrt2+1}$ fully simplified?",
+   "options": [
+    "$\\dfrac{20\\sqrt{68}}{(\\sqrt2+1)}$",
+    "$20\\sqrt{68}$",
+    "$40\\sqrt{34}-40\\sqrt{17}$",
+    "$40\\sqrt{34}+40\\sqrt{17}$"
+   ],
+   "images": [],
+   "answer": "Numerator: $4\\sqrt2\\times5\\sqrt{34}=20\\sqrt{68}=40\\sqrt{17}$. Rationalise: $\\dfrac{40\\sqrt{17}}{\\sqrt2+1}\\times\\dfrac{\\sqrt2-1}{\\sqrt2-1}=\\dfrac{40\\sqrt{34}-40\\sqrt{17}}{2-1}=40\\sqrt{34}-40\\sqrt{17}$.",
+   "answer_images": [],
+   "correct": "C"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.6.1.6"
+   ],
+   "question": "The number of heads tossed, $X$, when 3 coins are tossed can be shown in the discrete probability distribution below:\n\n| $x$ | 0 | 1 | 2 | 3 |\n|---|---|---|---|---|\n| $P(X=x)$ | $\\frac18$ | $\\frac38$ | $\\frac38$ | $\\frac18$ |\n\nWhich of the following is the expected value of $X$?",
+   "options": [
+    "1.5",
+    "0.866 (3 decimal places)",
+    "0.75",
+    "2.25"
+   ],
+   "images": [],
+   "answer": "$E(X)=\\sum xP(x)=0\\cdot\\tfrac18+1\\cdot\\tfrac38+2\\cdot\\tfrac38+3\\cdot\\tfrac18=\\tfrac{12}{8}=1.5$. (The distribution is symmetric about 1.5.)",
+   "answer_images": [],
+   "correct": "A"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.5"
+   ],
+   "question": "The diagram shows the graph of the function $f(x)$.\n\nWhich of the following is true about $f'(a)$ and $f''(a)$?",
+   "options": [
+    "$f'(a)>0$ and $f''(a)>0$",
+    "$f'(a)>0$ and $f''(a)<0$",
+    "$f'(a)<0$ and $f''(a)>0$",
+    "$f'(a)<0$ and $f''(a)<0$"
+   ],
+   "images": [
+    "assets/img/adv-2023-baulkham-hills/q4.png"
+   ],
+   "answer": "At $x=a$ the curve is falling, so the gradient $f'(a)<0$. The curve is concave up there (it flattens out into the minimum), so $f''(a)>0$.",
+   "answer_images": [],
+   "correct": "C"
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.7"
+   ],
+   "question": "Which of the following could describe a probability density function?",
+   "options": [
+    "$f(x)=\\begin{cases}\\sin2x&0\\le x\\le\\pi\\\\0&\\text{otherwise}\\end{cases}$",
+    "$f(x)=\\begin{cases}5&0\\le x\\le20\\\\0&\\text{otherwise}\\end{cases}$",
+    "$f(x)=\\begin{cases}1-x&0\\le x\\le2\\\\0&\\text{otherwise}\\end{cases}$",
+    "$f(x)=\\begin{cases}1.2+0.125x&0\\le x\\le0.8\\\\0&\\text{otherwise}\\end{cases}$"
+   ],
+   "images": [],
+   "answer": "A PDF needs $f(x)\\ge0$ on its domain and total area 1.\n\nA: $\\sin2x<0$ for $\\tfrac\\pi2<x<\\pi$. B: $\\int_0^{20}5\\,dx=100\\ne1$. C: $1-x<0$ for $1<x<2$.\n\nD: $f(x)>0$ and the area is a trapezoid: $\\int_0^{0.8}(1.2+0.125x)\\,dx=1.2(0.8)+0.0625(0.64)=0.96+0.04=1$. So D.",
+   "answer_images": [],
+   "correct": "D"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "Judy is participating in an orienteering competition. She runs 3.8 kilometres on a bearing of $140^\\circ$ to Checkpoint A, then turns on a bearing of $200^\\circ$ and runs 1.5 kilometres to Checkpoint B. Judy then returns to her starting point $S$.\n\nHow far does Judy need to run to return to the starting point to 2 decimal places?",
+   "options": [
+    "2.02 km",
+    "2.33 km",
+    "4.73 km",
+    "22.39 km"
+   ],
+   "images": [
+    "assets/img/adv-2023-baulkham-hills/q6.png"
+   ],
+   "answer": "The bearing of $S$ from $A$ is $140^\\circ+180^\\circ=320^\\circ$ (cointerior angles with the north lines). The bearing of $B$ from $A$ is $200^\\circ$, so $\\angle SAB=320^\\circ-200^\\circ=120^\\circ$.\n\nCosine rule: $SB^2=3.8^2+1.5^2-2(3.8)(1.5)\\cos120^\\circ=22.39$, so $SB=4.73$ km.",
+   "answer_images": [],
+   "correct": "C"
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.15"
+   ],
+   "question": "The distribution of the amount of dirt (in tons) sold by a landscaping company in a given week is a continuous random variable $X$, with probability density function\n\n$$f(x)=\\begin{cases}3(1-x)^2&0\\le x\\le1\\\\0&\\text{otherwise}\\end{cases}$$\n\nWhat is the expected value of the distribution (to 2 decimal places)?",
+   "options": [
+    "0.04",
+    "0.19",
+    "0.25",
+    "0.50"
+   ],
+   "images": [],
+   "answer": "$E(X)=\\int_0^1x\\cdot3(1-x)^2dx=3\\int_0^1(x-2x^2+x^3)\\,dx=3\\left[\\tfrac{x^2}2-\\tfrac{2x^3}3+\\tfrac{x^4}4\\right]_0^1=3\\left(\\tfrac12-\\tfrac23+\\tfrac14\\right)=3\\times\\tfrac1{12}=0.25$.",
+   "answer_images": [],
+   "correct": "C"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.1.9.3"
+   ],
+   "question": "Which of the following is the domain and range of $y=\\dfrac{x^2+1}{x^2-1}$?",
+   "options": [
+    "Domain: $x\\in(-\\infty,-1)\\cup(-1,1)\\cup(1,\\infty)$; Range: $y\\in(-\\infty,-1]\\cup(1,\\infty)$",
+    "Domain: $x\\in(-\\infty,-1)\\cup(-1,1)\\cup(1,\\infty)$; Range: $y\\in(0,\\infty)$",
+    "Domain: $x\\in(-\\infty,-1)\\cap(-1,1)\\cap(1,\\infty)$; Range: $y\\in(-\\infty,-1]\\cap(1,\\infty)$",
+    "Domain: $x\\in(-\\infty,-1)\\cap(-1,1)\\cap(1,\\infty)$; Range: $y\\in(0,\\infty)$"
+   ],
+   "images": [],
+   "answer": "The function is undefined when $x^2-1=0$, so $x\\ne\\pm1$: domain $(-\\infty,-1)\\cup(-1,1)\\cup(1,\\infty)$. (The $\\cap$ options are empty sets, so C and D are wrong.)\n\nWrite $y=1+\\dfrac{2}{x^2-1}$. For $|x|>1$, $x^2-1>0$ so $y>1$ (and $y\\to1^+$ as $x\\to\\pm\\infty$, $y\\to\\infty$ as $x\\to1^+$). For $|x|<1$, $-1\\le x^2-1<0$, so $y\\le-1$, with $y=-1$ at $x=0$ and $y\\to-\\infty$ as $x\\to\\pm1^-$. Range: $y\\le-1$ or $y>1$. So A.\n\n*Note:* the school's printed option A wrote $(-\\infty,-1)\\cup(1,\\infty)$, which wrongly excludes $y=-1$ (attained at $x=0$, the $y$-intercept). It has been corrected to $(-\\infty,-1]$ here; it is still the only option of the right form.",
+   "answer_images": [],
+   "correct": "A"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.6.1.6",
+    "11.6.1.10"
+   ],
+   "question": "$P$ lies on the graph of $y=f(x)$ as shown on the diagram. A transformation maps the graph of $f(x)$ to $g(x)$ such that $g(x)=2f(1-2x)$. The same transformation maps the point $P$ to $P'$.\n\nWhat are the coordinates of $P'$?",
+   "options": [
+    "$(2,-6)$",
+    "$\\left(\\dfrac{-1}{2},-4\\right)$",
+    "$\\left(\\dfrac12,-4\\right)$",
+    "$(-2,-4)$"
+   ],
+   "images": [
+    "assets/img/adv-2023-baulkham-hills/q9.png"
+   ],
+   "answer": "$P=(2,-2)$. Write $g(x)=2f\\!\\left(-2\\left(x-\\tfrac12\\right)\\right)$. The point $(a,b)$ on $f$ maps to $x$ with $1-2x=a$, i.e. $x=\\dfrac{1-a}{2}$, and $y=2b$.\n\nFor $P(2,-2)$: $x=\\dfrac{1-2}{2}=-\\dfrac12$, $y=2(-2)=-4$. So $P'=\\left(-\\dfrac12,-4\\right)$.",
+   "answer_images": [],
+   "correct": "B"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.9.7"
+   ],
+   "question": "The diagram shows the graph of the functions $f(x)$ and $g(x)$.\n\nWhat is the domain for which $f(g(x))$ is defined?",
+   "options": [
+    "$x\\ge-2$",
+    "$x\\ge0$",
+    "$0\\le x\\le2$",
+    "$-2\\le x\\le2$"
+   ],
+   "images": [
+    "assets/img/adv-2023-baulkham-hills/q10.png"
+   ],
+   "answer": "$g$ is defined only for $-2\\le x\\le2$, and its range is $0\\le g(x)\\le4$. $f$ is defined for all $x\\ge0$, so every output of $g$ lies in the domain of $f$. Hence $f(g(x))$ is defined for the whole domain of $g$: $-2\\le x\\le2$.",
+   "answer_images": [],
+   "correct": "D"
+  },
+  {
+   "ref": "Q12(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.4.3.3"
+   ],
+   "question": "Differentiate $y=5x^4-14x^2+3$.",
+   "images": [],
+   "answer": "$\\dfrac{dy}{dx}=20x^3-28x$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.3.10"
+   ],
+   "question": "Differentiate $y=(8-5x)^4$.",
+   "images": [],
+   "answer": "Chain rule: $\\dfrac{dy}{dx}=4(8-5x)^3\\times(-5)=-20(8-5x)^3$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.1",
+    "12.3.2.3"
+   ],
+   "question": "Differentiate $y=x^2\\ln(3x+5)$.",
+   "images": [],
+   "answer": "Product rule with $u=x^2$, $v=\\ln(3x+5)$:\n\n$\\dfrac{dy}{dx}=x^2\\cdot\\dfrac{3}{3x+5}+2x\\ln(3x+5)=\\dfrac{3x^2}{3x+5}+2x\\ln(3x+5)$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q12(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.1",
+    "11.4.3.9"
+   ],
+   "question": "Differentiate $y=\\dfrac{e^x}{10x-1}$.",
+   "images": [],
+   "answer": "Quotient rule: $\\dfrac{dy}{dx}=\\dfrac{(10x-1)e^x-e^x(10)}{(10x-1)^2}=\\dfrac{e^x(10x-11)}{(10x-1)^2}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "Shasrica purchases a block of land as shown in the diagram. Using three applications of the Trapezoidal Rule, find the area ($A$) of the block of land.",
+   "images": [
+    "assets/img/adv-2023-baulkham-hills/q13.png"
+   ],
+   "answer": "The three strips have width $h=10$ m and the parallel sides are 20, 25, 22 and 0 (the boundary meets the base on the right).\n\n$A\\approx\\dfrac{10}{2}\\{20+0+2[25+22]\\}=5(114)=570\\ \\text{m}^2$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q13(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "Shasrica purchases a block of land as shown in the diagram, and the area is found using the Trapezoidal Rule with three strips.\n\nExplain whether the area found by the Trapezoidal Rule would be an overestimate or underestimate.",
+   "images": [
+    "assets/img/adv-2023-baulkham-hills/q13.png"
+   ],
+   "answer": "The upper boundary of the land is concave down (it curves below the chords joining the measured points), so the trapezia lie under the curve and the Trapezoidal Rule gives an **underestimate**.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q14",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.1.9"
+   ],
+   "question": "A function passes through the point $(2,-1)$ and has gradient function $f'(x)=8x^3-3x^2$. Find the equation of the function.",
+   "images": [],
+   "answer": "$f(x)=\\int(8x^3-3x^2)\\,dx=2x^4-x^3+c$.\n\n$f(2)=-1$: $2(16)-8+c=-1\\Rightarrow c=-25$.\n\n$f(x)=2x^4-x^3-25$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q15(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.8",
+    "12.2.3.2"
+   ],
+   "question": "A sapling with a height of 50 cm is planted in the ground. After 1 week of being planted, it grows 20% of its height. Each week thereafter, it grows 20% of the previous week's growth.\n\nHow much will it grow in the 5th week?",
+   "images": [],
+   "answer": "Growth in week 1 is $0.2\\times50=10$ cm, and each week's growth is 0.2 times the previous: a GP with $a=10$, $r=0.2$.\n\n$T_5=10(0.2)^4=0.016$ cm.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q15(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.7",
+    "12.2.3.8"
+   ],
+   "question": "A sapling with a height of 50 cm is planted in the ground. After 1 week of being planted, it grows 20% of its height. Each week thereafter, it grows 20% of the previous week's growth.\n\nWhat is the maximum height of the tree?",
+   "images": [],
+   "answer": "The weekly growths form a GP with $a=10$, $r=0.2$, so total growth is at most $S_\\infty=\\dfrac{a}{1-r}=\\dfrac{10}{0.8}=12.5$ cm.\n\nMaximum height $=50+12.5=62.5$ cm.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q17(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.2.2"
+   ],
+   "question": "For the arithmetic sequence $507, 501, 495, \\ldots$ find the 15th term.",
+   "images": [],
+   "answer": "$a=507$, $d=-6$: $T_{15}=507+14(-6)=423$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q17(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.2.2.5"
+   ],
+   "question": "For the arithmetic sequence $507, 501, 495, \\ldots$ find the sum of the first 15 terms.",
+   "images": [],
+   "answer": "$S_{15}=\\dfrac{15}{2}\\left[2(507)+14(-6)\\right]=\\dfrac{15}{2}(930)=6975$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q17(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.6",
+    "12.2.2.2"
+   ],
+   "question": "For the arithmetic sequence $507, 501, 495, \\ldots$ find the first term that is below 200.",
+   "images": [],
+   "answer": "$T_n=507-6(n-1)<200\\Rightarrow513-6n<200\\Rightarrow n>52\\tfrac16$.\n\nThe first term below 200 is $T_{53}=507-6(52)=195$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q18",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.7.2.4",
+    "12.2.3.8"
+   ],
+   "question": "On Sussana's 21st birthday, she received \\$5000 from her parents. This money was placed into a savings account for 5 years at 4% per annum compounded annually. On her 22nd birthday, Sussana deposited \\$1500 into a savings account which earned 6% per annum. She continued to deposit \\$1500 every 3 months into this account for 4 years. Sussana withdraws all money from both accounts on her 26th birthday. (Note: Sussana does not make a deposit on her 26th birthday.)\n\nThe table shows the future value of a \\$1 annuity at different interest rates and numbers of time periods.\n\nHow much interest did Sussana earn at the end of the 5 years?",
+   "images": [
+    "assets/img/adv-2023-baulkham-hills/q18.png"
+   ],
+   "answer": "*Account 1:* $FV=5000(1.04)^5=\\$6083.26$.\n\n*Account 2:* 4 years of quarterly deposits is 16 contributions at $\\dfrac{6\\%}{4}=1.5\\%$ per quarter. From the table (16 periods, 1.5%) the factor is 17.93237, so $FV=1500\\times17.93237=\\$26\\,898.56$.\n\nTotal $=6083.26+26\\,898.56=\\$32\\,981.82$.\n\nTotal contributed $=5000+16\\times1500=\\$29\\,000$.\n\nInterest $=32\\,981.82-29\\,000=\\$3981.82$.\n\n*(The school's solution treats the 16 deposits as contributions at the end of each quarter, as the annuity table assumes.)*",
+   "answer_images": []
+  },
+  {
+   "ref": "Q20(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "The amount of Cesium-137 ($A$, in mg) after $t$ years can be found using the formula $A=A_0e^{kt}$. Initially there are 50 mg of Cesium-137 in a water supply. After 30 years, this amount is halved.\n\nShow that $k=\\dfrac1{30}\\ln(0.5)$.",
+   "images": [],
+   "answer": "$A_0=50$ and at $t=30$, $A=25$: $25=50e^{30k}\\Rightarrow0.5=e^{30k}\\Rightarrow\\ln0.5=30k\\Rightarrow k=\\dfrac1{30}\\ln(0.5)$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q20(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "The amount of Cesium-137 after $t$ years is $A=50e^{kt}$ mg, where $k=\\dfrac1{30}\\ln(0.5)$.\n\nHow long will it take for 10 mg of Cesium-137 to remain? Give your answer correct to 2 decimal places.",
+   "images": [],
+   "answer": "$10=50e^{kt}\\Rightarrow\\dfrac15=e^{kt}\\Rightarrow kt=\\ln\\tfrac15$.\n\n$t=\\dfrac{30\\ln(1/5)}{\\ln(1/2)}=69.66$ years.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q20(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.8",
+    "12.3.1.4"
+   ],
+   "question": "The amount of Cesium-137 after $t$ years is $A=50e^{kt}$ mg, where $k=\\dfrac1{30}\\ln(0.5)$.\n\nWhat is the rate of decrease of Cesium-137 after 20 years? Give your answer correct to 2 decimal places.",
+   "images": [],
+   "answer": "$\\dfrac{dA}{dt}=50ke^{kt}$. At $t=20$: $\\dfrac{dA}{dt}=50\\times\\dfrac{\\ln0.5}{30}\\,e^{\\frac{20}{30}\\ln0.5}=50(-0.023105)(0.62996)=-0.73$.\n\nThe amount is decreasing at **0.73 mg per year**.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q21(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.4.4.4",
+    "12.4.4.3"
+   ],
+   "question": "Find $\\displaystyle\\int(6x^2+\\pi x-5)\\,dx$.",
+   "images": [],
+   "answer": "$\\displaystyle\\int(6x^2+\\pi x-5)\\,dx=2x^3+\\dfrac{\\pi x^2}{2}-5x+c$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q21(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.5.3"
+   ],
+   "question": "Find $\\displaystyle\\int8^{(5x-3)}\\,dx$.",
+   "images": [],
+   "answer": "Using $\\displaystyle\\int a^{px+q}dx=\\dfrac{a^{px+q}}{p\\ln a}+c$: $\\displaystyle\\int8^{5x-3}dx=\\dfrac{8^{5x-3}}{5\\ln8}+c$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q21(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.6.3"
+   ],
+   "question": "Find $\\displaystyle\\int\\dfrac{20x}{5x^2+3}\\,dx$.",
+   "images": [],
+   "answer": "The derivative of $5x^2+3$ is $10x$, so $\\displaystyle\\int\\dfrac{20x}{5x^2+3}dx=2\\int\\dfrac{10x}{5x^2+3}dx=2\\ln(5x^2+3)+c$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q22(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.3.6",
+    "12.6.3.10"
+   ],
+   "question": "A machine fills bags with lollies. The weight of a bag of lollies is normally distributed with a mean of 250 g and standard deviation of 2 g.\n\nBags with a weight less than 244 g are donated to a local charity. According to the Empirical Rule, what percentage of bags produced are donated to charity?",
+   "images": [],
+   "answer": "$z=\\dfrac{244-250}{2}=-3$.\n\nAbout 99.7% of bags lie within 3 standard deviations of the mean, so 0.3% lie outside, and half of those (below the mean) are under 244 g: $\\dfrac{100-99.7}{2}=0.15\\%$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q22(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.3.13",
+    "12.6.3.10"
+   ],
+   "question": "A machine fills bags with lollies. The weight of a bag of lollies is normally distributed with a mean of 250 g and standard deviation of 2 g.\n\nBags of lollies to be sold are most profitable when their weight is between 245 g and 253 g. What percentage of the bags are expected to be most profitable? Use the standard normal table values $P(Z<1.5)=0.93319$ and $P(Z<2.5)=0.99379$.",
+   "images": [],
+   "answer": "$z_{245}=\\dfrac{245-250}{2}=-2.5$, $z_{253}=\\dfrac{253-250}{2}=1.5$.\n\n$P(-2.5<Z<1.5)=P(Z<1.5)-P(Z<-2.5)=0.93319-(1-0.99379)=0.93319-0.00621=0.92698$.\n\nAbout **92.70%** of bags.\n\n*Note:* the school's solution states 0.9268 (92.68%); the subtraction gives 0.92698, i.e. 92.70%.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q23(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.9",
+    "11.4.5.5"
+   ],
+   "question": "A particle moves in a straight line such that its displacement $x$ (metres) from a fixed point $O$ is given by $x=\\dfrac{2t^3}{3}-\\dfrac{t^2}{2}-15t+3$, where $t$ is the time in seconds.\n\nFind when the particle comes to rest.",
+   "images": [],
+   "answer": "$v=\\dfrac{dx}{dt}=2t^2-t-15=(2t+5)(t-3)$.\n\n$v=0$ gives $t=-\\tfrac52$ or $t=3$. Since $t\\ge0$, the particle is at rest at $t=3$ s.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q23(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.9"
+   ],
+   "question": "A particle moves in a straight line such that its displacement $x$ (metres) from a fixed point $O$ is given by $x=\\dfrac{2t^3}{3}-\\dfrac{t^2}{2}-15t+3$, where $t$ is the time in seconds.\n\nFind the acceleration of the particle after 2 seconds.",
+   "images": [],
+   "answer": "$a=\\dfrac{dv}{dt}=4t-1$. At $t=2$: $a=7\\ \\text{m/s}^2$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q23(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.3.10",
+    "11.4.5.2"
+   ],
+   "question": "A particle moves in a straight line such that its displacement $x$ (metres) from a fixed point $O$ is given by $x=\\dfrac{2t^3}{3}-\\dfrac{t^2}{2}-15t+3$, where $t$ is the time in seconds.\n\nFind the total distance travelled by the particle in the first 5 seconds.",
+   "images": [],
+   "answer": "The particle changes direction at $t=3$, so split the motion there.\n\n$x(0)=3$, $x(3)=\\dfrac{2(27)}{3}-\\dfrac92-45+3=-28.5$, $x(5)=\\dfrac{250}{3}-\\dfrac{25}{2}-75+3=-\\dfrac76$.\n\nDistance $=|-28.5-3|+\\left|-\\tfrac76-(-28.5)\\right|=31.5+27\\tfrac13=58\\tfrac56$ m.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q25",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.7.2"
+   ],
+   "question": "The time ($T$) taken to fill a swimming pool (in hours) is inversely proportional to the number of hoses ($N$) filling it. It takes 8 hours to fill a pool using 3 hoses. How long would it take to fill the same pool using 5 hoses? Assume the flow rate of all of the hoses is the same.",
+   "images": [],
+   "answer": "$T=\\dfrac kN$. $8=\\dfrac k3\\Rightarrow k=24$.\n\n$T=\\dfrac{24}{5}=4.8$ hours (4 hours 48 minutes).",
+   "answer_images": []
+  },
+  {
+   "ref": "Q26",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.1.1.7"
+   ],
+   "question": "For what values of $k$ does $kx^2-2x+2=0$ have no real roots?",
+   "images": [],
+   "answer": "No real roots when $\\Delta<0$: $(-2)^2-4(k)(2)<0\\Rightarrow4-8k<0\\Rightarrow k>\\dfrac12$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q27(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.2.8"
+   ],
+   "question": "The wait time, in minutes ($x$), to speak to an operator in a call centre, is modelled by the probability density function\n\n$$f(x)=\\begin{cases}-\\dfrac{3}{650}(x+1)(x-10)&0\\le x\\le10\\\\0&\\text{otherwise}\\end{cases}$$\n\nFind the mode.",
+   "images": [],
+   "answer": "The mode is where $f$ is greatest. $f$ is a downward parabola with zeros at $x=-1$ and $x=10$, so its vertex is at $x=\\dfrac{-1+10}{2}=4.5$.\n\nMode $=4.5$ minutes.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q27(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.7",
+    "12.4.8.1"
+   ],
+   "question": "The wait time, in minutes ($x$), to speak to an operator in a call centre, is modelled by the probability density function\n\n$$f(x)=\\begin{cases}-\\dfrac{3}{650}(x+1)(x-10)&0\\le x\\le10\\\\0&\\text{otherwise}\\end{cases}$$\n\nFind the probability that a person will need to wait less than 5 minutes before their call is answered.",
+   "images": [],
+   "answer": "$P(X<5)=-\\dfrac{3}{650}\\int_0^5(x^2-9x-10)\\,dx=-\\dfrac{3}{650}\\left[\\dfrac{x^3}{3}-\\dfrac{9x^2}{2}-10x\\right]_0^5=-\\dfrac{3}{650}\\left(\\dfrac{125}{3}-\\dfrac{225}{2}-50\\right)=-\\dfrac3{650}\\left(-\\dfrac{725}{6}\\right)=\\dfrac{29}{52}\\approx0.558$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q28(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.11.6"
+   ],
+   "question": "Solve $|x+2|=\\dfrac52$.",
+   "images": [],
+   "answer": "$x+2=\\dfrac52$ or $x+2=-\\dfrac52$, so $x=\\dfrac12$ or $x=-\\dfrac92$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q28(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.1.11.6",
+    "11.1.5.1"
+   ],
+   "question": "The graph shows $y=\\dfrac{9}{2x+1}$. The graph of $y=5-2|x+2|$ has vertex $(-2,5)$ and $x$-intercepts $-\\tfrac92$ and $\\tfrac12$. The two graphs meet at the point $(-5,-1)$ (and nowhere else).\n\nHence or otherwise solve $\\dfrac{9}{2x+1}<5-2|x+2|$.",
+   "images": [
+    "assets/img/adv-2023-baulkham-hills/q28.png"
+   ],
+   "answer": "The curve $y=\\dfrac9{2x+1}$ lies below the V-shaped graph only between the intersection at $x=-5$ and the vertical asymptote $x=-\\dfrac12$ (for $x<-5$ the hyperbola is above; for $x>-\\tfrac12$ it is above, tending to $+\\infty$ at the asymptote).\n\nSolution: $-5<x<-\\dfrac12$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q29",
+   "kind": "written",
+   "marks": 5,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.1.2.1",
+    "12.3.3.4"
+   ],
+   "question": "Blood is pumped into and out of a human heart as it beats. The maximum capacity of the average human heart is 140 millilitres and drops to a minimum of 70 millilitres, before refilling again to the maximum of 140 millilitres. The capacity $V(t)$ in millilitres of blood in the heart as a function of time, $t$ seconds, can be modelled by the equation $V(t)=A-B\\cos(nt)$.\n\nA person's heart is measured as 60 beats/minute. Initially, their heart has 70 millilitres of blood in it.\n\nWhen is the first time the volume of the heart will be increasing at 200 millilitres/second?",
+   "images": [],
+   "answer": "$V$ oscillates between 70 and 140, so $A=\\dfrac{140+70}{2}=105$ and $B=\\dfrac{140-70}{2}=35$ (this also gives $V(0)=105-35=70$ ✓).\n\n60 beats/minute is 1 beat per second, so the period is $\\dfrac{2\\pi}{n}=1$ and $n=2\\pi$.\n\n$V(t)=105-35\\cos(2\\pi t)$, $V'(t)=70\\pi\\sin(2\\pi t)$.\n\nSet $V'(t)=200$: $\\sin(2\\pi t)=\\dfrac{200}{70\\pi}=0.9095$, so the first solution is $2\\pi t=1.1420$ and $t=0.1818$.\n\nThe volume first increases at 200 mL/s after **0.18 seconds**.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q30",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.8.7",
+    "12.4.8.13"
+   ],
+   "question": "The diagram shows the graph of the function $x=e^{(2-y)}$. Find the exact area bounded by the curve, the $x$-axis and the line $x=1$ (the shaded region).",
+   "images": [
+    "assets/img/adv-2023-baulkham-hills/q30.png"
+   ],
+   "answer": "When $x=1$, $y=2$. The curve meets the $x$-axis ($y=0$) at $x=e^2$. Integrating with respect to $y$, the region is the area between the curve and the $y$-axis for $0\\le y\\le2$, less the rectangle of width 1:\n\n$A=\\int_0^2e^{2-y}\\,dy-2\\times1=\\left[-e^{2-y}\\right]_0^2-2=(-1+e^2)-2=e^2-3$.\n\n(Check by integrating $y=2-\\ln x$ from $x=1$ to $e^2$: $\\left[3x-x\\ln x\\right]_1^{e^2}=e^2-3$.)",
+   "answer_images": []
+  },
+  {
+   "ref": "Q31(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.3.4.1",
+    "12.3.3.1"
+   ],
+   "question": "Differentiate $y=x\\cos x$.",
+   "images": [],
+   "answer": "Product rule: $\\dfrac{dy}{dx}=\\cos x-x\\sin x$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q31(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.8.1",
+    "12.4.7.2"
+   ],
+   "question": "Given that $\\dfrac{d}{dx}(x\\cos x)=\\cos x-x\\sin x$, evaluate $\\displaystyle\\int_0^\\pi x\\sin x\\,dx$.",
+   "images": [],
+   "answer": "Integrate both sides from 0 to $\\pi$:\n\n$\\left[x\\cos x\\right]_0^\\pi=\\int_0^\\pi\\cos x\\,dx-\\int_0^\\pi x\\sin x\\,dx$\n\n$\\pi\\cos\\pi-0=\\left[\\sin x\\right]_0^\\pi-\\int_0^\\pi x\\sin x\\,dx\\Rightarrow-\\pi=0-\\int_0^\\pi x\\sin x\\,dx$.\n\nSo $\\displaystyle\\int_0^\\pi x\\sin x\\,dx=\\pi$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q32(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.1"
+   ],
+   "question": "Aishwarya takes out a home loan for \\$750 000 at a rate of 6% p.a. compounded monthly. At the end of each month, she makes a repayment of \\$$M$. She continues making the same monthly repayment \\$$M$ until the loan is paid in full after 25 years.\n\nLet $A_n$ be the amount owing after $n$ months. Show that $A_2=750000(1.005)^2-1.005M-M$.",
+   "images": [],
+   "answer": "The monthly rate is $\\dfrac{6\\%}{12}=0.5\\%$.\n\n$A_1=750000(1.005)-M$\n\n$A_2=A_1(1.005)-M=(750000(1.005)-M)(1.005)-M=750000(1.005)^2-1.005M-M$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q32(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.7.1.3"
+   ],
+   "question": "Aishwarya takes out a home loan for \\$750 000 at a rate of 6% p.a. compounded monthly. At the end of each month, she makes a repayment of \\$$M$. She continues making the same monthly repayment \\$$M$ until the loan is paid in full after 25 years.\n\nGiven $A_2=750000(1.005)^2-1.005M-M$, find the monthly repayment.",
+   "images": [],
+   "answer": "Continuing the pattern, $A_n=750000(1.005)^n-M\\left(1+1.005+\\dots+1.005^{n-1}\\right)=750000(1.005)^n-M\\dfrac{1.005^n-1}{0.005}$ (GP sum).\n\nPaid in full after 25 years = 300 months, so $A_{300}=0$:\n\n$M=\\dfrac{750000(1.005)^{300}(0.005)}{1.005^{300}-1}=\\$4832.26$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q32(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.7.1.2",
+    "12.7.1.3"
+   ],
+   "question": "Aishwarya takes out a home loan for \\$750 000 at a rate of 6% p.a. compounded monthly. At the end of each month, she makes a repayment of \\$$M$. She continues making the same monthly repayment \\$$M$ until the loan is paid in full after 25 years.\n\nAishwarya decides to instead make monthly repayments of \\$5200. For how many months will Aishwarya need to make full monthly repayments of \\$5200? (Use $A_n=750000(1.005)^n-M\\dfrac{1.005^n-1}{0.005}$.)",
+   "images": [],
+   "answer": "Set $A_n=0$ with $M=5200$:\n\n$750000(1.005)^n=1\\,040\\,000(1.005^n-1)$\n\n$290\\,000(1.005)^n=1\\,040\\,000\\Rightarrow1.005^n=\\dfrac{104}{29}$\n\n$n=\\dfrac{\\ln(104/29)}{\\ln1.005}=256.06$.\n\nShe makes **256** full repayments (the loan is cleared by a small final payment in month 257).",
+   "answer_images": []
+  },
+  {
+   "ref": "Q33(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.3"
+   ],
+   "question": "A large cylindrical can with volume 840 cm$^3$ is to be constructed from 3 sheets of metal. One of the circular ends is cut from a square sheet of metal of side length 10 cm. The other circular end is cut from a second square sheet of metal of side length 90 cm. To be able to fit items in the cylinder, the radius of the circular ends must be at least 3 cm. Let the height of the cylinder be $h$ and the radius of each of the circular ends be $r$.\n\nShow that the surface area ($A$) of the cylinder is given by $A=2\\pi r^2+\\dfrac{1680}{r}$.",
+   "images": [],
+   "answer": "$V=\\pi r^2h=840\\Rightarrow h=\\dfrac{840}{\\pi r^2}$.\n\n$A=2\\pi r^2+2\\pi rh=2\\pi r^2+2\\pi r\\cdot\\dfrac{840}{\\pi r^2}=2\\pi r^2+\\dfrac{1680}{r}$.",
+   "answer_images": []
+  },
+  {
+   "ref": "Q33(b)",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.2.4",
+    "12.5.2.5"
+   ],
+   "question": "A large cylindrical can with volume 840 cm$^3$ is to be constructed from 3 sheets of metal. One circular end is cut from a square sheet of side 10 cm and the other from a square sheet of side 90 cm. The radius $r$ of the circular ends must be at least 3 cm. The surface area is $A=2\\pi r^2+\\dfrac{1680}{r}$.\n\nHence find the minimum surface area of the cylinder to the nearest whole number.",
+   "images": [],
+   "answer": "The circle cut from the 10 cm square needs $2r\\le10$, so $3\\le r\\le5$.\n\n$A=2\\pi r^2+1680r^{-1}$, $A'=4\\pi r-1680r^{-2}=0\\Rightarrow r^3=\\dfrac{420}{\\pi}\\Rightarrow r=5.11\\ldots$\n\nThis is outside the allowed domain ($r>5$). $A''=4\\pi+3360r^{-3}>0$ for $r>0$, so $A$ is concave up with its only minimum at $r=5.11$; hence on $3\\le r\\le5$ the function is decreasing and the minimum occurs at the endpoint $r=5$.\n\n$A=2\\pi(25)+\\dfrac{1680}{5}=50\\pi+336=493.08\\approx493\\ \\text{cm}^2$.\n\n*(The school's worked solution has a typo, \"but $r>5$\", where it means $r\\le5$.)*",
+   "answer_images": []
+  }
+ ]
+}
