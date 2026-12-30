@@ -146,3 +146,12 @@ html.ui2{--bg:#10151d; --paper:#171e29; --ink:#e8ecf2; --muted:#9ea9b9; --faint:
 .ui2 .rail-links a.on{color:#0c1118}
 }
 @media screen and (max-width:900px){.ui2 .topbar-inner{padding-left:12px;padding-right:12px}}
+@media screen{
+  .ui-top{flex:none;white-space:nowrap;font:600 13px/1.2 inherit;font-family:inherit;padding:6px 11px;border-radius:7px;border:1px solid #1f4e8c;background:#1f4e8c;color:#fff;cursor:pointer}
+  .ui-top:focus-visible{outline:2px solid #1f4e8c;outline-offset:2px}
+}
+.ui-top::first-letter{text-transform:uppercase}
+@media screen and (max-width:1500px){.ui-top span{display:none}}
+@media screen and (max-width:700px){.ui-top{order:0;margin-left:auto;padding:5px 8px;font-size:12px}.topbar-inner .ui-top ~ .acct,.topbar-inner:has(.ui-top) .acct{margin-left:0}}
+@media screen and (max-width:430px){.topbar-inner:has(.ui-top){gap:8px 6px}.topbar-inner:has(.ui-top) .brand{font-size:15px}.ui-top{padding:5px 6px;font-size:11.5px}}
+@media screen and (max-width:375px){.topbar-inner:has(.ui-top) .brand-mark{display:none}}

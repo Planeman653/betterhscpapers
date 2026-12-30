@@ -24,6 +24,15 @@
     document.body.appendChild(p);
   }
 
+  // old design: a permanent switch in the top menu bar
+  function topSwitch() {
+    const top = document.querySelector(".topbar-inner");
+    if (!top) return;
+    const b = el(`<button type="button" class="ui-top" aria-label="Try the new design"><span>Try the </span>new design</button>`);
+    b.onclick = () => { set("bhsc-ui-popup", "1"); switchTo("new"); };
+    top.appendChild(b);
+  }
+
   function shell() {
     const logo = `<a class="rail-brand" href="index.html"><img src="assets/logo.svg" alt="" width="24" height="24">Better <b>HSC</b> Papers</a>`;
     const subjects = SUBJECTS.map((s) => link(s[0], s[1])).join("");
@@ -107,7 +116,7 @@
   }
 
   document.addEventListener("DOMContentLoaded", () => {
-    if (!isNew) return popup();
+    if (!isNew) { topSwitch(); return popup(); }
     shell(); filters(); countUp(); rings();
   });
 })();
