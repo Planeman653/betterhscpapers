@@ -1,6 +1,6 @@
 /* Better HSC Papers — optional login (Firebase Google sign-in) and the shared Firestore data layer.
    Collections (see firestore.rules):
-     progress/{uid}    {done:{qid:true}, flagged:{qid:true}}          — private to the user
+     progress/{uid}    {done:{qid:true}, doneAt:{qid:ms}, flagged, saved}          — private to the user
      flags/{id}        {qid, course, label, reason, note, uid, name}  — created by users, managed by admins
      submissions/{id}  full community questions, live on the site immediately
      queue/{id}        question-only submissions; the daily task writes the solution and publishes them
@@ -61,8 +61,10 @@ if (!CFG) {
   }
   A.setDone = async (qid, on) => {
     const u = need();
-    if (on) A.progress.done[qid] = true; else delete A.progress.done[qid];
-    await setDoc(doc(db, "progress", u.uid), { done: { [qid]: on ? true : deleteField() }, updated: serverTimestamp() }, { merge: true });
+    const t = Date.now();
+    A.progress.doneAt = A.progress.doneAt || {};   // when each was ticked (for the statistics page)
+    if (on) { A.progress.done[qid] = true; A.progress.doneAt[qid] = t; } else { delete A.progress.done[qid]; delete A.progress.doneAt[qid]; }
+    await setDoc(doc(db, "progress", u.uid), { done: { [qid]: on ? true : deleteField() }, doneAt: { [qid]: on ? t : deleteField() }, updated: serverTimestamp() }, { merge: true });
   };
   // saved questions: {qid: course}, and when each was saved: savedAt {qid: ms} (for sorting)
   A.setSaved = async (qid, course, on) => {
@@ -182,7 +184,7 @@ function renderAccount() {
   const nSaved = Object.keys((A.progress && A.progress.saved) || {}).length;
   el.innerHTML = `<a class="saved-link" href="saved.html" title="Your saved questions"><span aria-hidden="true">★</span><i class="lbl"> Saved</i>${nSaved ? ` <b>${nSaved}</b>` : ""}</a><details class="acct-menu"><summary title="${esc(A.user.email)}">${A.user.photo ? `<img src="${esc(A.user.photo)}" alt="" referrerpolicy="no-referrer">` : `<span class="acct-i">${initial}</span>`}<span class="acct-name">${esc(A.user.name)}</span>${A.isAdmin ? '<span class="tag">Admin</span>' : ""}</summary>
     <div class="acct-pop"><div class="soft acct-email">${esc(A.user.email)}</div>
-    <a href="saved.html">★ Saved questions</a><a href="mine.html">My submitted questions</a><a href="submit.html">+ Submit a question</a><a href="upload.html">⬆ Upload a paper</a>${A.isAdmin ? '<a href="admin.html">Admin inbox</a>' : ""}<button type="button" class="linkish" data-signout>Sign out</button></div></details>`;
+    <a href="statistics.html">📊 Statistics</a><a href="saved.html">★ Saved questions</a><a href="mine.html">My submitted questions</a><a href="submit.html">+ Submit a question</a><a href="upload.html">⬆ Upload a paper</a>${A.isAdmin ? '<a href="admin.html">Admin inbox</a>' : ""}<button type="button" class="linkish" data-signout>Sign out</button></div></details>`;
   el.querySelector("[data-signout]").onclick = () => A.signOut();
 }
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", renderAccount); else renderAccount();

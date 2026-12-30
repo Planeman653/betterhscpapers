@@ -778,6 +778,20 @@
     document.addEventListener("hscauth", () => { updateProgress(); render(); });
   }
 
+  // Links from the statistics / saved pages: ?dp=<dot point> shows just that dot point; #<question id> must not be
+  // hidden by remembered filters. Neither overwrites the remembered filters unless the user then changes one.
+  function applyLink(h) {
+    const dp = new URLSearchParams(location.search).get("dp");
+    const q = h && S.data.questions.find((x) => x.id === h);
+    const only = dp && S.dp[dp] ? dp : null;
+    if (!only && !(q && !passes(q))) return;
+    S.diff = new Set([1, 2, 3, 4, 5]); S.kinds = new Set(["mc", "written"]); S.papers.clear(); S.search = "";
+    S.show = "all"; S.savedOnly = false; S.strictDp = false;
+    S.sel = new Set(only ? [only] : Object.keys(S.dp));
+    const match = only ? S.data.questions.filter((x) => x.dotpoints.includes(only)) : [q];
+    S.onlyY11 = S.syl.years.length > 1 && match.length > 0 && match.every((x) => x.dotpoints.every((d) => d.startsWith("11.")));
+  }
+
   /* ---------------- boot ---------------- */
   document.addEventListener("DOMContentLoaded", async () => {
     try { await load(); } catch (e) { document.getElementById("questions").innerHTML = `<div class="none">Could not load questions (${esc(e.message)}).</div>`; return; }
@@ -786,8 +800,10 @@
     document.getElementById("sources").textContent = ps.length
       ? `${S.data.questions.length} questions from ${ps.length} paper${ps.length === 1 ? "" : "s"}, tagged to the ${S.syl.syllabus} ${COURSE_NAME} syllabus. Content outside that syllabus has been removed.`
       : "No papers indexed yet — new trial papers are added daily.";
-    restoreFilters(); buildPapers(); buildTree(); bind(); presetUI(); render(); updateBasket(); updateProgress();
+    restoreFilters();
     const h = decodeURIComponent(location.hash.slice(1));
+    applyLink(h);
+    buildPapers(); buildTree(); bind(); presetUI(); render(); updateBasket(); updateProgress();
     if (h && !document.getElementById(h)) { const p = pageOf(h); if (p > 0) { S.page = p; render(); } }
     if (h && document.getElementById(h)) setTimeout(() => document.getElementById(h).scrollIntoView({ block: "start" }), 50);
   });
