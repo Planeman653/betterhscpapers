@@ -49,6 +49,7 @@ HEAD = """<!doctype html>
 <script defer src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
 <link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/redesign.css"><script src="assets/ui.js"></script>
 <script src="assets/firebase-config.js"></script>
 <script defer src="assets/render.js"></script>
 <script type="module" src="assets/auth.js"></script>
@@ -57,7 +58,9 @@ HEAD = """<!doctype html>
 
 def tabs(active):
     return "".join(f'<a href="{c}.html" class="{"on" if c == active else ""}">{short}</a>' for c, _, short in COURSES) \
-        + f'<a href="submit.html" class="submit-tab{" on" if active == "submit" else ""}">+ Submit a question</a>'
+        + '<a href="submit.html" class="submit-tab" title="Submit a question">+ Question</a><a href="upload.html" class="submit-tab" title="Upload a whole paper">⬆ Paper</a>'
+
+Y11 = '  <label class="switch" style="font-size:13px;margin-bottom:6px" title="Questions whose dot points are all Year 11"><input type="checkbox" id="only-y11"> Show only Year 11 questions</label>\n'   # maths only: science courses are Year 12 modules
 
 BODY = """
 <body data-course="{course}">
@@ -108,7 +111,8 @@ BODY = """
   <label class="lab-inline" for="per-page">Questions per page
     <select id="per-page"><option value="20">20</option><option value="50">50</option><option value="100">100</option><option value="200">200</option><option value="0">All (slower)</option></select>
   </label>
-  <div class="panel-title" style="display:flex;align-items:center;gap:8px">Topics &amp; dot points <span style="flex:1"></span><button class="linkish" id="clear-topics">clear</button></div>
+  <div class="panel-title" style="display:flex;align-items:center;gap:8px">Topics &amp; dot points <span style="flex:1"></span><button class="linkish" id="all-topics">all</button><button class="linkish" id="clear-topics">none</button></div>
+{y11}  <label class="switch" style="font-size:13px;margin-bottom:6px" title="Hide questions that also test dot points you have not selected"><input type="checkbox" id="strict-dp"> Hide multi topic questions</label>
   <label class="switch" style="font-size:13px;margin-bottom:6px"><input type="checkbox" id="hide-empty" checked> Hide dot points with no questions</label>
   <div class="tree" id="tree"></div>
   <details style="margin-top:12px"><summary class="panel-title" style="cursor:pointer">Source papers</summary><div id="papers"></div></details>
@@ -144,6 +148,8 @@ BODY = """
     <select id="pdf-answers"><option value="end">Answer key at the end</option><option value="inline">Under each question</option><option value="none">No answers</option></select>
     <label for="pdf-space">Working space (written questions)</label>
     <select id="pdf-space"><option value="none">None</option><option value="s">Small</option><option value="l">Large</option></select>
+    <label for="pdf-lines">Working space style</label>
+    <select id="pdf-lines"><option value="blank">Blank</option><option value="lined">Ruled lines</option></select>
     <label for="pdf-order">Order</label>
     <select id="pdf-order"><option value="added">Order added</option><option value="syllabus">Syllabus order</option><option value="diff">Easy → hard</option></select>
     <label class="switch" style="margin-top:12px;color:var(--ink)"><input type="checkbox" id="pdf-src" checked> Show source of each question</label>
@@ -161,7 +167,7 @@ BODY = """
 """
 
 for course, name, short in COURSES:
-    html = HEAD.format(title=f"HSC {name} — Better HSC Papers", name=name) + BODY.format(course=course, name=name, tabs=tabs(course), sheet=sheet_btn(course),
+    html = HEAD.format(title=f"HSC {name} — Better HSC Papers", name=name) + BODY.format(course=course, name=name, tabs=tabs(course), sheet=sheet_btn(course), y11="" if course in ("physics", "chemistry", "biology") else Y11,
         unit="module" if course in ("physics", "chemistry", "biology") else "topic",
         subunit="inquiry question" if course in ("physics", "chemistry", "biology") else "subtopic")
     open(os.path.join(ROOT, f"{course}.html"), "w").write(html)
