@@ -127,10 +127,11 @@ def b_stats():
 
 # ------------------------------------------------------------ C: dark and bold
 C_CSS = """
-:root{--bg:#0b0c11;--rail:#101118;--panel:#161821;--raise:#1f222d;--ink:#f2f3f8;--mut:#a5a9bb;--line:#2a2e3c;--accent:#a78bfa;--a2:#34d8c4;--on:#0b0c11;--r:12px;--sans:Grotesk,sans-serif}
+:root{--bg:#f4f5f7;--rail:#14263d;--railink:#c3cedd;--panel:#fff;--raise:#eef1f5;--ink:#172030;--mut:#55606f;--line:#d9dee6;--accent:#1f4e8c;--a2:#1f4e8c;--on:#fff;--r:8px;--sans:Grotesk,sans-serif}
+.dark{--bg:#10151d;--rail:#0c1118;--panel:#171e29;--raise:#212a37;--ink:#e8ecf2;--mut:#9ea9b9;--line:#2c3646;--accent:#8ab4e8;--a2:#8ab4e8;--on:#0d1520}
 body{background:var(--bg);min-height:100vh}
-.shell{display:grid;grid-template-columns:208px minmax(0,1fr);min-height:100vh}.rail{border-right:1px solid var(--line);padding:22px 12px;background:var(--rail)}.brand{font-weight:700;font-size:17px}.brand b{color:var(--a2)}.rail .brand{padding:0 10px;display:block;margin-bottom:22px}
-.rail a{display:block;padding:9px 12px;border-radius:8px;color:var(--mut);margin-bottom:2px}.rail a.on{background:var(--accent);color:var(--on);font-weight:700}.rail hr{border:0;border-top:1px solid var(--line);margin:16px 8px}
+.shell{display:grid;grid-template-columns:208px minmax(0,1fr);min-height:100vh}.rail{border-right:1px solid var(--line);padding:22px 12px;background:var(--rail)}.brand{font-weight:700;font-size:17px}.rail .brand{color:#fff}.rail .brand b{color:#9fc0ea}.top .brand b{color:var(--accent)}.rail .brand{padding:0 10px;display:block;margin-bottom:22px}
+.rail a{display:block;padding:9px 12px;border-radius:6px;color:var(--railink);margin-bottom:2px}.rail a.on{background:#fff;color:#14263d;font-weight:700}.rail hr{border:0;border-top:1px solid #2c405c;margin:16px 8px}
 .wrap{padding:32px 36px 90px;max-width:1100px;width:100%;min-width:0}
 h1{font-size:34px;letter-spacing:-.025em}h1.hero{font-size:44px;max-width:760px}.sub{color:var(--mut);max-width:680px;margin:10px 0}
 .btn{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:7px 14px;background:var(--panel);font-size:14px;white-space:nowrap}.btn.p{background:var(--accent);border-color:var(--accent);color:var(--on);font-weight:700}
@@ -138,7 +139,7 @@ h1{font-size:34px;letter-spacing:-.025em}h1.hero{font-size:44px;max-width:760px}
 .cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px}
 .card h3{font-size:16px}.card>b{display:block;font-size:30px;margin:14px 0 2px;color:var(--accent)}.card>span{display:block;color:var(--mut);font-size:13px}
 table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:500}
-.cl{display:grid;grid-template-columns:300px minmax(0,1fr);gap:24px;align-items:start}
+.cl{display:grid;grid-template-columns:290px minmax(0,1fr);gap:24px;align-items:start}
 .fp{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:4px 16px 16px;font-size:13.5px}
 .pt{font-size:12.5px;color:var(--a2);font-weight:700;margin:18px 0 8px;display:flex;justify-content:space-between}
 .inp{display:block;width:100%;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 11px;color:var(--mut)}
@@ -153,8 +154,16 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 .fab{position:fixed;right:22px;bottom:22px;background:var(--a2);color:var(--on);border-radius:99px;padding:11px 16px;font-weight:700;font-size:13px}
 .rings{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0 12px}.rings .card{text-align:center}.ring{position:relative;width:120px;margin:0 auto 8px}.ring svg{display:block}.ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:24px}
 .two{display:grid;grid-template-columns:1.3fr 1fr;gap:12px}.row{display:grid;grid-template-columns:minmax(0,1.3fr) 1fr 40px;gap:12px;align-items:center;padding:8px 0;font-size:14px}.tr{height:8px;background:var(--raise);border-radius:8px}.tr i{display:block;height:100%;border-radius:8px;background:var(--accent)}
-.tabbar{position:fixed;left:0;right:0;bottom:0;background:var(--rail);border-top:1px solid var(--line);justify-content:space-around;padding:10px 0 14px;font-size:12px;color:var(--mut);z-index:5}.tabbar .on{color:var(--accent);font-weight:700}.top{justify-content:space-between;align-items:center;margin-bottom:20px;gap:8px}
-.mb{display:none}.sheet{position:fixed;inset:56px 0 0;overflow:hidden;z-index:4;border-radius:16px 16px 0 0}
+@media(max-width:760px){.dph{flex-wrap:wrap;gap:4px 10px}}
+.tabbar{position:fixed;left:0;right:0;bottom:0;background:var(--panel);border-top:1px solid var(--line);justify-content:space-around;padding:10px 0 14px;font-size:12px;color:var(--mut);z-index:5}.tabbar .on{color:var(--accent);font-weight:700}.top{justify-content:space-between;align-items:center;margin-bottom:20px;gap:8px}
+.mb{display:none}.diffs{display:flex;justify-content:space-between}.diffs label{display:flex;gap:6px;align-items:center}.diffs .cb{margin:0}
+.fl{display:grid;grid-template-columns:72px minmax(0,1fr);gap:8px;align-items:center;margin-bottom:8px}.fl .inp{color:var(--ink)}
+.dpg{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--r);margin-bottom:16px}.dph{display:flex;gap:10px;padding:10px 16px;background:var(--raise);font-size:14px;line-height:1.45}.dph b{color:var(--accent);white-space:nowrap}.dph span{flex:1}.dph i{font-style:normal;color:var(--mut);white-space:nowrap;font-size:12.5px}
+.uq{position:relative;padding:14px 16px 16px}.uh{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:6px}.uh>b{font-size:15px}.uh>b span{font-weight:400;color:var(--mut)}.df{display:inline-flex;gap:6px;align-items:center;font-size:12px;color:var(--mut)}
+.ua{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--mut)}.ib{display:inline-grid;place-items:center;width:28px;height:28px;border:1px solid var(--line);border-radius:6px}.ut{display:flex;gap:6px;margin:6px 0 10px}.mini{font-size:12.5px;padding:2px 10px;border:1px solid var(--line);border-radius:6px;color:var(--mut)}
+.uo{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;margin:8px 0}.uo div{display:flex;gap:8px}.uq .src{margin-top:8px}.dpc{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:0 8px;font-size:12px}.lk{display:inline-block;margin-top:8px;color:var(--accent);text-decoration:underline}.rep{position:absolute;right:12px;bottom:10px;color:var(--mut)}
+.uh .grow{flex:1}
+.sheet{position:fixed;inset:56px 0 0;overflow:hidden;z-index:4;border-radius:16px 16px 0 0}
 @media(max-width:760px){.shell{grid-template-columns:minmax(0,1fr)}.wrap{padding:16px 16px 90px}h1{font-size:28px}h1.hero{font-size:30px}.cards,.rings{grid-template-columns:1fr 1fr}.two,.cl{grid-template-columns:minmax(0,1fr)}.cl>.fp{display:none}.mb{display:flex;gap:8px}.fab{bottom:66px;right:14px}.card>b{font-size:26px}}
 """
 def c_shell(on, inner, tab):
@@ -183,25 +192,36 @@ def tree():
                 out.append(row("l3", text(p["text"]), sum(1 for q in qs if p["id"] in q["dotpoints"]), caret=False))
     return "".join(out)
 def fpanel():
-    sel = lambda t: f'<div class="inp" style="margin-bottom:6px;color:var(--ink)">{t} ▾</div>'
+    sel = lambda t: f'<div class="inp" style="color:var(--ink)">{t} ▾</div>'
     sw = lambda t, on=False: f'<div class="sw"><span class="cb{" c" if on else ""}"></span>{t}</div>'
-    diff = "".join(f'<span class="chip">{i} {d}</span>' for i, d in enumerate(["Easy","Moderate","Medium","Hard","Very hard"], 1))
-    return (f'<aside class="fp"><div class="pt">Search</div><div class="inp">e.g. induction, Ascham, Q14</div><div class="pt">Difficulty</div><div class="chips">{diff}</div>'
+    diff = "".join(f'<label title="{d}"><span class="cb c"></span>{i}</label>' for i, d in enumerate(["Easy","Moderate","Medium","Hard","Very hard"], 1))
+    return (f'<aside class="fp"><div class="pt">Search</div><div class="inp">e.g. induction, Ascham, Q14</div><div class="pt">Difficulty</div><div class="diffs">{diff}</div>'
       '<div class="pt">Question type</div><div class="chips"><span class="chip">Multiple choice</span><span class="chip">Written</span></div>'
       '<div class="pt">Your progress</div><div style="color:var(--mut);margin-bottom:6px">412 of 4194 questions done</div><div class="tr" style="margin-bottom:10px"><i style="width:10%"></i></div><div class="seg"><span class="on">All</span><span>Uncompleted</span><span>Completed</span></div>'
       + sw("★ Saved questions only") + '<div class="pt">Answers</div>' + sw("Show all answers")
-      + '<div class="pt">Sort &amp; group</div>' + sel("Syllabus order") + sel("Group by topic") + sel("Questions per page: 20")
+      + '<div class="pt">Sort &amp; group</div>' + f'<div class="fl"><span>Sort by:</span>{sel("Syllabus order")}</div><div class="fl"><span>Group by:</span>{sel("Topic")}</div><div class="fl"><span>Per page:</span>{sel("20")}</div>'
       + '<div class="pt">Topics &amp; dot points<span style="color:var(--mut);font-weight:400">clear</span></div>' + sw("Hide dot points with no questions", True)
       + f'<div class="tree">{tree()}</div><div class="pt">▸ Source papers</div><a class="btn">Reset all filters</a></aside>')
 def c_course(sheet=False):
+    syl = json.load(open(os.path.join(H, "..", "data", "syllabus", "advanced.json")))
+    dptext = {p["id"]: p["text"] for y in syl["years"] for t in y["topics"] for st in t["subtopics"] for p in st["dotpoints"]}
+    ic = lambda d: f'<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2">{d}</svg>'
+    copy, dl = ic('<rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>'), ic('<path d="M12 3v12m-5-5 5 5 5-5M5 21h14"/>')
     cards = []
     for i, q in enumerate(QS, 1):
-        cards.append(f'<article class="card q"><div class="qh"><span class="tag">{i}</span><span>{q["marks"]} mark{"s" if q["marks"]>1 else ""}</span>{dots(q["difficulty"])}</div><div>{text(q["question"])}</div>{img(q)}{opts(q)}<div class="src">Ascham 2023 · {q["ref"]} · Dot points {", ".join(q["dotpoints"])}</div><div class="qf"><a class="btn p">Show answer</a><a class="btn">✓ Done</a><a class="btn">☆ Save</a><a class="btn">+ PDF</a></div></article>')
+        d = q["difficulty"]
+        o = "" if q["kind"] != "mc" else '<div class="uo">' + "".join(f'<div><b>({"ABCD"[k]})</b><span>{text(v)}</span></div>' for k, v in enumerate(q["options"])) + "</div>"
+        chips = " ".join(f'<span class="dpc">{x}</span>' for x in q["dotpoints"])
+        first = q["dotpoints"][0]
+        cards.append(f'<section class="dpg"><div class="dph"><b>{first}</b><span>{text(dptext[first])}</span><i>1 question</i></div><article class="q uq">'
+          f'<div class="uh"><b>Question {i} <span>({q["marks"]} mark{"s" if q["marks"]>1 else ""})</span></b><span class="df">{dots(d)}{DIFF[d]}</span><span class="grow"></span><span class="ua"><a class="ib" title="Copy as image">{copy}</a><a class="ib" title="Download as PNG">{dl}</a><span class="cb"></span>Add to PDF</span></div>'
+          f'<div class="ut"><a class="mini">Mark done</a><a class="mini">☆ Save</a></div><div>{text(q["question"])}</div>{img(q)}{o}'
+          f'<div class="src">Source: Ascham 2023, {q["ref"]}{" (multiple choice)" if q["kind"]=="mc" else ""} · Dot point{"s" if len(q["dotpoints"])>1 else ""} {chips}</div><a class="lk">Show solution</a><span class="rep">⚠</span></article></section>')
     main = f'<section><h1>HSC Mathematics Advanced</h1><p class="sub">Question Bank by Topic</p><div class="tool"><span>{n("advanced")} questions</span><a class="btn">Add all shown to PDF</a></div>{"".join(cards)}</section>'
     extra = ('<div class="sheet m" style="display:block">' + fpanel().replace('<aside class="fp">', '<aside class="fp" style="height:100%;border-radius:16px 16px 0 0"><div class="pt" style="font-size:18px;color:var(--ink)">Filters<span class="btn">Close</span></div>') + '</div>') if sheet else ""
     return c_shell("advanced", f'<div class="d" style="justify-content:flex-end;display:flex"><a class="btn p">PDF builder 0</a></div><div class="cl">{fpanel()}{main}</div>{extra}<a class="fab">Reference sheet</a>', "Subjects")
 def c_stats():
-    def ring(v, p): return f'<div class="ring"><svg width="120" height="120" viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" fill="none" stroke="#2a2e3c" stroke-width="10"/><circle cx="60" cy="60" r="52" fill="none" stroke="#a78bfa" stroke-width="10" pathLength="100" stroke-dasharray="{p} 100" transform="rotate(-90 60 60)"/></svg><b>{v}</b></div>'
+    def ring(v, p): return f'<div class="ring"><svg width="120" height="120" viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" fill="none" style="stroke:var(--line)" stroke-width="10"/><circle cx="60" cy="60" r="52" fill="none" style="stroke:var(--accent)" stroke-width="10" pathLength="100" stroke-dasharray="{p} 100" transform="rotate(-90 60 60)"/></svg><b>{v}</b></div>'
     rings = "".join(f'<div class="card">{ring(v,p)}<span>{l}</span></div>' for (v, l), p in zip(TILES, [42, 38, 36, 64]))
     row = lambda l: "".join(f'<div class="row"><span>{t}</span><span class="tr"><i style="width:{p}%"></i></span><span>{p}%</span></div>' for t, p in l)
     return c_shell(None, f'<h1>Statistics</h1><p class="sub">Mathematics Advanced · sample data</p><div class="rings">{rings}</div><div class="two"><section class="card"><h3>Topics</h3>{row(PCT)}</section><section class="card"><h3>Difficulty</h3>{row(BYD)}<p><a class="btn">Export .xlsx</a></p></section></div>', "Stats")
@@ -211,3 +231,5 @@ for key, css, pages in [("a-minimal", A_CSS, (a_home, a_course, a_stats)), ("b-e
     for name, fn in zip(("home", "course", "stats"), pages):
         open(os.path.join(H, key, name + ".html"), "w").write(page(f"{key} {name}", css, fn()))
 open(os.path.join(H,"c-dark","filters.html"),"w").write(page("c filters",C_CSS,c_course(True)))
+open(os.path.join(H,"c-dark","course-dark.html"),"w").write(page("c dark",C_CSS,c_course()).replace("<body>",'<body class="dark">'))
+open(os.path.join(H,"c-dark","home-dark.html"),"w").write(page("c dark home",C_CSS,c_home()).replace("<body>",'<body class="dark">'))
