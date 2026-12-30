@@ -127,41 +127,87 @@ def b_stats():
 
 # ------------------------------------------------------------ C: dark and bold
 C_CSS = """
-:root{--bg:#090a0f;--panel:#13151e;--ink:#f2f3f8;--mut:#a5a9bb;--line:#262a38;--accent:#a78bfa;--a2:#34d8c4;--r:14px;--sans:Grotesk,sans-serif}
-body{background:radial-gradient(900px 500px at 75% -10%,#3b2a7a66,transparent),radial-gradient(700px 500px at 0 100%,#0d5c5540,transparent),var(--bg);min-height:100vh}
-.shell{display:grid;grid-template-columns:224px minmax(0,1fr);min-height:100vh}.rail{border-right:1px solid var(--line);padding:22px 14px;background:#0c0d14cc}.rail .brand{font-weight:700;font-size:17px;padding:0 10px;display:block;margin-bottom:22px}
-.rail a{display:flex;justify-content:space-between;padding:9px 12px;border-radius:10px;color:var(--mut);margin-bottom:2px}.rail a.on{background:linear-gradient(90deg,#a78bfa33,#34d8c41a);color:var(--ink);box-shadow:inset 2px 0 0 var(--accent)}.rail hr{border:0;border-top:1px solid var(--line);margin:16px 8px}
-.wrap{padding:36px 40px 90px;max-width:1100px;width:100%}
-.grad{background:linear-gradient(90deg,var(--accent),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
-h1.hero{font-size:60px;letter-spacing:-.035em;font-weight:700;max-width:720px}.sub{color:var(--mut);font-size:18px;max-width:560px}
-.btn{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:8px 18px;background:var(--panel);font-size:14px}.btn.p{background:linear-gradient(90deg,var(--accent),var(--a2));color:#090a0f;font-weight:700;border:0}
-.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}.card{background:linear-gradient(160deg,#181b27,#10121a);border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:0 20px 40px -30px #000}
-.card>b{display:block;font-size:30px;font-weight:700;letter-spacing:-.02em;margin-top:26px}.card span{color:var(--mut);font-size:13px}.card h3{font-size:17px}.card.w{grid-column:span 2}.card.w h3{font-size:24px}
-.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 22px}.chip{border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:13px;color:var(--mut)}.chip.on{border-color:var(--accent);color:var(--ink);background:#a78bfa1f}
-.q{margin-bottom:16px}.qh{display:flex;gap:12px;align-items:center;margin-bottom:12px;font-size:13px;color:var(--mut);flex-wrap:wrap}.tag{background:#34d8c41f;color:var(--a2);border-radius:6px;padding:2px 8px;font-weight:500}.grow{flex:1}
-.q img{background:#fff;border-radius:10px;padding:10px}.opt b{color:var(--a2)}.qf{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
-.rings{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:24px 0 14px}.rings .card{text-align:center}.ring{width:120px;height:120px;margin:0 auto 10px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(var(--panel) 58%,transparent 60%),conic-gradient(var(--accent),var(--a2) var(--p),var(--line) 0);font-size:24px;font-weight:700}
-.two{display:grid;grid-template-columns:1.3fr 1fr;gap:14px}.row{display:grid;grid-template-columns:minmax(0,1.3fr) 1fr 40px;gap:12px;align-items:center;padding:8px 0;font-size:14px}.tr{height:8px;background:#232736;border-radius:8px}.tr i{display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,var(--accent),var(--a2));box-shadow:0 0 12px #a78bfa80}
-.tabbar{position:fixed;left:0;right:0;bottom:0;background:#0f1118f2;border-top:1px solid var(--line);justify-content:space-around;padding:10px 0 14px;font-size:12px;color:var(--mut);z-index:5}.tabbar .on{color:var(--accent)}.top{justify-content:space-between;align-items:center;margin-bottom:22px}
-@media(max-width:760px){.shell{grid-template-columns:minmax(0,1fr)}.wrap{padding:18px 16px 90px}h1.hero{font-size:38px}.bento{grid-template-columns:1fr 1fr}.rings{grid-template-columns:1fr 1fr}.two{grid-template-columns:minmax(0,1fr)}.card>b{margin-top:14px;font-size:24px}.card.w{order:-1}}
+:root{--bg:#0b0c11;--rail:#101118;--panel:#161821;--raise:#1f222d;--ink:#f2f3f8;--mut:#a5a9bb;--line:#2a2e3c;--accent:#a78bfa;--a2:#34d8c4;--on:#0b0c11;--r:12px;--sans:Grotesk,sans-serif}
+body{background:var(--bg);min-height:100vh}
+.shell{display:grid;grid-template-columns:208px minmax(0,1fr);min-height:100vh}.rail{border-right:1px solid var(--line);padding:22px 12px;background:var(--rail)}.brand{font-weight:700;font-size:17px}.brand b{color:var(--a2)}.rail .brand{padding:0 10px;display:block;margin-bottom:22px}
+.rail a{display:block;padding:9px 12px;border-radius:8px;color:var(--mut);margin-bottom:2px}.rail a.on{background:var(--accent);color:var(--on);font-weight:700}.rail hr{border:0;border-top:1px solid var(--line);margin:16px 8px}
+.wrap{padding:32px 36px 90px;max-width:1100px;width:100%;min-width:0}
+h1{font-size:34px;letter-spacing:-.025em}h1.hero{font-size:44px;max-width:760px}.sub{color:var(--mut);max-width:680px;margin:10px 0}
+.btn{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:7px 14px;background:var(--panel);font-size:14px;white-space:nowrap}.btn.p{background:var(--accent);border-color:var(--accent);color:var(--on);font-weight:700}
+.gh{margin:30px 0 12px;font-size:13px;color:var(--a2);font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.card h3{font-size:16px}.card>b{display:block;font-size:30px;margin:14px 0 2px;color:var(--accent)}.card>span{display:block;color:var(--mut);font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:500}
+.cl{display:grid;grid-template-columns:300px minmax(0,1fr);gap:24px;align-items:start}
+.fp{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:4px 16px 16px;font-size:13.5px}
+.pt{font-size:12.5px;color:var(--a2);font-weight:700;margin:18px 0 8px;display:flex;justify-content:space-between}
+.inp{display:block;width:100%;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 11px;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chip{border-radius:8px;padding:5px 10px;font-size:13px;background:var(--accent);color:var(--on);font-weight:500}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:3px;gap:3px;text-align:center}.seg span{padding:4px;border-radius:6px;color:var(--mut)}.seg .on{background:var(--raise);color:var(--ink)}
+.cb{width:15px;height:15px;border-radius:4px;border:1px solid var(--line);background:var(--bg);flex:none;margin-top:2px;display:inline-grid;place-items:center;font-size:11px;font-weight:700;color:var(--on)}.cb.c{background:var(--accent);border-color:var(--accent)}.cb.c:after{content:"✓"}
+.sw{display:flex;gap:9px;margin:6px 0}.tree>div{display:flex;gap:8px;padding:4px 0}.tree .l1{font-weight:700}.tree .l2{padding-left:16px}.tree .l3{padding-left:36px;color:var(--mut);font-size:13px}.tree .n{margin-left:auto;color:var(--mut);font-size:12px;padding-left:6px}.car{color:var(--mut);width:10px;flex:none}
+.tool{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:14px 0;color:var(--mut);font-size:13.5px}
+.gt{font-size:19px;margin:22px 0 12px;padding-left:12px;border-left:4px solid var(--a2)}
+.q{margin-bottom:14px}.qh{display:flex;gap:10px;align-items:center;margin-bottom:10px;font-size:13px;color:var(--mut);flex-wrap:wrap}.tag{background:var(--a2);color:var(--on);border-radius:6px;padding:1px 9px;font-weight:700}
+.q img{background:#fff;border-radius:8px;padding:10px}.opt{background:var(--raise);border-color:var(--raise)}.opt b{color:var(--a2)}.src{color:var(--mut);font-size:12.5px;margin-top:12px}.qf{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.fab{position:fixed;right:22px;bottom:22px;background:var(--a2);color:var(--on);border-radius:99px;padding:11px 16px;font-weight:700;font-size:13px}
+.rings{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:22px 0 12px}.rings .card{text-align:center}.ring{position:relative;width:120px;margin:0 auto 8px}.ring svg{display:block}.ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:24px}
+.two{display:grid;grid-template-columns:1.3fr 1fr;gap:12px}.row{display:grid;grid-template-columns:minmax(0,1.3fr) 1fr 40px;gap:12px;align-items:center;padding:8px 0;font-size:14px}.tr{height:8px;background:var(--raise);border-radius:8px}.tr i{display:block;height:100%;border-radius:8px;background:var(--accent)}
+.tabbar{position:fixed;left:0;right:0;bottom:0;background:var(--rail);border-top:1px solid var(--line);justify-content:space-around;padding:10px 0 14px;font-size:12px;color:var(--mut);z-index:5}.tabbar .on{color:var(--accent);font-weight:700}.top{justify-content:space-between;align-items:center;margin-bottom:20px;gap:8px}
+.mb{display:none}.sheet{position:fixed;inset:56px 0 0;overflow:hidden;z-index:4;border-radius:16px 16px 0 0}
+@media(max-width:760px){.shell{grid-template-columns:minmax(0,1fr)}.wrap{padding:16px 16px 90px}h1{font-size:28px}h1.hero{font-size:30px}.cards,.rings{grid-template-columns:1fr 1fr}.two,.cl{grid-template-columns:minmax(0,1fr)}.cl>.fp{display:none}.mb{display:flex;gap:8px}.fab{bottom:66px;right:14px}.card>b{font-size:26px}}
 """
 def c_shell(on, inner, tab):
-    rail = '<nav class="rail d"><span class="brand">Better <span class="grad">HSC</span></span>' + f'<a class="{"on" if tab=="Home" else ""}">Home</a><a class="{"on" if tab=="Stats" else ""}">Statistics</a><a>★ Saved</a><hr>' + "".join(f'<a class="{"on" if c==on else ""}">{s}</a>' for c, s in COURSES) + "<hr><a>+ Question</a><a>⬆ Paper</a></nav>"
+    rail = '<nav class="rail d"><span class="brand">Better <b>HSC</b> Papers</span>' + f'<a class="{"on" if tab=="Home" else ""}">Home</a><a class="{"on" if tab=="Stats" else ""}">Statistics</a><a>★ Saved</a><hr>' + "".join(f'<a class="{"on" if c==on else ""}">{s}</a>' for c, s in COURSES) + "<hr><a>+ Question</a><a>⬆ Paper</a></nav>"
     bar = '<nav class="tabbar m">' + "".join(f'<a class="{"on" if t==tab else ""}">{t}</a>' for t in ["Home", "Subjects", "Saved", "Stats", "Me"]) + "</nav>"
-    return f'<div class="shell">{rail}<main class="wrap"><div class="m top"><b>Better <span class="grad">HSC</span> Papers</b><a class="btn">Search</a></div>{inner}</main></div>{bar}'
+    act = '<span class="mb"><a class="btn">Filters</a><a class="btn p">PDF builder 0</a></span>' if tab == "Subjects" else ""
+    return f'<div class="shell">{rail}<main class="wrap"><div class="m top"><span class="brand">Better <b>HSC</b></span>{act}</div>{inner}</main></div>{bar}'
 def c_home():
-    cards = "".join(f'<a class="card{" w" if c=="advanced" else ""}"><h3>{s}</h3><b class="{"grad" if c=="advanced" else ""}">{n(c)}</b><span>questions · {stats[c]["papers"]} papers</span></a>' for c, s in COURSES)
-    return c_shell(None, f'<h1 class="hero">Practise the <span class="grad">exact dot point</span> you’re stuck on.</h1><p class="sub">{TOTAL:,} HSC trial questions with worked solutions.</p><a class="btn p">Start practising</a> <a class="btn">My progress</a><div class="bento">{cards}</div>', "Home")
-def c_course():
-    qs = "".join(f'<article class="card q"><div class="qh"><span class="tag">Q{i}</span><span>{q["marks"]} mark{"s" if q["marks"]>1 else ""}</span>{dots(q["difficulty"])}<span class="grow"></span><span>Ascham 2023 · {q["ref"]}</span></div><div>{text(q["question"])}</div>{img(q)}{opts(q)}<div class="qf"><a class="btn p">Show solution</a><a class="btn">✓ Done</a><a class="btn">☆ Save</a><a class="btn">+ PDF</a></div></article>' for i, q in enumerate(QS, 1))
-    chips = '<div class="chips"><span class="chip on">All topics</span>' + "".join(f'<span class="chip">{t}</span>' for t in TOPICS[:4]) + '<span class="chip on">Difficulty 1–5</span><span class="chip">Filters</span></div>'
-    return c_shell("advanced", f'<h1 style="font-size:36px;letter-spacing:-.025em">Mathematics <span class="grad">Advanced</span></h1>{chips}{qs}', "Subjects")
+    card = lambda c, s: f'<a class="card"><h3>{s}</h3><b>{n(c)}</b><span>questions from {stats[c]["papers"]} papers</span></a>'
+    rows = "".join(f'<tr><td>{p["label"]}</td><td>{dict(COURSES)[p["course"]]}</td><td>{p["count"]}</td></tr>' for p in sorted(json.load(open(os.path.join(H, "..", "data", "build", "stats.json")))["papers"], key=lambda p: p.get("indexed") or "", reverse=True)[:5])
+    return c_shell(None, f'<h1 class="hero">Past HSC trial questions, sorted by syllabus dot point.</h1><p class="sub">Every question is typed out, tagged to the NESA syllabus, rated for difficulty from 1 to 5, and comes with a worked solution or sample answer.</p><div class="gh">Mathematics</div><div class="cards">{"".join(card(c,s) for c,s in COURSES[:4])}</div><div class="gh">Science</div><div class="cards">{"".join(card(c,s) for c,s in COURSES[4:])}</div><div class="gh">Indexed papers</div><table><tr><th>Paper</th><th>Course</th><th>Questions</th></tr>{rows}</table>', "Home")
+
+def tree():
+    syl = json.load(open(os.path.join(H, "..", "data", "syllabus", "advanced.json")))
+    qs = json.load(open(os.path.join(H, "..", "data", "build", "advanced.json")))["questions"]
+    cnt = lambda pre: sum(1 for q in qs if any(d.startswith(pre) for d in q["dotpoints"]))
+    def row(cls, label, count, open_=False, caret=True):
+        return f'<div class="{cls}"><span class="car">{("▾" if open_ else "▸") if caret else ""}</span><span class="cb c"></span><span>{label}</span><span class="n">{count}</span></div>'
+    y = [y for y in syl["years"] if y["year"] == 12][0]
+    out = [row("l1", "Year 11", cnt("11.")), row("l1", "Year 12", cnt("12."), True)]
+    for i, t in enumerate(y["topics"]):
+        ids = [p["id"] for s in t["subtopics"] for p in s["dotpoints"]]
+        out.append(row("l2", t["name"], sum(1 for q in qs if set(ids) & set(q["dotpoints"])), i == 0))
+        if i == 0:
+            for p in t["subtopics"][0]["dotpoints"][:3]:
+                out.append(row("l3", text(p["text"]), sum(1 for q in qs if p["id"] in q["dotpoints"]), caret=False))
+    return "".join(out)
+def fpanel():
+    sel = lambda t: f'<div class="inp" style="margin-bottom:6px;color:var(--ink)">{t} ▾</div>'
+    sw = lambda t, on=False: f'<div class="sw"><span class="cb{" c" if on else ""}"></span>{t}</div>'
+    diff = "".join(f'<span class="chip">{i} {d}</span>' for i, d in enumerate(["Easy","Moderate","Medium","Hard","Very hard"], 1))
+    return (f'<aside class="fp"><div class="pt">Search</div><div class="inp">e.g. induction, Ascham, Q14</div><div class="pt">Difficulty</div><div class="chips">{diff}</div>'
+      '<div class="pt">Question type</div><div class="chips"><span class="chip">Multiple choice</span><span class="chip">Written</span></div>'
+      '<div class="pt">Your progress</div><div style="color:var(--mut);margin-bottom:6px">412 of 4194 questions done</div><div class="tr" style="margin-bottom:10px"><i style="width:10%"></i></div><div class="seg"><span class="on">All</span><span>Uncompleted</span><span>Completed</span></div>'
+      + sw("★ Saved questions only") + '<div class="pt">Answers</div>' + sw("Show all answers")
+      + '<div class="pt">Sort &amp; group</div>' + sel("Syllabus order") + sel("Group by topic") + sel("Questions per page: 20")
+      + '<div class="pt">Topics &amp; dot points<span style="color:var(--mut);font-weight:400">clear</span></div>' + sw("Hide dot points with no questions", True)
+      + f'<div class="tree">{tree()}</div><div class="pt">▸ Source papers</div><a class="btn">Reset all filters</a></aside>')
+def c_course(sheet=False):
+    cards = []
+    for i, q in enumerate(QS, 1):
+        cards.append(f'<article class="card q"><div class="qh"><span class="tag">{i}</span><span>{q["marks"]} mark{"s" if q["marks"]>1 else ""}</span>{dots(q["difficulty"])}</div><div>{text(q["question"])}</div>{img(q)}{opts(q)}<div class="src">Ascham 2023 · {q["ref"]} · Dot points {", ".join(q["dotpoints"])}</div><div class="qf"><a class="btn p">Show answer</a><a class="btn">✓ Done</a><a class="btn">☆ Save</a><a class="btn">+ PDF</a></div></article>')
+    main = f'<section><h1>HSC Mathematics Advanced</h1><p class="sub">Question Bank by Topic</p><div class="tool"><span>{n("advanced")} questions</span><a class="btn">Add all shown to PDF</a></div>{"".join(cards)}</section>'
+    extra = ('<div class="sheet m" style="display:block">' + fpanel().replace('<aside class="fp">', '<aside class="fp" style="height:100%;border-radius:16px 16px 0 0"><div class="pt" style="font-size:18px;color:var(--ink)">Filters<span class="btn">Close</span></div>') + '</div>') if sheet else ""
+    return c_shell("advanced", f'<div class="d" style="justify-content:flex-end;display:flex"><a class="btn p">PDF builder 0</a></div><div class="cl">{fpanel()}{main}</div>{extra}<a class="fab">Reference sheet</a>', "Subjects")
 def c_stats():
-    rings = "".join(f'<div class="card"><div class="ring" style="--p:{p}%">{v}</div><span>{l}</span></div>' for (v, l), p in zip(TILES, [42, 38, 36, 64]))
+    def ring(v, p): return f'<div class="ring"><svg width="120" height="120" viewBox="0 0 120 120"><circle cx="60" cy="60" r="52" fill="none" stroke="#2a2e3c" stroke-width="10"/><circle cx="60" cy="60" r="52" fill="none" stroke="#a78bfa" stroke-width="10" pathLength="100" stroke-dasharray="{p} 100" transform="rotate(-90 60 60)"/></svg><b>{v}</b></div>'
+    rings = "".join(f'<div class="card">{ring(v,p)}<span>{l}</span></div>' for (v, l), p in zip(TILES, [42, 38, 36, 64]))
     row = lambda l: "".join(f'<div class="row"><span>{t}</span><span class="tr"><i style="width:{p}%"></i></span><span>{p}%</span></div>' for t, p in l)
-    return c_shell(None, f'<h1 style="font-size:36px">Your <span class="grad">progress</span></h1><p class="sub" style="font-size:14px">Mathematics Advanced · sample data</p><div class="rings">{rings}</div><div class="two"><section class="card"><h3>Topics</h3>{row(PCT)}</section><section class="card"><h3>Difficulty</h3>{row(BYD)}<p><a class="btn">Export .xlsx</a></p></section></div>', "Stats")
+    return c_shell(None, f'<h1>Statistics</h1><p class="sub">Mathematics Advanced · sample data</p><div class="rings">{rings}</div><div class="two"><section class="card"><h3>Topics</h3>{row(PCT)}</section><section class="card"><h3>Difficulty</h3>{row(BYD)}<p><a class="btn">Export .xlsx</a></p></section></div>', "Stats")
 
 for key, css, pages in [("a-minimal", A_CSS, (a_home, a_course, a_stats)), ("b-editorial", B_CSS, (b_home, b_course, b_stats)), ("c-dark", C_CSS, (c_home, c_course, c_stats))]:
     os.makedirs(os.path.join(H, key), exist_ok=True)
     for name, fn in zip(("home", "course", "stats"), pages):
         open(os.path.join(H, key, name + ".html"), "w").write(page(f"{key} {name}", css, fn()))
+open(os.path.join(H,"c-dark","filters.html"),"w").write(page("c filters",C_CSS,c_course(True)))
