@@ -60,7 +60,7 @@ def tabs(active):
     return "".join(f'<a href="{c}.html" class="{"on" if c == active else ""}">{short}</a>' for c, _, short in COURSES) \
         + '<a href="submit.html" class="submit-tab" title="Submit a question">+ Question</a><a href="upload.html" class="submit-tab" title="Upload a whole paper">⬆ Paper</a>'
 
-Y11 = '  <label class="switch" style="font-size:13px;margin-bottom:6px" title="Questions whose dot points are all Year 11"><input type="checkbox" id="only-y11"> Show only Year 11 questions</label>\n'   # maths only: science courses are Year 12 modules
+Y11 = '  <label class="switch" style="font-size:13px;margin-bottom:6px" title="Also show questions with only Year 11 dot points"><input type="checkbox" id="only-y11"> Show questions missing Year 12 dot points</label>\n'   # maths only: science courses are Year 12 modules
 
 BODY = """
 <body data-course="{course}">

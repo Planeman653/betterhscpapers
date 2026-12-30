@@ -30,7 +30,7 @@
     showAnswers: store.get("showAnswers", false),
     hideEmpty: true,
     strictDp: store.get("strictDp", false),
-    onlyY11: store.get("onlyY11", false),   // show just the questions whose dot points are all Year 11
+    onlyY11: store.get("onlyY11", false),   // also show the questions with no Year 12 dot point
     basket: new Set(store.get("basket:" + COURSE, [])),
     opened: new Set(),                    // per-question answers opened manually
     prevOpen: new Set(),                  // per-question "previous parts" opened
@@ -150,7 +150,7 @@
   function passesForProgress(q) {
     if (!passesNonTopic(q)) return false;
     if (A.user && S.savedOnly && !isSaved(q.id)) return false;
-    if (S.syl.years.length > 1 && q.dotpoints.every((d) => d.startsWith("11.")) !== S.onlyY11) return false;
+    if (S.syl.years.length > 1 && !S.onlyY11 && q.dotpoints.every((d) => d.startsWith("11."))) return false;
     if (S.sel.size !== Object.keys(S.dp).length) {
       if (!q.dotpoints.some((d) => S.sel.has(d))) return false;
       if (S.strictDp && !q.dotpoints.every((d) => S.sel.has(d))) return false;
@@ -789,7 +789,7 @@
     S.show = "all"; S.savedOnly = false; S.strictDp = false;
     S.sel = new Set(only ? [only] : Object.keys(S.dp));
     const match = only ? S.data.questions.filter((x) => x.dotpoints.includes(only)) : [q];
-    S.onlyY11 = S.syl.years.length > 1 && match.length > 0 && match.every((x) => x.dotpoints.every((d) => d.startsWith("11.")));
+    S.onlyY11 = S.syl.years.length > 1 && match.some((x) => x.dotpoints.every((d) => d.startsWith("11.")));
   }
 
   /* ---------------- boot ---------------- */
