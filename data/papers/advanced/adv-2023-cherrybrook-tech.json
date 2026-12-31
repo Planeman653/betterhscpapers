@@ -1,0 +1,738 @@
+{
+ "id": "adv-2023-cherrybrook-tech",
+ "course": "advanced",
+ "school": "Cherrybrook Tech",
+ "year": 2023,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "Cherrybrook Tech 2023 w. sol"
+ },
+ "indexed": "2027-01-01",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q5",
+   "reason": "Not in 2024 syllabus: comparing the mean and standard deviation of datasets from dot plots"
+  },
+  {
+   "ref": "Q15(a)",
+   "reason": "Not in 2024 syllabus: box plots and interquartile range"
+  },
+  {
+   "ref": "Q15(b)",
+   "reason": "Not in 2024 syllabus: box plots and outliers"
+  },
+  {
+   "ref": "Q15(c)",
+   "reason": "Not in 2024 syllabus: box plots and shape of a distribution"
+  },
+  {
+   "ref": "Q20(a)",
+   "reason": "Not in 2024 syllabus: bivariate data (scatterplots, correlation coefficient)"
+  },
+  {
+   "ref": "Q20(b)",
+   "reason": "Not in 2024 syllabus: bivariate data (Pearson's correlation coefficient)"
+  },
+  {
+   "ref": "Q20(c)",
+   "reason": "Not in 2024 syllabus: bivariate data (interpolation from a scatterplot)"
+  },
+  {
+   "ref": "Q20(d)",
+   "reason": "Not in 2024 syllabus: bivariate data (limitations of a model fitted to a scatterplot)"
+  },
+  {
+   "ref": "Q25(a)",
+   "reason": "Only asks to complete a printed tree diagram (the probabilities are shown in the solution to Q25(b))"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.2.3.5",
+    "12.1.1.2"
+   ],
+   "question": "What is the amplitude and period of the function $f(x) = 3\\tan\\left(\\dfrac{x}{5}\\right)$?",
+   "answer": "The tangent function is unbounded, so it has **no amplitude**. The period of $y=\\tan(bx)$ is $\\dfrac{\\pi}{b}$, so here the period is $\\dfrac{\\pi}{1/5} = 5\\pi$. **(B)**",
+   "options": [
+    "Amplitude $= 3$, period $= 10\\pi$",
+    "No amplitude, period $= 5\\pi$",
+    "Amplitude $= 3$, period $= 5\\pi$",
+    "No amplitude, period $= 10\\pi$"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.6.1.7"
+   ],
+   "question": "The circle $x^2+y^2=9$ is transformed to $(x-2)^2+(y+3)^2=9$. What are the horizontal and vertical translations?",
+   "answer": "The centre moves from $(0,0)$ to $(2,-3)$: $2$ units to the **right** and $3$ units **down**. **(D)**",
+   "options": [
+    "Horizontally left 3 units, vertically up 2 units",
+    "Horizontally right 3 units, vertically down 2 units",
+    "Horizontally left 2 units, vertically up 3 units",
+    "Horizontally right 2 units, vertically down 3 units"
+   ],
+   "correct": "D"
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.3.8"
+   ],
+   "question": "What amount (to the nearest dollar) must be invested now at $4\\%$ per annum, compounded quarterly, so that in five years it will have grown to \\$60 000?",
+   "answer": "The quarterly rate is $\\dfrac{4\\%}{4}=1\\%$ and there are $5\\times 4 = 20$ periods. $$P(1.01)^{20} = 60\\,000 \\Rightarrow P = \\frac{60\\,000}{1.01^{20}} = 49\\,172.67 \\approx \\$49\\,173.$$ **(B)**",
+   "options": [
+    "\\$27 383",
+    "\\$49 173",
+    "\\$49 316",
+    "\\$57 088"
+   ],
+   "correct": "B"
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.9.3"
+   ],
+   "question": "Which interval gives the domain of $f(x) = \\dfrac{2}{\\sqrt{4-x^2}}$?",
+   "answer": "The expression under the square root must be positive (it is also in the denominator, so it cannot be $0$): $4-x^2>0 \\Rightarrow -2<x<2$. The domain is $(-2, 2)$. **(C)**",
+   "options": [
+    "$(-\\infty, 2)$",
+    "$(2, \\infty)$",
+    "$(-2, 2)$",
+    "$[-2, 2]$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.6.1.6",
+    "11.6.1.1",
+    "11.6.1.10"
+   ],
+   "question": "The function $y=f(x)$ is transformed to $y=g(x)$, as shown in the diagram. $f(x)$ has a vertical asymptote at $x=2$ (the curve goes down to $-\\infty$ as $x\\to 2^-$) and approaches the $x$-axis as $x\\to-\\infty$. $g(x)$ has the $y$-axis as a vertical asymptote (going up to $+\\infty$ as $x\\to 0^+$) and approaches the $x$-axis as $x\\to\\infty$.\\n\\nWhich of the following equations best represents the transformed function?",
+   "answer": "Write $g(x) = -f(2-x) = -f(-(x-2))$. Starting from $y=f(x)$: reflect in the $y$-axis to get $f(-x)$ (the asymptote moves to $x=-2$ and the left-hand tail goes to the right); translate $2$ units right to get $f(-(x-2)) = f(2-x)$ (asymptote now at $x=0$, the curve goes to $-\\infty$ as $x\\to0^+$); then reflect in the $x$-axis to get $-f(2-x)$, so the curve goes to $+\\infty$ as $x \\to 0^+$ and its tail on the right is above the $x$-axis, as in $g$. **(D)**",
+   "options": [
+    "$g(x) = f(x-2)$",
+    "$g(x) = f(2-x)$",
+    "$g(x) = -f(x-2)$",
+    "$g(x) = -f(2-x)$"
+   ],
+   "correct": "D",
+   "images": [
+    "assets/img/adv-2023-cherrybrook-tech/q6.png"
+   ]
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.10"
+   ],
+   "question": "The acceleration of a particle moving in a straight line is given by $a = 4t+4$. Initially the particle has a velocity of $-30$ m/s. When is the particle at rest?",
+   "answer": "$v = \\displaystyle\\int (4t+4)\\,dt = 2t^2+4t+C$. When $t=0$, $v=-30$, so $C=-30$ and $v = 2t^2+4t-30$. At rest: $2t^2+4t-30=0 \\Rightarrow t^2+2t-15=0 \\Rightarrow (t+5)(t-3)=0$. Since $t\\ge 0$, $t=3$. **(C)**",
+   "options": [
+    "$t=0$",
+    "$t=2$",
+    "$t=3$",
+    "$t=5$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.3.4",
+    "11.7.3.1"
+   ],
+   "question": "Consider the information about events $A$ and $B$: $P(B)=0.6$, $P(A|B)=0.4$ and $P(A|\\overline{B})=0.8$. What is the value of $P(B|A)$?",
+   "answer": "$P(A\\cap B) = 0.4\\times0.6 = 0.24$ and $P(A\\cap\\overline{B}) = 0.8\\times0.4 = 0.32$, so $P(A) = 0.56$. Then $$P(B|A)=\\frac{P(A\\cap B)}{P(A)} = \\frac{0.24}{0.56} = \\frac{3}{7}.$$ **(C)**",
+   "options": [
+    "$\\dfrac{1}{5}$",
+    "$\\dfrac{2}{5}$",
+    "$\\dfrac{3}{7}$",
+    "$\\dfrac{4}{5}$"
+   ],
+   "correct": "C"
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.5.2.9"
+   ],
+   "question": "Let $\\log_7 10 = x$. Which expression is equal to $\\log_7\\left(\\dfrac{1}{70}\\right)$?",
+   "answer": "$\\log_7\\dfrac{1}{70} = -\\log_7 70 = -\\log_7(7\\times 10) = -(\\log_7 7+\\log_7 10) = -(1+x)$. **(A)**",
+   "options": [
+    "$-(1+x)$",
+    "$(1+x)^{-1}$",
+    "$\\dfrac{x}{10}$",
+    "$\\dfrac{1}{10x}$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.2.3",
+    "12.3.3.1"
+   ],
+   "question": "If $e^y = \\sin x$, which of the following is $\\dfrac{dy}{dx}$?",
+   "answer": "Differentiate implicitly: $e^y\\dfrac{dy}{dx} = \\cos x$, so $\\dfrac{dy}{dx} = \\dfrac{\\cos x}{e^y} = \\dfrac{\\cos x}{\\sin x} = \\cot x$. (Equivalently $y=\\ln(\\sin x)$.) **(A)**",
+   "options": [
+    "$\\cot x$",
+    "$\\tan x$",
+    "$-\\cot x$",
+    "$-\\tan x$"
+   ],
+   "correct": "A"
+  },
+  {
+   "ref": "Q11",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.4",
+    "12.4.8.8"
+   ],
+   "question": "The diagram shows the graph of $y=f(x)$. The shaded regions are bounded by the curve, the $x$-axis, the $y$-axis and the vertical line $x=d$; the curve crosses the $x$-axis at $x=a$ and $x=c$ (with $0<a<b<c<d$).\n\nWrite an expression for the shaded area shown in the diagram.",
+   "answer": "The curve is above the $x$-axis on $[0,a]$ and $[c,d]$ and below it on $[a,c]$, where the integral is negative, so the area is\n$$\\int_0^a f(x)\\,dx - \\int_a^c f(x)\\,dx + \\int_c^d f(x)\\,dx.$$\n(Equivalent forms: $\\displaystyle\\int_0^a f(x)\\,dx + \\left|\\int_a^c f(x)\\,dx\\right| + \\int_c^d f(x)\\,dx$, or $\\displaystyle\\int_0^d |f(x)|\\,dx$.)",
+   "images": [
+    "assets/img/adv-2023-cherrybrook-tech/q11.png"
+   ]
+  },
+  {
+   "ref": "Q12(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.1.6",
+    "12.6.1.9"
+   ],
+   "question": "The probability distribution of a discrete random variable $X$ is given in the table below.\n\n| $x$ | 3 | 5 | 9 | $a$ |\n|---|---|---|---|---|\n| $P(X=x)$ | 0.1 | 0.3 | 0.2 | 0.4 |\n\nShow that $a=30$ given that $E(X)=15.6$.",
+   "answer": "$$E(X)=\\sum xP(x) = 3(0.1)+5(0.3)+9(0.2)+a(0.4) = 0.3+1.5+1.8+0.4a = 3.6+0.4a.$$\nSince $E(X)=15.6$: $3.6+0.4a=15.6 \\Rightarrow 0.4a=12 \\Rightarrow a=30$."
+  },
+  {
+   "ref": "Q12(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.1.6"
+   ],
+   "question": "The probability distribution of a discrete random variable $X$ is given in the table below.\n\n| $x$ | 3 | 5 | 9 | 30 |\n|---|---|---|---|---|\n| $P(X=x)$ | 0.1 | 0.3 | 0.2 | 0.4 |\n\nGiven that $E(X)=15.6$, find the variance of $X$.",
+   "answer": "$$E(X^2) = 3^2(0.1)+5^2(0.3)+9^2(0.2)+30^2(0.4) = 0.9+7.5+16.2+360 = 384.6.$$\n$$\\operatorname{Var}(X) = E(X^2)-\\mu^2 = 384.6-15.6^2 = 384.6-243.36 = 141.24.$$"
+  },
+  {
+   "ref": "Q13",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.3.1.12",
+    "11.3.1.11"
+   ],
+   "question": "Simplify $\\dfrac{1-\\sin^2 x}{\\cot x}$.",
+   "answer": "$$\\frac{1-\\sin^2x}{\\cot x} = \\frac{\\cos^2 x}{\\dfrac{\\cos x}{\\sin x}} = \\cos^2x\\times\\frac{\\sin x}{\\cos x} = \\sin x\\cos x.$$"
+  },
+  {
+   "ref": "Q14(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.3.7",
+    "12.2.3.6"
+   ],
+   "question": "Consider the geometric series $64-16a+4a^2-\\cdots$\n\nFor what values of $a$ does this series have a limiting sum?",
+   "answer": "The common ratio is $r=\\dfrac{-16a}{64} = -\\dfrac{a}{4}$. A limiting sum exists when $|r|<1$:\n$$\\left|-\\frac{a}{4}\\right|<1 \\Rightarrow |a|<4 \\Rightarrow -4<a<4.$$"
+  },
+  {
+   "ref": "Q14(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.7"
+   ],
+   "question": "Consider the geometric series $64-16a+4a^2-\\cdots$ with common ratio $r=-\\dfrac{a}{4}$. It is known that the limiting sum of the series is $256$. Find the value of $a$.",
+   "answer": "$$S_\\infty = \\frac{64}{1-r} = \\frac{64}{1+\\frac{a}{4}} = 256 \\Rightarrow 1+\\frac{a}{4} = \\frac14 \\Rightarrow \\frac a4 = -\\frac34 \\Rightarrow a=-3.$$\nThis satisfies $-4<a<4$, so the limiting sum exists."
+  },
+  {
+   "ref": "Q16",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.2.5",
+    "12.2.2.6"
+   ],
+   "question": "A circle is divided into $n$ sectors in such a way that the angles of the sectors are in arithmetic progression. The smallest two angles are $3^\\circ$ and $5^\\circ$. Find the value of $n$.",
+   "answer": "The angles form an AP with $a=3$, $d=2$, and their sum is $360^\\circ$:\n$$S_n=\\frac n2\\left[2(3)+(n-1)(2)\\right] = \\frac n2(2n+4) = n(n+2) = 360.$$\n$n^2+2n-360=0 \\Rightarrow (n-18)(n+20)=0$, so $n=18$ (since $n>0$)."
+  },
+  {
+   "ref": "Q17",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.6.2"
+   ],
+   "question": "Find $\\displaystyle\\int \\dfrac{1}{1+2x}\\,dx$.",
+   "answer": "$$\\int\\frac{1}{1+2x}\\,dx = \\frac12\\ln|1+2x| + C.$$"
+  },
+  {
+   "ref": "Q18(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "Use the trapezoidal rule with three function values to find an approximate value for $\\displaystyle\\int_0^1 2^{3x}\\,dx$, rounded to two decimal places.",
+   "answer": "Three function values give two strips of width $h=\\tfrac12$, at $x=0,\\ \\tfrac12,\\ 1$:\n$f(0)=1$, $f\\left(\\tfrac12\\right)=2^{3/2}=2\\sqrt2\\approx 2.8284$, $f(1)=2^3=8$.\n$$\\int_0^1 2^{3x}dx \\approx \\frac{h}{2}\\left[f(0)+2f\\left(\\tfrac12\\right)+f(1)\\right] = \\frac14\\left[1+4\\sqrt2+8\\right] = \\frac{9+4\\sqrt2}{4}\\approx 3.66.$$"
+  },
+  {
+   "ref": "Q18(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "The curve $y=2^{3x}$ is increasing and concave up (its graph curves upward, like an exponential graph). The trapezoidal rule with three function values gives an approximation of $\\displaystyle\\int_0^1 2^{3x}\\,dx$. Is this approximation an under approximation or an over approximation? Justify your answer.",
+   "answer": "It is an **over approximation**. The curve $y=2^{3x}$ is concave up on $[0,1]$, so each chord joining two points on the curve lies above the curve. Each trapezium therefore has slightly more area than the region under the curve, so the sum of the trapezium areas is greater than the integral."
+  },
+  {
+   "ref": "Q19",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.3.8",
+    "11.2.3.6",
+    "11.2.2.10"
+   ],
+   "question": "In the diagram, $CD$ is an arc of a circle with radius $8$ cm and centre $O$. $T$ is the midpoint of $OC$. It is given that $\\angle COD=\\dfrac{2\\pi}{3}$.\n\nCalculate the perimeter of $CTD$ (the region bounded by $CT$, $TD$ and the arc $CD$) in exact form.",
+   "answer": "$OC=OD=8$ and $T$ is the midpoint of $OC$, so $CT=OT=4$.\n\n**Arc $CD$:** $\\ell = r\\theta = 8\\times\\dfrac{2\\pi}{3} = \\dfrac{16\\pi}{3}$.\n\n**$TD$:** in $\\triangle OTD$, $OT=4$, $OD=8$, $\\angle TOD=\\dfrac{2\\pi}{3}$. By the cosine rule,\n$$TD^2 = 4^2+8^2-2(4)(8)\\cos\\frac{2\\pi}{3} = 16+64+32 = 112 \\Rightarrow TD=\\sqrt{112}=4\\sqrt7.$$\n\nPerimeter $= CT+TD+\\text{arc }CD = 4+4\\sqrt7+\\dfrac{16\\pi}{3}$ cm.",
+   "images": [
+    "assets/img/adv-2023-cherrybrook-tech/q19.png"
+   ]
+  },
+  {
+   "ref": "Q21",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.6.1.6",
+    "11.6.1.10"
+   ],
+   "question": "State the transformations, in order, that need to be applied to the hyperbola $y=\\dfrac1x$ to obtain $y=\\dfrac{1}{3x+6}-2$.",
+   "answer": "Write $\\dfrac{1}{3x+6}-2 = \\dfrac{1}{3(x+2)}-2$. One correct sequence:\n\n1. Vertical dilation (stretch from the $x$-axis) by a scale factor of $\\dfrac13$: $y=\\dfrac{1}{3x}$.\n2. Horizontal translation $2$ units to the **left**: $y=\\dfrac{1}{3(x+2)} = \\dfrac{1}{3x+6}$.\n3. Vertical translation $2$ units **down**: $y=\\dfrac{1}{3x+6}-2$.\n\nOther correct orders are accepted, for example: horizontal dilation by a scale factor of $\\dfrac13$ (giving $\\dfrac{1}{3x}$), then left $2$ and down $2$; or translate left $6$ units, then horizontal dilation by $\\dfrac13$, then down $2$. (The order of the dilation and the horizontal translation matters: a translation left by $2$ must come after the dilation, or be a translation of $6$ before it.)"
+  },
+  {
+   "ref": "Q22(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.2.1",
+    "12.7.2.4"
+   ],
+   "question": "The table below shows the present value of an annuity with a contribution of \\$1. The column headings are the interest rate per period as a decimal.\n\n| Number of periods | 0.001 | 0.00125 | 0.0015 | 0.00175 | 0.002 |\n|---|---|---|---|---|---|\n| 300 | 259.0707 | 250.0398 | 241.4379 | 233.2418 | 226.3477 |\n| 330 | 280.9577 | 270.2690 | 260.1353 | 250.5239 | 240.7211 |\n| 360 | 302.1982 | 289.7541 | 278.0106 | 266.9228 | 258.9154 |\n| 390 | 325.2961 | 309.6290 | 297.0981 | 283.6291 | 261.9432 |\n\nSally pays \\$2 000 into an annuity at the end of each month at $1.2\\%$ p.a. compounded monthly for $25$ years. What is the present value of her annuity?",
+   "answer": "The rate per period is $\\dfrac{1.2\\%}{12}=0.1\\% = 0.001$ and the number of periods is $25\\times12 = 300$. From the table, the present value factor is $259.0707$.\n$$\\text{PV} = 2000\\times 259.0707 = \\$518\\,141.40.$$"
+  },
+  {
+   "ref": "Q22(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.1.3",
+    "12.7.2.4"
+   ],
+   "question": "The table below shows the present value of an annuity with a contribution of \\$1. The column headings are the interest rate per period as a decimal.\n\n| Number of periods | 0.001 | 0.00125 | 0.0015 | 0.00175 | 0.002 |\n|---|---|---|---|---|---|\n| 300 | 259.0707 | 250.0398 | 241.4379 | 233.2418 | 226.3477 |\n| 330 | 280.9577 | 270.2690 | 260.1353 | 250.5239 | 240.7211 |\n| 360 | 302.1982 | 289.7541 | 278.0106 | 266.9228 | 258.9154 |\n| 390 | 325.2961 | 309.6290 | 297.0981 | 283.6291 | 261.9432 |\n\nThomas borrowed \\$600 000 to purchase a home, with interest charged at $1.5\\%$ per annum compounding monthly. He agrees to repay the loan by making equal monthly payments over a $30$-year period. What is the monthly payment? Answer correct to the nearest cent.",
+   "answer": "The loan is the present value of the repayments. The rate per month is $\\dfrac{1.5\\%}{12}=0.125\\%=0.00125$ and $n=30\\times12=360$, so the table factor is $289.7541$.\n$$600\\,000 = M\\times 289.7541 \\Rightarrow M=\\frac{600\\,000}{289.7541}=\\$2070.72.$$"
+  },
+  {
+   "ref": "Q23(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "The population of ants is growing exponentially according to the equation $P=50e^{kt}$, where $t$ is the time in days after the insect is first counted. After four days, it is observed that the population has doubled from the initial amount.\n\nFind the initial number of ants and show that $k=\\dfrac14\\ln2$.",
+   "answer": "When $t=0$, $P=50e^0=50$, so there were initially **50 ants**.\n\nAfter 4 days the population has doubled, so $P=100$:\n$$100=50e^{4k}\\Rightarrow e^{4k}=2\\Rightarrow 4k=\\ln 2\\Rightarrow k=\\frac14\\ln2.$$"
+  },
+  {
+   "ref": "Q23(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.1",
+    "12.5.3.8"
+   ],
+   "question": "The population of ants is growing exponentially according to $P=50e^{kt}$ with $k=\\dfrac14\\ln 2$, where $t$ is the time in days. At what rate (to the nearest whole number) is the population increasing at day $15$?",
+   "answer": "$\\dfrac{dP}{dt}=kP = 50k\\,e^{kt}$. At $t=15$: $e^{15k}=2^{15/4}\\approx13.454$, so\n$$\\frac{dP}{dt}=50\\times\\frac{\\ln2}{4}\\times 2^{15/4}\\approx 50\\times0.17329\\times13.454\\approx 117\\ \\text{ants per day}.$$"
+  },
+  {
+   "ref": "Q23(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.8",
+    "11.5.2.9"
+   ],
+   "question": "The population of ants is growing exponentially according to $P=50e^{kt}$ with $k=\\dfrac14\\ln 2$, where $t$ is the time in days. How many days will it take for the number of ants to first reach $1500$?",
+   "answer": "$$1500=50e^{kt}\\Rightarrow e^{kt}=30\\Rightarrow t=\\frac{\\ln30}{k}=\\frac{4\\ln30}{\\ln2}\\approx 19.6 \\text{ days}.$$\nSo the population first reaches $1500$ after about $19.6$ days (during the 20th day)."
+  },
+  {
+   "ref": "Q24(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.6.2.6",
+    "12.6.2.7"
+   ],
+   "question": "The probability density function for the continuous random variable $X$ is given by $$f(x)=\\begin{cases}kx(4-x), & 1\\le x\\le4\\\\ 0, & \\text{otherwise.}\\end{cases}$$ Show that $k=\\dfrac19$.",
+   "answer": "For a probability density function, $\\displaystyle\\int_1^4 f(x)\\,dx=1$:\n$$k\\int_1^4(4x-x^2)\\,dx = k\\left[2x^2-\\frac{x^3}{3}\\right]_1^4 = k\\left[\\left(32-\\frac{64}{3}\\right)-\\left(2-\\frac13\\right)\\right] = k\\left[\\frac{32}{3}-\\frac53\\right] = 9k.$$\nSo $9k=1$ and $k=\\dfrac19$."
+  },
+  {
+   "ref": "Q24(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.2.8"
+   ],
+   "question": "The probability density function for the continuous random variable $X$ is given by $$f(x)=\\begin{cases}\\dfrac19x(4-x), & 1\\le x\\le4\\\\ 0, & \\text{otherwise.}\\end{cases}$$ Determine the mode of $X$.",
+   "answer": "The mode is the value of $x$ where $f(x)$ is a maximum. $f(x)=\\dfrac19(4x-x^2)$ is a concave-down parabola, with $f'(x)=\\dfrac19(4-2x)=0 \\Rightarrow x=2$, and $f''(x)=-\\dfrac29<0$ so this is a maximum. Since $1\\le2\\le4$ it lies in the domain, so the mode is $x=2$."
+  },
+  {
+   "ref": "Q25(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.2.7"
+   ],
+   "question": "In a closet there are shirts in three sizes: $3$ are small (S), $8$ are medium (M) and $5$ are large (L). Johnny takes two shirts from the closet at random without replacement. Find the probability that Johnny chooses two shirts of the same size.",
+   "answer": "There are $16$ shirts. Using a tree diagram (second pick from $15$ shirts):\n\n$P(SS)=\\dfrac{3}{16}\\times\\dfrac{2}{15}=\\dfrac{1}{40}$, $\\quad P(MM)=\\dfrac{8}{16}\\times\\dfrac{7}{15}=\\dfrac{7}{30}$, $\\quad P(LL)=\\dfrac{5}{16}\\times\\dfrac{4}{15}=\\dfrac{1}{12}$.\n\n$$P(\\text{same size}) = \\frac1{40}+\\frac7{30}+\\frac1{12}=\\frac{3+28+10}{120}=\\frac{41}{120}.$$"
+  },
+  {
+   "ref": "Q26(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.3.4.1",
+    "12.3.2.1"
+   ],
+   "question": "Show that $\\dfrac{d}{dx}(x\\ln x-x)=\\ln x$.",
+   "answer": "Using the product rule on $x\\ln x$:\n$$\\frac{d}{dx}(x\\ln x-x) = \\left(1\\cdot\\ln x+x\\cdot\\frac1x\\right)-1=\\ln x+1-1=\\ln x.$$"
+  },
+  {
+   "ref": "Q26(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.1",
+    "12.4.4.4"
+   ],
+   "question": "Given that $\\dfrac{d}{dx}(x\\ln x-x)=\\ln x$, evaluate $\\displaystyle\\int_1^e\\ln x^2\\,dx$.",
+   "answer": "$\\ln x^2=2\\ln x$, and from part (a) $\\displaystyle\\int\\ln x\\,dx = x\\ln x-x+C$. So\n$$\\int_1^e \\ln x^2\\,dx=2\\Big[x\\ln x-x\\Big]_1^e = 2\\big[(e-e)-(0-1)\\big] = 2.$$"
+  },
+  {
+   "ref": "Q27(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.3.10",
+    "12.6.3.11",
+    "12.6.3.15"
+   ],
+   "question": "The results of a Mathematics test are normally distributed. Sharon scored $64$ in her Mathematics test. The mean for the test was $52$ and the variance was $16$. Did Sharon do relatively well against her cohort? Justify your answer.",
+   "answer": "The standard deviation is $\\sigma=\\sqrt{16}=4$, so Sharon's $z$-score is $$z=\\frac{64-52}{4}=3.$$ She scored $3$ standard deviations above the mean. About $99.7\\%$ of scores lie within $3$ standard deviations of the mean, so only about $0.15\\%$ of students scored higher than her. Yes, she did very well relative to her cohort."
+  },
+  {
+   "ref": "Q27(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.6.3.6"
+   ],
+   "question": "The results of a Mathematics test are normally distributed with mean $52$ and variance $16$. What percentage of students scored between $44$ and $64$?",
+   "answer": "$\\sigma=4$. $z$-scores: $44 \\to \\dfrac{44-52}{4}=-2$ and $64\\to\\dfrac{64-52}{4}=3$. By the empirical rule, the percentage between $z=-2$ and $z=3$ is $\\dfrac{95\\%}{2}+\\dfrac{99.7\\%}{2}=47.5\\%+49.85\\%=97.35\\%$."
+  },
+  {
+   "ref": "Q28(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.1.2.1"
+   ],
+   "question": "The height of the tide at Manly Beach can be modelled by the function $H(t)=4+2\\cos\\left(\\dfrac{\\pi t}{6}\\right)$, $t\\ge0$, where $H(t)$ is the height of the tide in metres after $t$ hours. State the time interval between two successive high tides.",
+   "answer": "The time between successive high tides is the period: $\\dfrac{2\\pi}{\\pi/6}=12$ hours."
+  },
+  {
+   "ref": "Q28(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.2",
+    "12.1.2.1"
+   ],
+   "question": "The height of the tide at Manly Beach can be modelled by the function $H(t)=4+2\\cos\\left(\\dfrac{\\pi t}{6}\\right)$, where $H(t)$ is the height of the tide in metres after $t$ hours. Sketch the function in the domain $0\\le t\\le6$, labelling important features.",
+   "answer": "The graph is a cosine curve with amplitude $2$, centre line $H=4$ and period $12$, so over $0\\le t\\le 6$ it is half a period:\n\n- $t=0$: $H=4+2=6$ (maximum, high tide), point $(0,6)$.\n- $t=3$: $H=4+2\\cos\\dfrac\\pi2=4$ (on the centre line), point $(3,4)$.\n- $t=6$: $H=4+2\\cos\\pi=2$ (minimum, low tide), point $(6,2)$.\n\nThe curve decreases from $(0,6)$ through $(3,4)$ to $(6,2)$, with horizontal tangents at both end points. See the graph.",
+   "answer_images": [
+    "assets/img/adv-2023-cherrybrook-tech/a28b.png"
+   ]
+  },
+  {
+   "ref": "Q29",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.3.7",
+    "11.7.3.5",
+    "11.7.1.9"
+   ],
+   "question": "A small school has counted the number of Year 12 students in Mathematics and Physics. They found that:\n\n- $12$ students study Mathematics only\n- $5$ students study Physics only\n- $3$ students study neither\n- $x$ students study both.\n\nLet $M$ be the event that a Year 12 student studies Mathematics and let $P$ be the event that a Year 12 student studies Physics. By first drawing a Venn diagram, determine the value of $x$ such that events $M$ and $P$ are independent.",
+   "answer": "**Venn diagram:** the circle $M$ contains $12$ in the part outside $P$, and the circle $P$ contains $5$ in the part outside $M$; the overlap $M\\cap P$ contains $x$, and $3$ are outside both circles. The total is $12+5+x+3=20+x$.\n\n$P(M\\cap P)=\\dfrac{x}{20+x}$, $\\quad P(M)=\\dfrac{12+x}{20+x}$, $\\quad P(P)=\\dfrac{5+x}{20+x}$.\n\nEvents are independent when $P(M\\cap P)=P(M)P(P)$:\n$$\\frac{x}{20+x}=\\frac{(12+x)(5+x)}{(20+x)^2}\\Rightarrow x(20+x)=(12+x)(5+x)$$\n$$20x+x^2=60+17x+x^2\\Rightarrow 3x=60\\Rightarrow x=20.$$"
+  },
+  {
+   "ref": "Q30(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.4",
+    "12.5.1.8"
+   ],
+   "question": "Consider the curve given by $f(x)=3x^2-x^3$. Find any stationary points and determine their nature.",
+   "answer": "$f'(x)=6x-3x^2=3x(2-x)=0 \\Rightarrow x=0$ or $x=2$.\n$f(0)=0$ and $f(2)=12-8=4$, so the stationary points are $(0,0)$ and $(2,4)$.\n\n$f''(x)=6-6x$: $f''(0)=6>0$, so $(0,0)$ is a **local minimum**; $f''(2)=-6<0$, so $(2,4)$ is a **local maximum**."
+  },
+  {
+   "ref": "Q30(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.6",
+    "12.5.1.7"
+   ],
+   "question": "Consider the curve given by $f(x)=3x^2-x^3$. Find any points of inflection.",
+   "answer": "$f''(x)=6-6x=0\\Rightarrow x=1$. Test for a change in concavity: $f''(0.9)=0.6>0$ (concave up) and $f''(1.1)=-0.6<0$ (concave down). The concavity changes, and $f(1)=3-1=2$, so there is a **point of inflection at $(1,2)$**."
+  },
+  {
+   "ref": "Q30(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.9"
+   ],
+   "question": "Consider the curve given by $f(x)=3x^2-x^3$, which has a local minimum at $(0,0)$, a local maximum at $(2,4)$ and a point of inflection at $(1,2)$. Sketch the graph of $y=f(x)$, showing any stationary points, points of inflection and intercepts with the $x$ and $y$ axes.",
+   "answer": "**Intercepts:** $y$-intercept: $f(0)=0$. $x$-intercepts: $3x^2-x^3=x^2(3-x)=0\\Rightarrow x=0$ (the curve touches the axis here, a minimum) or $x=3$.\n\nThe curve comes down from the top left (as $x\\to-\\infty$, $f(x)\\to+\\infty$), has a minimum at $(0,0)$, rises through the inflection point $(1,2)$ to the maximum at $(2,4)$, then falls through $(3,0)$ and continues down to the bottom right (as $x\\to\\infty$, $f(x)\\to-\\infty$). See the graph.",
+   "answer_images": [
+    "assets/img/adv-2023-cherrybrook-tech/a30c.png"
+   ]
+  },
+  {
+   "ref": "Q31",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.6.1.6",
+    "11.6.1.5",
+    "11.6.1.10"
+   ],
+   "question": "The graph of $y=f(x)$ in the domain $(-\\infty,\\infty)$ is shown below. It has a local minimum at $\\left(-1,-\\tfrac12\\right)$, a local maximum at $\\left(1,\\tfrac12\\right)$, passes through the origin and has a horizontal asymptote at the $x$-axis.\n\nSketch the graph of $y=-2f\\left(\\dfrac x4\\right)+1$, labelling important features including any intercepts, asymptotes and stationary points.",
+   "answer": "Apply the transformations to the key points of $y=f(x)$:\n\n1. $f\\left(\\frac x4\\right)$ is a horizontal dilation by a factor of $4$: $\\left(-1,-\\tfrac12\\right)\\to\\left(-4,-\\tfrac12\\right)$, $(0,0)\\to(0,0)$, $\\left(1,\\tfrac12\\right)\\to\\left(4,\\tfrac12\\right)$.\n2. $-2f\\left(\\frac x4\\right)$ is a vertical dilation by a factor of $2$ and a reflection in the $x$-axis: $\\left(-4,1\\right)$, $(0,0)$, $\\left(4,-1\\right)$.\n3. $+1$ is a vertical translation up by $1$: $(-4,2)$, $(0,1)$, $(4,0)$. The asymptote $y=0$ moves to $y=1$.\n\nSo the graph has a **local maximum at $(-4,2)$**, a **local minimum at $(4,0)$** (which touches the $x$-axis, the only $x$-intercept), a $y$-intercept at $(0,1)$ and a horizontal asymptote at $y=1$ in both directions. See the graph.",
+   "images": [
+    "assets/img/adv-2023-cherrybrook-tech/q31.png"
+   ],
+   "answer_images": [
+    "assets/img/adv-2023-cherrybrook-tech/a31.png"
+   ]
+  },
+  {
+   "ref": "Q32",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.4.3.6",
+    "11.4.3.5"
+   ],
+   "question": "The curve $y=px^3+qx$ passes through the point $(1,4)$. The tangent at this point is parallel to the line $y=2x-6$. Find the values of $p$ and $q$.",
+   "answer": "Passing through $(1,4)$: $p+q=4$ ...(1).\n\n$\\dfrac{dy}{dx}=3px^2+q$. The tangent is parallel to $y=2x-6$, so its gradient at $x=1$ is $2$: $3p+q=2$ ...(2).\n\n(2) $-$ (1): $2p=-2\\Rightarrow p=-1$, and then $q=4-(-1)=5$.\n\nSo $p=-1$ and $q=5$."
+  },
+  {
+   "ref": "Q33(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "12.4.8.5"
+   ],
+   "question": "The shaded region $OAB$ is bounded by the parabolas $y=x^2$, $y=3-2x^2$ and the $x$-axis. Point $A$ has coordinates $(1,1)$, $O$ is the origin and $B$ is the point where the curve $y=3-2x^2$ meets the positive $x$-axis. Find the coordinates of $B$.",
+   "answer": "At $B$, $y=0$: $3-2x^2=0\\Rightarrow x^2=\\dfrac32\\Rightarrow x=\\sqrt{\\dfrac32}$ (positive). So $B=\\left(\\sqrt{\\dfrac32},\\,0\\right)$.",
+   "images": [
+    "assets/img/adv-2023-cherrybrook-tech/q33.png"
+   ]
+  },
+  {
+   "ref": "Q33(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.6",
+    "12.4.8.5"
+   ],
+   "question": "The shaded region $OAB$ is bounded by the parabolas $y=x^2$, $y=3-2x^2$ and the $x$-axis. The point $A$ has coordinates $(1,1)$, $O$ is the origin and $B=\\left(\\sqrt{\\tfrac32},0\\right)$ is where $y=3-2x^2$ meets the positive $x$-axis. Show that the exact area of the shaded region $OAB$ is given by $\\left(2\\sqrt{\\dfrac32}-2\\right)$ square units.",
+   "answer": "Split the region at $x=1$: from $O$ to $A$ the upper boundary is $y=x^2$, and from $A$ to $B$ it is $y=3-2x^2$. Let $s=\\sqrt{\\tfrac32}$.\n$$\\text{Area}=\\int_0^1x^2\\,dx+\\int_1^{s}(3-2x^2)\\,dx=\\left[\\frac{x^3}{3}\\right]_0^1+\\left[3x-\\frac{2x^3}{3}\\right]_1^{s}.$$\nThe first integral is $\\dfrac13$. For the second, $s^3=s\\cdot s^2=\\dfrac32 s$, so at $x=s$: $3s-\\dfrac23\\cdot\\dfrac32s=3s-s=2s$; at $x=1$: $3-\\dfrac23=\\dfrac73$. Hence\n$$\\text{Area}=\\frac13+\\left(2s-\\frac73\\right)=2s-2=2\\sqrt{\\frac32}-2\\ \\text{square units}.$$",
+   "images": [
+    "assets/img/adv-2023-cherrybrook-tech/q33.png"
+   ]
+  },
+  {
+   "ref": "Q34(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.1.1"
+   ],
+   "question": "John borrowed an amount \\$$P$ at a rate of $3.6\\%$ per annum compounded monthly on a reducing balance. At the end of each month, he repays an amount of \\$$M$. Show that the amount owing at the end of the second month is $A_2=P(1.003)^2-M(1.003)-M$.",
+   "answer": "The monthly rate is $\\dfrac{3.6\\%}{12}=0.3\\%=0.003$, so the balance is multiplied by $1.003$ each month before the repayment is subtracted.\n$$A_1=P(1.003)-M$$\n$$A_2=A_1(1.003)-M=\\left[P(1.003)-M\\right](1.003)-M=P(1.003)^2-M(1.003)-M.$$"
+  },
+  {
+   "ref": "Q34(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.1.3",
+    "12.2.3.5"
+   ],
+   "question": "John borrowed \\$50 000 at $3.6\\%$ per annum compounded monthly on a reducing balance, and repays \\$350 at the end of each month. Show that the amount owing after one year is approximately \\$47 560.",
+   "answer": "Continuing the pattern in part (a) (with monthly factor $1.003$), the balance after $n$ months is\n$$A_n=P(1.003)^n-M\\left[1+1.003+1.003^2+\\cdots+1.003^{n-1}\\right].$$\nThe bracket is a geometric series with $a=1$, $r=1.003$ and $n$ terms, with sum $\\dfrac{1.003^n-1}{0.003}$. For $n=12$, $P=50\\,000$ and $M=350$:\n$$A_{12}=50\\,000(1.003)^{12}-350\\times\\frac{1.003^{12}-1}{0.003}\\approx 51\\,830.00-4270.00\\approx\\$47\\,560.$$"
+  },
+  {
+   "ref": "Q34(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.7.1.3",
+    "12.7.1.2",
+    "11.5.2.9"
+   ],
+   "question": "John borrowed \\$50 000 at $3.6\\%$ per annum compounded monthly on a reducing balance, and repays \\$350 at the end of each month. The amount owing after $n$ months is $A_n=50\\,000(1.003)^n-350\\times\\dfrac{1.003^n-1}{0.003}$. Find how many months it will take for John to fully repay the loan.",
+   "answer": "Set $A_n=0$, using $\\dfrac{350}{0.003}=\\dfrac{350\\,000}{3}$:\n$$50\\,000(1.003)^n-\\frac{350\\,000}{3}\\left(1.003^n-1\\right)=0\\ \\Rightarrow\\ 1.003^n\\left(50\\,000-\\frac{350\\,000}{3}\\right)=-\\frac{350\\,000}{3}\\ \\Rightarrow\\ -\\frac{200\\,000}{3}\\,1.003^n=-\\frac{350\\,000}{3}$$\n$$1.003^n=\\frac{350\\,000}{200\\,000}=\\frac74\\ \\Rightarrow\\ n=\\frac{\\ln(7/4)}{\\ln1.003}\\approx186.8.$$\nSo it takes **187 months** (15 years and 7 months); the final (187th) repayment is smaller than \\$350 (about \\$286.47, as the balance after 186 payments is about \\$285.61)."
+  },
+  {
+   "ref": "Q35(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "The diagram shows the circle $x^2+y^2=36$. The point $S(x,y)$ lies on the circle in the first quadrant. $R(4,0)$ lies on the $x$-axis, $T(0,2)$ lies on the $y$-axis and $O$ is the origin. The size of $\\angle SOR=\\alpha$ where $0<\\alpha<\\dfrac\\pi2$.\n\nShow that the area of $\\triangle SOR$ is $12\\sin\\alpha$.",
+   "answer": "$OS=6$ (the radius) and $OR=4$, with included angle $\\alpha$:\n$$\\text{Area}=\\tfrac12\\times OS\\times OR\\times\\sin\\alpha=\\tfrac12\\times6\\times4\\times\\sin\\alpha=12\\sin\\alpha.$$",
+   "images": [
+    "assets/img/adv-2023-cherrybrook-tech/q35.png"
+   ]
+  },
+  {
+   "ref": "Q35(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.2.10",
+    "11.3.1.7"
+   ],
+   "question": "The diagram shows the circle $x^2+y^2=36$. The point $S(x,y)$ lies on the circle in the first quadrant, $R(4,0)$ is on the $x$-axis, $T(0,2)$ is on the $y$-axis, $O$ is the origin and $\\angle SOR=\\alpha$ where $0<\\alpha<\\dfrac\\pi2$. The area of $\\triangle SOR$ is $12\\sin\\alpha$.\n\nHence, show that the area of the quadrilateral $ORST$ is given by $A=6\\cos\\alpha\\,(2\\tan\\alpha+1)$.",
+   "answer": "Split $ORST$ along $OS$ into $\\triangle SOR$ and $\\triangle OST$.\n\nIn $\\triangle OST$: $OT=2$, $OS=6$ and $\\angle TOS=\\dfrac\\pi2-\\alpha$, so\n$$\\text{Area}=\\tfrac12(2)(6)\\sin\\left(\\tfrac\\pi2-\\alpha\\right)=6\\cos\\alpha.$$\nTherefore\n$$A=12\\sin\\alpha+6\\cos\\alpha=6\\cos\\alpha\\left(\\frac{2\\sin\\alpha}{\\cos\\alpha}+1\\right)=6\\cos\\alpha\\,(2\\tan\\alpha+1).$$",
+   "images": [
+    "assets/img/adv-2023-cherrybrook-tech/q35.png"
+   ]
+  },
+  {
+   "ref": "Q35(c)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.4"
+   ],
+   "question": "The area of the quadrilateral $ORST$ is $A=6\\cos\\alpha\\,(2\\tan\\alpha+1)=12\\sin\\alpha+6\\cos\\alpha$, where $0<\\alpha<\\dfrac\\pi2$. Find the value of $\\tan\\alpha$ for which the area $A$ is a maximum.",
+   "answer": "$$\\frac{dA}{d\\alpha}=12\\cos\\alpha-6\\sin\\alpha=0\\Rightarrow 12\\cos\\alpha=6\\sin\\alpha\\Rightarrow\\tan\\alpha=2.$$\nCheck it is a maximum: $\\dfrac{d^2A}{d\\alpha^2}=-12\\sin\\alpha-6\\cos\\alpha<0$ for all $0<\\alpha<\\dfrac\\pi2$ (at $\\tan\\alpha=2$ it equals $-\\dfrac{30}{\\sqrt5}=-6\\sqrt5\\approx-13.4$), so the stationary point is a maximum.\n\nMaximum area when $\\tan\\alpha=2$.\n\n*Note: the school's solution evaluates the second derivative as $9.456>0$ and then concludes a maximum; the value is actually negative ($\\approx-13.4$), which is what shows a maximum.*"
+  },
+  {
+   "ref": "Q35(d)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.2.4",
+    "11.2.2.3"
+   ],
+   "question": "The diagram shows the circle $x^2+y^2=36$ with $S(x,y)$ on the circle in the first quadrant, and $\\angle SOR=\\alpha$ where $0<\\alpha<\\dfrac\\pi2$. The area of the quadrilateral $ORST$ is a maximum when $\\tan\\alpha=2$. Hence, or otherwise, find the exact coordinates of the point $S$ when the area is a maximum.",
+   "answer": "$\\tan\\alpha=\\dfrac yx=2\\Rightarrow y=2x$. Substituting into $x^2+y^2=36$: $x^2+4x^2=36\\Rightarrow x^2=\\dfrac{36}5$, and $x>0$ gives $x=\\dfrac{6}{\\sqrt5}=\\dfrac{6\\sqrt5}{5}$, so $y=\\dfrac{12\\sqrt5}{5}$.\n\n$$S\\left(\\frac{6\\sqrt5}{5},\\ \\frac{12\\sqrt5}{5}\\right).$$",
+   "images": [
+    "assets/img/adv-2023-cherrybrook-tech/q35.png"
+   ]
+  }
+ ]
+}
