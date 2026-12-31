@@ -117,12 +117,14 @@ def download(course, title, out):
     if not viewno:
         sys.exit(f"Not found on THSC listing: {course} / {title}")
     t = re.sub(r"[^A-Za-z0-9._\- ()]", "", title)
-    meta = json.loads(get(f"{API}/getmetadata/{viewno}/{urllib.parse.quote(t)}"))
-    n = int(meta.get("fragmentCount") or 0)
-    if n < 1:
-        sys.exit(f"THSC has no downloadable file for '{title}' (fragmentCount={n}).")
-    blob = b"".join(get(f"{API}/getfragment/{viewno}/{urllib.parse.quote(t)}/{i}", binary=True) for i in range(n))
-    pdf = gzip.decompress(blob)
+    try:
+        meta = json.loads(get(f"{API}/getmetadata/{viewno}/{urllib.parse.quote(t)}"))
+    except Exception:
+        meta = {}
+    try:  # current THSC endpoint: whole PDF in one request
+        pdf = get(f"https://www.thsconline.net/s/d/{viewno}/{urllib.parse.quote(t)}", binary=True)
+    except Exception as e:
+        sys.exit(f"THSC has no downloadable file for '{title}' ({e}).")
     if not pdf.startswith(b"%PDF-"):
         sys.exit("Downloaded data is not a PDF")
     open(out, "wb").write(pdf)
