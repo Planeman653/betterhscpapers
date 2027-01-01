@@ -1,0 +1,823 @@
+{
+ "id": "adv-2023-danebank",
+ "course": "advanced",
+ "school": "Danebank",
+ "year": 2023,
+ "type": "Trial",
+ "thsc": {
+  "viewno": "5328",
+  "title": "Danebank 2023 w. sol"
+ },
+ "indexed": "2027-01-02",
+ "answers": "worked",
+ "dropped": [
+  {
+   "ref": "Q17",
+   "reason": "Not in 2024 syllabus: box plots, interquartile range, outliers and mean/median of a dataset"
+  },
+  {
+   "ref": "Q26",
+   "reason": "Not in 2024 syllabus: Pearson's correlation coefficient (bivariate data)"
+  },
+  {
+   "ref": "Q27",
+   "reason": "Not in 2024 syllabus: scatter plots, correlation and line of best fit (bivariate data)"
+  }
+ ],
+ "questions": [
+  {
+   "ref": "Q1",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.1.5",
+    "11.4.4.1"
+   ],
+   "question": "The population $P$ of the town of Marvel is shown over time $t$ by the graph. Which statement best describes the population of Marvel?",
+   "options": [
+    "The population is increasing at an increasing rate.",
+    "The population is increasing at a decreasing rate.",
+    "The population is decreasing at an increasing rate.",
+    "The population is decreasing at a decreasing rate."
+   ],
+   "correct": "C",
+   "answer": "The curve falls, so $P$ is decreasing ($\\frac{dP}{dt}<0$). It is concave down and gets steeper, so the gradient becomes more negative: the population decreases at an increasing rate.",
+   "images": [
+    "assets/img/adv-2023-danebank/q1.png"
+   ],
+   "answer_images": []
+  },
+  {
+   "ref": "Q2",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.11"
+   ],
+   "question": "Using two applications of the trapezoidal rule, find an estimate for the area of the irregular shape shown. (Each square on the grid is one square unit.)",
+   "options": [
+    "12 square units",
+    "13 square units",
+    "14 square units",
+    "16 square units"
+   ],
+   "correct": "B",
+   "answer": "Read the heights at $x=0,2,4$: $2,\\ 4,\\ 3$. With $h=2$: $A\\approx\\frac{2}{2}\\left[(2+4)+(4+3)\\right]=6+7=13$.",
+   "images": [
+    "assets/img/adv-2023-danebank/q2.png"
+   ],
+   "answer_images": []
+  },
+  {
+   "ref": "Q3",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.2.4"
+   ],
+   "question": "The table below shows the future value of a \\$1 annuity.\n\n| Period | 2% | 2.5% | 3% | 3.5% | 4% | 4.5% | 5% |\n|---|---|---|---|---|---|---|---|\n| 1 | 1.000 | 1.000 | 1.000 | 1.00 | 1.000 | 1.000 | 1.000 |\n| 2 | 2.020 | 2.025 | 2.030 | 2.035 | 2.040 | 2.045 | 2.050 |\n| 3 | 3.060 | 3.076 | 3.091 | 3.106 | 3.122 | 3.138 | 3.153 |\n| 4 | 4.122 | 4.153 | 4.184 | 4.215 | 4.246 | 4.277 | 4.310 |\n| 5 | 5.204 | 5.256 | 5.309 | 5.362 | 5.416 | 5.470 | 5.526 |\n| 6 | 6.308 | 6.388 | 6.468 | 6.55 | 6.633 | 6.716 | 6.802 |\n\nOscar deposits \\$3600 into an investment account every 6 months over a period of 3 years. Interest is added to Oscar's account at the rate of 5% p.a., compounded biannually. How much interest will Oscar earn on his investment?",
+   "options": [
+    "\\$550.80",
+    "\\$1396.80",
+    "\\$12 196.80",
+    "\\$22 996.80"
+   ],
+   "correct": "B",
+   "answer": "There are $n=3\\times2=6$ periods at $\\frac{5\\%}{2}=2.5\\%$ per period. Future value $=3600\\times6.388=\\$22\\,996.80$. Total deposited $=6\\times3600=\\$21\\,600$. Interest $=22\\,996.80-21\\,600=\\$1396.80$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q4",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.5.2",
+    "12.4.4.3"
+   ],
+   "question": "What is $\\displaystyle\\int \\left(e+e^{2x}\\right)dx$ ?",
+   "options": [
+    "$ex+2e^{2x}+C$",
+    "$ex+\\frac{1}{2}e^{2x}+C$",
+    "$\\frac{e^2}{2}+2e^{2x}+C$",
+    "$\\frac{e^2}{2}+\\frac{1}{2}e^{2x}+C$"
+   ],
+   "correct": "B",
+   "answer": "$e$ is a constant, so $\\int e\\,dx=ex$. Also $\\int e^{2x}dx=\\frac12e^{2x}$. Hence $ex+\\frac12e^{2x}+C$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q5",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.6.1.10",
+    "11.6.1.4",
+    "11.6.1.2"
+   ],
+   "question": "The curve $y=\\ln x$ is translated to the left by $\\pi$ units and then dilated horizontally by a scale factor of 3. What is the equation which describes this new curve?",
+   "options": [
+    "$y=\\ln\\left(\\frac{x}{3}+\\pi\\right)$",
+    "$y=\\ln\\left(\\frac{x}{3}-\\pi\\right)$",
+    "$y=3\\ln(x+\\pi)$",
+    "$y=\\ln\\left(\\frac{x+\\pi}{3}\\right)$"
+   ],
+   "correct": "A",
+   "answer": "Translating left by $\\pi$: $y=\\ln(x+\\pi)$. A horizontal dilation by a factor of 3 replaces $x$ by $\\frac{x}{3}$: $y=\\ln\\left(\\frac{x}{3}+\\pi\\right)$, option A. **Note:** the school's key is D, but $\\ln\\left(\\frac{x+\\pi}{3}\\right)=\\ln(x+\\pi)-\\ln3$ is a vertical translation, not a horizontal dilation.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q6",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.5.3",
+    "11.4.5.4"
+   ],
+   "question": "The displacement, $x$ metres, from the origin of a particle moving in a straight line at any time $t$ seconds is shown in the graph. When was the particle at rest?",
+   "options": [
+    "$t=0$",
+    "$t=1$ and $t=4$",
+    "$t=2$ and $t=4$",
+    "$t=1,\\ t=2$ and $t=4$"
+   ],
+   "correct": "C",
+   "answer": "The particle is at rest when the velocity $v=\\frac{dx}{dt}=0$, i.e. where the displacement graph has a horizontal tangent (a turning point or stationary point). This occurs at $t=2$ (local maximum) and $t=4$ (horizontal point of tangency with the axis). At $t=1$ the graph only crosses the axis, which is not at rest.",
+   "images": [
+    "assets/img/adv-2023-danebank/q6.png"
+   ],
+   "answer_images": []
+  },
+  {
+   "ref": "Q7",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.6.1.1",
+    "11.1.9.3"
+   ],
+   "question": "The graph of $f(x)$ is shown, and $x=3$ is an asymptote. What is the domain of $-f(-x)$ ?",
+   "options": [
+    "$D: x>3$",
+    "$D: x<3$",
+    "$D: x>-3$",
+    "$D: x<-3$"
+   ],
+   "correct": "D",
+   "answer": "$f(x)$ is defined for $x>3$. Replacing $x$ by $-x$ reflects the graph in the $y$-axis, so $f(-x)$ is defined for $-x>3$, i.e. $x<-3$. The negative sign reflects in the $x$-axis, which does not change the domain. So $D: x<-3$.",
+   "images": [
+    "assets/img/adv-2023-danebank/q7.png"
+   ],
+   "answer_images": []
+  },
+  {
+   "ref": "Q8",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.1",
+    "12.3.3.4"
+   ],
+   "question": "Differentiate $x\\sin\\left(\\dfrac1x\\right)$.",
+   "options": [
+    "$\\sin\\left(\\frac1x\\right)-\\frac1x\\cos\\left(\\frac1x\\right)$",
+    "$\\cos\\left(\\frac1x\\right)-\\frac1x\\sin\\left(\\frac1x\\right)$",
+    "$\\sin\\left(\\frac1x\\right)+\\frac1x\\cos\\left(\\frac1x\\right)$",
+    "$x\\cos\\left(\\frac1x\\right)$"
+   ],
+   "correct": "A",
+   "answer": "Product rule with $u=x$, $v=\\sin\\left(x^{-1}\\right)$: $u'=1$, $v'=\\cos\\left(\\frac1x\\right)\\times\\left(-\\frac1{x^2}\\right)$. So $\\dfrac{d}{dx}=x\\cdot\\left(-\\dfrac{1}{x^2}\\right)\\cos\\left(\\dfrac1x\\right)+\\sin\\left(\\dfrac1x\\right)=\\sin\\left(\\dfrac1x\\right)-\\dfrac1x\\cos\\left(\\dfrac1x\\right)$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q9",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.5.3"
+   ],
+   "question": "$\\displaystyle\\int\\left(\\frac15\\right)^x dx=$",
+   "options": [
+    "$\\dfrac{1}{\\ln 5\\cdot 5^x}+c$",
+    "$\\dfrac{-1}{\\ln 5\\cdot 5^x}+c$",
+    "$\\dfrac{-1}{\\ln\\frac15\\cdot\\left(\\frac15\\right)^x}+c$",
+    "$\\dfrac{1}{5\\ln x}+c$"
+   ],
+   "correct": "B",
+   "answer": "$\\left(\\frac15\\right)^x=5^{-x}$, and $\\int a^x dx=\\frac{a^x}{\\ln a}$. So $\\int 5^{-x}dx=\\dfrac{5^{-x}}{-\\ln 5}+c=\\dfrac{-1}{5^x\\ln 5}+c$. (Option C is equal to $\\frac{(1/5)^x}{\\ln(1/5)}$ with a misplaced sign and power, so it is not equivalent.)",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q10",
+   "kind": "mc",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.2"
+   ],
+   "question": "Find the range of $y=\\dfrac12-\\dfrac32\\sin\\left(2x+\\dfrac\\pi3\\right)$.",
+   "options": [
+    "$\\left[-\\frac32,\\frac32\\right]$",
+    "$[-1,2]$",
+    "$[-1,1]$",
+    "$\\left[-\\frac12,\\frac12\\right]$"
+   ],
+   "correct": "B",
+   "answer": "$-1\\le\\sin(\\cdot)\\le1$. When $\\sin=1$: $y=\\frac12-\\frac32=-1$. When $\\sin=-1$: $y=\\frac12+\\frac32=2$. Range $[-1,2]$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q11(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.2.6"
+   ],
+   "question": "Given that $f(x)=x^2-x$ and $h(x)=2x+1$, find $f(-2)$.",
+   "answer": "$f(-2)=(-2)^2-(-2)=4+2=6$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q11(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.1.9.7",
+    "11.1.9.8"
+   ],
+   "question": "Given that $f(x)=x^2-x$ and $h(x)=2x+1$, find $f(h(x))$.",
+   "answer": "$f(2x+1)=(2x+1)^2-(2x+1)=4x^2+4x+1-2x-1=4x^2+2x$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q11(c)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.1.2.10"
+   ],
+   "question": "Given that $h(x)=2x+1$, find $x$ where $h(x)=0$.",
+   "answer": "$2x+1=0\\Rightarrow x=-\\dfrac12$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q12",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.4.2",
+    "11.1.3.2"
+   ],
+   "question": "Find the equation of the normal to the curve $y=2(5x-4)^4$ at $x=1$. Express your answer in general form $ax+by+c=0$.",
+   "answer": "$\\dfrac{dy}{dx}=2\\cdot4(5x-4)^3\\cdot5=40(5x-4)^3$. At $x=1$: $y=2(1)^4=2$ and gradient of tangent $=40$, so the normal has gradient $-\\dfrac1{40}$. Normal: $y-2=-\\dfrac1{40}(x-1)\\Rightarrow 40y-80=-x+1\\Rightarrow x+40y-81=0$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q13",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.2.4",
+    "12.7.2.2"
+   ],
+   "question": "An investment is modelled by the recurrence relation $V_{n+1}=V_n(1+r)+D$, where $V_{n+1}$ is the value of the investment after $(n+1)$ time periods, $V_n$ is the value after $n$ time periods, $r$ is the rate of interest and $D$ is the deposit made per compounding period. George initially invests \\$1200, earning compound interest annually at a rate of 4% p.a., and he also makes a deposit of \\$150 at the end of every year. How many years will it take for George's investment to accumulate to \\$1818?",
+   "answer": "$V_0=1200$. $V_1=1200(1.04)+150=1398$. $V_2=1398(1.04)+150=1603.92$. $V_3=1603.92(1.04)+150=1818.08$. So it takes **3 years** (the value first reaches \\$1818 at the end of year 3).",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q14",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.3",
+    "11.3.1.10"
+   ],
+   "question": "For what values of $x$, in the interval $0\\le x\\le\\dfrac\\pi2$, does the line $y=1$ intersect the graph of $y=2\\sin3x$?",
+   "answer": "Solve $2\\sin3x=1\\Rightarrow\\sin3x=\\frac12$ with $0\\le3x\\le\\frac{3\\pi}2$. So $3x=\\frac\\pi6,\\ \\frac{5\\pi}6$ (the next solution $\\frac{13\\pi}6>\\frac{3\\pi}{2}$ is outside the range). Hence $x=\\dfrac\\pi{18},\\ \\dfrac{5\\pi}{18}$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q15",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.8.1",
+    "12.4.1.7"
+   ],
+   "question": "Evaluate $\\displaystyle\\int_{-3}^{0}\\sqrt{3x+9}\\,dx$.",
+   "answer": "$\\int(3x+9)^{1/2}dx=\\dfrac{(3x+9)^{3/2}}{\\frac32\\times3}=\\dfrac29(3x+9)^{3/2}$. So $\\left[\\dfrac29(3x+9)^{3/2}\\right]_{-3}^{0}=\\dfrac29\\cdot9^{3/2}-0=\\dfrac29\\times27=6$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q16",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.5.2.9",
+    "11.5.2.7"
+   ],
+   "question": "Solve the equation $2\\ln(x+2)-\\ln x=\\ln(2x+1)$ where $x>0$.",
+   "answer": "$\\ln\\dfrac{(x+2)^2}{x}=\\ln(2x+1)\\Rightarrow(x+2)^2=x(2x+1)\\Rightarrow x^2+4x+4=2x^2+x\\Rightarrow x^2-3x-4=0\\Rightarrow(x-4)(x+1)=0$. Since $x>0$, $x=4$ only.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q18",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.2",
+    "12.4.6.3"
+   ],
+   "question": "The diagram shows the graph of $y=\\dfrac{4x}{x^2+1}$. The region enclosed by the graph, the $x$-axis and the line $x=2$ is shaded. Calculate the exact value of the area of the shaded region.",
+   "answer": "Area $=\\displaystyle\\int_0^2\\frac{4x}{x^2+1}dx=2\\int_0^2\\frac{2x}{x^2+1}dx=2\\Big[\\ln(x^2+1)\\Big]_0^2=2(\\ln5-\\ln1)=2\\ln5$.",
+   "images": [
+    "assets/img/adv-2023-danebank/q18.png"
+   ],
+   "answer_images": []
+  },
+  {
+   "ref": "Q19(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.7.2.4"
+   ],
+   "question": "The table shows the present value of a \\$1 annuity.\n\n| Number of periods | 0.001 | 0.00125 | 0.0015 | 0.00175 | 0.002 |\n|---|---|---|---|---|---|\n| 300 | 259.0707 | 250.0398 | 241.4379 | 233.2418 | 226.3477 |\n| 330 | 280.9577 | 270.2690 | 260.1353 | 250.5239 | 240.7211 |\n| 360 | 302.1982 | 289.7541 | 278.0105 | 266.9228 | 258.9154 |\n| 390 | 325.2961 | 309.6290 | 297.0981 | 283.6291 | 261.9432 |\n\n(Columns give the interest rate per period as a decimal.)\n\nWhat would be the present value of a \\$2000 per month annuity at 1.2% per annum for 25 years, with interest compounding monthly?",
+   "answer": "$n=25\\times12=300$ and $r=\\frac{1.2\\%}{12}=0.001$. Factor $=259.0707$. Present value $=2000\\times259.0707=\\$518\\,141.40$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q19(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.7.1.3"
+   ],
+   "question": "Thomas borrowed \\$600 000 to purchase a home, with interest charged at 1.5% per annum compounding monthly. He agrees to repay the loan by making equal monthly payments over a 30-year period. Use the present value table in part (a) (periods 300, 330, 360, 390; rates per period 0.001, 0.00125, 0.0015, 0.00175, 0.002; e.g. the factor for 360 periods at 0.00125 is 289.7541). What is the monthly payment, correct to the nearest cent?",
+   "answer": "$n=30\\times12=360$ and $r=\\frac{1.5\\%}{12}=0.00125$. Table factor $=289.7541$. $600\\,000=M\\times289.7541\\Rightarrow M=\\dfrac{600\\,000}{289.7541}=\\$2070.72$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q20(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 2,
+   "dotpoints": [
+    "11.4.3.9"
+   ],
+   "question": "Differentiate with respect to $x$: $\\dfrac{3x+1}{x+4}$.",
+   "answer": "Quotient rule: $\\dfrac{(x+4)(3)-(3x+1)(1)}{(x+4)^2}=\\dfrac{3x+12-3x-1}{(x+4)^2}=\\dfrac{11}{(x+4)^2}$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q20(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.2.3",
+    "11.4.3.10"
+   ],
+   "question": "Differentiate with respect to $x$: $\\ln\\sqrt{4x^2-1}$.",
+   "answer": "$y=\\frac12\\ln(4x^2-1)$, so $y'=\\dfrac12\\cdot\\dfrac{8x}{4x^2-1}=\\dfrac{4x}{4x^2-1}$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q20(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.3.4",
+    "11.4.3.10"
+   ],
+   "question": "Differentiate with respect to $x$: $\\sec^2x$.",
+   "answer": "$\\sec^2x=(\\cos x)^{-2}$, so $\\dfrac{d}{dx}=-2(\\cos x)^{-3}(-\\sin x)=\\dfrac{2\\sin x}{\\cos^3x}=2\\tan x\\sec^2x$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q21(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.4.4.4",
+    "12.4.8.1"
+   ],
+   "question": "Let $f(x)$ be a function such that $\\displaystyle\\int_0^3f(x)\\,dx=8$. Find the value of $\\displaystyle\\int_0^32f(x)\\,dx$.",
+   "answer": "$\\int_0^32f(x)dx=2\\int_0^3f(x)dx=2\\times8=16$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q21(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.6.1.2",
+    "12.4.8.8"
+   ],
+   "question": "Let $f(x)$ be a function such that $\\displaystyle\\int_0^3f(x)\\,dx=8$. Find the values of $c$ and $d$ if $\\displaystyle\\int_c^df(x-2)\\,dx=8$.",
+   "answer": "$f(x-2)$ is the graph of $f(x)$ translated 2 units to the right, so the area under it from $x=2$ to $x=5$ equals the area under $f(x)$ from $0$ to $3$. Hence $c=2$, $d=5$. (Check with $u=x-2$: $\\int_c^df(x-2)dx=\\int_{c-2}^{d-2}f(u)du$, so $c-2=0$, $d-2=3$.)",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q22(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.3.1"
+   ],
+   "question": "The positive numbers $3,\\ k,\\ \\dfrac32$ form the start of a geometric sequence. Show that $k=\\dfrac3{\\sqrt2}$.",
+   "answer": "In a GP, $\\dfrac{k}{3}=\\dfrac{3/2}{k}\\Rightarrow k^2=\\dfrac92\\Rightarrow k=\\dfrac3{\\sqrt2}$ (taking $k>0$).",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q22(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.3.2"
+   ],
+   "question": "The positive numbers $3,\\ k,\\ \\dfrac32$ form the start of a geometric sequence. Find the 7th term of this sequence.",
+   "answer": "$r=\\dfrac{k}{3}=\\dfrac1{\\sqrt2}$. $T_7=3\\left(\\dfrac1{\\sqrt2}\\right)^6=3\\times\\dfrac18=\\dfrac38$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q23(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "A helicopter leaves Utopia ($U$) and flies 70 km on a bearing of $055^\\circ$ to Vanna Beach ($V$). It then flies 82 km on a bearing of $150^\\circ$ to Weston ($W$). The helicopter then plans to fly back to Utopia. Calculate, to the nearest km, the distance that it will fly from Weston to Utopia.",
+   "answer": "Using the bearings, the back-bearing of $UV$ at $V$ is $235^\\circ$, and $VW$ is $150^\\circ$, so $\\angle UVW=235^\\circ-150^\\circ=85^\\circ$. Cosine rule: $UW^2=70^2+82^2-2(70)(82)\\cos85^\\circ=10\\,623.45$, so $UW=103.07\\approx\\mathbf{103}$ km.",
+   "images": [
+    "assets/img/adv-2023-danebank/q23.png"
+   ],
+   "answer_images": []
+  },
+  {
+   "ref": "Q23(b)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.2.2.10"
+   ],
+   "question": "A helicopter leaves Utopia ($U$) and flies 70 km on a bearing of $055^\\circ$ to Vanna Beach ($V$). It then flies 82 km on a bearing of $150^\\circ$ to Weston ($W$). It flies directly back to Utopia, a distance of 103.07 km. Determine the bearing from Weston on which it should fly to return to Utopia. Give your answer to the nearest degree.",
+   "answer": "Sine rule in $\\triangle UVW$ with $\\angle UVW=85^\\circ$, $\\angle UWV=\\theta$: $\\dfrac{\\sin\\theta}{70}=\\dfrac{\\sin85^\\circ}{103.07}\\Rightarrow\\theta=42.6^\\circ$. The bearing of $V$ from $W$ is $150^\\circ+180^\\circ=330^\\circ$, and $U$ lies $42.6^\\circ$ anticlockwise of $WV$, so the bearing is $330^\\circ-42.6^\\circ=287.4^\\circ\\approx\\mathbf{287^\\circ}$.",
+   "images": [
+    "assets/img/adv-2023-danebank/q23.png"
+   ],
+   "answer_images": []
+  },
+  {
+   "ref": "Q24(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 1,
+   "dotpoints": [
+    "11.7.2.3"
+   ],
+   "question": "Daniel has a bag that contains 5 red and 8 black balls. Two balls are drawn randomly from the bag. Find the probability that the first ball drawn is red.",
+   "answer": "$\\dfrac5{13}$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q24(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "11.7.2.7"
+   ],
+   "question": "Daniel has a bag that contains 5 red and 8 black balls. Two balls are drawn randomly from the bag (without replacement). Find the probability that both balls drawn are the same colour.",
+   "answer": "$P(RR)+P(BB)=\\dfrac5{13}\\cdot\\dfrac4{12}+\\dfrac8{13}\\cdot\\dfrac7{12}=\\dfrac{20+56}{156}=\\dfrac{76}{156}=\\dfrac{19}{39}$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q25",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.1.9",
+    "12.4.7.2"
+   ],
+   "question": "The gradient of a curve is given by $y'=1-6\\sin3x$. The curve passes through the point $(0,7)$. Find the equation of the curve.",
+   "answer": "$y=\\int(1-6\\sin3x)\\,dx=x+2\\cos3x+C$. At $(0,7)$: $7=0+2\\cos0+C=2+C\\Rightarrow C=5$. So $y=x+2\\cos3x+5$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q28",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.5.1.9",
+    "12.5.1.5"
+   ],
+   "question": "A rational function $f(x)$ has the following properties:\n\n- The horizontal asymptote of its graph is $y=0$.\n- The vertical asymptotes of its graph are $x=-2$ and $x=2$.\n- The table shows the first and second derivatives in various regions.\n\n| | $x<-2$ | $-2<x<0$ | $x=0$ | $0<x<2$ | $x>2$ |\n|---|---|---|---|---|---|\n| $f(x)$ | | | $1$ | | |\n| $f'(x)$ | $<0$ | $<0$ | $0$ | $>0$ | $>0$ |\n| $f''(x)$ | $<0$ | $>0$ | $>0$ | $>0$ | $<0$ |\n\nSketch the graph of $y=f(x)$, using the properties above.",
+   "answer": "At $x=0$ the graph has a local minimum at $(0,1)$ ($f'=0$, $f''>0$). For $-2<x<0$ it is decreasing and concave up, coming down from $+\\infty$ at $x=-2$; for $0<x<2$ it is increasing and concave up, rising to $+\\infty$ at $x=2$. For $x<-2$ it is decreasing and concave down, approaching $y=0$ from below as $x\\to-\\infty$ and going to $-\\infty$ at $x=-2$. For $x>2$ it is increasing and concave down, rising from $-\\infty$ at $x=2$ towards $y=0$ from below as $x\\to\\infty$.",
+   "images": [],
+   "answer_images": [
+    "assets/img/adv-2023-danebank/a28.png"
+   ]
+  },
+  {
+   "ref": "Q29(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.3.1.4",
+    "12.5.1.4"
+   ],
+   "question": "Let $f(x)=e^{-kx}+3x$ where $k$ is a positive rational number. Find, in terms of $k$, the $x$-coordinate of the stationary point of the graph of $y=f(x)$.",
+   "answer": "$f'(x)=-ke^{-kx}+3=0\\Rightarrow e^{-kx}=\\dfrac3k\\Rightarrow-kx=\\ln\\dfrac3k\\Rightarrow x=-\\dfrac1k\\ln\\left(\\dfrac3k\\right)$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q29(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.1.4",
+    "11.5.2.9"
+   ],
+   "question": "Let $f(x)=e^{-kx}+3x$ where $k$ is a positive rational number. The $x$-coordinate of the stationary point is $-\\dfrac1k\\ln\\left(\\dfrac3k\\right)$. State the values of $k$ such that this $x$-coordinate is a positive number.",
+   "answer": "Since $k>0$, we need $\\ln\\dfrac3k<0\\Rightarrow0<\\dfrac3k<1\\Rightarrow k>3$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q30(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.5.3.8",
+    "12.5.3.5"
+   ],
+   "question": "The population $P$ of parrots is decreasing at a rate proportional to $P$: $\\dfrac{dP}{dt}=-kP$. In August 2003 there were 3000 parrots and by August 2013 the population had decreased to 2750. Find the value of $k$ (correct to four decimal places).",
+   "answer": "$P=P_0e^{-kt}$ with $P_0=3000$. At $t=10$: $2750=3000e^{-10k}\\Rightarrow e^{-10k}=\\dfrac{11}{12}\\Rightarrow k=-\\dfrac1{10}\\ln\\dfrac{11}{12}=0.0087$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q30(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.5.3.8"
+   ],
+   "question": "The population $P$ of parrots satisfies $\\dfrac{dP}{dt}=-kP$, with $P=3000$ in August 2003 and $k=0.0087$ per year. If the population continues to decrease at this rate, what will be the expected population in August 2023? Answer to the nearest whole number.",
+   "answer": "$t=20$: $P=3000e^{-0.0087\\times20}=2520.8\\ldots\\approx\\mathbf{2521}$ parrots. (Using the exact $k$, $P=3000\\left(\\frac{11}{12}\\right)^2=2520.8$, also giving 2521.)",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q31(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.2"
+   ],
+   "question": "The function $f(x)=\\cos3x-1$ is defined in the interval $0\\le x\\le\\dfrac{2\\pi}3$. What is the amplitude and period of the function?",
+   "answer": "Amplitude $=1$; period $=\\dfrac{2\\pi}{3}$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q31(b)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.1.1.2"
+   ],
+   "question": "The function $f(x)=\\cos3x-1$ is defined in the interval $0\\le x\\le\\dfrac{2\\pi}3$. What is the range of the function?",
+   "answer": "$\\cos3x$ ranges over $[-1,1]$, so $f(x)=\\cos3x-1$ ranges over $-2\\le y\\le0$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q31(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.1.1.2"
+   ],
+   "question": "Sketch $f(x)=\\cos3x-1$ in the interval $0\\le x\\le\\dfrac{2\\pi}3$.",
+   "answer": "One full cycle of a cosine curve shifted down 1: starts at $(0,0)$, passes through $\\left(\\frac\\pi6,-1\\right)$, reaches its minimum $\\left(\\frac\\pi3,-2\\right)$, passes through $\\left(\\frac\\pi2,-1\\right)$ and returns to $\\left(\\frac{2\\pi}3,0\\right)$.",
+   "images": [],
+   "answer_images": [
+    "assets/img/adv-2023-danebank/a31.png"
+   ]
+  },
+  {
+   "ref": "Q32(a)",
+   "kind": "written",
+   "marks": 1,
+   "difficulty": 2,
+   "dotpoints": [
+    "12.2.2.2"
+   ],
+   "question": "In the diagram, $F_1,F_2,F_3$ are square frames. The perimeter of the first frame is 16 cm. The perimeter of each square frame afterwards is 4 cm longer than the perimeter of the previous frame. Find the perimeter of $F_{12}$.",
+   "answer": "The perimeters form an AP with $a=16$, $d=4$: $T_{12}=16+11\\times4=60$ cm.",
+   "images": [
+    "assets/img/adv-2023-danebank/q32.png"
+   ],
+   "answer_images": []
+  },
+  {
+   "ref": "Q32(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.2.5",
+    "11.1.1.6"
+   ],
+   "question": "In the diagram, $F_1,F_2,F_3,\\dots$ are square frames. The perimeter of the first frame is 16 cm and each afterwards is 4 cm longer than the previous one. A thin metal wire of length 2000 cm is cut into pieces and these pieces are then bent to form the square frames. Find the greatest number of distinct square frames that can be formed.",
+   "answer": "We need $S_n\\le2000$ where $S_n=\\dfrac n2\\left[2(16)+(n-1)4\\right]=n(2n+14)=2n^2+14n$. Solving $2n^2+14n=2000\\Rightarrow n^2+7n-1000=0\\Rightarrow n=\\dfrac{-7+\\sqrt{4049}}2\\approx28.3$. Since $n$ must be a whole number, $n=28$ (check: $S_{28}=1960\\le2000$, $S_{29}=2088>2000$).",
+   "images": [
+    "assets/img/adv-2023-danebank/q32.png"
+   ],
+   "answer_images": []
+  },
+  {
+   "ref": "Q33",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.2.3.7",
+    "12.2.3.6"
+   ],
+   "question": "Consider the geometric series $\\left(\\dfrac4{x+1}\\right)+\\left(\\dfrac4{x+1}\\right)^2+\\left(\\dfrac4{x+1}\\right)^3+\\cdots$. Show that the series will have a sum to infinity when $x=4$, but not when $x=-4$.",
+   "answer": "A sum to infinity exists if $|r|<1$, here $r=\\dfrac4{x+1}$. If $x=4$, $r=\\dfrac45$ and $|r|<1$, so the sum to infinity exists. If $x=-4$, $r=\\dfrac4{-3}=-\\dfrac43$ and $|r|>1$, so the series diverges and has no sum to infinity.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q34",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.4.2.5",
+    "12.4.6.1"
+   ],
+   "question": "The graph of $f(x)=\\dfrac1{2x}$ is shown, with rectangles of width $0.5$ between $x=1$ and $x=2$ drawn both below and above the curve. By considering the areas of the rectangles, show that $\\dfrac7{24}<\\ln\\sqrt2<\\dfrac5{12}$.",
+   "answer": "Lower rectangles (heights $f(1.5)=\\frac13$ and $f(2)=\\frac14$): $\\frac13\\cdot\\frac12+\\frac14\\cdot\\frac12=\\frac7{24}$. Upper rectangles (heights $f(1)=\\frac12$ and $f(1.5)=\\frac13$): $\\frac12\\cdot\\frac12+\\frac13\\cdot\\frac12=\\frac5{12}$. The exact area is $\\displaystyle\\int_1^2\\frac1{2x}dx=\\frac12[\\ln x]_1^2=\\frac12\\ln2=\\ln\\sqrt2$. Since the area lies between the lower and upper sums, $\\dfrac7{24}<\\ln\\sqrt2<\\dfrac5{12}$.",
+   "images": [
+    "assets/img/adv-2023-danebank/q35.png"
+   ],
+   "answer_images": []
+  },
+  {
+   "ref": "Q35",
+   "kind": "written",
+   "marks": 4,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.5.2.4",
+    "11.2.3.7",
+    "11.2.3.6"
+   ],
+   "question": "The diagram shows a shaded sector in a circle with radius $r$ and centre $O$. The sector subtends an angle of $\\theta$ at the centre of the circle. The area of the sector is $49\\ \\text{cm}^2$. Show that $\\theta=\\dfrac{98}{r^2}$ and hence show that the minimum perimeter of the sector will occur when the arc length of the sector is equal to the diameter of the circle.",
+   "answer": "$\\frac12r^2\\theta=49\\Rightarrow\\theta=\\dfrac{98}{r^2}$. Perimeter $P=2r+r\\theta=2r+\\dfrac{98}r$. $\\dfrac{dP}{dr}=2-\\dfrac{98}{r^2}=0\\Rightarrow r^2=49\\Rightarrow r=7$ ($r>0$). $\\dfrac{d^2P}{dr^2}=\\dfrac{196}{r^3}>0$ at $r=7$, so $P$ is a minimum. Then $\\theta=\\dfrac{98}{49}=2$ rad and arc length $=r\\theta=14=2\\times7=$ the diameter.",
+   "images": [
+    "assets/img/adv-2023-danebank/q34.png"
+   ],
+   "answer_images": []
+  },
+  {
+   "ref": "Q36(a)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.2.3.5",
+    "12.7.2.2"
+   ],
+   "question": "Ronald deposits \\$2000 at the beginning of every month for 35 years into a superannuation account, which pays an interest rate of 3.6% per annum, compounding monthly. Show that when Ronald retires, at the end of the final month, he has $A=\\$1\\,684\\,222.89$ in his account.",
+   "answer": "Monthly rate $=\\frac{3.6\\%}{12}=0.3\\%$, $35\\times12=420$ months. The first \\$2000 earns 420 months' interest, the second 419, ..., the last earns 1 month: $A=2000\\left[1.003+1.003^2+\\cdots+1.003^{420}\\right]$. This is a GP with $a=1.003$, $r=1.003$, $n=420$: $A=2000\\times\\dfrac{1.003\\left(1.003^{420}-1\\right)}{1.003-1}=\\$1\\,684\\,222.89$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q36(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 5,
+   "dotpoints": [
+    "12.7.1.3",
+    "12.2.3.5"
+   ],
+   "question": "Ronald retires with $A=\\$1\\,684\\,222.89$ in his account. He stops all deposits and withdraws \\$9000 at the end of each month from this account. The account continues to gain interest at 3.6% p.a. compounded monthly. If $M_n$ is the amount available after $n$ withdrawals in his retirement, show that $M_n=3\\,000\\,000-(3\\,000\\,000-A)r^n$ where $r=1.003$.",
+   "answer": "$M_1=Ar-9000$, $M_2=M_1r-9000=Ar^2-9000(r+1)$, and in general $M_n=Ar^n-9000\\left(1+r+\\cdots+r^{n-1}\\right)=Ar^n-9000\\cdot\\dfrac{r^n-1}{r-1}$. With $r-1=0.003$: $\\dfrac{9000}{0.003}=3\\,000\\,000$, so $M_n=Ar^n-3\\,000\\,000(r^n-1)=3\\,000\\,000-(3\\,000\\,000-A)r^n$.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q36(c)",
+   "kind": "written",
+   "marks": 2,
+   "difficulty": 4,
+   "dotpoints": [
+    "12.7.1.3",
+    "11.5.2.5"
+   ],
+   "question": "Ronald has $A=\\$1\\,684\\,222.89$ at retirement and withdraws \\$9000 at the end of each month, with $M_n=3\\,000\\,000-(3\\,000\\,000-A)(1.003)^n$. If Ronald turns 67 the day after the final interest is paid, at what age will Ronald no longer be able to withdraw his full \\$9000?",
+   "answer": "Set $M_n=0$: $(1.003)^n=\\dfrac{3\\,000\\,000}{3\\,000\\,000-A}=2.28002$, so $n=\\dfrac{\\ln2.28002}{\\ln1.003}=275.14$. So $M_{275}>0$ and $275$ full withdrawals can be made; the 276th (at the end of month 276) cannot be paid in full. Month 276 is exactly 23 years after he turns 67, so Ronald can no longer withdraw his full \\$9000 at age **90** (after 89 years 11 months he can still make the 275th withdrawal). **Note:** the school gives 89 years 11 months, which is the age of the last *full* withdrawal, not the age at which he can no longer withdraw in full.",
+   "images": [],
+   "answer_images": []
+  },
+  {
+   "ref": "Q37(a)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 3,
+   "dotpoints": [
+    "12.4.8.5",
+    "12.4.8.2"
+   ],
+   "question": "The diagram shows a unit square target for shooting on the Cartesian plane. The target is divided into three regions $A$, $B$ and $C$ by the curves $y=\\sqrt x$ and $y=x^3$. Find the area of each of the three regions $A$, $B$ and $C$.",
+   "answer": "$B$ (below $y=x^3$): $\\int_0^1x^3dx=\\dfrac14$. The area under $y=\\sqrt x$ is $\\int_0^1\\sqrt x\\,dx=\\dfrac23$, so $A=\\dfrac23-\\dfrac14=\\dfrac5{12}$. $C=1-\\dfrac23=\\dfrac13$. So $A=\\dfrac5{12}$, $B=\\dfrac14$, $C=\\dfrac13$ (total $=1$).",
+   "images": [
+    "assets/img/adv-2023-danebank/q37.png"
+   ],
+   "answer_images": []
+  },
+  {
+   "ref": "Q37(b)",
+   "kind": "written",
+   "marks": 3,
+   "difficulty": 4,
+   "dotpoints": [
+    "11.7.3.4",
+    "11.7.2.7"
+   ],
+   "question": "A unit square target is divided into regions $A$, $B$, $C$ with areas $\\frac5{12}$, $\\frac14$ and $\\frac13$ respectively. The scores for hitting regions $A$, $C$ and $B$ are 5, 10 and 15 points respectively. Barry shoots randomly at the target twice and both shots hit the target. Given that Barry scored 20 points, find the probability that both of his shots hit region $C$.",
+   "answer": "A hit lands in a region with probability equal to its area. Total of 20 points: $A$ then $B$ ($5+15$), $B$ then $A$, or $C$ and $C$ ($10+10$). $P(20)=2\\times\\dfrac5{12}\\times\\dfrac14+\\left(\\dfrac13\\right)^2=\\dfrac5{24}+\\dfrac19=\\dfrac{23}{72}$. $P(CC\\mid20)=\\dfrac{1/9}{23/72}=\\dfrac8{23}$.",
+   "images": [],
+   "answer_images": []
+  }
+ ]
+}
